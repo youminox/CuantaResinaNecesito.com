@@ -1,0 +1,200 @@
+{
+  "id": 94,
+  "slug": "como-aplanar-mesa-rio-con-fresadora-router-sled",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Cómo Aplanar una Mesa Río con Fresadora y Trineo Casero",
+  "metaDescription": "Guía de pasadas ligeras de 1–2 mm, velocidad de fresado para no astillar la resina y transición hacia la lijadora orbital.",
+  "primaryKeyword": "aplanar mesa rio fresadora router sled",
+  "secondaryKeywords": [
+    "aplanar mesa rio fresadora router sled guia",
+    "aplanar mesa rio fresadora router sled paso a paso",
+    "aplanar mesa rio fresadora router sled trucos",
+    "errores aplanar mesa rio fresadora router sled"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"aplanar mesa rio fresadora router sled\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Makita RT0702C",
+    "Fresa Aplanado Carburo"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Aplicable tras curado completo (7 días / >80 Shore D)",
+    "maxPourThickness": "Pasadas de desbaste de 1 a 2 mm máximo",
+    "cureTime": "Esperar dureza mecánica total antes de fresar",
+    "recommendedFor": "Mesas río, tablas de charcutería y tableros alabeados",
+    "safetyAlert": "Usar gafas de impacto, protección auditiva y mascarilla P3 contra polvo fino"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1192,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aplanar una mesa río con fresadora y trineo (router sled) sin derretir ni astillar la resina, ajusta la fresa de carburo a unas 12.000–16.000 RPM y realiza pasadas suaves de máximo 1,5 mm de profundidad con un solapamiento del 25 % entre líneas. Tras dejar las dos caras coplanares, elimina las marcas de fresa empezando el lijado orbital en grano 80 o 120.",
+  "comparisonTable": {
+    "caption": "Parámetros de fresado en mesa río según diámetro de fresa",
+    "headers": [
+      "Diámetro de fresa",
+      "Potencia recomendada de fresadora",
+      "Velocidad (RPM)",
+      "Profundidad máx. por pasada",
+      "Solapamiento"
+    ],
+    "rows": [
+      [
+        "25 mm (1 pulgada)",
+        "710W – 1.100W (pinza 8 mm)",
+        "14.000–18.000 RPM",
+        "1,5–2 mm",
+        "20–25 %"
+      ],
+      [
+        "35–38 mm (1,5 pulgadas)",
+        "1.200W – 1.600W (pinza 1/2\" o 12 mm)",
+        "12.000–15.000 RPM",
+        "1–1,5 mm",
+        "25–30 %"
+      ],
+      [
+        "50 mm (2 pulgadas)",
+        "2.000W+ (pinza 1/2\" o 12 mm)",
+        "10.000–13.000 RPM",
+        "1 mm máximo",
+        "25–30 %"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita RT0702C Fresadora Multifunción 710W",
+      "badge": "Compacta para Tablas Medianas",
+      "bestFor": "Tablas de servir, bandejas y mesas auxiliares con fresa de 25 mm",
+      "mixRatio": "Velocidad variable 10.000–30.000 RPM",
+      "maxPour": "Pinzas de 6 mm y 8 mm",
+      "cureTime": "Uso continuo con control constante",
+      "priceRange": "140–185 € / $130–$170",
+      "keySpecs": [
+        "Arranque suave y velocidad constante bajo carga",
+        "Cuerpo de aluminio de alta precisión",
+        "Base de inmersión compatible"
+      ],
+      "pros": [
+        "Mantiene las revoluciones estables al pasar de madera blanda a resina dura",
+        "Muy ligera para deslizar sobre carriles caseros sin fatiga"
+      ],
+      "cons": [
+        "Limitada a fresas de máximo 25–30 mm; para mesas grandes exige fresadora de 12 mm"
+      ],
+      "analysis": "La Makita RT0702C es una de las fresadoras compactas más fiables para aplanar tablas de charcutería y mesas auxiliares mediante trineo casero. Su control electrónico mantiene el par constante cuando la cuchilla entra en el canal de epoxi, evitando tirones. Con una fresa de aplanar de 25 mm y vástago de 8 mm permite trabajar con precisión y mínima vibración.",
+      "queryES": "makita rt0702c fresadora",
+      "queryUS": "makita rt0702c compact router"
+    },
+    {
+      "name": "Fresa de Aplanar de Carburo con Cuchillas Reversibles",
+      "badge": "Corte Limpio Sin Quemaduras",
+      "bestFor": "Rectificado plano de madera y resina epoxi",
+      "mixRatio": "Vástago 8 mm o 12 mm",
+      "maxPour": "Diámetro 25 a 38 mm",
+      "cureTime": "Cuchillas intercambiables de 4 filos",
+      "priceRange": "28–55 € / $25–$50",
+      "keySpecs": [
+        "Plaquitas de carburo de tungsteno reemplazables",
+        "3 o 4 alas de corte equilibradas",
+        "Evacuación rápida de viruta"
+      ],
+      "pros": [
+        "Cuando un filo pierde agudeza tras varias mesas, giras la plaquita en 2 minutos",
+        "Deja una superficie mucho más plana que las fresas soldadas económicas"
+      ],
+      "cons": [
+        "Requiere comprobar el apriete de los tornillos Torx antes de cada sesión"
+      ],
+      "analysis": "La resina epoxi curada desafila las fresas de acero rápido en pocos minutos. Una fresa de carburo con plaquitas intercambiables de cuatro filos resiste la abrasión mineral de los pigmentos mica y del propio epoxi, manteniendo un corte limpio que evita que la resina se funda y se pegue al metal.",
+      "queryES": "fresa aplanar madera carburo 8mm",
+      "queryUS": "spoilboard surfacing router bit carbide"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-trineo-y-carriles",
+      "heading": "Cómo nivelar los carriles y el trineo (router sled)",
+      "level": 2,
+      "paragraphs": [
+        "El principio del trineo de fresado es sencillo: si los dos raíles laterales sobre los que corre el carro son perfectamente paralelos y coplanares, la fresa copiará ese plano exacto sobre toda la superficie del tablero. Para los raíles laterales utiliza perfil estructural de aluminio o tableros rectos de contrachapado fenólico de al menos 25 mm de canto.",
+        "Apoya la mesa río sobre una base firme y calza las esquinas que cojeen con cuñas de madera o naipes hasta que no bascule al presionar en diagonal. Comprueba con un nivel largo o una regla metálica cruzada en X que ambos raíles laterales estén a la misma cota antes de hacer el primer corte."
+      ]
+    },
+    {
+      "id": "velocidad-y-profundidad-pasadas",
+      "heading": "Profundidad de pasada (1–2 mm) y velocidad ideal",
+      "level": 2,
+      "paragraphs": [
+        "Fresar resina epoxi exige un equilibrio delicado: si avanzas demasiado lento con muchas revoluciones (24.000 RPM), la fricción calienta el epoxi por encima de su temperatura de transición vítrea (~55 °C), ablandando la viruta y pegándola alrededor de la fresa. Si pasas demasiado hondo (> 3 mm), los golpes de la cuchilla pueden astillar los bordes donde la resina toca la madera.",
+        "Ajusta el dial de velocidad entre 12.000 y 16.000 RPM, realiza pasadas ligeras de 1 a 1,5 mm de profundidad y mantén un avance constante y fluido. Dibuja líneas paralelas a lápiz sobre toda la tabla antes de cada ciclo; sabrás al instante dónde ha tocado la fresa y qué zonas siguen hundidas."
+      ],
+      "bullets": [
+        "Solapa cada pasada entre un 20 % y un 30 % del diámetro de la fresa.",
+        "Aspira la viruta acumulada entre pasadas para que no se meta bajo los patines del trineo.",
+        "Fresa primero la cara inferior para crear una base de apoyo estable, luego voltea y aplana la cara vista."
+      ]
+    },
+    {
+      "id": "evitar-astillados-en-bordes",
+      "heading": "Cómo evitar astillados al salir de la madera hacia la resina",
+      "level": 2,
+      "paragraphs": [
+        "Los puntos críticos de rotura aparecen en los cantos exteriores de la tabla y en la transición entre madera densa (como encina o nogal) y el río de resina. Para proteger los bordes perimetrales, realiza primero una pasada perimetral de entrada hacia dentro (fresado en concordancia suave) en lugar de salir hacia el aire libre a toda velocidad.",
+        "Si la tabla presenta nudos huecos o microfisuras cerca de la superficie, rellénalos con cianoacrilato fino o resina UV antes de pasar el trineo para consolidar las fibras."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Comprueba que la fresa esté completamente perpendicular a la base del trineo. Una inclinación de apenas medio grado dejará escalones marcados en forma de sierra en cada pasada, obligándote a duplicar el tiempo de lijado."
+      }
+    },
+    {
+      "id": "transicion-hacia-lijadora-orbital",
+      "heading": "Transición del fresado a la lijadora roto-orbital",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un trineo bien calibrado deja finas estrías circulares y un aspecto completamente mate y blanquecino sobre el epoxi. No intentes empezar a lijar en grano 240 porque tardarás horas en nivelar los surcos de la fresa.",
+        "Comienza con una lijadora roto-orbital conectada a aspiración usando disco de grano 80 o 120 hasta borrar por completo las marcas de fresado y las líneas de lápiz que hayas trazado como guía. Una vez unificada la superficie, sube progresivamente por 180, 240, 320, 400 y continúa según vayas a aplicar aceite/cera o pulido espejo."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-aplanado",
+      "heading": "Errores habituales que arruinan el rectificado",
+      "level": 2,
+      "paragraphs": [
+        "Fresar una mesa antes de que la resina haya completado sus siete días de curado total es el fallo número uno: el núcleo sigue ligeramente elástico, la fresa desgarra en lugar de cortar y las virutas se funden en cuestión de segundos.",
+        "Otro descuido frecuente es no fijar topes en los extremos del trineo para que la fresadora no se salga de los raíles mientras gira, o descuidar el cable de alimentación dejando que enganche en una esquina del tablero a mitad de pasada."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo aplanar una mesa río con un cepillo eléctrico de carpintero en lugar de fresadora?",
+      "answer": "No es aconsejable. Las cuchillas rectas del cepillo golpean de plano la resina dura y suelen provocar astillados profundos en los bordes del río y arrancamientos en las zonas donde la veta de la madera cambia de dirección."
+    },
+    {
+      "question": "¿Cuánto tarda en aplanarse una mesa de comedor de 180 x 90 cm?",
+      "answer": "Con una fresadora potente de 12 mm y una fresa de 38 mm, nivelar ambas caras suele llevar entre 2 y 4 horas dependiendo de cuánto alabeo inicial tuviera el tablón de madera."
+    },
+    {
+      "question": "¿Es normal que la resina quede totalmente blanca y opaca tras fresar?",
+      "answer": "Sí, es completamente normal. La fresa deja microsurcos que dispersan la luz. Recuperarás el 100 % de la transparencia original en cuanto completes la progresión de lijado hasta grano 2000–3000 y pulas, o al aplicar una capa final de flood coat."
+    }
+  ],
+  "relatedSlugs": [
+    "capa-final-flood-coat-vs-lijado-y-pulido-resina",
+    "makita-bo5041-lijadora-resina-epoxi-analisis",
+    "como-quitar-marcas-circulares-pigtails-al-lijar-resina",
+    "bosch-gex-125-1-ae-lijadora-resina-analisis"
+  ]
+}

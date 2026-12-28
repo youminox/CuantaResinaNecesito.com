@@ -1,0 +1,229 @@
+{
+  "id": 210,
+  "slug": "primeros-auxilios-salpicadura-resina-en-ojos-piel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Primeros Auxilios por Salpicadura de Resina en Ojos o Piel",
+  "metaDescription": "Lavado inmediato durante 15 minutos con agua abundante, consulta de la hoja SDS y cuándo acudir de urgencia al médico.",
+  "primaryKeyword": "salpicadura resina epoxi ojos primeros auxilios",
+  "secondaryKeywords": [
+    "salpicadura resina epoxi ojos primeros auxilios guia",
+    "salpicadura resina epoxi ojos primeros auxilios paso a paso",
+    "salpicadura resina epoxi ojos primeros auxilios trucos",
+    "errores salpicadura resina epoxi ojos primeros auxilios"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"salpicadura resina epoxi ojos primeros auxilios\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Uvex Ultrasonic Antivaho",
+    "Ansell Microflex 93-260"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Ojos: lavado 15 min agua templada",
+    "maxPourThickness": "Piel: aceite/jabón — NUNCA acetona",
+    "cureTime": "Acudir a urgencias si hay contacto ocular",
+    "recommendedFor": "Protocolo de emergencia en todo taller de epoxi",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1630,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te salpica resina epoxi o endurecedor en los ojos, enjuaga de inmediato con agua templada corriente o suero fisiológico durante al menos 15 minutos sin frotar, manteniendo los párpados abiertos, y acude a urgencias médicas llevando la etiqueta o ficha de seguridad (SDS) del producto. En la piel, retira el exceso con papel seco y lava con agua y jabón o aceite vegetal; nunca uses acetona ni disolventes sobre la piel.",
+  "comparisonTable": {
+    "caption": "Protocolo de actuación inmediata según la zona afectada y el componente",
+    "headers": [
+      "Zona afectada",
+      "Qué hacer en los primeros 60 segundos",
+      "Qué está PROHIBIDO hacer",
+      "¿Requiere atención médica?"
+    ],
+    "rows": [
+      [
+        "Ojos (Parte A, Parte B o UV)",
+        "Lavar con agua abundante o lavaojos 15–20 min",
+        "Frotar el ojo, usar colirios neutros o disolventes",
+        "Sí, SIEMPRE acudir a urgencias tras el lavado"
+      ],
+      [
+        "Piel intacta (brazos / manos)",
+        "Retirar con papel seco + lavar con agua, jabón o aceite",
+        "Usar acetona, alcohol fuerte o aguarrás (abren el poro)",
+        "Solo si aparece sarpullido, ampolla o picor persistente"
+      ],
+      [
+        "Herida abierta o corte",
+        "Lavar con agua abundante y jabón suave 10 min",
+        "Aplicar cremas grasas encima de resina sin retirar",
+        "Sí, valorar limpieza médica e irritación química"
+      ],
+      [
+        "Ropa empapada en resina",
+        "Quitarse la prenda al instante sin rozar la cara",
+        "Seguir trabajando con la camiseta húmeda pegada",
+        "No, salvo que haya irritación cutánea debajo"
+      ],
+      [
+        "Ingestión accidental",
+        "Enjuagar la boca con agua sin tragar",
+        "Provocar el vómito (riesgo de quemadura doble)",
+        "Sí, llamar a Toxicología / Urgencias de inmediato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Uvex Ultrasonic Gafas de Protección Integral Antivaho",
+      "badge": "Protección Ocular Total",
+      "bestFor": "Evitar salpicaduras de resina líquida, aminas y polvo de lijado en los ojos",
+      "mixRatio": "Sellado facial completo EN 166",
+      "maxPour": "Compatible con gafas graduadas debajo",
+      "cureTime": "Lente antivaho permanente",
+      "priceRange": "18–26 € / $20–$28",
+      "keySpecs": [
+        "Sellado suave panorámico alrededor de toda la cuenca ocular",
+        "Certificación contra salpicaduras líquidas (código 3)",
+        "Tratamiento antivaho interior y antirrayaduras exterior"
+      ],
+      "pros": [
+        "A diferencia de las gafas de sol o lectura abiertas, cierra por completo los laterales y la zona superior",
+        "No se empañan aunque las lleves puestas junto a un respirador de media cara",
+        "Se pueden lavar con agua y jabón si reciben una salpicadura al mezclar"
+      ],
+      "cons": [
+        "Más voluminosas que unas gafas de seguridad ligeras",
+        "La cinta elástica requiere limpieza ocasional"
+      ],
+      "analysis": "La mayoría de accidentes oculares en talleres de epoxi ocurren al encender un mezclador eléctrico en un vaso poco profundo o al golpear una espátula elástica contra el borde del bote. Unas gafas normales abiertas por los lados no frenan una gota que rebota desde abajo. Las Uvex Ultrasonic ofrecen sellado perimetral completo homologado contra salpicaduras químicas, manteniendo un campo de visión amplio y sin empañarse gracias a su recubrimiento antivaho, incluso cuando trabajas en verano con mascarilla puesta.",
+      "queryES": "uvex ultrasonic gafas proteccion antivaho",
+      "queryUS": "uvex ultrasonic safety goggles anti fog"
+    },
+    {
+      "name": "Ansell Microflex 93-260 Guantes Nitrilo/Neopreno",
+      "badge": "Barrera Química Superior",
+      "bestFor": "Manipular endurecedores de amina agresivos y evitar sensibilización cutánea",
+      "mixRatio": "Tricapa nitrilo + neopreno (7,8 mil)",
+      "maxPour": "Puño largo de 285–300 mm",
+      "cureTime": "Resistencia química prolongada",
+      "priceRange": "22–32 € / $24–$35 (caja 50 uds)",
+      "keySpecs": [
+        "Diseño tricapa específico para productos químicos y disolventes",
+        "Grosor de 0,198 mm (7,8 mil) resistente a desgarros",
+        "Puño extendido que cubre parte de la muñeca"
+      ],
+      "pros": [
+        "Mucho más resistentes a la permeación de aminas y alcohol isopropílico que los guantes finos de cocina",
+        "Puño largo que impide que escurra resina por el antebrazo",
+        "Color de alta visibilidad y buen tacto en dedos"
+      ],
+      "cons": [
+        "Precio por caja superior al nitrilo estándar de 4 mil",
+        "Vienen en cajas de 50 unidades (25 pares) por su mayor grosor"
+      ],
+      "analysis": "El contacto repetido de la piel con resina sin curar acaba generando dermatitis alérgica de contacto, una sensibilización irreversible que te obliga a dejar la resina para siempre. Los Ansell Microflex 93-260 combinan una capa exterior de neopreno con interior de nitrilo de casi 8 milésimas de pulgada, frenando el paso de bisfenoles, aminas y alcoholes de limpieza durante mucho más tiempo que un guante desechable delgado.",
+      "queryES": "ansell microflex 93 260 guantes nitrilo",
+      "queryUS": "ansell microflex 93 260 chemical gloves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "protocolo-salpicadura-en-ojos",
+      "heading": "Salpicadura en los ojos: los 15 minutos que salvan la córnea",
+      "level": 2,
+      "paragraphs": [
+        "El endurecedor (Parte B) es el componente más peligroso para los ojos debido a su pH fuertemente alcalino, capaz de provocar quemaduras químicas graves en la córnea en cuestión de minutos. La Parte A y la resina UV también causan irritación severa y adherencia molesta. Ante cualquier salpicadura ocular, cada segundo cuenta: no pierdas tiempo buscando recetas caseras ni colirios.",
+        "Acude al grifo, ducha o botella lavaojos más cercana y enjuaga el ojo abierto bajo un chorro suave de agua templada (nunca agua a alta presión) durante al menos 15 minutos seguidos de reloj. Si llevas lentillas, retíralas en cuanto empiece el lavado si salen con facilidad, sin forzar. Mantén los párpados bien separados con los dedos y mueve el globo ocular en todas direcciones para arrastrar cualquier resto de los pliegues."
+      ],
+      "bullets": [
+        "No te frotes el ojo bajo ningún concepto: puedes rayar la córnea con resina semicurada.",
+        "Al terminar los 15 minutos de lavado, acude inmediatamente a urgencias oftalmológicas.",
+        "Lleva contigo la garrafa o una foto clara de la etiqueta y la Hoja de Datos de Seguridad (SDS)."
+      ],
+      "callout": {
+        "label": "Emergencia Médica",
+        "text": "Si el producto es una resina rápida o endurecedor de aminas (etiqueta GHS05 corrosivo), sigue lavando el ojo incluso durante el trayecto a urgencias con botellas de agua limpia o suero fisiológico."
+      }
+    },
+    {
+      "id": "protocolo-contacto-con-la-piel",
+      "heading": "Contacto con la piel: por qué jamás debes usar acetona ni alcohol fuerte",
+      "level": 2,
+      "paragraphs": [
+        "Si te cae resina o catalizador en las manos o antebrazos, el primer instinto erróneo de mucha gente es coger un trapo con acetona o disolvente para quitarse lo pegajoso rápido. Aunque la acetona disuelve el epoxi al instante, también disuelve la barrera lipídica natural de tu piel y arrastra las moléculas tóxicas de bisfenol A y aminas directamente hacia los capilares sanguíneos.",
+        "El método seguro es retirar primero todo el exceso líquido arrastrando con una servilleta de papel seca o un paño limpio. A continuación, frota la zona manchada con aceite vegetal común (oliva, girasol o aceite de bebé) o con una pasta lavamanos mecánica para mecánicos (con microgránulos), y aclara finalmente con abundante agua tibia y jabón neutro."
+      ],
+      "bullets": [
+        "Aceite vegetal + azúcar o sal fina funciona como exfoliante seguro para despegar resina fresca.",
+        "También existen cremas limpiadoras específicas sin disolventes para resinas (tipo Kresto).",
+        "Si te manchaste los guantes de nitrilo, quítatelos de inmediato si se rompen y lávate las manos."
+      ]
+    },
+    {
+      "id": "hoja-seguridad-sds-y-toxicologia",
+      "heading": "Qué es la hoja SDS y qué datos necesita el médico o Toxicología",
+      "level": 2,
+      "paragraphs": [
+        "Todas las marcas serias de resina epoxi y UV están obligadas por ley a facilitar la Hoja de Datos de Seguridad (SDS o FDS en español) de la Parte A y la Parte B. Antes de abrir una garrafa nueva en tu taller, descarga los PDF de seguridad de la web del fabricante y guárdalos en una carpeta accesible en tu móvil.",
+        "En caso de accidente ocular, cutáneo grave o ingestión, el equipo médico de urgencias o el Servicio de Información Toxicológica (en España: 91 562 04 20; en EE. UU.: 1-800-222-1222) necesitará saber exactamente la Sección 2 (Identificación de peligros) y la Sección 3 (Composición química exacta) para aplicar el tratamiento correcto."
+      ],
+      "bullets": [
+        "Descarga la SDS de cada marca nueva antes de empezar el proyecto.",
+        "No todas las resinas llevan las mismas aminas: lleva siempre la etiqueta del bote afectado."
+      ]
+    },
+    {
+      "id": "dermatitis-alergica-y-sintomas-tardios",
+      "heading": "Señales de alarma: cuándo ir al médico horas después de un contacto cutáneo",
+      "level": 2,
+      "paragraphs": [
+        "Una simple mancha en la piel lavada a tiempo rara vez provoca daños inmediatos, pero las aminas y los acrilatos de la resina UV son potentes sensibilizantes. A veces la reacción aparece entre 12 y 48 horas después en forma de enrojecimiento intenso, picor persistente, hinchazón o pequeñas ampollas (dermatitis alérgica de contacto).",
+        "Si notas esos síntomas, consulta a un médico para que valore un tratamiento tópico adecuado y revisa tus hábitos de taller: casi siempre indican que trabajaste sin guantes, con guantes de látex o vinilo permeables, o que tocaste herramientas contaminadas con las manos desnudas."
+      ],
+      "bullets": [
+        "Sustituye cualquier guante de látex o vinilo por nitrilo grueso de 6 a 8 milésimas.",
+        "Limpia los mangos de las herramientas, báscula y pomos del taller con alcohol al terminar para no contaminarte al día siguiente."
+      ]
+    },
+    {
+      "id": "kit-emergencia-obligatorio-taller",
+      "heading": "El kit básico de primeros auxilios que debe estar a la vista en tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tienes resina en un ojo no puedes ponerte a buscar un botiquín en el fondo de un armario con los ojos cerrados. Coloca siempre en un estante fijo junto a la mesa de trabajo una botella lavaojos de suero fisiológico estéril con copa ocular (cuesta menos de 10 euros) y un rollo de papel absorbente limpio.",
+        "Completa esa zona de seguridad usando gafas cerradas tipo Uvex Ultrasonic siempre que utilices mezcladores eléctricos, taladros o cuando viertas líquidos desde altura, y ten los teléfonos de emergencias anotados en lugar visible."
+      ],
+      "bullets": [
+        "Botella lavaojos de 500 ml lista para abrir con una sola mano.",
+        "Gafas de sellado perimetral siempre puestas al mezclar con máquina o abrir garrafas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Qué hago si me cae resina epoxi curada o polvo de lijado en el ojo?",
+      "answer": "El polvo de lijado de epoxi curado actúa como un cuerpo extraño abrasivo e irritante. No te frotes el ojo; enjuaga con abundante suero fisiológico o agua templada durante 10–15 minutos para arrastrar las partículas. Si tras el lavado persiste la sensación de arenilla o enrojecimiento, acude a urgencias."
+    },
+    {
+      "question": "¿Puedo usar alcohol isopropílico para quitarme resina fresca de las manos?",
+      "answer": "Es preferible evitarlo o limitarlo al mínimo indispensable. Aunque es menos agresivo que la acetona, el alcohol sigue facilitando la absorción cutánea de los componentes químicos. Es mucho más seguro retirar la resina con aceite vegetal, jabón lavamanos mecánico o crema limpiadora específica y agua tibia."
+    },
+    {
+      "question": "¿Qué pasa si me salpica resina UV en la piel y le da el sol o la lámpara?",
+      "answer": "La resina UV polimeriza en segundos con una reacción exotérmica intensa que puede causar quemaduras térmicas reales sobre la piel o debajo de las uñas. Retírala de inmediato en la sombra con papel seco y agua con jabón antes de acercarte a cualquier ventana o lámpara UV."
+    }
+  ],
+  "relatedSlugs": [
+    "como-quitar-resina-epoxi-de-las-manos-sin-acetona",
+    "respirador-3m-7502-silicona-resina-analisis",
+    "como-quitar-resina-epoxi-de-la-ropa-y-mesa",
+    "gvs-elipse-a1p3-mascara-compacta-resina-analisis"
+  ]
+}

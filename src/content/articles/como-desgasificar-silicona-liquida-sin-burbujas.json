@@ -1,0 +1,220 @@
+{
+  "id": 246,
+  "slug": "como-desgasificar-silicona-liquida-sin-burbujas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Cómo Eliminar Burbujas al Hacer Moldes de Silicona",
+  "metaDescription": "Vertido desde altura en hilo fino (*high pour*), pincelado de la primera capa de contacto y desgasificado rápido al vacío.",
+  "primaryKeyword": "eliminar burbujas silicona liquida moldes",
+  "secondaryKeywords": [
+    "eliminar burbujas silicona liquida moldes guia",
+    "eliminar burbujas silicona liquida moldes paso a paso",
+    "eliminar burbujas silicona liquida moldes trucos",
+    "errores eliminar burbujas silicona liquida moldes"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"eliminar burbujas silicona liquida moldes\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Smooth-On Mold Star 15",
+    "Vevor Cámara Vacío 3 Gal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Silicona de platino 1:1 en peso o volumen según fabricante",
+    "maxPourThickness": "Cobertura de 10–15 mm por encima del punto más alto del master",
+    "cureTime": "Pot life 20–45 min / Desmolde 4–16 h según dureza Shore A",
+    "recommendedFor": "Moldes de joyería, dados, figuras 3D y piezas con relieves finos",
+    "safetyAlert": "No usar soplete ni pistola de calor sobre silicona líquida; rompe el vacío y crea piel"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer moldes de silicona líquida sin burbujas atrapadas en los detalles del modelo original, combina tres pasos: aplica una primera capa fina a pincel sobre el master (capa de contacto), desgasifica la silicona mezclada en cámara de vacío a -29 inHg hasta que colapse la espuma, y vierte siempre desde 40–50 cm de altura en un hilo delgado (high pour) en una esquina baja del cajón.",
+  "comparisonTable": {
+    "caption": "Eficacia de los métodos para eliminar burbujas en silicona líquida de platino",
+    "headers": [
+      "Método",
+      "Burbujas eliminadas",
+      "Tiempo necesario",
+      "Cuándo es imprescindible"
+    ],
+    "rows": [
+      [
+        "Cámara de vacío (-29 inHg)",
+        "98–100% en la mezcla",
+        "3–5 minutos",
+        "Siliconas espesas (> 10,000 mPa·s) y moldes de dados o miniaturas"
+      ],
+      [
+        "Vertido en hilo fino desde altura (high pour)",
+        "80–90% sin máquinas",
+        "1–2 minutos",
+        "Siempre, incluso después de usar cámara de vacío"
+      ],
+      [
+        "Pincelado previo de capa de contacto",
+        "Evita 95% de burbujas en relieves",
+        "1 minuto",
+        "Piezas con letras grabadas, texturas orgánicas o ángulos cerrados"
+      ],
+      [
+        "Curado en olla de presión (40 PSI)",
+        "Comprime aire residual a microscópico",
+        "4–16 horas",
+        "Moldes que luego se usarán dentro de olla de presión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On Mold Star 15",
+      "badge": "Silicona fluida sin vacío obligatorio",
+      "bestFor": "Moldes flexibles con relieves detallados cuando no tienes cámara de vacío",
+      "mixRatio": "1:1 en volumen o peso (Shore 15A)",
+      "maxPour": "Moldes pequeños y medianos de 1 a 6 cm",
+      "cureTime": "Pot life 50 min / Curado completo en 4 horas",
+      "priceRange": "34–42 € / $32–$38",
+      "keySpecs": [
+        "Viscosidad mezclada de 12,500 cps con excelente capacidad de autodesgasificado",
+        "Dureza Shore 15A muy elástica para desmoldar socavados sin rasgar",
+        "Libre de encogimiento apreciable gracias al curado por adición (platino)"
+      ],
+      "pros": [
+        "Tiempo de trabajo de 50 minutos muy cómodo para trabajar sin prisas",
+        "Permite obtener moldes limpios solo con técnica high pour en piezas sencillas",
+        "Resiste decenas de coladas de resina epoxi sin deformarse"
+      ],
+      "cons": [
+        "Vulnerable a inhibición por azufre si el master es de plastilina sulfurosa o resina SLA mal curada",
+        "Color verde opaco que impide usarla para curar resina UV por debajo"
+      ],
+      "analysis": "Smooth-On Mold Star 15 es una de las siliconas de platino más agradecidas para quienes fabrican sus propios moldes en taller doméstico. Su tiempo de trabajo de 50 minutos y su viscosidad moderada dan margen de sobra para mezclar con calma, pasar por cámara de vacío si se dispone de ella o simplemente aplicar un vertido en hilo fino desde medio metro de altura. Su elasticidad Shore 15A facilita extraer piezas con aristas vivas sin romper el molde.",
+      "queryES": "Smooth On Mold Star 15 silicona moldes",
+      "queryUS": "Smooth On Mold Star 15 platinum silicone"
+    },
+    {
+      "name": "Vevor Cámara Vacío 3 Gal",
+      "badge": "Desgasificado profesional accesible",
+      "bestFor": "Extraer el aire atrapado en siliconas espesas antes de verter al cajón",
+      "mixRatio": "Compatible con bombas de vacío de 3 a 4,5 CFM",
+      "maxPour": "Depósito de 11,4 litros (caben cubos de 3–4 kg de silicona)",
+      "cureTime": "Ciclo de vacío de 3 a 5 minutos por lote",
+      "priceRange": "95–140 € / $90–$135 (con bomba)",
+      "keySpecs": [
+        "Olla de acero inoxidable con tapa acrílica transparente de 18–20 mm",
+        "Manómetro relleno de glicerina y válvula de entrada/salida de latón",
+        "Junta de silicona en el borde para sellado rápido sin fugas"
+      ],
+      "pros": [
+        "Tapa transparente que permite vigilar cuándo sube y colapsa la espuma de silicona",
+        "Capacidad de 3 galones suficiente para moldes de bandejas, figuras y dados",
+        "Válida tanto para silicona líquida como para resinas epoxi de mezcla previa"
+      ],
+      "cons": [
+        "Nunca uses alcohol ni acetona para limpiar la tapa acrílica o se agrietará",
+        "Requiere un vaso mezclador 3 o 4 veces más grande que el volumen de silicona por la expansión"
+      ],
+      "analysis": "Cuando trabajas con siliconas de dureza media-alta (Shore 20A–30A) o con diseños llenos de recovecos, la cámara de vacío marca la diferencia entre un molde lleno de cráteres y uno profesional. La Vevor de 3 galones alcanza -29 inHg en menos de un minuto con una bomba estándar de 4 CFM. Al bajar la presión, la silicona multiplica su volumen por tres formando una corona de espuma que rompe y cae en cuestión de dos minutos, dejando un líquido denso y totalmente libre de aire.",
+      "queryES": "Vevor camara vacio 3 galones bomba silicona",
+      "queryUS": "Vevor 3 gallon vacuum chamber pump"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atrapan-burbujas-en-silicona",
+      "heading": "Por qué la silicona atrapa más burbujas que la resina epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Mientras una resina epoxi de colada tiene una viscosidad de entre 300 y 1,200 mPa·s, la mayoría de siliconas líquidas para moldes oscilan entre 5,000 y 25,000 mPa·s. Es decir, son entre diez y cincuenta veces más espesas que la resina. A esa densidad, las burbujas microscópicas introducidas al batir no tienen fuerza de flotación suficiente para subir por sí solas en 30 minutos.",
+        "Además, a diferencia de la resina, nunca puedes pasar un soplete ni una pistola de calor sobre la silicona líquida: el calor acelera la vulcanización en la superficie formando una piel elástica que sella las burbujas debajo."
+      ],
+      "bullets": [
+        "Bate siempre con movimientos circulares lentos raspando paredes y fondo, nunca en zig-zag rápido.",
+        "Usa espátulas planas de silicona o plástico sin poros en lugar de madera rugosa que inyecta aire."
+      ]
+    },
+    {
+      "id": "tecnica-vertido-alto-hilo-fino-high-pour",
+      "heading": "La técnica del vertido alto en hilo fino (high pour)",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes cámara de vacío, el vertido en hilo fino desde altura (high pour) es la técnica más eficaz para reventar burbujas mecánicamente antes de que lleguen al molde. Consiste en elevar el vaso mezclador entre 40 y 60 centímetros por encima del cajón de moldeo y dejar caer un chorro muy delgado (de 2 a 3 mm de grosor).",
+        "Al estirarse el hilo de silicona por gravedad, las burbujas atrapadas quedan expuestas en la película fina y estallan por tensión superficial durante la caída. Dirige siempre ese hilo hacia el punto más bajo del fondo del cajón, nunca directamente encima del modelo maestro, para que la silicona suba rodeando la pieza desde abajo."
+      ],
+      "bullets": [
+        "Apoya el codo o trabaja sentado para mantener el pulso firme durante el vertido lento.",
+        "Deja que la silicona avance sola cubriendo el master poco a poco sin empujarla con el palo."
+      ]
+    },
+    {
+      "id": "capa-de-contacto-a-pincel-sobre-el-master",
+      "heading": "Capa de contacto a pincel para salvar detalles críticos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando desgasificas al vacío, al verter la silicona sobre una pieza con letras hundidas, escamas o relieves de 1 mm, el propio líquido puede puentear el hueco y dejar una bolsa de aire pegada al original.",
+        "Para evitarlo, toma una pequeña cantidad de silicona ya mezclada con un pincel de cerdas suaves o una espátula fina de goma y pinta una capa delgada de 1 mm sobre toda la superficie del master antes de verter el resto. Al frotar suavemente con el pincel, expulsas el aire de las grietas y garantizas que la colada principal se funda con esa película sin dejar poros."
+      ],
+      "bullets": [
+        "No dejes pasar más de 10 minutos entre el pincelado y el vertido principal para que forme un único bloque."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si estás replicando piezas impresas en resina SLA/LCD, lávalas con alcohol isopropílico, déjalas secar 24 horas y cúralas bajo el sol o lámpara UV durante al menos 30 minutos antes de echar silicona de platino; de lo contrario, los fotoiniciadores residuales inhibirán el curado de la silicona y la dejarán pegajosa."
+      }
+    },
+    {
+      "id": "uso-correcto-de-la-camara-de-vacio",
+      "heading": "Cómo usar la cámara de vacío sin que desborde la silicona",
+      "level": 2,
+      "paragraphs": [
+        "Al introducir el vaso en la cámara de vacío y encender la bomba, la silicona empezará a hervir en frío expandiéndose hasta tres o cuatro veces su altura inicial. Si usas un vaso justo de tamaño, rebosará en segundos manchando toda la olla.",
+        "Utiliza un cubo mezclador cuya capacidad sea al menos cuatro veces el volumen de silicona preparada. Cuando la espuma alcance el borde del cubo y parezca a punto de desbordar, abre un segundo la válvula de aire para romper la subida, ciérrala de nuevo y deja que colapse por completo en 60–90 segundos más."
+      ],
+      "bullets": [
+        "Controla el tiempo de vacío: en siliconas rápidas (pot life < 15 min) no superes los 3 minutos en cámara.",
+        "Si el molde va a ir luego a una olla de presión para hacer dados, cura también la silicona dentro de la olla a 45 PSI."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-moldes-caseros",
+      "heading": "Errores frecuentes que generan burbujas falsas o inhibición",
+      "level": 2,
+      "paragraphs": [
+        "A veces lo que parecen burbujas pegadas al modelo no es aire atrapado, sino gases generados por incompatibilidad química (inhibición por azufre, látex, estaño o maderas húmedas). Cuando la silicona entra en contacto con plastilina con azufre o ciertos adhesivos, no cura en la superficie y forma microcráteres gomosos.",
+        "Asimismo, sellar mal las juntas de la caja de moldeo permite que la silicona se filtre por debajo mientras el nivel baja, arrastrando aire hacia el interior del cajón durante las primeras dos horas de curado."
+      ],
+      "bullets": [
+        "Sella siempre las uniones del cajón por fuera con silicona caliente y usa plastilina libre de azufre (tipo Monster Clay o Chavant NSP).",
+        "Evita guantes de látex al manipular moldes de silicona de platino; usa siempre nitrilo o vinilo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve la misma bomba de vacío para desgasificar silicona y resina epoxi?",
+      "answer": "Sí, exactamente la misma cámara y bomba de vacío sirven para ambas. En resina epoxi conviene usar un tiempo de vacío corto (2–3 minutos) y resinas de pot life largo, porque las resinas rápidas pueden calentarse dentro del vaso al reducir la presión."
+    },
+    {
+      "question": "¿Puedo usar un vibrador o lijadora orbital apoyada en la mesa para sacar burbujas de la silicona?",
+      "answer": "La vibración suave ayuda a subir burbujas grandes a la superficie en siliconas muy fluidas, pero si vibras demasiado fuerte puedes despegar el master del fondo del cajón o introducir más aire desde los bordes. Funciona solo como apoyo menor, nunca sustituye al vertido en hilo fino ni al vacío."
+    },
+    {
+      "question": "¿Por qué mi molde salió sin burbujas pero la superficie está pegajosa?",
+      "answer": "Eso es inhibición del curado de la silicona de platino, no un problema de aire. Ocurre por contacto con azufre (plastilinas escolares), guantes de látex, silicona de estaño previa o resina de impresión 3D sin postcurado suficiente. En esos casos, cambia a silicona de estaño (condensación) o sella el master con barniz acrílico."
+    }
+  ],
+  "relatedSlugs": [
+    "resiners-airless-pro-eliminador-burbujas-analisis",
+    "mejores-camaras-vacio-bomba-desgasificar-resina",
+    "mejores-ollas-presion-pressure-pot-resina",
+    "como-eliminar-burbujas-resina-epoxi-sin-maquinas"
+  ]
+}

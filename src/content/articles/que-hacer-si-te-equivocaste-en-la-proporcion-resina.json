@@ -1,0 +1,227 @@
+{
+  "id": 206,
+  "slug": "que-hacer-si-te-equivocaste-en-la-proporcion-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Qué Hacer Si Te Equivocaste Pesando el Endurecedor",
+  "metaDescription": "Cálculo rápido para recalibrar la mezcla en el vaso si aún no la vertiste y qué hacer cuando ya está dentro del molde.",
+  "primaryKeyword": "equivocacion proporcion catalizador resina",
+  "secondaryKeywords": [
+    "equivocacion proporcion catalizador resina guia",
+    "equivocacion proporcion catalizador resina paso a paso",
+    "equivocacion proporcion catalizador resina trucos",
+    "errores equivocacion proporcion catalizador resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"equivocacion proporcion catalizador resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Bonvoisin 5000g",
+    "Resin Pro Transparente"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Tolerancia máxima ±2% en peso",
+    "maxPourThickness": "Recalibrar solo en vaso (< 5 min)",
+    "cureTime": "Sin cura tras 72 h = retirar y limpiar",
+    "recommendedFor": "Rescate de lotes en taller antes y después del vertido",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1732,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te equivocaste pesando la resina o el endurecedor y todavía está todo en el vaso, puedes salvar la mezcla al instante calculando cuánto falta del componente deficitario y añadiéndolo antes de que pasen 5–10 minutos. En cambio, si ya vertiste la mezcla mal proporcionada en el molde y sigue pegajosa tras 72 horas, ninguna capa transparente encima la endurecerá por ósmosis: debes raspar lo blando, limpiar con alcohol y aplicar una capa nueva bien pesada.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido y solución según el momento del error de dosificación",
+    "headers": [
+      "Situación del error",
+      "Desviación aproximada",
+      "¿Se puede salvar?",
+      "Acción técnica inmediata"
+    ],
+    "rows": [
+      [
+        "Aún en el vaso, sin haber pasado 5 min",
+        "Cualquier % (ej. faltó o sobró B)",
+        "Sí, 100% rescatable",
+        "Recalcular peso de A o B faltante y mezclar 4 min"
+      ],
+      [
+        "Ya en el molde, ligera desviación (< 3%)",
+        "±2% a 3% en peso",
+        "Posible con calor suave",
+        "Mantener a 25–28 °C durante 48–72 h y evaluar dureza"
+      ],
+      [
+        "Ya en el molde, pegajosa tras 72 h",
+        "> 5–10% de error",
+        "No cura por sí sola",
+        "Raspar masa blanda, limpiar con alcohol y rehacer"
+      ],
+      [
+        "Superficie firme pero algo pegajosa al tacto",
+        "3–5% o mala mezcla en pared",
+        "Sí, mediante sellado",
+        "Lijar/limpiar película pegajosa y verter capa fina nueva"
+      ],
+      [
+        "Exceso grave de Parte B (endurecedor)",
+        "> 10% extra de Parte B",
+        "Queda quebradiza o sudorosa",
+        "Si está en vaso, compensar añadiendo Parte A faltante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin Báscula Digital de Precisión 5000g x 0,01g",
+      "badge": "Cero Errores de Pesaje",
+      "bestFor": "Pesar desde 5 g para joyería hasta 5 kg de mesas río sin cambiar de báscula",
+      "mixRatio": "Resolución 0,01 g / Máx 5.000 g",
+      "maxPour": "Plato amplio de acero inoxidable",
+      "cureTime": "Lectura instantánea estable",
+      "priceRange": "32–45 € / $34–$48",
+      "keySpecs": [
+        "Precisión de centésima de gramo (0,01 g) hasta 5 kg",
+        "Función tara rápida y conversión g/oz/ml",
+        "Alimentación por cable o pila (no se apaga a mitad del vertido con cable)"
+      ],
+      "pros": [
+        "Evita el clásico apagado automático de básculas de cocina que te hace perder la cuenta del peso",
+        "Suficiente resolución para lotes diminutos de 10 gramos donde un error de 1 g arruina la pieza",
+        "Plato de acero fácil de limpiar con alcohol isopropílico"
+      ],
+      "cons": [
+        "Precio superior a una báscula de cocina estándar",
+        "Requiere superficie totalmente plana y sin corrientes de aire"
+      ],
+      "analysis": "El 90% de los errores de proporción no ocurren por no saber multiplicar, sino por usar básculas de cocina lentas con resolución de 1–2 gramos que se apagan automáticamente mientras abres el segundo bote. La Bonvoisin de 5000 g x 0,01 g resuelve ambos problemas de raíz: reacciona al instante al caer cada gota de endurecedor y, conectada a la corriente, permanece encendida todo el tiempo que tardes en preparar y recalibrar la mezcla.",
+      "queryES": "bonvoisin bascula precision 5000g 0.01g",
+      "queryUS": "bonvoisin lab scale 5000g 0.01g"
+    },
+    {
+      "name": "Resin Pro Transparente 100:60 (Alta Tolerancia)",
+      "badge": "Fórmula Predecible",
+      "bestFor": "Trabajos artísticos y sellados de rescate con acabado cristalino",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h tacto / 48 h desmolde",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Relación clara 100:60 en peso",
+        "Baja viscosidad para nivelado en capas de rescate",
+        "Buena adherencia sobre superficies lijadas de epoxi"
+      ],
+      "pros": [
+        "Su tiempo de trabajo de 40 min da margen de sobra para recalibrar en vaso si te pasas con un componente",
+        "Excelente autonivelado al aplicar una capa fina de rescate sobre piezas lijadas",
+        "Curado fiable sin efecto rubor amínico en ambientes controlados"
+      ],
+      "cons": [
+        "Exige pesar siempre en gramos (100:60 no equivale a 1:1 en volumen)",
+        "Sensible a humedad ambiente superior al 65%"
+      ],
+      "analysis": "Trabajar con una resina de tiempo abierto generoso como Resin Pro Transparente te da un salvavidas real cuando cometes un error en la báscula. Al tener unos 40 minutos de pot life a 22 °C, si te das cuenta a los 3 minutos de haber echado un 15% de más de Parte A o Parte B, tienes tiempo de sobra para calcular la regla de tres, añadir el complemento faltante y homogeneizar de nuevo sin que la mezcla gelifique en el vaso.",
+      "queryES": "resin pro resina epoxi transparente 100 60",
+      "queryUS": "clear epoxy resin kit high gloss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-rescate-en-vaso",
+      "heading": "Fórmula exacta para recalibrar la mezcla si aún estás a tiempo en el vaso",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que trabajas con una resina 100:50 en peso (2:1). Quieres echar 100 g de Parte A y 50 g de Parte B, pero te distraes y viertes 65 g de Parte B. ¡No la tires ni la viertas así! Mientras no hayan pasado más de 5–10 minutos desde que ambos líquidos se juntaron (y el vaso no esté caliente), la mezcla es 100% recuperable.",
+        "La regla matemática consiste en tomar como referencia el componente en el que TE PASASTE y calcular cuánto necesitas en total del otro componente usando la proporción de tu resina. En nuestro ejemplo (100:50 = relación 2:1), si echaste 65 g de B, necesitas 65 × 2 = 130 g totales de A. Como ya tenías 100 g de A en el vaso, añade exactamente 30 g más de Parte A, vuelve a mezclar 4 minutos raspando paredes y tendrás un lote perfecto."
+      ],
+      "bullets": [
+        "Si la proporción es 100:60 y echaste 75 g de B (en vez de 60 g): divide 75 / 0,60 = 125 g totales de A necesarios. Añade los 25 g extra de A.",
+        "Si echaste 120 g de A (en vez de 100 g) en proporción 100:60: multiplica 120 × 0,60 = 72 g totales de B necesarios. Añade los 12 g extra de B."
+      ],
+      "callout": {
+        "label": "Regla del Segundo Vaso",
+        "text": "Si el vaso actual se queda pequeño al añadir el componente extra para compensar, trasvasa primero todo a un vaso más grande para poder mezclar cómodamente sin derramar."
+      }
+    },
+    {
+      "id": "error-comun-peso-vs-volumen",
+      "heading": "El error clásico: medir en volumen una resina que se formula en peso (o viceversa)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes asumen que 100 ml de resina pesan 100 g como el agua. Sin embargo, la Parte A (resina) suele tener una densidad cercana a 1,15 g/cm³, mientras que la Parte B (endurecedor) es más ligera, alrededor de 0,95–1,02 g/cm³. Eso significa que 100 ml de A pesan ~115 g y 100 ml de B pesan ~98 g.",
+        "Si una ficha técnica indica '1:1 en volumen' y tú la pesas 100 g : 100 g en báscula, estás metiendo un exceso ligero de endurecedor. En lotes pequeños suele tolerarse, pero en resinas exigentes de relación 100:40 o 100:60 en peso, medir por rayitas de volumen provoca errores superiores al 10% que impiden el curado."
+      ],
+      "bullets": [
+        "Lee siempre la etiqueta: si dice 'by weight / en peso', usa báscula en gramos.",
+        "Si dice 'by volume / en volumen', usa dos vasos iguales graduados en mililitros."
+      ]
+    },
+    {
+      "id": "que-hacer-cuando-ya-esta-en-el-molde",
+      "heading": "Qué hacer si ya vertiste la mezcla errónea en el molde y no endurece",
+      "level": 2,
+      "paragraphs": [
+        "Pasadas 48 a 72 horas a 22 °C, una resina bien pesada debe estar dura al tacto. Si tu pieza sigue blanda como chicle, pegajosa o sudando líquido aceitoso, el primer paso es comprobar si el fallo es térmico (taller por debajo de 17 °C) o de proporción. Traslada la pieza a una habitación cálida a 26–28 °C durante 24 horas: si había curado poco por frío, terminará de endurecer.",
+        "Si tras ese calor extra sigue pegajosa o blanda, el daño es químico: faltó catalizador o sobró demasiado. Nunca intentes verter encima una nueva capa transparente esperando que 'seque lo de abajo'; el epoxi no se seca por evaporación y lo blando quedará atrapado debajo para siempre, abombando o agrietando la capa nueva."
+      ],
+      "bullets": [
+        "Si toda la pieza es una masa pegajosa: raspa con espátula todo el material blando del molde y limpia los restos con papel y alcohol isopropílico o acetona.",
+        "Si la base curó dura pero solo la superficie superior está ligeramente pegajosa (por mal raspado del vaso): limpia la película pegajosa con alcohol, lija con grano 220 hasta dejar mate firme y aplica una capa fina bien medida."
+      ]
+    },
+    {
+      "id": "mito-echar-mas-endurecedor-despues",
+      "heading": "Por qué echar endurecedor puro encima de una pieza pegajosa empeora el desastre",
+      "level": 2,
+      "paragraphs": [
+        "En foros de manualidades circula a veces el falso consejo de pincelar Parte B pura sobre una pieza que quedó pegajosa por falta de catalizador. En la práctica química, la Parte B líquida no penetra en la matriz gelificada de la resina ya vertida.",
+        "El resultado es una superficie aún más húmeda, tóxica y aceitosa que atrae el polvo y nunca polimeriza. La única reparación fiable sobre una pieza parcialmente curada es retirar mecánicamente (raspando o lijando) todo el material sin curar hasta llegar a resina sólida."
+      ],
+      "bullets": [
+        "Las aminas libres de la Parte B sin reaccionar son irritantes para la piel: manipula piezas fallidas siempre con guantes de nitrilo.",
+        "Deja curar o solidificar en un vaso los restos raspados mezclándolos con algo de material complementario si es posible antes de desecharlos."
+      ]
+    },
+    {
+      "id": "protocolo-anti-errores-en-bascuIa",
+      "heading": "Protocolo de 3 pasos en la báscula para no volver a equivocarte jamás",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de equivocaciones ocurren por prisas o distracciones mientras suena el teléfono. Adopta un hábito fijo: anota en un post-it junto a la báscula los gramos exactos de A y de B ANTES de abrir las garrafas (por ejemplo: 'A = 200 g | B = 120 g | Total = 320 g').",
+        "Vierte siempre primero la Parte A, pulsa 'TARE / Cero' y, solo cuando la pantalla marque 0.0 g, vierte la Parte B mirando la cifra objetivo sin distraerte. Si vas a hacer varios lotes en una sesión, usa una báscula que no se apague a los 30 segundos y ten la calculadora a mano."
+      ],
+      "bullets": [
+        "Anota siempre los gramos objetivo en papel antes de verter.",
+        "Vierte siempre primero el componente de mayor volumen (Parte A) y luego el catalizador (Parte B) haciendo tara intermedia."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuál es el margen de error que tolera la resina epoxi al pesar?",
+      "answer": "La mayoría de resinas epoxi admiten una tolerancia máxima de ±2% en peso respecto a la proporción nominal sin perder propiedades mecánicas notables. Por encima del 5% de desviación aumentan mucho los riesgos de zonas pegajosas, amarilleamiento prematuro o flexibilidad excesiva."
+    },
+    {
+      "question": "¿Puedo salvar una mesa río si me equivoqué en la proporción y quedó blanda?",
+      "answer": "Si la mezcla lleva más de 72 horas a 22 °C y sigue blanda al clavar la uña en el río, tendrás que fresar o vaciar la resina mal curada antes de volver a verter. Aplicar una capa nueva encima de un núcleo blando hará que la superficie se agriete o marque huellas al apoyar vasos."
+    },
+    {
+      "question": "¿Qué pasa si puse un poco más de endurecedor a propósito para que seque más rápido?",
+      "answer": "Es un mito peligroso de la resina de poliéster que NO funciona en epoxi. La resina epoxi reacciona molécula a molécula en proporción exacta; añadir endurecedor extra no acelera el curado, sino que deja aminas libres sin reaccionar que vuelven la pieza quebradiza, amarillenta y con película grasa superficial."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-volumen-molde-irregular-con-agua",
+    "como-nivelar-mesa-de-trabajo-para-resina-epoxi",
+    "thermopro-tp50-termohigrometro-taller-resina-analisis",
+    "como-calibrar-bascula-digital-precision-taller"
+  ]
+}

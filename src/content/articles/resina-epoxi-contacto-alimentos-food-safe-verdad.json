@@ -1,0 +1,214 @@
+{
+  "id": 110,
+  "slug": "resina-epoxi-contacto-alimentos-food-safe-verdad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-ventilacion-resina",
+  "title": "Resina Epoxi Apta para Alimentos (Food Safe): Toda la Verdad",
+  "metaDescription": "Diferencia legal y química entre FDA 21 CFR 175.300 (contacto seco), uso como tabla de corte donde el cuchillo desprende epoxi y límites térmicos.",
+  "primaryKeyword": "resina epoxi apta alimentos food safe",
+  "secondaryKeywords": [
+    "resina epoxi apta alimentos food safe guia",
+    "resina epoxi apta alimentos food safe paso a paso",
+    "resina epoxi apta alimentos food safe trucos",
+    "errores resina epoxi apta alimentos food safe"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina epoxi apta alimentos food safe\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "ArtResin Food Safe",
+    "Nazza Epoxi Alimentaria"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Respetar mezcla exacta ±1 % y curado completo 7 días",
+    "maxPourThickness": "Solo recubrimientos finos certificados (no usar en tablas de corte)",
+    "cureTime": "Mínimo 72 h a 7 días antes de contacto alimentario seco",
+    "recommendedFor": "Bandejas de servicio, tablas de quesos sin corte y revestimiento técnico",
+    "safetyAlert": "Nunca usar resina líquida o semicurada con alimentos ni someter a calor > 50 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una resina epoxi certificada como Food Safe (bajo normativa FDA 21 CFR 175.300 o Reglamento UE 10/2011) solo es segura cuando está 100 % curada, se mezcla sin pigmentos no alimentarios y se limita a contacto ocasional con alimentos secos o fríos. Nunca debe usarse como tabla para cortar con cuchillo ni para bebidas calientes o ácidas.",
+  "comparisonTable": {
+    "caption": "Límites reales de uso alimentario en piezas de resina epoxi curada",
+    "headers": [
+      "Uso previsto",
+      "¿Es seguro con epoxi FDA?",
+      "Temperatura límite",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Bandeja para servir fruta entera o pan",
+        "Sí (tras 7 días de curado)",
+        "Ambiente (< 40 °C)",
+        "Bajo si no lleva tintes tóxicos"
+      ],
+      [
+        "Tabla de embutidos sin cortar encima",
+        "Sí (contacto seco/frío breve)",
+        "Ambiente (< 40 °C)",
+        "Rayado superficial con tenedores"
+      ],
+      [
+        "Tabla de cocina para picar con cuchillo",
+        "NO",
+        "N/A",
+        "El filo arranca microplásticos de epoxi"
+      ],
+      [
+        "Tazas, platos de sopa o café caliente",
+        "NO",
+        "> 50–60 °C",
+        "Migración química y ablandamiento"
+      ],
+      [
+        "Depósitos de agua potable / cerveza",
+        "Solo epoxi sanitario certificado",
+        "Según ficha técnica",
+        "Resinas artísticas no sirven"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ArtResin Food Safe",
+      "badge": "Certificada FDA 21 CFR 175.300",
+      "bestFor": "Bandejas decorativas de servicio, tablas de presentación y posavasos",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24 h tacto / 72 h mínimo / 7 días uso alimentario",
+      "priceRange": "42–65 € / $39–$59",
+      "keySpecs": [
+        "Evaluada bajo FDA 21 CFR 175.300 para contacto incidental con alimentos",
+        "Sin disolventes, sin COV ni bisfenol A libre tras curado completo",
+        "Resistencia térmica estándar hasta ~50 °C (no apta para lavavajillas)"
+      ],
+      "pros": [
+        "Documentación transparente de ensayos de migración en condiciones estándar",
+        "Fórmula sin olores fuertes ideal para revestir bandejas de madera"
+      ],
+      "cons": [
+        "Pierde la certificación en cuanto añades tintas al alcohol, purpurina o micas comunes"
+      ],
+      "analysis": "ArtResin es una de las pocas resinas artísticas que publica pruebas reales de conformidad FDA 21 CFR 175.300. Esto significa que, una vez mezclada con precisión y curada por completo (sin zonas pegajosas), no lixivia sustancias tóxicas al entrar en contacto breve con alimentos secos o fríos. Sin embargo, el propio fabricante advierte que no resiste cortes de cuchillo ni temperaturas de microondas o lavavajillas.",
+      "queryES": "ArtResin resina epoxi food safe",
+      "queryUS": "ArtResin food safe epoxy resin"
+    },
+    {
+      "name": "Nazza Epoxi Alimentaria",
+      "badge": "Uso Alimentario UE",
+      "bestFor": "Revestimiento de depósitos, encimeras técnicas y superficies que requieren ensayo UE",
+      "mixRatio": "Según lote (consultar etiqueta, típicamente 100:50 o 2:1 en peso)",
+      "maxPour": "Capas finas de revestimiento (< 2 mm)",
+      "cureTime": "24 h curado inicial / 7 días curado químico total",
+      "priceRange": "35–58 € / $40–$65",
+      "keySpecs": [
+        "Formulada conforme al Reglamento (UE) nº 10/2011 para materiales en contacto",
+        "Alta resistencia química frente a agua y grasas frías",
+        "Acabado sanitario liso fácil de limpiar sin poros"
+      ],
+      "pros": [
+        "Adecuada para proyectos que exigen ficha técnica alimentaria europea",
+        "Excelente adherencia sobre hormigón, metal y madera imprimada"
+      ],
+      "cons": [
+        "Menor transparencia óptica que las resinas de joyería o arte decorativo"
+      ],
+      "analysis": "Cuando el proyecto exige cumplimiento estricto en España o la Unión Europea —más allá del marketing genérico de Amazon—, Nazza Epoxi Alimentaria ofrece un sistema bicomponente pensado para revestimientos sanitarios y encimeras. A diferencia de las resinas de colada profunda, está diseñada para trabajar en capas finas y sellar superficies sin dejar monómeros libres tras completar el ciclo de 7 días.",
+      "queryES": "Nazza resina epoxi uso alimentario",
+      "queryUS": "food grade epoxy resin coating FDA compliant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-realmente-fda-21-cfr-175-300",
+      "heading": "Qué significa realmente la norma FDA 21 CFR 175.300 y el Reglamento UE",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado de las manualidades abundan las etiquetas con el sello 'Food Safe' o 'No tóxica', pero muchas veces mezclan conceptos legales muy distintos. Que una resina epoxi sea 'no tóxica' al aplicarla (baja en compuestos orgánicos volátiles o COV) no la convierte automáticamente en apta para estar en contacto con comida.",
+        "La norma estadounidense FDA 21 CFR 175.300 evalúa recubrimientos poliméricos curados en contacto con alimentos bajo pruebas específicas de extracción con agua, ácido acético y alcohol a temperaturas controladas. En Europa, el marco equivalente es el Reglamento (UE) 10/2011 sobre plásticos en contacto con alimentos, que fija límites de migración global muy estrictos (10 mg/dm²). Solo las resinas con ensayo de laboratorio aprobado pueden declararse aptas, y únicamente si se curan al 100 %."
+      ],
+      "bullets": [
+        "Ninguna resina epoxi es segura para alimentos mientras está líquida o pegajosa.",
+        "El curado químico completo tarda entre 5 y 7 días a 22 °C, no 24 horas.",
+        "Un error de mezcla de apenas 5 % deja aminas libres capaces de migrar a la comida."
+      ],
+      "callout": {
+        "label": "Advertencia Sanitaria",
+        "text": "Si vendes bandejas o tablas de presentación, indica siempre en tu tarjeta de cuidados: lavar a mano con agua tibia y jabón neutro, no meter en lavavajillas ni microondas y no cortar directamente sobre la resina."
+      }
+    },
+    {
+      "id": "por-que-nunca-usar-resina-en-tablas-de-corte",
+      "heading": "Por qué nunca debes usar resina epoxi en tablas para cortar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si utilizas la resina más cara y certificada del planeta, cubrir una tabla de cocina donde se va a picar cebolla, carne o pan con cuchillo es un error técnico grave. El acero de un cuchillo de cocina tiene una dureza muy superior a la de cualquier epoxi curado (80–85 Shore D).",
+        "Cada corte raya la superficie y arranca microfragmentos plásticos de resina que terminan mezclados con los alimentos ingeridos. Además, esos surcos microscópicos acumulan jugos de carne y bacterias imposibles de desinfectar correctamente. Las tablas con resina tipo 'ola de mar' deben diseñarse dejando la resina solo en el mango o en un extremo decorativo, manteniendo el área de corte en madera natural aceitada."
+      ]
+    },
+    {
+      "id": "el-mito-de-los-pigmentos-y-la-temperatura",
+      "heading": "El problema oculto de los pigmentos, purpurinas y bebidas calientes",
+      "level": 2,
+      "paragraphs": [
+        "La certificación alimentaria de una resina se realiza siempre sobre la fórmula pura y transparente. En el momento en que mezclas tintas al alcohol, purpurina de poliéster, polvos fosforescentes o pastas de pigmento industriales, invalidas cualquier certificado previo, porque esos aditivos pueden contener metales pesados o disolventes que no son de grado alimentario.",
+        "La temperatura es el segundo límite crítico. La mayoría de las resinas epoxi artísticas tienen una temperatura de transición vítrea (Tg) entre 45 °C y 58 °C. Si sirves café hirviendo, pizza recién salida del horno o metes un plato recubierto de resina en el lavavajillas, el polímero se ablanda y aumenta exponencialmente la migración química."
+      ]
+    },
+    {
+      "id": "como-sellar-bandejas-de-forma-segura",
+      "heading": "Cómo diseñar y sellar bandejas de servicio seguras para vender",
+      "level": 2,
+      "paragraphs": [
+        "Si fabricas bandejas con efecto océano o geoda para servir aperitivos, la estrategia correcta es trabajar en dos fases: realiza primero la capa artística con tus pigmentos y micas habituales, deja curar 24 horas, lija suavemente con grano 220 para mejorar el anclaje mecánico y aplica una capa final de sellado transparente ('flood coat') de al menos 1,5 mm con una resina certificada FDA.",
+        "De este modo, los pigmentos quedan encapsulados bajo una barrera inerte y transparente. Deja curar la pieza en un espacio ventilado durante 7 días completos antes de empaquetarla o usarla."
+      ]
+    },
+    {
+      "id": "cuidados-y-limpieza-de-piezas-food-safe",
+      "heading": "Mantenimiento y limpieza sin degradar la barrera epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Para conservar intacta la superficie brillante de una bandeja de resina, limpia únicamente con paño suave, agua tibia (nunca hirviendo) y detergente lavavajillas común. Evita estropajos abrasivos, lejía pura, acetona o alcohol isopropílico frecuente, ya que matizan el brillo y microfisuran la capa protectora.",
+        "Tampoco dejes alimentos muy ácidos (como rodajas de limón o vinagre) reposando durante horas directamente sobre la resina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué exigir antes de comprar una resina para uso alimentario",
+    "paragraphs": [
+      "Desconfía de anuncios que simplemente escriben 'Food Safe' en el título sin citar ninguna normativa específica. Pide o descarga la ficha técnica (TDS) y busca mención explícita a FDA 21 CFR 175.300 o al Reglamento UE 10/2011.",
+      "Elige siempre sistemas con proporción clara, baja exotermia y sin disolventes reactivos, y respeta el tiempo de curado total de 7 días antes de cualquier contacto con comida seca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer vasos térmicos o tazas con resina epoxi por dentro?",
+      "answer": "No por dentro. Los vasos personalizados con resina epoxi se recubren exclusivamente por el exterior de acero inoxidable, dejando la pared interna metálica intacta en contacto con la bebida caliente o fría."
+    },
+    {
+      "question": "¿Cuánto hay que esperar tras aplicar resina alimentaria para poner comida?",
+      "answer": "Aunque la resina esté dura al tacto a las 24 horas, el entrecruzamiento químico completo tarda entre 5 y 7 días a temperatura ambiente (21–24 °C). Espera esa semana completa antes de usarla con alimentos."
+    },
+    {
+      "question": "¿Una resina de colada profunda (deep pour) sirve para contacto con alimentos?",
+      "answer": "Generalmente no. Las resinas de colada profunda llevan diluyentes y endurecedores lentos específicos para mesas río que rara vez cuentan con ensayo de migración alimentaria FDA o UE."
+    }
+  ],
+  "relatedSlugs": [
+    "sensibilizacion-alergica-resina-epoxi-dermatitis",
+    "por-que-mascarilla-ffp2-kn95-no-sirve-para-resina",
+    "cuando-cambiar-filtros-cartuchos-mascara-resina",
+    "respirador-3m-6502ql-quick-latch-resina-analisis"
+  ]
+}

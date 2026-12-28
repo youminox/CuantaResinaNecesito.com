@@ -1,0 +1,217 @@
+{
+  "id": 76,
+  "slug": "cuanto-pigmento-anadir-a-la-resina-regla-6-por-ciento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cuánto Pigmento Añadir a la Resina: La Regla del 5–6%",
+  "metaDescription": "Por qué pasarse de pigmento líquido o tinta al alcohol bloquea los enlaces químicos y deja la pieza gomosa para siempre.",
+  "primaryKeyword": "cuanto pigmento poner resina epoxi",
+  "secondaryKeywords": [
+    "cuanto pigmento poner resina epoxi guia",
+    "cuanto pigmento poner resina epoxi paso a paso",
+    "cuanto pigmento poner resina epoxi trucos",
+    "errores cuanto pigmento poner resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuanto pigmento poner resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "ArtResin ResinTint",
+    "Meyspring Mica"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Límite máximo seguro: 5 % a 6 % en peso sobre mezcla A+B",
+    "maxPourThickness": "Según resina base (menos en capas finas con pasta opaca)",
+    "cureTime": "El exceso de tinta retarda o impide el curado completo",
+    "recommendedFor": "Tintes líquidos, pastas epoxi, polvos de mica y tintas al alcohol",
+    "safetyAlert": "Usar guantes de nitrilo 6-8 mil y mascarilla A2 al manipular polvos finos de mica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1467,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla general en resina epoxi es no superar nunca el 5 % al 6 % de pigmento respecto al peso total de la mezcla (componente A + componente B). En tintas al alcohol y tintes líquidos muy fluidos conviene bajar al 2 %–4 % porque el solvente no reacciona y diluye las cadenas poliméricas, dejando la pieza blanda o gomosa de forma irreversible.",
+  "comparisonTable": {
+    "caption": "Dosis recomendada y límite máximo seguro según el tipo de colorante",
+    "headers": [
+      "Tipo de pigmento",
+      "Dosis habitual",
+      "Límite máximo seguro",
+      "Riesgo si te pasas"
+    ],
+    "rows": [
+      [
+        "Tinte líquido translúcido (ResinTint)",
+        "1 % – 3 %",
+        "5 % en peso",
+        "Curado blando, superficie pegajosa o pérdida de brillo"
+      ],
+      [
+        "Pasta pigmentada base epoxi",
+        "2 % – 5 %",
+        "6 % en peso",
+        "Aumento excesivo de viscosidad y burbujas atrapadas"
+      ],
+      [
+        "Polvo de mica mineral",
+        "1 % – 4 %",
+        "6 % en peso",
+        "Decantación al fondo del molde y pérdida de adherencia"
+      ],
+      [
+        "Tinta al alcohol (Alcohol Ink)",
+        "0,5 % – 2 %",
+        "3 % en peso",
+        "Inhibición parcial del curado y efecto goma permanente"
+      ],
+      [
+        "Polvo fotoluminiscente",
+        "10 % – 20 %",
+        "25 % en peso (inerte)",
+        "Aglomeración en el fondo si la resina es muy fluida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ArtResin ResinTint",
+      "badge": "Tinte líquido sin solventes",
+      "bestFor": "Colores translúcidos o saturados sin alterar la estequiometría",
+      "mixRatio": "Hasta 6 % en peso total",
+      "maxPour": "Compatible con coladas medias y recubrimientos",
+      "cureTime": "No altera el tiempo de curado si se respeta el 6 %",
+      "priceRange": "28–38 € / $25–$35",
+      "keySpecs": [
+        "Base resinosa compatible 100 % con sistemas epoxi A+B",
+        "Cero disolventes volátiles ni agua",
+        "Alta concentración: pocas gotas tiñen 100 g"
+      ],
+      "pros": [
+        "Se integra homogéneamente sin formar vetas ni grumos",
+        "Permite controlar transparencia u opacidad por goteo"
+      ],
+      "cons": [
+        "Coste por mililitro superior a pigmentos genéricos"
+      ],
+      "analysis": "ArtResin ResinTint está formulado sobre una base química compatible con la matriz epoxi, por lo que no introduce agua ni alcoholes libres que saboteen la reacción entre amina y bisfenol. En taller, 15 a 20 gotas por cada 100 g de resina ya ofrecen un tono vibrante manteniendo la dureza Shore D por encima de 80.",
+      "queryES": "ArtResin ResinTint pigmento liquido resina epoxi",
+      "queryUS": "ArtResin ResinTint epoxy resin colorant"
+    },
+    {
+      "name": "Meyspring Mica",
+      "badge": "Mica mineral ultrafina",
+      "bestFor": "Efectos nacarados, metálicos y vetas geoda sin humedad",
+      "mixRatio": "1 % – 5 % en peso",
+      "maxPour": "Apto para coladas profundas y mesas río",
+      "cureTime": "Inerte químicamente; no retrasa el curado",
+      "priceRange": "24–32 € / $22–$30",
+      "keySpecs": [
+        "Tamaño de partícula 10–60 micras para suspensión estable",
+        "Pigmento mineral 100 % seco libre de aceites",
+        "Colores estables frente a radiación UV"
+      ],
+      "pros": [
+        "Gran poder cubriente con apenas 1 g por cada 100 g de mezcla",
+        "No altera la proporción de mezcla entre resina y endurecedor"
+      ],
+      "cons": [
+        "Requiere mascarilla al dosificar el polvo seco en el vaso"
+      ],
+      "analysis": "Los polvos de mica Meyspring destacan por su molienda fina (10–60 micras), lo que evita que el pigmento caiga rápido al fondo en resinas de viscosidad media. Al ser un mineral seco e inerte, permite alcanzar opacidad total con un 3 % en peso sin comprometer la dureza final ni generar manchas blandas.",
+      "queryES": "Meyspring polvo mica resina epoxi",
+      "queryUS": "Meyspring mica powder epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-de-la-regla-6-por-ciento",
+      "heading": "Por qué existe la regla del 5–6 % en química epoxi",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi cura mediante una reacción de policondensación estequiométrica entre grupos epóxido (componente A) y aminas del endurecedor (componente B). Cada molécula de resina necesita encontrar su pareja exacta de catalizador para formar una red tridimensional rígida. Cuando introduces un colorante líquido en exceso, esas moléculas ajenas se interponen físicamente entre los reactivos e impiden que la red se cierre.",
+        "Superar el umbral del 6 % en peso con tintes líquidos o pastas diluidas provoca lo que en taller llamamos plastificación no deseada: la pieza endurece por fuera de forma engañosa, pero al clavar la uña cede como una goma de borrar. Ese defecto es permanente y no se corrige aplicando calor ni añadiendo una segunda capa encima."
+      ],
+      "bullets": [
+        "Una dosis del 2 % al 4 % suele bastar para lograr colores intensos en espesores mayores a 5 mm.",
+        "En capas muy finas (1–2 mm, como recubrimientos o bandejas), se necesita más carga de pigmento para ser opaco, por eso conviene usar pastas concentradas base epoxi y nunca tinta diluida."
+      ]
+    },
+    {
+      "id": "como-calcular-gramos-exactos-pigmento",
+      "heading": "Cálculo exacto en báscula: del porcentaje a gramos y gotas",
+      "level": 2,
+      "paragraphs": [
+        "Medir el pigmento a ojo es la causa número uno de piezas mal curadas en joyería y posavasos pequeños. Si preparas 30 g de mezcla total (por ejemplo, 20 g de A + 10 g de B en una proporción 2:1), tu límite absoluto del 6 % son apenas 1,8 g de pigmento. Un par de apretones impulsivos del bote gotero pueden duplicar esa cifra sin que lo notes.",
+        "Coloca el vaso ya mezclado sobre una báscula gramera con resolución de 0,1 g o 0,01 g, pulsa Tara y añade el pigmento gota a gota o con la punta de la espátula hasta alcanzar entre el 1 % y el 5 % del peso total. Como referencia orientativa, 1 ml de tinte líquido equivale aproximadamente a 1 g (unos 20–25 gotas estándar)."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de taller",
+        "text": "Peso máximo de pigmento (g) = Peso total (A + B) × 0,06. Para 150 g de mezcla total, nunca superes los 9 g de tinte líquido o pasta; si usas tinta al alcohol, quédate en un máximo de 4,5 g (3 %)."
+      }
+    },
+    {
+      "id": "diferencias-mica-pasta-tinte-alcohol",
+      "heading": "Diferencias críticas entre mica, pasta opaca y tinta al alcohol",
+      "level": 2,
+      "paragraphs": [
+        "No todos los pigmentos se comportan igual dentro de la mezcla. Los polvos de mica son partículas minerales inertes que quedan en suspensión mecánica: no diluyen la química del catalizador, aunque un exceso por encima del 6 %–8 % espesa demasiado la mezcla, atrapa microburbujas y decanta hacia el fondo formando una capa quebradiza.",
+        "Las tintas al alcohol contienen isopropanol u otros solventes volátiles diseñados para evaporarse al aire, algo que no ocurre cuando quedan atrapadas dentro de un molde cerrado de epoxi. Si rebasas el 3 % de tinta al alcohol (o la concentras en gotas profundas sin dispersar como en el Petri Dish Art), esas zonas quedarán blandas durante semanas."
+      ],
+      "bullets": [
+        "Pastas pigmentadas epoxi: el estándar profesional para colores sólidos (blanco olas, negro opaco) con dosis del 3 % al 5 %.",
+        "Polvos fotoluminiscentes: son la gran excepción a la regla del 6 % porque sus cristales de aluminato de estroncio son gruesos e inertes; admiten entre un 10 % y un 20 % en peso sin inhibir el curado."
+      ]
+    },
+    {
+      "id": "orden-correcto-de-mezclado",
+      "heading": "Orden correcto de mezclado y errores frecuentes",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico consiste en teñir primero el componente A, calcular mal la proporción al añadir el componente B o perder la cuenta de cuánto pigmento entró. La práctica más segura en taller es pesar y mezclar primero A y B de forma transparente durante 3 minutos completos, realizando el trasvase a un segundo vaso limpio.",
+        "Solo cuando la mezcla base es homogénea y libre de estrías se reparte en vasitos secundarios para añadir el color. Al incorporar mica o pasta espesa, presiona primero el pigmento contra la pared del vaso con una pequeña porción de resina para deshacer grumos antes de batir el resto."
+      ]
+    },
+    {
+      "id": "como-salvar-una-pieza-con-exceso-de-pigmento",
+      "heading": "Qué hacer si ya te pasaste de pigmento en el vaso",
+      "level": 2,
+      "paragraphs": [
+        "Si notas en el vaso que el color quedó demasiado cargado y superaste el 6 % antes de verter, todavía estás a tiempo de salvar el lote preparando rápidamente una segunda tanda de resina transparente A+B y mezclándola con la tanda sobrepigmentada para diluir el porcentaje real por debajo del umbral crítico.",
+        "En cambio, si ya vertiste la mezcla en el molde y tras 48 horas la pieza sigue blanda o marca la huella al presionarla, no intentes endurecerla con pistola de calor ni sol directo. Debes desechar esa colada, limpiar el molde con alcohol isopropílico y repetir el trabajo respetando la pesada en báscula."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el pigmento adecuado según el proyecto",
+    "paragraphs": [
+      "Para joyería pequeña y posavasos translúcidos, prioriza tintes líquidos sin solventes como ArtResin ResinTint, que permiten dosificar por gotas sin alterar la viscosidad. Si buscas efectos metálicos, nacarados o vetas profundas en mesas río, los polvos de mica seca de grano fino ofrecen mayor rendimiento por gramo y estabilidad UV.",
+      "Reserva las pastas pigmentadas opacas para técnicas de recubrimiento fino y olas marinas, donde necesitas saturación total en menos de 2 mm de espesor sin arriesgar la dureza superficial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El límite del 6 % se calcula sobre el componente A o sobre A+B?",
+      "answer": "Se calcula siempre sobre el peso total de la mezcla ya combinada (componente A + componente B). Por ejemplo, en 100 g de A + 50 g de B (150 g totales), el 6 % equivale a 9 gramos máximos de pigmento."
+    },
+    {
+      "question": "¿Por qué los pigmentos fosforescentes admiten hasta un 20 %?",
+      "answer": "Porque los polvos de aluminato de estroncio son cristales minerales secos e inertes que no contienen disolventes ni aceites. Aun así, requieren resinas algo más viscosas o remover justo antes de gelificar para que no se hundan."
+    },
+    {
+      "question": "¿Puedo usar pintura acrílica o colorante alimentario para no gastar en pigmentos epoxi?",
+      "answer": "No es recomendable. Tanto la pintura acrílica como la mayoría de colorantes alimentarios contienen agua, que provoca turbidez lechosa, burbujas blancas y fallos de curado si superan apenas el 1 % en peso."
+    }
+  ],
+  "relatedSlugs": [
+    "tecnica-ocean-art-olas-mar-celdas-resina-epoxi",
+    "tecnica-petri-dish-art-tintas-alcohol-resina",
+    "tecnica-geode-art-cuadros-bandejas-cuarzo-resina",
+    "tintes-liquidos-translucidos-efecto-cristal-resina"
+  ]
+}

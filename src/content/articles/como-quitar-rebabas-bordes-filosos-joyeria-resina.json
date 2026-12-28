@@ -1,0 +1,200 @@
+{
+  "id": 276,
+  "slug": "como-quitar-rebabas-bordes-filosos-joyeria-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Cómo Quitar Rebabas y Bordes Filosos de Piezas de Resina",
+  "metaDescription": "Uso de desbarbador manual, cuchilla en fase semi-curada (12–16 h) y biselado limpio sin perder la geometría del molde.",
+  "primaryKeyword": "quitar rebabas bordes resina epoxi",
+  "secondaryKeywords": [
+    "quitar rebabas bordes resina epoxi guia",
+    "quitar rebabas bordes resina epoxi paso a paso",
+    "quitar rebabas bordes resina epoxi trucos",
+    "errores quitar rebabas bordes resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"quitar rebabas bordes resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Dremel Stylo+",
+    "Mirka Abralon"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Ventana ideal de corte limpio: 12–16 h (fase cuero/semi-curada)",
+    "maxPourThickness": "Piezas de joyería UV y epoxi 1:1 / 2:1",
+    "cureTime": "Lijado húmedo solo tras curado firme (24–72 h)",
+    "recommendedFor": "Pendientes, colgantes, llaveros, dados de rol y posavasos",
+    "safetyAlert": "Usar mascarilla P100/FFP3 al lijar y gafas de seguridad al cortar rebabas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más limpia de quitar rebabas y bordes filosos en joyería de resina es cortar el exceso con un desbarbador giratorio manual (deburring tool) o bisturí cuando la resina epoxi está en fase semi-curada (12–16 horas), antes de que alcance su dureza vitrificada. Si la pieza ya curó al 100%, realiza un biselado suave con lija al agua de grano 600 a 2000 o fresa fina a bajas revoluciones.",
+  "comparisonTable": {
+    "caption": "Métodos para eliminar rebabas según la dureza de la pieza",
+    "headers": [
+      "Estado de la resina",
+      "Herramienta recomendada",
+      "Acabado del borde",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Semi-curada (12–16 h, flexible)",
+        "Cuchilla bisturí #11 o desbarbador manual",
+        "Corte continuo limpio, casi sin polvo",
+        "No apretar fuerte para no deformar la pieza aún blanda"
+      ],
+      [
+        "Curado firme (24–72 h) o Resina UV",
+        "Desbarbador giratorio + lija al agua 600–1500",
+        "Bisel suave uniforme sin rayar la cara frontal",
+        "Lijar en húmedo para evitar polvo epóxico en el aire"
+      ],
+      [
+        "Rebaba gruesa en posavasos/bandejas",
+        "Dremel Stylo+ con banda fina o piedra óxido",
+        "Rebaje rápido que exige pulido posterior",
+        "Mantener bajas RPM para no derretir ni emplastar la resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dremel Stylo+",
+      "badge": "Precisión en Joyería",
+      "bestFor": "Biselar bordes duros, taladrar anillas y pulir cantos con fieltros pequeños",
+      "mixRatio": "Velocidad variable de 5,000 a 22,000 RPM",
+      "maxPour": "Formato ligero tipo lápiz con cable fino",
+      "cureTime": "Uso exclusivo sobre resina 100% curada",
+      "priceRange": "55–72 € / $58–$78",
+      "keySpecs": [
+        "Diseño ergonómico tipo bolígrafo para control milimétrico en piezas de 2–5 cm",
+        "Compatible con brocas finas de 0.8–1.5 mm y discos de fieltro",
+        "Arranque suave sin tirones bruscos sobre piezas pequeñas"
+      ],
+      "pros": [
+        "Permite rebajar gotas gruesas endurecidas en segundos sin fatiga en la mano",
+        "Excelente para pulir el borde mate con pasta de pulir tras el lijado"
+      ],
+      "cons": [
+        "Si se usa a más de 12,000 RPM sobre epoxi recién curado puede recalentar y blanquear el borde"
+      ],
+      "analysis": "Para talleres de joyería y llaveros en serie, el Dremel Stylo+ es mucho más manejable que una multiherramienta pesada convencional. Su agarre tipo lápiz permite apoyar el meñique sobre la mesa y recorrer el perímetro de un colgante con precisión, eliminando rebabas duras de resina UV o epoxi curada sin morder el diseño.",
+      "queryES": "Dremel Stylo plus herramienta rotativa",
+      "queryUS": "Dremel Stylo plus craft rotary tool"
+    },
+    {
+      "name": "Mirka Abralon",
+      "badge": "Biselado Sin Rayas",
+      "bestFor": "Suavizar cantos filosos y devolver el brillo satinado/espejo en curvas y bordes",
+      "mixRatio": "Discos esponjados con carburo de silicio",
+      "maxPour": "Granos recomendados: 500, 1000, 2000 y 4000",
+      "cureTime": "Uso en húmedo sobre piezas curadas",
+      "priceRange": "15–28 € / $18–$30",
+      "keySpecs": [
+        "Base de espuma flexible de 5 mm que se adapta a cantos curvos",
+        "Tejido permeable al agua para lijado húmedo limpio",
+        "Transición uniforme entre granos sin dejar surcos profundos"
+      ],
+      "pros": [
+        "La esponja absorbe la presión de los dedos y evita aplanar o facetar bordes redondos",
+        "El grano 2000 y 4000 deja el canto prácticamente listo para pulimento líquido"
+      ],
+      "cons": [
+        "No sirve para arrancar rebabas gruesas de más de 1 mm (requiere corte o grano 400 previo)"
+      ],
+      "analysis": "Uno de los mayores problemas al lijar bordes con papel convencional es crear facetas planas que destruyen la curvatura original del molde. Las almohadillas Mirka Abralon distribuyen la presión uniformemente gracias a su núcleo de espuma, logrando un bisel sedoso al tacto que no corta la piel ni engancha la ropa.",
+      "queryES": "Mirka Abralon discos lijado 1000 2000 4000",
+      "queryUS": "Mirka Abralon sanding pads kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-rebabas-en-moldes",
+      "heading": "Por qué se forman bordes filosos y rebabas en los moldes",
+      "level": 2,
+      "paragraphs": [
+        "Las rebabas aparecen por dos causas principales: sobrellenado del molde o contracción natural de la resina. Cuando llenas un molde de silicona por encima del borde superior para compensar la merma, la tensión superficial crea un menisco elevado que, al curar, deja una arista cortante de 90 grados en la parte trasera.",
+        "En moldes cerrados de dos piezas (como esferas, dados o peines), la resina escapa por la línea de unión formando una lámina fina llamada flash. Eliminar ese filo no solo mejora la estética: en pendientes o pulseras evita rozaduras en la piel."
+      ]
+    },
+    {
+      "id": "truco-fase-semi-curada",
+      "heading": "La técnica de la fase semi-curada (12–16 horas): cero polvo y corte limpio",
+      "level": 2,
+      "paragraphs": [
+        "El secreto mejor guardado de los talleres de joyería es no esperar 72 horas para quitar las rebabas de la resina epoxi. Entre las 12 y 16 horas tras el vertido (a 21 °C), la mayoría de resinas 1:1 están sólidas al tacto pero conservan una consistencia ligeramente flexible similar al cuero duro o al queso curado.",
+        "En esa ventana exacta, desmolda la pieza con suavidad y pasa un bisturí de precisión o un desbarbador manual por el canto trasero apoyando la hoja a 45 grados. La rebaba saldrá en una sola tira continua sin astillarse, sin generar polvo fino y dejando un microbisel casi transparente que apenas necesitará lija."
+      ],
+      "callout": {
+        "label": "Precaución con el apoyo",
+        "text": "Después de recortar en fase semi-curada, vuelve a apoyar la pieza sobre una superficie completamente plana (como un tapete de silicona) durante otras 24 horas para que termine de vitrificar sin arquearse."
+      }
+    },
+    {
+      "id": "como-usar-desbarbador-manual",
+      "heading": "Cómo usar el desbarbador giratorio sin morder la geometría",
+      "level": 2,
+      "paragraphs": [
+        "Un desbarbador manual (deburring tool, muy usado originalmente para tubos de cobre y piezas impresas en 3D) incorpora una cuchilla curva pivotante que sigue automáticamente el contorno de círculos, corazones o letras sin salirse de la línea.",
+        "Sujeta la pieza firmemente con una mano y desliza la cuchilla tirando hacia ti con presión muy ligera. Da dos pasadas suaves en lugar de intentar arrancar todo el exceso de una sola vez; así evitas que la cuchilla muerda el borde y genere un escalón irregular."
+      ],
+      "bullets": [
+        "Cambia las cuchillas HSS cuando notes que empiezan a rascar en lugar de cortar viruta fina.",
+        "En resina UV curada (que es más quebradiza que el epoxi), haz pasadas aún más ligeras para no saltar pequeñas lascas."
+      ]
+    },
+    {
+      "id": "lijado-humedo-y-recuperacion-brillo",
+      "heading": "Biselado con lija al agua y cómo devolver el brillo al borde",
+      "level": 2,
+      "paragraphs": [
+        "Si la rebaba ya está completamente vitrificada o si el desbarbador dejó el canto opaco y blanquecino, pasa al lijado húmedo progresivo. Sumerge el borde en un cuenco con agua y una gota de jabón, y lija en movimientos circulares suaves siguiendo la secuencia de granos: 600 (solo si hay filo duro), 1000, 1500, 2000 y 3000.",
+        "Una vez que el canto tenga un tacto sedoso y aspecto satinado uniforme, puedes recuperar el brillo cristalino de dos maneras: aplicando una fina capa de resina UV con pincel solo sobre el borde y curando 60 segundos bajo lámpara, o puliendo con pasta automotriz sin siliconas y un disco de algodón."
+      ]
+    },
+    {
+      "id": "prevencion-en-el-vertido",
+      "heading": "Cómo prevenir las rebabas desde el momento del vertido",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida de quitar rebabas es no crearlas. En moldes abiertos, llena hasta el 95% de la altura y ajusta los últimos milímetros con una pipeta Pasteur mirando el reflejo de la luz a ras del molde: el líquido debe quedar exactamente plano con el labio de silicona, sin abombarse hacia arriba.",
+        "En resinas con alta contracción, un segundo vertido ultrafino de doming al desmoldar redondea el borde superior de forma natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de acabado de bordes para joyería",
+    "paragraphs": [
+      "Para dejar tus pendientes, llaveros y posavasos con acabado comercial sin marcas cortantes, te basta con tres elementos económicos: un desbarbador manual giratorio con cuchillas de repuesto, un surtido de lijas al agua o almohadillas flexibles (granos 600 a 3000) y una mascarilla FFP3 si vas a usar herramienta rotativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se pone blanco el borde cuando lijo la resina epoxi?",
+      "answer": "Es completamente normal: las microrrayas del lijado dispersan la luz y dan un aspecto blanquecino opaco. Ese velo desaparece al subir progresivamente hasta grano 2000–3000 y aplicar pulimento o una capa fina de resina UV."
+    },
+    {
+      "question": "¿Sirve el desbarbador manual para resina UV ya curada?",
+      "answer": "Sí, pero requiere pasadas muy suaves porque la resina UV cura más dura y quebradiza que el epoxi bicomponente. Si aplicas demasiada fuerza, puede saltar una pequeña muesca en el canto."
+    },
+    {
+      "question": "¿Se puede usar cortauñas o alicates para quitar rebabas grandes?",
+      "answer": "No en resina completamente curada, ya que la presión de corte provoca microfisuras blancas internas en el borde. Solo úsalo si estás en la ventana flexible de 12–16 horas o rebaja el exceso mediante lijado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-resinas-uv-joyeria-manualidades",
+    "lampara-uv-doble-cara-lets-resin-analisis",
+    "mejores-lamparas-uv-led-curar-resina",
+    "resina-uv-baja-viscosidad-moldes-detallados"
+  ]
+}

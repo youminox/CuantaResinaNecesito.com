@@ -1,0 +1,217 @@
+{
+  "id": 168,
+  "slug": "como-ventilar-habitacion-para-trabajar-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cómo Ventilar Correctamente un Cuarto para Resina Epoxi",
+  "metaDescription": "Presión negativa con extractor en ventana frente a recirculación de aire, y por qué un ventilador directo mete polvo en la colada.",
+  "primaryKeyword": "ventilar habitacion resina epoxi",
+  "secondaryKeywords": [
+    "ventilar habitacion resina epoxi guia",
+    "ventilar habitacion resina epoxi paso a paso",
+    "ventilar habitacion resina epoxi trucos",
+    "errores ventilar habitacion resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"ventilar habitacion resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Levoit Core 300S",
+    "ThermoPro TP50"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Renovación recomendada: 6 a 10 cambios de aire por hora (ACH)",
+    "maxPourThickness": "Mayor emisión de vapores durante la mezcla y el pico exotérmico",
+    "cureTime": "Mantener extracción activa mínimo 24 h tras el vertido",
+    "recommendedFor": "Talleres domésticos, garajes, habitaciones dedicadas y estudios",
+    "safetyAlert": "La ventilación NO sustituye la máscara media cara con filtros A2/6055 o 6001 durante la mezcla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1700,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ventilar una habitación al trabajar con resina epoxi debes crear presión negativa: coloca un extractor en la ventana mirando hacia afuera para expulsar los vapores orgánicos (COV) al exterior, y deja una rendija o puerta entreabierta en el extremo opuesto para que entre aire limpio. Nunca apuntes un ventilador directo sobre la mesa, porque levantará polvo y enfriará la resina.",
+  "comparisonTable": {
+    "caption": "Eficacia de los sistemas de ventilación y filtrado en un taller de resina epoxi",
+    "headers": [
+      "Sistema",
+      "Elimina vapores COV y aminas",
+      "Riesgo de polvo sobre la colada",
+      "Control de temperatura",
+      "Veredicto técnico"
+    ],
+    "rows": [
+      [
+        "Extractor en ventana (presión negativa)",
+        "Sí (expulsión directa al exterior)",
+        "Muy bajo (flujo laminar hacia afuera)",
+        "Medio (depende del aire entrante)",
+        "Obligatorio como base del taller"
+      ],
+      [
+        "Ventilación cruzada (2 ventanas)",
+        "Parcial (depende del viento)",
+        "Alto (corrientes incontroladas)",
+        "Bajo en invierno o verano",
+        "Útil solo tras cubrir la pieza"
+      ],
+      [
+        "Purificador HEPA + Carbón activo",
+        "Parcial (solo si tiene carbón denso)",
+        "Nulo / Reduce polvo ambiental",
+        "Excelente (recircula aire caliente)",
+        "Buen complemento, nunca sustituto"
+      ],
+      [
+        "Ventilador de pie apuntando a la mesa",
+        "No (solo dispersa vapores por casa)",
+        "Extremo (arruina la superficie)",
+        "Malo (enfría y provoca amine blush)",
+        "Prohibido durante el vertido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Levoit Core 300S Purificador de Aire HEPA + Carbón Activo",
+      "badge": "Complemento Anti-Polvo y COV",
+      "bestFor": "Capturar polvo en suspensión antes de verter y reducir olores residuales en espacios cerrados",
+      "mixRatio": "Cobertura hasta 41 m² (CADR 240 m³/h)",
+      "maxPour": "No aplica (filtración ambiental)",
+      "cureTime": "Uso continuo en modo medio durante el curado",
+      "priceRange": "110–140 € / $120–$150",
+      "keySpecs": [
+        "Filtro H13 True HEPA para partículas de hasta 0,3 micras",
+        "Capa de carbón activado para compuestos orgánicos volátiles leves",
+        "Sensor láser PM2.5 y control desde aplicación móvil"
+      ],
+      "pros": [
+        "Reduce drásticamente las motas de polvo y pelos flotantes antes de destapar la resina",
+        "Su flujo vertical no genera corrientes laterales directas sobre el molde",
+        "Muy silencioso para dejarlo funcionando durante las 24 horas de curado"
+      ],
+      "cons": [
+        "Su filtro de carbón es fino y se satura rápido si se usa con resinas de alto olor o poliéster",
+        "No sustituye la extracción de aire hacia la calle ni el respirador A2"
+      ],
+      "analysis": "En un taller doméstico donde no siempre puedes tener una ventana abierta de par en par en pleno invierno sin desplomar la temperatura por debajo de los 20 °C, el Levoit Core 300S cumple una función muy valiosa como apoyo. Al encenderlo al máximo durante 30 minutos antes de empezar a mezclar, atrapa gran parte del polvo y fibras textiles que flotan en la habitación. Durante el curado, su descarga vertical hacia el techo evita las turbulencias horizontales que arruinan la nivelación del epoxi. Eso sí, conviene ser honesto con sus límites: el carbón activado doméstico ayuda con olores leves de resinas epoxi sin disolventes, pero si trabajas grandes coladas o resinas UV, la extracción hacia el exterior sigue siendo irrenunciable.",
+      "queryES": "Levoit Core 300S purificador aire HEPA",
+      "queryUS": "Levoit Core 300S air purifier"
+    },
+    {
+      "name": "ThermoPro TP50 Termohigrómetro Digital de Taller",
+      "badge": "Control Climático Esencial",
+      "bestFor": "Vigilar que la ventilación no baje la temperatura de 20 °C ni dispare la humedad",
+      "mixRatio": "Rango -50 °C a 70 °C / 10% a 99% HR",
+      "maxPour": "No aplica (instrumento de medición)",
+      "cureTime": "Lectura instantánea cada 10 segundos",
+      "priceRange": "12–16 € / $11–$15",
+      "keySpecs": [
+        "Precisión de ±1 °C y ±2–3% de humedad relativa",
+        "Registro de máximas y mínimas de las últimas 24 horas",
+        "Soporte magnético y peana de sobremesa"
+      ],
+      "pros": [
+        "Te avisa al instante si abrir la ventana ha metido aire húmedo (> 55% HR)",
+        "Muy económico y fiable para colocar justo junto a la mesa de curado",
+        "Permite verificar la temperatura nocturna mínima con el registro 24h"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación en el modelo básico TP50",
+        "No tiene alarma acústica ni conectividad Wi-Fi"
+      ],
+      "analysis": "Ventilar sin medir es el camino más rápido para sufrir velos grasosos (amine blush) o resinas que no terminan de endurecer. Al abrir una ventana en días lluviosos o fríos para extraer vapores, la humedad relativa del cuarto puede subir del 45% al 70% en diez minutos. El ThermoPro TP50 permite equilibrar la apertura de la ventana o la velocidad del extractor con la calefacción del taller para mantener siempre la zona de trabajo entre 21 °C y 24 °C y por debajo del 50% de humedad.",
+      "queryES": "ThermoPro TP50 termohigrometro digital",
+      "queryUS": "ThermoPro TP50 digital hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-presion-negativa-en-taller",
+      "heading": "El principio de presión negativa: sacar vapores sin meter aire en la casa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando mezclas resina epoxi y endurecedor, y especialmente cuando aplicas calor con una pistola térmica o la pieza entra en fase exotérmica, se liberan vapores orgánicos invisibles (COV) y aminas volátiles. Si simplemente abres una ventana en un cuarto cerrado, el aire puede entrar desde la calle hacia el interior de tu vivienda, empujando esos vapores por debajo de la puerta hacia el pasillo o el dormitorio.",
+        "La solución física correcta es trabajar con presión negativa. Consiste en colocar un ventilador extractor o un extractor tubular con conducto flexible sellado en el hueco de la ventana, expulsando el aire hacia el exterior. Al sacar aire de la habitación, se genera una ligera succión que atrae aire fresco desde la rendija inferior de la puerta o desde una segunda entrada situada detrás de ti, creando un flujo continuo que barre los vapores lejos de tu cara y fuera de la vivienda."
+      ],
+      "bullets": [
+        "Sitúa la mesa de mezcla entre la entrada de aire limpio y el extractor de la ventana.",
+        "Sella los huecos laterales de la ventana con un panel de cartón pluma o metacrilato para evitar que el aire expulsado vuelva a entrar.",
+        "Mantén la puerta del taller cerrada con una pequeña rendija inferior de entrada (o rejilla)."
+      ],
+      "callout": {
+        "label": "Posición de Trabajo Segura",
+        "text": "Colócate siempre de espaldas a la entrada de aire limpio y con el extractor delante o a un lado de la zona de mezcla. Así la corriente natural arrastra los vapores lejos de tus vías respiratorias."
+      }
+    },
+    {
+      "id": "calculo-caudal-extractor-necesario",
+      "heading": "Cómo calcular la potencia del extractor según el tamaño de tu cuarto",
+      "level": 2,
+      "paragraphs": [
+        "Para un taller de manualidades o carpintería epoxi se recomienda renovar el volumen total de aire de la habitación entre 6 y 10 veces por hora (ACH). El cálculo es muy directo: multiplica el largo, el ancho y la altura de tu habitación en metros para obtener los metros cúbicos (m³), y multiplica ese resultado por 8.",
+        "Por ejemplo, una habitación estándar de 3 metros por 3 metros con 2,5 metros de techo tiene un volumen de 22,5 m³. Multiplicado por 8 renovaciones/hora, necesitas un extractor con un caudal real de al menos 180 m³/h. Un extractor de baño de 100 mm suele mover entre 90 y 100 m³/h (insuficiente si usas conducto largo), mientras que un extractor en línea de 125 mm o 150 mm alcanza fácilmente los 250–350 m³/h."
+      ],
+      "bullets": [
+        "Cuarto pequeño (15–20 m³): extractor de 125 mm (~200 m³/h).",
+        "Habitación mediana o garaje (30–45 m³): extractor de 150 mm (~350–450 m³/h).",
+        "Usa conducto rígido o semirrígido corto: cada codo de 90° en tubo corrugado reduce el caudal real un 15–20%."
+      ]
+    },
+    {
+      "id": "por-que-ventilador-directo-arruina-resina",
+      "heading": "Por qué un ventilador apuntando a la pieza arruina la colada",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy extendido en principiantes es poner un ventilador de pie o de sobremesa apuntando hacia la mesa para disipar el olor mientras vierten. Esto provoca tres problemas inmediatos: primero, levanta polvo, pelusas del suelo y pelos que quedan incrustados para siempre en la resina fresca; segundo, genera ondas superficiales cuando la resina empieza a gelificar; y tercero, enfría la superficie de la mezcla.",
+        "Ese enfriamiento brusco de la capa superficial mientras el interior sigue reaccionando favorece la condensación de humedad ambiental y la aparición de amine blush, una película cerosa, turbia y pegajosa que obliga a lavar y lijar toda la pieza. El aire nunca debe golpear la resina, sino circular suavemente por encima hacia el extractor."
+      ]
+    },
+    {
+      "id": "equilibrio-ventilacion-temperatura-y-curado",
+      "heading": "Cómo ventilar en invierno o días húmedos sin estropear el curado",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi necesita entre 21 °C y 25 °C y menos del 55% de humedad relativa para curar con transparencia cristalina. Si metes aire exterior a 8 °C o con un 80% de humedad durante 24 horas seguidas, la resina no polimerizará bien. La estrategia profesional consiste en dividir el proceso en dos fases.",
+        "Durante la mezcla, el vertido y los primeros 60 minutos (cuando la emisión de vapores y el uso de pistola de calor son máximos), mantén el extractor a máxima potencia y ponte siempre tu máscara con filtros para vapores orgánicos (A2/6055 o 6001). Una vez terminadas las pasadas de calor, cubre las piezas con cajas rígidas invertidas o cúpulas anti-polvo, reduce la extracción al mínimo o ventila en ciclos cortos de 10 minutos cada hora si la habitación tiene calefacción o deshumidificador."
+      ],
+      "callout": {
+        "label": "Advertencia sobre Resina UV",
+        "text": "Las resinas UV monocomponentes emiten olores acrílicos mucho más intensos y punzantes durante el curado bajo lámpara que el epoxi 2K. Trabaja siempre junto a la boca del conducto extractor cuando cures joyería UV."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento básico para ventilar un taller doméstico sin obras",
+    "paragraphs": [
+      "No necesitas hacer agujeros en la pared para montar una extracción eficaz. La solución más económica y desmontable es comprar un extractor en línea de 125 mm o 150 mm con regulador de velocidad, un tramo de tubo flexible de aluminio y un kit de sellado para ventana corredera o abatible (similares a los usados en aires acondicionados portátiles).",
+      "Añade un termohigrómetro digital junto a la mesa de trabajo para vigilar que la extracción no enfríe ni humedezca el cuarto, y reserva el purificador HEPA con carbón activo exclusivamente para reducir el polvo flotante antes del vertido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que dejar ventilando la habitación después de verter resina epoxi?",
+      "answer": "La mayor liberación de vapores ocurre durante la mezcla y las primeras 4 a 8 horas mientras la resina gelifica. Sin embargo, conviene mantener una renovación suave de aire durante al menos 24 horas, o hasta que la pieza haya alcanzado el curado al tacto, especialmente si el cuarto comunica con zonas habitadas."
+    },
+    {
+      "question": "¿Sirve el extractor de la campana de la cocina o trabajar en el salón con ventana abierta?",
+      "answer": "No es recomendable trabajar con resina epoxi en la cocina ni en el salón donde comes o duermes. Las micropartículas de lijado, los vapores durante el curado y los posibles derrames suponen un riesgo innecesario en zonas de alimentos. Reserva siempre un garaje, trastero, balcón acristalado o cuarto dedicado."
+    },
+    {
+      "question": "¿Si la resina dice 'sin olor' o 'libre de COV', ya no necesito ventilar?",
+      "answer": "Necesitas ventilar igualmente. Que una resina epoxi no huela fuerte no significa que esté libre de vapores de aminas o reactivos sensibilizantes invisibles. El olfato humano no detecta muchos compuestos químicos que pueden provocar alergias respiratorias o sensibilización con el tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "es-toxica-la-resina-epoxi-riesgos-reales-y-mitos",
+    "sensibilizacion-alergica-resina-epoxi-dermatitis",
+    "por-que-mascarilla-ffp2-kn95-no-sirve-para-resina",
+    "cuando-cambiar-filtros-cartuchos-mascara-resina"
+  ]
+}

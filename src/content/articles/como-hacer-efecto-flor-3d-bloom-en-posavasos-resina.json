@@ -1,0 +1,199 @@
+{
+  "id": 146,
+  "slug": "como-hacer-efecto-flor-3d-bloom-en-posavasos-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cómo Hacer Efecto Flor 3D (Resin Bloom) en Posavasos",
+  "metaDescription": "Espiral de pasta blanca pesada sobre resina en fase semisólida y técnica de arrastre para formar pétalos tridimensionales.",
+  "primaryKeyword": "efecto flor 3d resin bloom posavasos",
+  "secondaryKeywords": [
+    "efecto flor 3d resin bloom posavasos guia",
+    "efecto flor 3d resin bloom posavasos paso a paso",
+    "efecto flor 3d resin bloom posavasos trucos",
+    "errores efecto flor 3d resin bloom posavasos"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"efecto flor 3d resin bloom posavasos\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "ArtResin ResinTint"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina media/alta viscosidad (1:1 o 100:60)",
+    "maxPourThickness": "Posavasos de 8 a 12 mm",
+    "cureTime": "24 h desmolde (cara vista en el fondo del molde)",
+    "recommendedFor": "Posavasos florales, bandejas orgánicas y pisapapeles",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr el efecto flor 3D (Resin Bloom) en posavasos de resina, necesitas que la resina base transparente espese ligeramente (espera 25–45 minutos tras mezclar hasta alcanzar textura de miel tibia) antes de dibujar la espiral con pasta blanca pesada rica en dióxido de titanio. Si la resina está demasiado líquida, el blanco se hundirá en una mancha plana en el fondo.",
+  "comparisonTable": {
+    "caption": "Variables críticas para controlar los pétalos 3D en la técnica Resin Bloom",
+    "headers": [
+      "Variable técnica",
+      "Punto óptimo para Bloom",
+      "Si te quedas corto",
+      "Si te pasas"
+    ],
+    "rows": [
+      [
+        "Viscosidad de la resina base",
+        "Media-Alta (1,500–3,000 mPa·s) en fase tibia",
+        "El pigmento blanco cae al fondo sin pétalos",
+        "La manga no penetra y quedan líneas superficiales"
+      ],
+      [
+        "Tiempo de reposo previo al dibujo",
+        "25–45 min a 22 °C (según pot life)",
+        "Los pétalos se borran y difuminan",
+        "La resina gelifica antes de cerrar la flor"
+      ],
+      [
+        "Tipo de pigmento blanco",
+        "Pasta epoxi pesada (dióxido de titanio)",
+        "Tinta al alcohol: flota o crea celdas planas",
+        "Exceso de pasta (>8%) deja zonas blandas"
+      ],
+      [
+        "Temperatura del taller",
+        "21–24 °C constantes",
+        "A <18 °C tarda 90 min en espesar y atrapa aire",
+        "A >28 °C acelera de golpe y arruina el arrastre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente Clásica (Viscosidad Media-Alta)",
+      "badge": "Base Ideal para Bloom",
+      "bestFor": "Posavasos 3D donde la base debe sujetar el pigmento blanco en suspensión",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Posavasos hasta 1,5 cm",
+      "cureTime": "24 h desmolde",
+      "priceRange": "22–36 € / $24–$38",
+      "keySpecs": [
+        "Viscosidad equilibrada que espesa de forma predecible a los 30 minutos",
+        "Transparencia limpia para ver los pétalos invertidos desde el frente",
+        "Tiempo de trabajo amplio (~40 min)"
+      ],
+      "pros": [
+        "No requiere esperar dos horas para que coja cuerpo antes de dibujar la espiral",
+        "Buena liberación de burbujas si se deja reposar en vaso antes de verter"
+      ],
+      "cons": [
+        "Si se trabaja en verano a más de 26 °C la ventana para hacer varios posavasos se acorta"
+      ],
+      "analysis": "La elección de la resina marca el 70% del éxito en el efecto flor 3D. Una resina Deep Pour muy líquida jamás formará pétalos definidos porque la pasta blanca se hunde como una piedra. Resin Pro Transparente tiene el punto justo de viscosidad media para verter en el molde de posavasos, desgasificar con pistola de calor y empezar a trazar la flor media hora después.",
+      "queryES": "resin pro resina epoxi transparente 100 60",
+      "queryUS": "medium viscosity epoxy resin coaster art"
+    },
+    {
+      "name": "ArtResin ResinTint Blanco Opaco (Pasta/Tinte Denso de Titanio)",
+      "badge": "Pétalos Nítidos",
+      "bestFor": "Lograr el contraste blanco puro y pesado que cae en filamentos tridimensionales",
+      "mixRatio": "3% a 5% en vaso pequeño de dibujo",
+      "maxPour": "Uso exclusivo en el trazo de manga o pipeta",
+      "cureTime": "Cura totalmente integrado con la resina",
+      "priceRange": "12–18 € / $12–$18",
+      "keySpecs": [
+        "Alta concentración de dióxido de titanio",
+        "No contiene disolventes alcohólicos que floten",
+        "Se integra sin grumos en 20 ml de resina"
+      ],
+      "pros": [
+        "Su mayor densidad frente a la resina transparente genera el efecto cortina descendente de los pétalos",
+        "Cunde muchísimo: bastan unas gotas para teñir la mezcla de la manga pastelera"
+      ],
+      "cons": [
+        "No sirve para la técnica Petri (donde se buscan gotas de tinta al alcohol)"
+      ],
+      "analysis": "Para dibujar flores 3D no sirven los tintes al alcohol blancos (que se usan en efecto Petri y tienden a formar hilos irregulares). Necesitas una pasta epoxi densa o pigmento líquido espeso como ResinTint Blanco mezclado con una pequeña porción de tu propia resina transparente, logrando un cordón cremoso que se hunde lentamente creando pétalos suaves.",
+      "queryES": "artresin resintint blanco pigmento resina",
+      "queryUS": "artresin resintint white epoxy pigment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-flor-3d",
+      "heading": "Cómo funciona físicamente el efecto flor 3D (y por qué se trabaja al revés)",
+      "level": 2,
+      "paragraphs": [
+        "En un posavasos de silicona, la cara brillante que lucirá arriba es la que está tocando el fondo del molde. Por eso la técnica Resin Bloom se construye invertida: la pasta blanca densa que dibujas en la superficie líquida cae por gravedad unos milímetros hacia el interior de la resina transparente mientras esta va espesando, formando las hojas y pétalos suspendidos en tres dimensiones.",
+        "El fenómeno ocurre gracias a la diferencia de densidad y tensión superficial entre la resina transparente tibia y el cordón blanco cargado con dióxido de titanio. A medida que la mezcla alcanza su fase semisólida, el movimiento se congela exactamente en forma de corola."
+      ]
+    },
+    {
+      "id": "paso-a-paso-espiral-y-arrastre",
+      "heading": "Paso a paso: tintado, reposo, espiral y arrastre de pétalos",
+      "level": 2,
+      "paragraphs": [
+        "Prepara tu resina transparente (por ejemplo, 200 g para cuatro posavasos), desgasifica las burbujas principales y vierte tres cuartos en los moldes, dejando la superficie limpia de aire con un toque breve de pistola de calor. Si quieres pétalos de color translúcido, añade una gota muy suave de tinta al alcohol en el centro o mezcla un 1% de tinta traslúcida en el fondo antes de la pasta blanca.",
+        "Aparta unos 25 g de resina en un vasito y mézclala con pasta blanca opaca hasta obtener un blanco cremoso uniforme (sin pasarte del 5% de pigmento). Pasa esa mezcla blanca a una manga pastelera desechable de repostería o una jeringa sin aguja, y espera entre 25 y 40 minutos hasta que la resina del molde tenga textura espesa."
+      ],
+      "bullets": [
+        "Corta una punta muy fina en la manga (1–1,5 mm) y dibuja una espiral continua o círculos concéntricos desde el centro hacia fuera.",
+        "Con un palillo de silicona o brocheta fina, realiza arrastres rectos desde el borde exterior hacia el centro (5 o 6 líneas) y luego del centro hacia fuera entre ellas para abrir los pétalos.",
+        "Opcional: coloca unas cuentas doradas o mica en el centro para simular los estambres y vierte un último fondo oscuro o blanco tras 2 horas si quieres base opaca."
+      ]
+    },
+    {
+      "id": "truco-del-palillo-y-calor-controlado",
+      "heading": "El punto exacto del espesor y el error del soplete final",
+      "level": 2,
+      "paragraphs": [
+        "¿Cómo saber si la resina del molde ya está lista para dibujar la espiral? Haz la prueba del palillo en un borde: al levantar la punta, la resina debe formar un hilo corto o dejar una marca que tarda un par de segundos en cerrarse. Si se cierra al instante como agua, espera otros 10 minutos.",
+        "Un error clásico que destruye una flor perfecta es pasar la pistola de calor o soplete después de dibujar la espiral blanca. El calor reduce de golpe la viscosidad superficial, haciendo que tus pétalos se expandan y se conviertan en una nube blanca difusa. Elimina todas las burbujas antes de dibujar la flor."
+      ],
+      "callout": {
+        "label": "Consejo de Temperatura",
+        "text": "Si hace calor en tu taller (>25 °C), trabaja en tandas de solo 2 posavasos por mezcla. Si preparas 6 a la vez, los últimos moldes estarán demasiado gelificados cuando llegues con la manga."
+      }
+    },
+    {
+      "id": "fondo-contraste-para-resaltar-flor",
+      "heading": "Cómo sellar el reverso para multiplicar la profundidad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando desmoldas un posavasos Bloom totalmente transparente, los pétalos blancos se ven etéreos pero pierden contraste sobre mesas claras. Para dar un efecto de profundidad espectacular, espera entre 2 y 3 horas tras dibujar la flor (cuando la superficie esté firme pero aún pegajosa) y vierte una capa trasera fina de 2 mm teñida en negro, azul marino o verde esmeralda.",
+        "Al unirse químicamente sin necesidad de lijar, ese fondo oscuro actúa como un espejo detrás de los pétalos suspendidos, haciendo que cada pliegue blanco destaque con nitidez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material básico que necesitas para dominar el Resin Bloom",
+    "paragraphs": [
+      "No necesitas moldes caros ni herramientas complejas para empezar: unos moldes redondos u octagonales de silicona brillante de 10 cm, mangas pasteleras desechables pequeñas, pasta blanca de dióxido de titanio y una resina de viscosidad media con al menos 35–40 minutos de vida útil en vaso.",
+      "Anota siempre en una libreta el minuto exacto en que dibujaste la espiral y la temperatura de tu habitación. En dos o tres pruebas tendrás totalmente calibrado el punto exacto de tu marca de resina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi flor 3D se convirtió en una mancha blanca plana en el fondo?",
+      "answer": "Ocurre por dos razones: o dibujaste la espiral cuando la resina base estaba todavía demasiado líquida (antes de que cogiera cuerpo), o echaste demasiada pasta blanca en la manga pastelera, haciendo el trazo excesivamente pesado."
+    },
+    {
+      "question": "¿Puedo hacer efecto flor 3D usando tinta blanca al alcohol (como Piñata Blanco) en vez de pasta?",
+      "answer": "La tinta blanca al alcohol produce el efecto Petri (gotas que caen en hilos finos), pero no permite dibujar espirales con manga ni arrastrar pétalos definidos porque el alcohol flota y se dispersa rápido en la superficie. Para flores 3D necesitas pasta epoxi opaca."
+    },
+    {
+      "question": "¿Se puede usar resina UV para hacer posavasos con efecto Bloom?",
+      "answer": "No es recomendable para posavasos de 8–10 mm porque la resina UV no cura bien en espesores gruesos con pigmento blanco opaco (bloquea la luz de la lámpara) y además no tiene la ventana de espesamiento gradual necesaria para que los pétalos caigan."
+    }
+  ],
+  "relatedSlugs": [
+    "flores-secas-pan-oro-cristal-geoda-resina",
+    "como-evitar-que-se-hunda-la-purpurina-y-mica-resina",
+    "como-hacer-efecto-humo-y-galaxia-en-resina-epoxi",
+    "meyspring-polvos-mica-geode-two-tone-analisis"
+  ]
+}

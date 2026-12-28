@@ -1,0 +1,232 @@
+{
+  "id": 153,
+  "slug": "black-diamond-pigments-mica-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Black Diamond Pigments: Análisis para Mesas Río",
+  "metaDescription": "Evaluamos Black Diamond Pigments en coladas profundas y encimeras: concentración real por gramo, dispersión sin grumos y tonos estrella.",
+  "primaryKeyword": "black diamond pigments analisis",
+  "secondaryKeywords": [
+    "black diamond pigments analisis amazon",
+    "black diamond pigments analisis opiniones",
+    "Black Diamond Pigments Variety Pack ficha tecnica",
+    "precio black diamond pigments analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Black Diamond Pigments Variety Pack, Meyspring Mica, Eye Candy Pigments en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Black Diamond Pigments Variety Pack",
+    "Meyspring Mica",
+    "Eye Candy Pigments"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Dosificación 0,5%–2% en peso (hasta 5% máx.)",
+    "maxPourThickness": "Compatible con coladas profundas de 5–10 cm",
+    "cureTime": "No altera el tiempo de curado si se respeta dosis",
+    "recommendedFor": "Mesas río, encimeras efecto mármol y geodas",
+    "safetyAlert": "Usar mascarilla P2/FFP2 al manipular polvo de mica fino"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1573,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Black Diamond Pigments destaca en mesas río y encimeras por su molienda fina (10–60 micras) y alta concentración de dióxido de titanio sobre mica natural, lo que permite saturar grandes volúmenes de resina epoxi usando apenas 5 a 15 gramos por litro sin formar grumos ni sedimentar en el fondo durante coladas lentas.",
+  "comparisonTable": {
+    "caption": "Comparativa de pigmentos de mica para resina epoxi de alto espesor y encimeras",
+    "headers": [
+      "Marca / Kit",
+      "Tamaño de partícula",
+      "Dosis típica por litro",
+      "Estabilidad UV / Térmica",
+      "Formato habitual"
+    ],
+    "rows": [
+      [
+        "Black Diamond Pigments",
+        "10–60 µm (estándar)",
+        "5–15 g/L (alto rendimiento)",
+        "Alta (hasta 200 °C en seco)",
+        "Botes 42 g / 51 g o packs 5–10 g"
+      ],
+      [
+        "Meyspring Mica",
+        "10–60 µm",
+        "8–18 g/L",
+        "Alta",
+        "Packs 10 tonos × 50 g"
+      ],
+      [
+        "Eye Candy Pigments",
+        "10–60 µm (líneas 200 µm)",
+        "6–16 g/L",
+        "Alta",
+        "Botes individuales 25–50 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Black Diamond Pigments Variety Pack",
+      "badge": "Referencia en Mesas Río",
+      "bestFor": "Carpinteros de mesas río, encimeras epoxi y coladas profundas con vetas metálicas definidas",
+      "mixRatio": "0,5% a 2% sobre el peso total de resina + endurecedor",
+      "maxPour": "Apto para resinas Deep Pour de 5–10 cm sin inhibición",
+      "cureTime": "Neutro frente al curado de epoxi",
+      "priceRange": "32–55 € / $28–$49 (packs variados 5–18 colores)",
+      "keySpecs": [
+        "Mica sintética y natural recubierta de óxidos metálicos (10–60 micras)",
+        "Tonos icónicos muy saturados como Caribbean Blue, Bora Bora y Charcoal",
+        "Dispersión rápida sin necesidad de pre-diluir en alcohol"
+      ],
+      "pros": [
+        "Poder cubriente superior: con menos gramos por kilo consigues opacidad real y reflejo perlado vivo",
+        "No destiñe ni migra color hacia la madera sin sellar como ocurre con tintas al alcohol",
+        "Consistencia de lote estable para igualar tonos entre diferentes coladas de una misma mesa"
+      ],
+      "cons": [
+        "Precio por gramo más elevado que los packs genéricos sin marca de Amazon",
+        "En tonos muy oscuros o metálicos pesados conviene esperar a que la resina espese un poco si quieres vetas estáticas"
+      ],
+      "analysis": "Cuando trabajas con 10 o 20 litros de resina en una mesa río, ahorrar unos euros en mica barata suele salir caro: los pigmentos genéricos llevan rellenos de talco o micas gruesas que apagan el brillo y se hunden al fondo tras 12 horas de curado lento. Black Diamond Pigments se ha ganado su reputación precisamente por su densidad de recubrimiento óptico. Con una partícula calibrada entre 10 y 60 micras, el polvo se integra en la mezcla en menos de un minuto de batido suave sin dejar pelotas secas. En resinas de colada profunda (24–72 horas de curado), los tonos perlados como Ghost White, Bora Bora Blue o Copper mantienen la suspensión y dibujan remolinos tridimensionales con mucha limpieza. Para proyectos grandes, los botes de 42 g o 51 g ofrecen mucha mejor relación precio-gramo que los sobrecitos de muestra.",
+      "queryES": "black diamond pigments mica resina",
+      "queryUS": "black diamond pigments mica powder variety pack"
+    },
+    {
+      "name": "Meyspring Mica",
+      "badge": "Alternativa Paleta Natural",
+      "bestFor": "Efectos geoda, tonos tierra, bronce, turquesas orgánicos y cuencos",
+      "mixRatio": "0,8% a 2% en peso",
+      "maxPour": "Compatible con coladas profundas y recubrimientos",
+      "cureTime": "Neutro frente al curado",
+      "priceRange": "28–42 € / $25–$38 (set 10 colores × 50 g)",
+      "keySpecs": [
+        "Partícula fina 10–60 micras grado cosmético",
+        "Botes rígidos de 50 g con buena cantidad por euro",
+        "Colores inspirados en minerales y piedras semipreciosas"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio en sets de 10 botes de 50 gramos",
+        "Tonos minerales muy elegantes sin aspecto artificial ni neón",
+        "Fácil dispersión en resinas de baja y media viscosidad"
+      ],
+      "cons": [
+        "Menor variedad de tonos eléctricos o neón que Black Diamond",
+        "En blancos perlados requiere algo más de carga para igualar opacidad"
+      ],
+      "analysis": "Meyspring es el competidor más directo de Black Diamond en Amazon cuando buscas botes generosos de 50 gramos para proyectos medianos y grandes. Su paleta está muy enfocada a geodas, bandejas efecto mármol y mesas con tonos jade, turquesa, oro viejo y blanco perla. En pruebas de dispersión se comporta de manera muy limpia, sin grumos rebeldes, aunque en colores muy claros suele pedir en torno a un 20 % más de polvo para alcanzar la misma opacidad sólida que Black Diamond. Si te gustan los acabados minerales sobrios y quieres 500 gramos totales de pigmento en un solo pack, es una compra muy inteligente.",
+      "queryES": "meyspring mica pigmento resina epoxi",
+      "queryUS": "meyspring mica powder epoxy resin"
+    },
+    {
+      "name": "Eye Candy Pigments",
+      "badge": "Mayor Catálogo de Tonos",
+      "bestFor": "Colores específicos a la carta (negros carbón, rojos profundos, dorados y micas gruesas)",
+      "mixRatio": "0,5% a 2% en peso",
+      "maxPour": "Apto para coladas profundas",
+      "cureTime": "Neutro frente al curado",
+      "priceRange": "14–22 € / $12–$18 (bote 50 g individual)",
+      "keySpecs": [
+        "Más de 200 referencias individuales de color",
+        "Opciones desde ultrafino (10–60 µm) hasta efecto escama gruesa",
+        "Pureza cosmética libre de rellenos inertes"
+      ],
+      "pros": [
+        "Permite comprar exactamente el tono que necesitas en botes de 50 g sin acumular colores que no usas",
+        "Negros como Okinawa Black y blancos nacarados con altísima cobertura",
+        "Muy buena estabilidad frente a amarilleamiento térmico"
+      ],
+      "cons": [
+        "Comprar varios colores sueltos sale más caro que un variety pack",
+        "Algunas referencias de partícula grande (200 µm) sedimentan más rápido en resinas muy líquidas"
+      ],
+      "analysis": "Eye Candy Pigments comparte segmento premium con Black Diamond y brilla especialmente cuando un cliente te pide un color muy concreto para una mesa o encimera y no quieres comprar un surtido completo. Sus tonos oscuros y metálicos tienen una carga de óxido muy limpia que ofrece profundidad sin aspecto turbio. Al comprar, conviene revisar la ficha de cada tono para confirmar si es molienda estándar 10–60 µm (ideal para suspensión uniforme) o partícula gruesa orientada a efectos chispeantes.",
+      "queryES": "eye candy pigments mica resina",
+      "queryUS": "eye candy mica powder pigment epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "concentracion-real-gramos-por-litro",
+      "heading": "Cuántos gramos de Black Diamond Pigments necesitas por litro de resina",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores frecuentes al iniciarse en mesas río es echar pigmento a ojo hasta que el vaso parece opaco. En resinas de colada profunda, superar el 5 % en peso de carga sólida puede alterar la viscosidad o generar sedimentación antiestética en el fondo del encofrado.",
+        "Con Black Diamond Pigments, la dosis real de trabajo para un río translúcido con vetas perladas brillantes está entre 3 y 6 gramos por cada kilo de mezcla (A+B). Si buscas un efecto sólido completamente opaco donde no se vea la madera inferior ni el fondo del molde, sube a 10–15 gramos por kilo."
+      ],
+      "bullets": [
+        "Efecto agua cristalina con destello perlado: 2–4 g por kilo de resina.",
+        "Río semitranslúcido con profundidad 3D: 5–8 g por kilo.",
+        "Color sólido opaco (negro carbón, azul profundo, cobre): 12–15 g por kilo."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Pesa siempre el pigmento en báscula gramera si vas a hacer la mesa en dos coladas distintas; anotar exactamente cuántos gramos por kilo usaste garantiza que ambas capas tengan exactamente el mismo tono."
+      }
+    },
+    {
+      "id": "como-dispersar-mica-sin-grumos-ni-aire",
+      "heading": "Cómo dispersar la mica sin formar grumos ni meter microburbujas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mica de 10–60 micras de Black Diamond se hidrata muy rápido, echar una cucharada grande de golpe sobre una resina espesa de encimera puede formar pequeñas bolas secas envueltas en polímero que luego flotan como motas.",
+        "El método más limpio consiste en añadir el polvo cuando la resina y el endurecedor ya están mezclados (o premezclarlo en una pequeña parte de la Parte A) y remover primero con movimientos lentos de espátula aplastando contra la pared del vaso. Así rompes cualquier aglomerado antes de airear la mezcla."
+      ],
+      "bullets": [
+        "En resinas de colada profunda muy fluidas, espera 2–3 horas tras mezclar antes de dibujar las vetas finales para que el patrón no se borre.",
+        "Si vas a mezclar un tono oscuro con otro metálico en la misma mesa, prepáralos en vasos separados y júntalos al verter."
+      ]
+    },
+    {
+      "id": "tonos-estrella-black-diamond-mesas-rio",
+      "heading": "Los tonos estrella de Black Diamond para madera de nogal, olivo y roble",
+      "level": 2,
+      "paragraphs": [
+        "No todos los colores de un surtido funcionan igual sobre madera natural. Los tonos Caribbean Blue, Bora Bora Blue y Teal destacan sobre maderas claras como fresno, arce u olivo, creando un contraste marino muy demandado.",
+        "Para tableros oscuros de nogal americano o roble ahumado, los tonos que mejor envejecen visualmente son Charcoal Black (un gris grafito metálico elegante), Pure Copper y Ghost White combinado con un 1 % de tinte negro líquido para lograr efecto humo tridimensional."
+      ]
+    },
+    {
+      "id": "precauciones-seguridad-polvo-mica",
+      "heading": "Seguridad al manipular pigmentos en polvo en el taller",
+      "level": 2,
+      "paragraphs": [
+        "La mica en polvo no es tóxica químicamente por contacto puntual, pero sus partículas de 10–60 micras permanecen en suspensión en el aire cada vez que abres un bote o sacudes una cucharilla. Inhalar polvo mineral fino de forma repetida irrita las vías respiratorias.",
+        "Trabaja siempre con una mascarilla de partículas P2/FFP2 (o tu respirador con prefiltro de partículas) mientras pesas y mezclas los pigmentos secos, apaga los ventiladores de mesa durante ese minuto y limpia los restos con un paño húmedo en lugar de soplar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el formato adecuado de Black Diamond Pigments",
+    "paragraphs": [
+      "En Amazon encontrarás tanto packs de muestras de 5 g o 10 g por color como botes grandes de 42 g y 51 g. Si haces joyería, posavasos o llaveros, un variety pack de 10 o 18 colores en sobrecitos o botes pequeños te durará meses porque cada pieza consume menos de un gramo.",
+      "Para mesas río o encimeras, evita los sobres pequeños: un solo río de comedor de 2 metros puede consumir entre 60 y 120 gramos de pigmento. En ese escenario compensa comprar los botes individuales de 42–51 g (o packs profesionales de 51 g por color) para no quedarte a medias a mitad de colada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los pigmentos Black Diamond caducan o pierden color con el tiempo?",
+      "answer": "Al ser minerales de mica recubiertos de óxidos inorgánicos, no caducan si se guardan secos y cerrados. Además, ofrecen una excelente resistencia a la decoloración por luz ultravioleta en comparación con tintes orgánicos o acrílicos."
+    },
+    {
+      "question": "¿Puedo mezclar Black Diamond Pigments con resina UV o solo con epoxi?",
+      "answer": "Se pueden usar en resina UV, pero con mucha moderación (menos del 0,5%–1%). Al ser pigmentos opacos que reflejan la luz, un exceso de mica bloqueará el paso de la radiación UV de la lámpara e impedirá que cure el fondo de la pieza."
+    },
+    {
+      "question": "¿Hacen que la resina quede blanda o pegajosa?",
+      "answer": "No, siempre que respetes la dosis recomendada de entre 0,5% y 3% en peso y mezcles correctamente la proporción de resina y endurecedor. Solo un exceso extremo de polvo seco puede interferir con la cohesión de la mezcla."
+    }
+  ],
+  "relatedSlugs": [
+    "polvos-fotoluminiscentes-glow-in-the-dark-resina",
+    "se-puede-tenir-resina-epoxi-con-pintura-acrilica",
+    "pigmentos-camaleon-flakes-holograficos-resina",
+    "como-lograr-efecto-marmol-blanco-vetas-resina"
+  ]
+}

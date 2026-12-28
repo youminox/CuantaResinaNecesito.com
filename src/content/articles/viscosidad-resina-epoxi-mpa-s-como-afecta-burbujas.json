@@ -1,0 +1,204 @@
+{
+  "id": 236,
+  "slug": "viscosidad-resina-epoxi-mpa-s-como-afecta-burbujas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Qué Es la Viscosidad (mPa·s) y Cómo Afecta a las Burbujas",
+  "metaDescription": "Cómo leer el dato de viscosidad en las fichas técnicas para elegir entre resinas ultrafluidas (moldes) o espesas (Fluid Art).",
+  "primaryKeyword": "viscosidad resina epoxi mpa s",
+  "secondaryKeywords": [
+    "viscosidad resina epoxi mpa s guia",
+    "viscosidad resina epoxi mpa s paso a paso",
+    "viscosidad resina epoxi mpa s trucos",
+    "errores viscosidad resina epoxi mpa s"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"viscosidad resina epoxi mpa s\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Liquidissima",
+    "Resin Pro Art Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Dato de mezcla A+B a 20–25 °C (mPa·s o cPs)",
+    "maxPourThickness": "Ultrafluida: 5–10 cm | Espesa: 0,5–1 cm",
+    "cureTime": "Menor viscosidad suele implicar curado más lento",
+    "recommendedFor": "Interpretar fichas técnicas y elegir la resina sin burbujas",
+    "safetyAlert": "No añadir disolventes (acetona/alcohol) para bajar la viscosidad: debilitan el curado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1199,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La viscosidad en mPa·s (milipascales-segundo, equivalente a centipoises cPs) mide la resistencia de la resina líquida a fluir. Cuanto menor es el número (150–400 mPa·s, como agua o aceite fino), más rápido suben las burbujas por sí solas en moldes profundos; cuanto mayor es (1.500–3.000 mPa·s, como miel densa), más aire retiene al batir, pero mejor sujeta los pigmentos en cuadros Fluid Art.",
+  "comparisonTable": {
+    "caption": "Escala práctica de viscosidad en resinas epoxi (medida de mezcla A+B a 22 °C)",
+    "headers": [
+      "Rango de viscosidad",
+      "Referencia cotidiana",
+      "Escape de burbujas",
+      "Aplicación recomendada"
+    ],
+    "rows": [
+      [
+        "150 – 450 mPa·s",
+        "Agua / Aceite vegetal fino",
+        "Espontáneo (sin vacío en coladas finas)",
+        "Mesas río Deep Pour, madera porosa y moldes 3D"
+      ],
+      [
+        "500 – 900 mPa·s",
+        "Aceite de oliva / Jarabe ligero",
+        "Bueno con reposo de 5 min y pistola de calor",
+        "Joyería, llaveros, posavasos y encapsulados"
+      ],
+      [
+        "1.000 – 1.500 mPa·s",
+        "Miel líquida templada",
+        "Moderado (exige soplete o cámara de vacío)",
+        "Recubrimientos, bandejas y doming medio"
+      ],
+      [
+        "1.800 – 3.000+ mPa·s",
+        "Miel fría densa",
+        "Lento (retiene microburbujas fácilmente)",
+        "Cuadros Fluid Art, olas marinas y geodas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Liquidissima",
+      "badge": "Ultrafluida < 400 mPa·s",
+      "bestFor": "Moldes intrincados, figuras 3D y encapsulados sin burbujas",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "2–3 cm por capa",
+      "cureTime": "24–36 h desmolde",
+      "priceRange": "26–42 € / $28–$45",
+      "keySpecs": [
+        "Viscosidad extremadamente baja tipo aceite fino",
+        "Efecto autodesburbujeante en cavidades estrechas",
+        "Alta transparencia óptica en moldes de silicona"
+      ],
+      "pros": [
+        "Las burbujas suben a la superficie en minutos sin necesidad de cámara de vacío",
+        "Rellena letras diminutas y pétalos secos sin dejar huecos de aire",
+        "Fácil de mezclar sin fatigarse ni introducir espuma"
+      ],
+      "cons": [
+        "No sirve para dibujar olas ni separar colores en Fluid Art porque se mezclan solos"
+      ],
+      "analysis": "Resin Pro Liquidissima es el ejemplo perfecto de cómo una viscosidad baja en mPa·s simplifica el trabajo en moldes. Al fluir casi como agua, la resistencia hidrodinámica contra el ascenso de las burbujas es mínima, permitiendo que incluso microburbujas de menos de 1 mm lleguen arriba antes de que empiece la gelificación.",
+      "queryES": "Resin Pro Liquidissima resina epoxi baja viscosidad",
+      "queryUS": "Resin Pro Liquidissima low viscosity epoxy resin"
+    },
+    {
+      "name": "Resin Pro Art Pro",
+      "badge": "Alta Viscosidad Fluid Art",
+      "bestFor": "Cuadros de olas, geodas y recubrimientos donde el color no debe moverse",
+      "mixRatio": "100:65 en peso",
+      "maxPour": "1 cm por capa",
+      "cureTime": "24 h tacto / 7 días total",
+      "priceRange": "29–46 € / $32–$50",
+      "keySpecs": [
+        "Viscosidad alta de 1.800–2.400 mPa·s",
+        "Mantiene bordes nítidos entre pigmentos",
+        "Alta tensión superficial para doming grueso"
+      ],
+      "pros": [
+        "Evita que las micas y pastas blancas se hundan o difuminen en el lienzo",
+        "Permite crear efecto lupa grueso de 2–3 mm sin desbordarse rápido",
+        "Ideal para sujetar cristales y arenas en cuadros de geoda"
+      ],
+      "cons": [
+        "Atrapa aire con facilidad si se bate rápido; requiere sopleteado cuidadoso"
+      ],
+      "analysis": "En el extremo opuesto de la tabla se sitúa Resin Pro Art Pro, con una viscosidad cuatro o cinco veces mayor. Aquí la densidad elevada no es un defecto sino una herramienta: frena la convección entre colores y mantiene intactas las celdas de espuma blanca en obras marinas.",
+      "queryES": "Resin Pro Art Pro resina epoxi alta viscosidad",
+      "queryUS": "Resin Pro Art Pro high viscosity epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-mpas-en-la-ficha-tecnica",
+      "heading": "Qué significa mPa·s (o cPs) cuando lees una ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres la hoja técnica de una resina epoxi verás valores como 'Viscosidad de mezcla a 25 °C: 650 mPa·s'. La unidad mPa·s (milipascal-segundo) equivale numéricamente al antiguo centipoise (cPs): el agua a temperatura ambiente tiene 1 mPa·s, el aceite de oliva ronda los 80 mPa·s y la miel densa supera los 3.000 mPa·s.",
+        "Ten mucho cuidado al leer el dato: algunos fabricantes indican la viscosidad de la resina A por separado (que suele ser muy espesa, 5.000–12.000 mPa·s) y otros la viscosidad de la mezcla A+B ya unida. El dato que realmente predice si tendrás burbujas es siempre la viscosidad de la mezcla A+B a 20–25 °C."
+      ],
+      "bullets": [
+        "Viscosidad de mezcla < 500 mPa·s: ideal para moldes detallados, madera y alto espesor.",
+        "Viscosidad de mezcla 600–1.000 mPa·s: equilibrio multiusos para posavasos y bandejas.",
+        "Viscosidad de mezcla > 1.500 mPa·s: especialista en pintura fluida, olas y doming."
+      ]
+    },
+    {
+      "id": "fisica-ascenso-burbujas-ley-stokes",
+      "heading": "Por qué la viscosidad decide cuántas burbujas quedan atrapadas",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad a la que sube una burbuja de aire hacia la superficie es inversamente proporcional a la viscosidad del líquido (según la ley de Stokes). Si duplicas la viscosidad de una resina, las microburbujas tardan el doble de tiempo en recorrer el mismo centímetro hacia arriba.",
+        "En una resina de 2.000 mPa·s que además gelifica rápido en 35 minutos, las burbujas más diminutas simplemente no tienen tiempo físico de alcanzar la superficie antes de que el líquido se vuelva gel, quedando congeladas en forma de neblina."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Por cada 10 °C que baja la temperatura de tu taller, la viscosidad de la resina epoxi puede duplicarse o triplicarse. Trabajar a 16 °C convierte una resina fluida de 600 mPa·s en un jarabe espeso de 1.800 mPa·s."
+      }
+    },
+    {
+      "id": "como-reducir-viscosidad-sin-arruinar-quimica",
+      "heading": "Cómo bajar la viscosidad de forma segura (y qué no debes añadir nunca)",
+      "level": 2,
+      "paragraphs": [
+        "La única forma segura de reducir temporalmente la viscosidad de una resina epoxi antes de verter es mediante temperatura controlada. Sumergir los envases cerrados en agua tibia a 35–40 °C durante 10 minutos vuelve mucho más líquida la mezcla, facilita un batido sin espuma y acelera la salida del aire.",
+        "Jamás añadas acetona, alcohol isopropílico ni disolventes universales dentro del vaso de mezcla para 'hacerla más líquida'. Aunque parezca que fluye mejor, esos líquidos no reaccionan con el endurecedor: quedan atrapados, bajan la dureza final, provocan amarilleo prematuro y generan contracción."
+      ]
+    },
+    {
+      "id": "cuando-interesa-viscosidad-alta",
+      "heading": "Cuándo te interesa precisamente una viscosidad alta",
+      "level": 2,
+      "paragraphs": [
+        "No siempre la resina más líquida es la mejor. Si estás haciendo un llavero o posavasos con purpurina gruesa o polvo metálico pesado y usas una resina de 300 mPa·s, toda la purpurina caerá al fondo del molde en 15 minutos dejando la parte superior transparente.",
+        "Del mismo modo, en cuadros de arte fluido o efecto geoda sobre madera, una resina de alta viscosidad (1.800+ mPa·s) es imprescindible para que los pigmentos mantengan su dibujo y no se escurran por los bordes del tablero durante la noche."
+      ]
+    },
+    {
+      "id": "relacion-entre-viscosidad-y-tiempo-de-gel",
+      "heading": "El truco de esperar en el vaso para cambiar la viscosidad a tu favor",
+      "level": 2,
+      "paragraphs": [
+        "Si solo tienes en tu taller una resina estándar de viscosidad media (700 mPa·s) y necesitas hacer un efecto de olas o evitar que unas flores floten, puedes aprovechar el aumento natural de viscosidad durante el curado.",
+        "Mezcla la resina normalmente, deja reposar 5 minutos para que suban todas las burbujas en estado fluido, y luego espera otros 15 a 25 minutos vigilando el vaso hasta que adquiera cuerpo de miel densa. Así consigues lo mejor de ambos mundos: desgasificación inicial limpia y control de pigmentos al verter."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Qué viscosidad en mPa·s debe tener una resina para no hacer burbujas en moldes?",
+      "answer": "Para moldes de silicona con detalles, flores secas o bloques de varios centímetros sin usar bomba de vacío, busca resinas con una viscosidad de mezcla inferior a 500–700 mPa·s a 22 °C."
+    },
+    {
+      "question": "¿Es lo mismo mPa·s que cPs en las fichas de resina epoxi?",
+      "answer": "Sí, numéricamente son exactamente equivalentes: 1 mPa·s (milipascal-segundo) es igual a 1 cPs (centipoise). Una resina de 800 cPs tiene exactamente la misma fluidez que una de 800 mPa·s."
+    },
+    {
+      "question": "¿Por qué mi resina viene tan espesa en invierno si en la etiqueta pone baja viscosidad?",
+      "answer": "Las fichas técnicas miden la viscosidad en laboratorio a 23 °C o 25 °C. Si tu taller está a 15–17 °C, la resina se vuelve mucho más densa; basta con templar los botes cerrados en agua tibia a 35 °C antes de mezclar."
+    }
+  ],
+  "relatedSlugs": [
+    "wagner-furno-300-500-pistola-calor-resina-analisis",
+    "bosch-universalheat-600-pistola-calor-analisis",
+    "por-que-humea-la-resina-epoxi-en-el-vaso",
+    "dremel-versatip-2000-soplete-resina-analisis"
+  ]
+}

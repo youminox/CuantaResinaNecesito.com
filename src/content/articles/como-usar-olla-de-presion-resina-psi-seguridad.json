@@ -1,0 +1,203 @@
+{
+  "id": 92,
+  "slug": "como-usar-olla-de-presion-resina-psi-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Guía Segura de Olla de Presión para Resina (40–50 PSI)",
+  "metaDescription": "Presión exacta en PSI/Bar, comprobación de válvula de alivio, tiempo de permanencia bajo presión y por qué el molde debe curarse antes a mayor PSI.",
+  "primaryKeyword": "como usar olla presion resina psi",
+  "secondaryKeywords": [
+    "como usar olla presion resina psi guia",
+    "como usar olla presion resina psi paso a paso",
+    "como usar olla presion resina psi trucos",
+    "errores como usar olla presion resina psi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como usar olla presion resina psi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "California Air Tools 255C",
+    "Vevor Tanque Presión 10L"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Compatible con 1:1, 2:1 y 3:1 (epoxi y poliuretano)",
+    "maxPourThickness": "Dependiente de la resina; ideal para piezas en molde",
+    "cureTime": "Mantener presión durante todo el curado inicial (12–24h)",
+    "recommendedFor": "Dados poliédricos, joyería, mangos híbridos y figuras 3D",
+    "safetyAlert": "No superar nunca la presión nominal del tanque ni usar ollas de cocina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1305,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar burbujas en resina con olla de presión, trabaja entre 40 y 50 PSI (2,75 a 3,45 Bar) y mantén el tanque cerrado durante todo el tiempo de desmolde de la resina, habitualmente de 12 a 24 horas. Antes de usar moldes de silicona, asegúrate de que fueron curados a una presión igual o superior para evitar que las microburbujas de la silicona se deformen.",
+  "comparisonTable": {
+    "caption": "Parámetros operativos recomendados según aplicación en olla de presión",
+    "headers": [
+      "Aplicación",
+      "Presión ideal (PSI / Bar)",
+      "Tiempo mínimo bajo presión",
+      "Requisito previo del molde"
+    ],
+    "rows": [
+      [
+        "Dados de rol y joyería fina",
+        "40–45 PSI (2,75–3,1 Bar)",
+        "12–24 horas (hasta curado duro)",
+        "Molde curado a 50 PSI"
+      ],
+      [
+        "Bloques híbridos madera + resina",
+        "50 PSI (3,45 Bar)",
+        "24 horas completas",
+        "Madera estabilizada o sellada"
+      ],
+      [
+        "Resina de poliuretano rápida",
+        "45–50 PSI (3,1–3,45 Bar)",
+        "45–90 minutos (según ficha)",
+        "Molde curado a 55–60 PSI"
+      ],
+      [
+        "Fabricación de moldes de silicona",
+        "55–60 PSI (3,8–4,1 Bar)",
+        "Según curado de la silicona (4–24h)",
+        "Master rígido no poroso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "California Air Tools 255C Olla de Presión 9,5 L",
+      "badge": "Referencia en Seguridad",
+      "bestFor": "Talleres frecuentes que priorizan soldaduras certificadas",
+      "mixRatio": "Universal (tanque de curado)",
+      "maxPour": "Capacidad útil 9,5 litros",
+      "cureTime": "Mantiene presión estable >24h",
+      "priceRange": "210–260 € / $200–$240",
+      "keySpecs": [
+        "Presión máxima de trabajo 60 PSI",
+        "Recubrimiento interior antiadherente",
+        "Válvula de seguridad ASME integrada"
+      ],
+      "pros": [
+        "Estanqueidad superior sin fugas lentas en las juntas de la tapa",
+        "Ruedas desmontables y base plana interior lista para apilar bandejas"
+      ],
+      "cons": [
+        "Precio más elevado que los tanques de pintura genéricos"
+      ],
+      "analysis": "La California Air Tools 255C está diseñada específicamente para colada de resina y silicona, evitando las adaptaciones artesanales que requieren las ollas de pintura baratas. Incluye manómetro calibrado, regulador de entrada y válvula de alivio tarada a 60 PSI. Su junta de tapa de goma gruesa sella de forma uniforme sin tener que apretar las palomillas con llaves inglesas, manteniendo la presión constante durante ciclos largos de 24 horas.",
+      "queryES": "california air tools 255c olla presion resina",
+      "queryUS": "california air tools 255c pressure pot"
+    },
+    {
+      "name": "Vevor Tanque de Presión 10 Litros",
+      "badge": "Opción Económica Adaptable",
+      "bestFor": "Artesanos con presupuesto ajustado y compresor básico",
+      "mixRatio": "Universal (tanque de curado)",
+      "maxPour": "Capacidad útil 10 litros",
+      "cureTime": "Requiere revisar juntas tras 12h",
+      "priceRange": "85–120 € / $80–$115",
+      "keySpecs": [
+        "Acero al carbono pintado",
+        "Válvula de alivio y manómetro dual",
+        "Requiere sellado de roscas con teflón"
+      ],
+      "pros": [
+        "Muy accesible para iniciarse en dados, llaveros y piezas pequeñas",
+        "Gran volumen interior para introducir bandejas multinivel"
+      ],
+      "cons": [
+        "Suele necesitar cinta de PTFE en las conexiones para evitar microfugas"
+      ],
+      "analysis": "El tanque Vevor de 10 litros ofrece un acceso económico al curado presurizado. Aunque originalmente parte de la arquitectura de calderines de pintura, incluye manómetro y válvula de alivio. Al recibirlo conviene revisar las roscas con cinta de teflón y agua jabonosa para asegurar cero pérdidas durante la noche, ya que una caída de presión antes de que la resina gelifique devuelve las burbujas a su tamaño original.",
+      "queryES": "vevor tanque presion 10 litros resina",
+      "queryUS": "vevor pressure pot 10l resin casting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-presion-en-resina",
+      "heading": "Por qué 40–50 PSI hacen desaparecer las burbujas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cámara de vacío, que extrae el aire expandiendo la resina antes de verterla, la olla de presión aplica la ley de Boyle-Mariotte durante el curado. Al someter el tanque a 40–50 PSI (equivalente a unas 3,7 a 4,4 atmósferas absolutas), cualquier burbuja microscópica atrapada en esquinas del molde o entre virutas de madera se comprime hasta reducirse a un tamaño invisible para el ojo humano.",
+        "La resina endurece alrededor de ese aire comprimido y lo deja bloqueado de forma permanente. Por este motivo, no puedes abrir la olla a la hora de haberla cerrado: si liberas la presión mientras el epoxi sigue líquido o en estado de gel blando, el gas volverá a expandirse al instante y arruinará la pieza con espuma interna."
+      ]
+    },
+    {
+      "id": "regla-del-molde-curado-a-mayor-psi",
+      "heading": "La regla crítica: el molde de silicona debe curarse a mayor PSI",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al estrenar una olla de presión consiste en meter dentro un molde de silicona comprado sin presurizar o hecho al aire libre. La silicona contiene microburbujas invisibles en su interior. Cuando aplicas 45 PSI sobre ese molde relleno de resina, la presión aplasta las cavidades internas de la silicona y deforma las paredes del molde hacia dentro.",
+        "El resultado tras curar son piezas con protuberancias o granos de resina solidificada pegados a las caras. Si fabricas tus propios moldes, cúralos siempre a 55 o 60 PSI para luego colar la resina en su interior a 40–45 PSI. Si usas moldes comerciales fabricados sin presión, no superes los 25–30 PSI o asume posibles deformaciones."
+      ],
+      "callout": {
+        "label": "Seguridad Estructural",
+        "text": "Jamás utilices una olla exprés de cocina para curar resina. Las ollas domésticas están diseñadas para trabajar alrededor de 12–15 PSI y su mecanismo de cierre puede reventar de forma violenta a 45 PSI."
+      }
+    },
+    {
+      "id": "protocolo-seguridad-paso-a-paso",
+      "heading": "Protocolo de seguridad y comprobación de la válvula de alivio",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cada uso, inspecciona visualmente la junta tórica de goma de la tapa, limpia cualquier resto de resina curada en el borde y tira manualmente del anillo de la válvula de alivio para comprobar que el muelle no está atascado por polvo o vapores adheridos. Una válvula bloqueada convierte el tanque en un recipiente peligroso si falla el regulador del compresor.",
+        "Coloca las piezas sobre una bandeja nivelada de MDF o acrílico con asa central para poder bajarlas sin inclinar los moldes. Aprieta las palomillas de la tapa en patrón de estrella (en cruz) aplicando la misma fuerza en lados opuestos para que la junta asiente plana sin pellizcos."
+      ],
+      "bullets": [
+        "Conecta el compresor con el regulador tarado a un máximo de 50 PSI.",
+        "Abre la llave de paso lentamente para evitar que el chorro de aire agite la resina abierta.",
+        "Cierra la válvula de entrada, desconecta la manguera y anota la presión exacta en el manómetro.",
+        "Comprueba a los 15 minutos que la aguja no haya caído más de 1–2 PSI."
+      ]
+    },
+    {
+      "id": "calculo-tiempo-permanencia",
+      "heading": "Cuánto tiempo mantener la presión según la resina",
+      "level": 2,
+      "paragraphs": [
+        "El tiempo de permanencia viene dictado por la fase de desmolde del fabricante, no por el tiempo de trabajo. En resinas epoxi estándar de 24 horas, conviene dejar la olla presurizada al menos de 14 a 20 horas a 21 °C. Si el taller está frío (por debajo de 18 °C), alarga el ciclo a 24–30 horas.",
+        "Para liberar la presión al finalizar, abre la válvula de escape poco a poco. Una despresurización brusca genera condensación de humedad y ruido ensordecedor, además de poder aspirar polvo hacia el interior si la resina aún tuviera ligera pegajosidad superficial."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-taller",
+      "heading": "Errores frecuentes que provocan fugas o piezas defectuosas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es olvidarse de nivelar la superficie interna del tanque. Como la base inferior de la mayoría de ollas metálicas es cóncava para soportar presión, si apoyas el molde directamente en el fondo tu pieza curará inclinada y se derramará la resina por un lateral.",
+        "También es habitual sobrepasar el límite de altura de la resina dentro del tanque cerrado: al estar en un espacio reducido sin ventilación, la reacción exotérmica concentra calor. Respeta siempre el grosor máximo por colada de tu epoxi para evitar que la pieza hierva dentro de la olla."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar una cámara de vacío en lugar de una olla de presión?",
+      "answer": "Cumplen funciones distintas. La cámara de vacío desgasifica la resina en el vaso antes de verter, pero al llenar moldes complejos con recovecos puedes volver a atrapar aire. La olla de presión encoge incluso las burbujas que se forman durante el vertido dentro del molde."
+    },
+    {
+      "question": "¿Qué pasa si la presión baja de 45 a 30 PSI durante la noche?",
+      "answer": "Si la caída ocurre en las primeras dos horas mientras la resina sigue líquida, las microburbujas crecerán ligeramente y perderás claridad óptica. Si la fuga aparece pasadas 10 horas cuando la resina ya ha gelificado en sólido, la pieza saldrá perfecta."
+    },
+    {
+      "question": "¿Necesito un compresor industrial grande para llenar la olla?",
+      "answer": "No. Un tanque de 10 litros a 45 PSI requiere muy poco volumen de aire; un compresor silencioso de taller de 6 a 24 litros con regulador de salida es más que suficiente y tarda menos de un minuto en alcanzar la presión de trabajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-calor-resina-epoxi",
+    "resiners-airless-pro-eliminador-burbujas-analisis",
+    "mejores-camaras-vacio-bomba-desgasificar-resina",
+    "mejores-ollas-presion-pressure-pot-resina"
+  ]
+}

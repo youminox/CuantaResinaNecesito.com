@@ -1,0 +1,202 @@
+{
+  "id": 96,
+  "slug": "como-quitar-resina-epoxi-de-la-ropa-y-mesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cómo Quitar Manchas de Resina Epoxi de la Ropa y Muebles",
+  "metaDescription": "Actuación inmediata en líquido (alcohol isopropílico en tela, nunca en piel) frente a ablandamiento térmico en manchas ya curadas.",
+  "primaryKeyword": "quitar resina epoxi de la ropa",
+  "secondaryKeywords": [
+    "quitar resina epoxi de la ropa guia",
+    "quitar resina epoxi de la ropa paso a paso",
+    "quitar resina epoxi de la ropa trucos",
+    "errores quitar resina epoxi de la ropa"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"quitar resina epoxi de la ropa\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Tapete Silicona XL",
+    "Wagner Furno 300"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Actuar diferente si el epoxi está líquido o ya reticulado",
+    "maxPourThickness": "No aplicable (limpieza y recuperación de superficies)",
+    "cureTime": "Límite de ventana líquida: 30–45 minutos",
+    "recommendedFor": "Prendas de algodón, mesas de madera barnizada, melamina y encimeras",
+    "safetyAlert": "Nunca uses acetona ni alcohol isopropílico sobre la piel; rompen la barrera lipídica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la resina epoxi sigue líquida en la ropa o mesa, retira el exceso con papel absorbente sin frotar y disuelve los restos con alcohol isopropílico al 99 % o acetona (solo en superficies inertes y tejidos resistentes, jamás en la piel). Si la gota ya está curada y dura, ningún disolvente común la deshará sin dañar la tela: debes ablandarla con calor suave (65–80 °C) y raspar mecánicamente.",
+  "comparisonTable": {
+    "caption": "Protocolo de eliminación según estado de la resina y superficie afectada",
+    "headers": [
+      "Superficie",
+      "Resina líquida (< 30 min)",
+      "Resina ya curada (sólida)",
+      "Precaución crítica"
+    ],
+    "rows": [
+      [
+        "Ropa de algodón / vaquero",
+        "Alcohol isopropílico 99 % + jabón",
+        "Congelar o aplicar calor suave + raspar",
+        "Evitar lavadora hasta eliminar el epoxi"
+      ],
+      [
+        "Tejidos sintéticos (poliéster)",
+        "Alcohol isopropílico (probar antes)",
+        "Irrecuperable sin fundir la fibra",
+        "La acetona disuelve el poliéster"
+      ],
+      [
+        "Mesa de madera barnizada",
+        "Papel + alcohol isopropílico suave",
+        "Pistola de calor baja + espátula plástica",
+        "No usar cuchilla metálica de canto"
+      ],
+      [
+        "Melamina / Vidrio / Azulejo",
+        "Acetona o alcohol + paño",
+        "Calor suave + rasqueta de cuchilla plana",
+        "Ventilar bien al usar disolventes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tapete de Silicona XL Antideslizante para Resina",
+      "badge": "Prevención Definitiva en Mesa",
+      "bestFor": "Proteger mesas de comedor, escritorios y encimeras",
+      "mixRatio": "Universal",
+      "maxPour": "Superficie 60 x 40 cm o 100 x 60 cm",
+      "cureTime": "La resina curada salta sola al doblarlo",
+      "priceRange": "12–22 € / $13–$24",
+      "keySpecs": [
+        "Silicona alimentaria antiadherente",
+        "Borde elevado antiderrames",
+        "Resistente hasta 230 °C"
+      ],
+      "pros": [
+        "Las gotas de epoxi curado se despegan en una pieza al flexionar el tapete",
+        "Ahorra decenas de rollos de plástico film y papel de pintor"
+      ],
+      "cons": [
+        "Puede desplazarse si apoyas piezas muy pesadas sin limpiar la base"
+      ],
+      "analysis": "La forma más barata de no tener que rescatar una mesa de madera estropeada es cubrirla con un tapete de silicona XL de borde perimetral. A diferencia del cartón o el papel de periódico, que dejan traspasar el epoxi líquido si hay un charco, la silicona es impermeable y permite recuperar la mesa impecable en segundos levantando las escamas ya curadas.",
+      "queryES": "tapete silicona xl resina epoxi",
+      "queryUS": "extra large silicone mat for resin"
+    },
+    {
+      "name": "Wagner Furno 300 Pistola de Calor",
+      "badge": "Herramienta para Gotas Curadas",
+      "bestFor": "Ablandar epoxi sólido sobre mesas y suelos",
+      "mixRatio": "Dos niveles de temperatura (400 °C / 575 °C)",
+      "maxPour": "Uso puntual a 15–20 cm de distancia",
+      "cureTime": "Ablanda epoxi en 15–30 segundos",
+      "priceRange": "28–38 € / $25–$35",
+      "keySpecs": [
+        "1.600 W con boquilla concentradora",
+        "Soporte trasero manos libres",
+        "Flujo de aire estable"
+      ],
+      "pros": [
+        "Permite llevar la gota de resina por encima de su temperatura de transición vítrea sin quemar la madera",
+        "Sirve también para eliminar burbujas en capa superficial"
+      ],
+      "cons": [
+        "En posición alta puede dañar el barniz de la mesa si acercas demasiado la boquilla"
+      ],
+      "analysis": "Cuando una gota de resina ha curado sobre un mueble, la única forma de retirarla sin arrancar la chapa de madera es llevarla a estado gomoso aplicando calor controlado. La Wagner Furno 300 ofrece un caudal de aire homogéneo que ablanda el polímero en pocos segundos para levantarlo con una espátula de plástico.",
+      "queryES": "wagner furno 300 pistola calor",
+      "queryUS": "wagner furno 300 heat gun"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-resina-liquida-y-curada",
+      "heading": "Por qué cambia todo según esté la resina líquida o curada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de que los componentes A y B completen su reticulación química, las cadenas moleculares aún son solubles en alcohol isopropílico o acetona. Tienes una ventana de unos 20 a 40 minutos (algo más en resinas deep pour) para diluir y arrastrar la mancha de la ropa o la mesa.",
+        "Una vez que la resina pasa a sólido termoestable, se convierte en un plástico insoluble. Ningún detergente de lavadora, quitamanchas doméstico ni remojo en agua caliente la disolverá. De hecho, meter una prenda con resina líquida o semicurada en la lavadora es un error grave: contaminará el tambor y pegará el epoxi a otras prendas."
+      ]
+    },
+    {
+      "id": "quitar-resina-liquida-ropa",
+      "heading": "Cómo quitar resina líquida de la ropa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de mancharte unos vaqueros o una camiseta de algodón, quítate la prenda de inmediato para que la resina no traspase hacia tu piel. Coloca una capa gruesa de papel de cocina debajo de la tela manchada para que absorba el líquido que atraviese las fibras.",
+        "Empapa otro paño en alcohol isopropílico al 99 % (o alcohol de farmacia en su defecto) y presiona dando toques desde el borde exterior de la mancha hacia el centro para no extender el cerco. Cambia el papel inferior varias veces hasta que no transfiera brillo ni pegajosidad, y lava luego la zona a mano con abundante agua tibia y lavavajillas desengrasante."
+      ],
+      "callout": {
+        "label": "Alerta Sanitaria",
+        "text": "Usa alcohol isopropílico o acetona únicamente sobre ropa, mesas o herramientas, jamás para limpiar resina de tus manos. Los disolventes abren los poros y arrastran los monómeros epóxicos al interior de la piel, multiplicando el riesgo de dermatitis alérgica."
+      }
+    },
+    {
+      "id": "quitar-resina-curada-de-la-ropa",
+      "heading": "Qué hacer si la resina ya está curada y dura en la tela",
+      "level": 2,
+      "paragraphs": [
+        "En tejidos resistentes de algodón grueso puedes intentar dos vías mecánicas. La primera consiste en meter la prenda en el congelador dentro de una bolsa durante tres horas: el frío extremo vuelve quebradiza la resina y permite partir la costra doblando la tela con cuidado y rascando con el lomo de un cuchillo romo.",
+        "Si la resina ha impregnado el entramado del hilo, aplica calor con un secador de pelo potente o pistola de calor a baja temperatura desde el reverso hasta que la gota se ablande ligeramente (como chicle duro) y despégala poco a poco con pinzas planas. Ten en cuenta que en tejidos sintéticos como poliéster o licra, una mancha curada suele ser permanente."
+      ]
+    },
+    {
+      "id": "quitar-resina-de-mesa-de-madera",
+      "heading": "Cómo quitar gotas curadas de una mesa de madera o mueble",
+      "level": 2,
+      "paragraphs": [
+        "Si el goteo ocurrió sobre madera barnizada, melamina o tablero melamínico, evita raspar en frío con fuerza: arrancarás la lámina superficial o dejarás arañazos profundos. Calienta únicamente la gota de resina con pistola de calor a 15–20 cm en movimiento circular durante 15 segundos.",
+        "En cuanto notes que la gota cede al presionarla con la uña protegida por un guante, desliza por debajo una espátula de plástico duro o una tarjeta vieja en ángulo muy rasante. El epoxi se levantará como una lámina flexible sin dañar el barniz inferior. Limpia el halo residual con un poco de cera de muebles o alcohol diluido según el acabado."
+      ],
+      "bullets": [
+        "En vidrio o encimeras de granito, usa una rasqueta de cuchilla plana nueva inclinada a 30 grados.",
+        "En madera maciza sin barnizar, suele ser necesario lijar suavemente la zona con grano 180 y reaceitar.",
+        "Nunca viertas acetona pura sobre mesas lacadas o barnizadas; levantará el barniz en segundos."
+      ]
+    },
+    {
+      "id": "prevencion-en-el-taller",
+      "heading": "Hábitos rápidos para no volver a estropear ropa ni muebles",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar siempre con un delantal de lona encerada o plástico impermeable y ropa vieja de manga larga elimina el 90 % de los accidentes domésticos. Si mezclas cerca de una mesa buena, cubre la superficie con un tapete de silicona y coloca un plástico de pintor debajo de las patas de los moldes.",
+        "Ten siempre a mano toallitas limpiadoras específicas para taller y un bote pulverizador con alcohol isopropílico etiquetado para actuar en los primeros dos minutos ante cualquier salpicadura accidental."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿El vinagre sirve para quitar resina epoxi de la ropa?",
+      "answer": "El vinagre blanco puede ayudar ligeramente cuando la resina está recién caída y sin endurecer, actuando como ácido suave sobre el endurecedor de amina, pero es mucho menos eficaz que el alcohol isopropílico y completamente inútil si la resina ya ha curado."
+    },
+    {
+      "question": "¿Puedo lavar en la lavadora una camiseta si la mancha de resina ya está seca y dura?",
+      "answer": "Sí, una vez que la resina está 100 % curada y sólida ya no manchará el resto de la colada ni dañará el tambor, aunque la mancha plástica tampoco desaparecerá con el lavado."
+    },
+    {
+      "question": "¿Cómo limpio la resina pegajosa que no ha curado bien de una mesa?",
+      "answer": "Raspa primero toda la masa blanda posible con una espátula de cartón o plástico y tírala a la basura con guantes puestos. Después frota los restos pegajosos con trapos empapados en alcohol isopropílico o acetona en una estancia bien ventilada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-purificadores-aire-carbon-activado-taller-resina",
+    "respirador-3m-6200-filtros-resina-analisis",
+    "es-toxica-la-resina-epoxi-riesgos-reales-y-mitos",
+    "sensibilizacion-alergica-resina-epoxi-dermatitis"
+  ]
+}

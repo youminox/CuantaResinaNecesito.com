@@ -1,0 +1,201 @@
+{
+  "id": 156,
+  "slug": "como-deshacer-resina-epoxi-cristalizada-envase",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Deshacer la Resina Epoxi Cristalizada en el Bote",
+  "metaDescription": "Cuando la Parte A parece miel azucarada por el frío no está estropeada: protocolo seguro de baño María a 50 °C.",
+  "primaryKeyword": "resina epoxi cristalizada como recuperarla",
+  "secondaryKeywords": [
+    "resina epoxi cristalizada como recuperarla guia",
+    "resina epoxi cristalizada como recuperarla paso a paso",
+    "resina epoxi cristalizada como recuperarla trucos",
+    "errores resina epoxi cristalizada como recuperarla"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina epoxi cristalizada como recuperarla\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Nazza Cristal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "N/A (Recuperación térmica de Parte A sin abrir)",
+    "maxPourThickness": "Aplicar solo en el bote cerrado de Componente A",
+    "cureTime": "Baño María a 45–55 °C durante 20–45 minutos",
+    "recommendedFor": "Resinas cristalizadas por frío invernal o almacenamiento < 15 °C",
+    "safetyAlert": "No calentar nunca con microondas ni fuego directo; no calentar Parte B"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la Parte A de tu resina epoxi tiene aspecto turbio, grumos blancos o textura de miel azucarada tras un periodo de frío, no está caducada ni estropeada: es una cristalización física reversible. Para recuperarla, sumerge el bote bien cerrado en un baño María de agua caliente a 45–55 °C durante 20 a 45 minutos, agitando suavemente cada 10 minutos hasta que vuelva a quedar totalmente transparente, y deja enfriar a 22 °C antes de mezclar.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: cristalización reversible vs deterioro químico irreversible",
+    "headers": [
+      "Síntoma observado en el envase",
+      "Componente afectado",
+      "Causa real",
+      "¿Recuperable con calor?"
+    ],
+    "rows": [
+      [
+        "Aspecto de miel azucarada, cristales blancos o pasta turbia",
+        "Parte A (Resina)",
+        "Baja temperatura (< 15 °C) durante transporte o invierno",
+        "Sí, 100% recuperable al baño María a 50 °C"
+      ],
+      [
+        "Líquido ámbar oscuro o amarillento intenso",
+        "Parte B (Endurecedor)",
+        "Oxidación por edad (> 18 meses) o bote mal cerrado",
+        "No (el amarilleo químico no desaparece al calentar)"
+      ],
+      [
+        "Bloque gomoso o piel dura en superficie",
+        "Parte B o mezcla contaminada",
+        "Absorción de humedad/CO₂ o contacto con Parte A",
+        "No (desechar si polimerizó)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Baja Tendencia a Cristalizar",
+      "bestFor": "Capas de acabado, joyería, posavasos y encapsulados pequeños en talleres domésticos",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 1,5–2 cm por capa",
+      "cureTime": "24 horas desmolde / 7 días curado total",
+      "priceRange": "24–38 € / $27–$42 (kit 1,6 kg)",
+      "keySpecs": [
+        "Fórmula modificada con diluyentes reactivos que reducen la cristalización invernal",
+        "Alta transparencia cristalina y buena resistencia UV",
+        "Envases rígidos de polietileno de alta densidad fáciles de templar al baño María"
+      ],
+      "pros": [
+        "Recupera fluidez muy rápido si se templa a 45 °C tras envíos en invierno",
+        "Excelente autonivelación en capas finas y medianas",
+        "Muy buena relación calidad-precio en Amazon España"
+      ],
+      "cons": [
+        "Exige báscula gramera por su proporción 100:60 en peso",
+        "No apta para coladas de 5 cm de una sola vez"
+      ],
+      "analysis": "Las resinas epoxi puras basadas en bisfenol A sin aditivos tienden a cristalizar con facilidad cuando bajan de 12–15 °C en almacenes o furgonetas de reparto. Resin Pro Transparente incorpora diluyentes reactivos que estabilizan la Parte A, pero como cualquier epoxi de calidad, puede enturbiarse si pasa varios días bajo cero. Su envase plástico soporta sin deformarse un baño María controlado a 50 °C para devolverle la claridad original en apenas media hora.",
+      "queryES": "resin pro transparente resina epoxi",
+      "queryUS": "clear epoxy resin kit high gloss"
+    },
+    {
+      "name": "Nazza Cristal",
+      "badge": "Referencia España Alto Brillo",
+      "bestFor": "Mesas, revestimientos, madera y piezas artísticas que requieren acabado espejo",
+      "mixRatio": "100:50 en peso (2:1)",
+      "maxPour": "1–2 cm según versión",
+      "cureTime": "24–36 horas",
+      "priceRange": "26–42 € / $30–$46 (kit 1,5 kg)",
+      "keySpecs": [
+        "Baja viscosidad tras atemperar a 22–24 °C",
+        "Excelente humectación sobre madera y pigmentos minerales",
+        "Etiquetado técnico claro en español con fichas de seguridad"
+      ],
+      "pros": [
+        "Muy pocas burbujas si se mantiene la Parte A totalmente líquida y sin microcristales",
+        "Fácil cálculo 2:1 en peso",
+        "Buena dureza superficial tras 7 días"
+      ],
+      "cons": [
+        "Sensible a la humedad ambiental si se abre en talleres fríos sin deshumidificador",
+        "Requiere respetar estrictamente el reposo tras el baño María para evitar flash cure"
+      ],
+      "analysis": "Nazza Cristal es otra de las resinas más vendidas en España que puede llegar parcialmente cristalizada en los meses de enero y febrero. Si notas un velo blanquecino o granulado en el fondo de la garrafa de Componente A, aplicar el protocolo de baño María a 50 °C devuelve exactamente su viscosidad de fábrica sin perder ni un punto de transparencia ni resistencia mecánica.",
+      "queryES": "nazza resina epoxi cristal transparente",
+      "queryUS": "2 to 1 clear epoxy resin casting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cristaliza-la-resina-epoxi",
+      "heading": "Por qué se cristaliza la Parte A de la resina epoxi con el frío",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi base (normalmente diglicidil éter de bisfenol A o DGEBA) es una molécula muy pura que, por debajo de los 15 °C, tiende a ordenarse en una red cristalina sólida de forma muy similar a lo que le ocurre a la miel natural o al aceite de oliva en invierno.",
+        "No se trata de una reacción química con el aire ni de caducidad. Incluso los botes recién fabricados y precintados pueden cristalizar durante un viaje de 48 horas en un camión frío. El problema aparece si intentas mezclarla así: los microcristales impiden la estequiometría correcta con el endurecedor y dejan piezas blandas, opacas o con grumos."
+      ],
+      "bullets": [
+        "Solo cristaliza la Parte A (resina); la Parte B (endurecedor de amina) no cristaliza por frío, aunque sí se espesa.",
+        "Basta un único microcristal sin fundir en el fondo del bote para volver a sembrar la cristalización días después."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-bano-maria-seguro",
+      "heading": "Protocolo paso a paso para deshacer la cristalización al baño María",
+      "level": 2,
+      "paragraphs": [
+        "Para fundir los cristales por completo sin dañar el envase ni degradar la resina, prepara un recipiente o fregadero con agua caliente del grifo o calentada a unos 50–55 °C (temperatura a la que puedes meter un dedo un segundo sin quemarte al instante).",
+        "Asegúrate de que el tapón del bote de Parte A esté cerrado herméticamente para que no entre ni una gota de agua ni vapor. Sumerge el envase hasta el cuello (sin cubrir el tapón) y mantenlo entre 20 y 45 minutos."
+      ],
+      "bullets": [
+        "Cada 10 minutos, saca el bote, sécalo bien por fuera y agítalo suavemente o inviértelo para repartir el calor.",
+        "Cambia el agua si se enfría por debajo de 40 °C hasta que el líquido vuelva a ser 100% cristalino como el agua.",
+        "Paso crítico: deja enfriar el bote cerrado hasta temperatura ambiente (20–24 °C) antes de mezclarlo con el endurecedor."
+      ],
+      "callout": {
+        "label": "Error Fatal a Evitar",
+        "text": "Nunca mezcles la Parte A caliente (a 45–50 °C) directamente con el endurecedor: la temperatura disparará una reacción exotérmica violenta (flash cure) que hervirá la resina en el vaso en menos de 5 minutos."
+      }
+    },
+    {
+      "id": "metodos-prohibidos-calentar-resina",
+      "heading": "Métodos que nunca debes usar para calentar un envase de epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Por prisas, algunos usuarios meten el bote de resina en el microondas o lo acercan a una pistola de calor o estufa de resistencia. El microondas calienta de forma desigual creando puntos calientes que deforman el plástico HDPE, funden los precintos y pueden liberar vapores a presión dentro de un bote cerrado.",
+        "Del mismo modo, no metas al baño María el bote de Parte B (endurecedor): las aminas no cristalizan y el calor innecesario acelera su amarilleamiento y volatilidad."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-cristalizar",
+      "heading": "Cómo almacenar la resina para que no vuelva a cristalizar en el taller",
+      "level": 2,
+      "paragraphs": [
+        "La cristalización suele ocurrir cuando el taller baja de 14 °C por la noche o cuando los botes se apoyan directamente sobre suelos fríos de hormigón o baldosas en garajes.",
+        "Guarda tus garrafas dentro de casa o en un armario aislado elevado del suelo, preferiblemente entre 18 °C y 25 °C. Si solo cristalizó una parte y fundes absolutamente todos los cristales del fondo al baño María, la resina permanecerá líquida durante meses siempre que no vuelva a sufrir heladas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar cuando recibes un kit de resina en invierno",
+    "paragraphs": [
+      "Al abrir un pedido de resina epoxi entre noviembre y marzo, inspecciona el bote de Parte A al trasluz antes de empezar ningún proyecto. Si ves turbidez blanca o posos granulados en el fondo, aplica el baño María ese mismo día y déjala reposar 24 horas en una habitación cálida.",
+      "Ten a mano un termómetro de cocina o infrarrojo barato: controlar que el agua del baño no pase de 55 °C y que la resina ya esté a 22 °C antes de mezclar te garantiza un curado perfecto sin burbujas ni velos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierde propiedades o se amarillea la resina después de recuperarla al baño María?",
+      "answer": "No, siempre que no superes los 55–60 °C ni la dejes horas a esa temperatura. La cristalización es un cambio físico reversible; una vez fundidos todos los cristales y enfriada a temperatura ambiente, cura con la misma transparencia y dureza Shore D originales."
+    },
+    {
+      "question": "¿Puedo usar el microondas 30 segundos para ir más rápido?",
+      "answer": "No es recomendable bajo ningún concepto. El microondas sobrecalienta zonas puntuales, puede ablandar o reventar el envase plástico cerrado y degrada los aditivos anti-UV de la resina. El baño María es el único método seguro."
+    },
+    {
+      "question": "¿Qué hago si la Parte B también está espesa o muy oscura?",
+      "answer": "Si la Parte B está simplemente espesa por el frío, basta con dejarla 2 horas en una habitación a 23 °C para que recupere fluidez. En cambio, si está de color marrón o ámbar muy oscuro, indica oxidación por vejez o mal cierre y amarilleará tus coladas transparentes."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencia-mezclar-resina-epoxi-por-peso-vs-volumen",
+    "mejores-resinas-epoxi-principiantes-kits",
+    "por-que-la-resina-epoxi-queda-pegajosa-como-arreglarla",
+    "que-es-flash-cure-reaccion-exotermica-resina-epoxi"
+  ]
+}

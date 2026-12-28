@@ -1,0 +1,242 @@
+{
+  "id": 151,
+  "slug": "smooth-on-oomoo-30-silicona-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Smooth-On OOMOO 30: Análisis Silicona de Estaño",
+  "metaDescription": "Por qué Smooth-On OOMOO 30 no sufre inhibición de curado con plastilina con azufre ni piezas 3D SLA, sus límites y precio.",
+  "primaryKeyword": "smooth on oomoo 30 analisis",
+  "secondaryKeywords": [
+    "smooth on oomoo 30 analisis amazon",
+    "smooth on oomoo 30 analisis opiniones",
+    "Smooth-On OOMOO 30 ficha tecnica",
+    "precio smooth on oomoo 30 analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Smooth-On OOMOO 30, Smooth-On Mold Star 15, Resin Pro Rubosil en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Smooth-On OOMOO 30",
+    "Smooth-On Mold Star 15",
+    "Resin Pro Rubosil"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "1:1 en volumen (100A:130B en peso)",
+    "maxPourThickness": "Molde en bloque o por capas sin límite térmico",
+    "cureTime": "30 min trabajo / 6 horas desmolde",
+    "recommendedFor": "Moldes sobre impresiones 3D SLA y plastilina con azufre",
+    "safetyAlert": "Usar nitrilo 6-8 mil y ventilación; catalizador de estaño irritante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 1901,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Smooth-On OOMOO 30 es la silicona de condensación (estaño) más fiable para principiantes y makers que replican modelos impresos en 3D con resina SLA o esculpidos en plastilina con azufre, donde las siliconas de platino fallan y quedan pegajosas. Se mezcla 1:1 en volumen, cura en 6 horas y no exige cámara de vacío obligatoria, aunque su vida útil en molde ronda 15–25 coladas de epoxi.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Smooth-On OOMOO 30 frente a siliconas de platino y estaño rivales",
+    "headers": [
+      "Modelo",
+      "Química",
+      "Dureza Shore",
+      "Proporción mezcla",
+      "Tiempo trabajo / curado",
+      "Inhibición SLA / azufre"
+    ],
+    "rows": [
+      [
+        "Smooth-On OOMOO 30",
+        "Condensación (Estaño)",
+        "30A",
+        "1:1 volumen (100:130 peso)",
+        "30 min / 6 horas",
+        "No sufre inhibición"
+      ],
+      [
+        "Smooth-On Mold Star 15",
+        "Adición (Platino)",
+        "15A",
+        "1:1 volumen (100:100 peso)",
+        "50 min / 4 horas",
+        "Alta (requiere sellado/lavado)"
+      ],
+      [
+        "Resin Pro Rubosil",
+        "Adición (Platino)",
+        "20A",
+        "1:1 en peso",
+        "30-40 min / 3-4 horas",
+        "Alta con azufre y SLA sin curar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On OOMOO 30",
+      "badge": "Sin Inhibición de Curado",
+      "bestFor": "Moldes rápidos sobre piezas 3D SLA, madera sin sellar y plastilina escolar o industrial",
+      "mixRatio": "1:1 en volumen (100A:130B en peso)",
+      "maxPour": "Bloque completo (curado por condensación sin exotermia agresiva)",
+      "cureTime": "30 minutos de pot life / 6 horas desmolde",
+      "priceRange": "35–48 € / $34–$42 (kit Trial 1,27 kg)",
+      "keySpecs": [
+        "Viscosidad 4.250 cPs (autonivelante medio)",
+        "Dureza Shore 30A con buena estabilidad dimensional",
+        "Contracción lineal < 0,0025 cm/cm (baja para estaño)"
+      ],
+      "pros": [
+        "Cura sin inhibición sobre impresiones 3D de resina fotopolímera (SLA/DLP) y plastilinas con azufre",
+        "Proporción 1:1 en volumen muy cómoda con dos vasos graduados iguales, sin depender de báscula en pequeños lotes",
+        "Color azul y rosa intenso que delata visualmente cuando la mezcla está homogénea en tono morado uniforme"
+      ],
+      "cons": [
+        "Menor resistencia al desgarro y vida útil más corta (15–25 coladas epoxi) frente a una silicona de platino",
+        "El bote abierto de catalizador (Parte B) absorbe humedad ambiental y pierde eficacia tras 4–6 meses"
+      ],
+      "analysis": "En taller, Smooth-On OOMOO 30 resuelve el problema más frustrante al crear moldes caseros: la inhibición química. Mientras las siliconas de platino se quedan convertidas en una baba pegajosa al tocar resinas fotosensibles de impresora 3D, látex, selladores de silicona acetoxi o plastilina convencional, el sistema de estaño de OOMOO 30 polimeriza de forma predecible en 6 horas a 23 °C. Su viscosidad de 4.250 cPs permite verter en hilo fino desde unos 30 cm de altura para romper burbujas grandes sin necesitar cámara de vacío en piezas de geometría sencilla. Con una dureza Shore 30A, mantiene paredes firmes en moldes de posavasos, bandejas y piezas técnicas sin abombarse fácilmente. Eso sí, al ser silicona de condensación sufre una ligera contracción con el paso de las semanas y soporta menos ciclos térmicos de resina epoxi agresiva que un elastómero de platino. Para prototipos rápidos, tiradas cortas o copias de piezas impresas en 3D, sigue siendo la referencia más práctica y segura.",
+      "queryES": "smooth on oomoo 30 silicona moldes",
+      "queryUS": "smooth on oomoo 30 silicone mold making"
+    },
+    {
+      "name": "Smooth-On Mold Star 15",
+      "badge": "Máxima Durabilidad Platino",
+      "bestFor": "Tiradas largas de resina epoxi, piezas con contrasalidas profundas y moldes de larga vida útil",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "Bloque completo",
+      "cureTime": "50 minutos trabajo / 4 horas curado",
+      "priceRange": "42–55 € / $38–$46 (kit Trial)",
+      "keySpecs": [
+        "Viscosidad 12.500 cPs (más densa, ideal desgasificar o verter alto)",
+        "Dureza Shore 15A muy elástica y resistente al desgarro",
+        "Contracción casi nula (< 0,0002 cm/cm)"
+      ],
+      "pros": [
+        "Resiste 50+ coladas de resina epoxi sin perder brillo superficial ni agrietarse",
+        "Elasticidad Shore 15A excelente para desmoldar geometrías complejas sin romper aristas",
+        "Cero contracción perceptible en copias de precisión"
+      ],
+      "cons": [
+        "Sufre inhibición severa con azufre, látex y piezas 3D SLA recién curadas",
+        "Mayor viscosidad (12.500 cPs) que retiene microburbujas si no se vierte con técnica o vacío"
+      ],
+      "analysis": "Mold Star 15 es el hermano mayor de platino dentro del catálogo de Smooth-On. Frente a OOMOO 30 ofrece un salto enorme en resistencia al desgarro (475 % de elongación frente a 250 %) y prácticamente cero contracción tras meses almacenado en el taller. Su dureza Shore 15A lo convierte en un molde mucho más blando y flexible, pensado para piezas con relieves marcados o ángulos negativos donde un Shore 30A podría fracturar la resina al desmoldar. El peaje técnico está en su sensibilidad química: si tu maestro está impreso en resina SLA o modelado en arcilla con azufre, tendrás que lavar, postcurar bajo UV y aplicar imprimación acrílica o Inhibit X antes de verter, o el molde no curará en la interfaz.",
+      "queryES": "smooth on mold star 15 silicona",
+      "queryUS": "smooth on mold star 15 silicone"
+    },
+    {
+      "name": "Resin Pro Rubosil",
+      "badge": "Alternativa Económica UE",
+      "bestFor": "Moldes de joyería, llaveros y posavasos en Europa con mezcla directa 1:1 en peso",
+      "mixRatio": "1:1 en peso (100:100)",
+      "maxPour": "Bloque completo",
+      "cureTime": "30-40 min trabajo / 3-4 horas desmolde",
+      "priceRange": "24–34 € / $28–$38 (kit 1 kg)",
+      "keySpecs": [
+        "Silicona de adición (platino) Shore 20A",
+        "Muy fluida (~3.000 cPs) para copiar microdetalles",
+        "Fácil disponibilidad en Amazon España y Europa"
+      ],
+      "pros": [
+        "Precio por kilo muy competitivo frente a marcas importadas de EE. UU.",
+        "Baja viscosidad que libera aire con facilidad en piezas planas",
+        "Shore 20A equilibrado entre flexibilidad y rigidez"
+      ],
+      "cons": [
+        "Requiere báscula de precisión (1:1 en peso) y maestros totalmente libres de azufre",
+        "Menor documentación técnica detallada de resistencia térmica que Smooth-On"
+      ],
+      "analysis": "Resin Pro Rubosil es una silicona de platino muy extendida en Amazon España para quienes buscan fabricar moldes de posavasos, letras y bisutería sin pagar sobrecostes de importación. Su viscosidad reducida facilita que las burbujas suban a la superficie durante los 30 minutos de tiempo de trabajo, y el curado rápido en 3–4 horas acelera la producción en taller. Al igual que Mold Star, exige trabajar con báscula gramera y evitar cualquier contacto con guantes de látex o plastilinas sulfurosas. Si tus maestros son piezas de acrílico, madera barnizada o metal, ofrece un rendimiento excelente por euro invertido; si trabajas con prototipos 3D sin sellado previo, OOMOO 30 sigue siendo más tolerante.",
+      "queryES": "resin pro rubosil silicona moldes",
+      "queryUS": "platinum cure silicone mold making kit 1 to 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-quimica-estano-oomoo-30",
+      "heading": "Por qué la química de estaño de OOMOO 30 evita la inhibición de curado",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los problemas al hacer moldes caseros ocurren cuando una silicona de platino toca compuestos con azufre, estaño, aminas o fotoiniciadores residuales de impresoras 3D SLA/MSLA. Esos elementos envenenan el catalizador de platino e impiden que la cadena polimérica se cierre, dejando una capa viscosa imposible de limpiar.",
+        "Smooth-On OOMOO 30 utiliza un sistema de curado por condensación catalizado por sales de estaño. Al no depender de un catalizador metálico ultrasensible, polimeriza sin problemas sobre plastilina escolar, Monster Clay, masillas epoxi recién curadas, guantes de látex e impresiones 3D de resina fotopolímera lavadas simplemente con alcohol isopropílico."
+      ],
+      "bullets": [
+        "Compatible directo con resinas SLA estándar (Elegoo, Anycubic, Formlabs) tras lavado y curado UV básico.",
+        "Tolera contacto con maderas porosas selladas con goma laca o barniz acrílico sin burbujeo químico.",
+        "Cura de forma uniforme en 6 horas a 23 °C; por debajo de 18 °C conviene alargar el desmolde a 10–12 horas."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Si mezclas OOMOO 30 en invierno en un garaje frío, precalienta los botes cerrados en una habitación a 22–24 °C durante dos horas antes de verter para reducir su viscosidad y evitar burbujas atrapadas."
+      }
+    },
+    {
+      "id": "viscosidad-burbujas-vacio-en-taller",
+      "heading": "Viscosidad real, mezcla por volumen y control de burbujas sin cámara de vacío",
+      "level": 2,
+      "paragraphs": [
+        "Con 4.250 cPs, OOMOO 30 tiene una fluidez intermedia similar a una miel ligera o crema espesa. Aunque es más densa que algunas siliconas de platino ultrabajas (como Mold Star 15 SLOW o ciertas siliconas Shore 10A), su tiempo de trabajo de 30 minutos da margen suficiente para verter sin prisas.",
+        "Al mezclar en proporción 1:1 en volumen (usando dos vasos graduados idénticos), asegúrate de raspar bien las paredes y el fondo durante 3 minutos. La Parte A es rosa y la Parte B azul: sabrás que la reacción es homogénea cuando obtengas un tono lavanda-morado uniforme sin vetas."
+      ],
+      "bullets": [
+        "Vierte siempre desde el punto más bajo del cajón de encofrado para que la silicona empuje el aire hacia arriba.",
+        "Mantén el hilo de vertido fino (3–5 mm de grosor) desde 25–30 cm de altura para estirar y romper burbujas grandes.",
+        "Si tienes cámara de vacío, deja al menos 3 veces el volumen de la mezcla libre en el vaso porque expande rápido al desgasificar."
+      ]
+    },
+    {
+      "id": "vida-util-molde-y-resina-epoxi",
+      "heading": "Cuántas coladas de resina epoxi soporta y errores que acortan su vida",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de cualquier silicona de estaño frente al platino es la fatiga térmica y química frente a las aminas de la resina epoxi. Mientras un molde de Mold Star 15 puede superar las 50–80 piezas, un molde de OOMOO 30 suele rendir entre 15 y 25 coladas antes de empezar a perder brillo o endurecerse en las aristas.",
+        "Cada vez que la resina epoxi cura dentro del molde genera calor exotérmico y libera trazas de amina que resecan gradualmente la superficie del elastómero de estaño. Usar desmoldante en spray sin silicona (como Ease Release 200) antes de cada colada alarga notablemente la vida del molde y evita que pequeñas esquinas se desgarren."
+      ],
+      "bullets": [
+        "No uses pistola de calor directamente sobre los bordes del molde de OOMOO 30: el sobrecalentamiento acelera el agrietamiento.",
+        "Evita colar resinas epoxi rápidas de alto espesor en capas gruesas dentro de moldes de estaño; respeta el espesor máximo del fabricante.",
+        "Guarda los envases originales bien cerrados en lugar seco: la humedad ambiental degrada el catalizador de estaño en pocos meses."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-oomoo-30",
+      "heading": "Cuándo comprar Smooth-On OOMOO 30 y cuándo elegir platino",
+      "level": 2,
+      "paragraphs": [
+        "OOMOO 30 no es una silicona para montar una línea de producción de cientos de llaveros idénticos. Su terreno natural es el prototipado, la creación de moldes únicos sobre piezas complejas y los proyectos donde trabajas con materiales problemáticos para el platino.",
+        "Si necesitas copiar una escultura en plastilina, un prototipo recién salido de tu impresora 3D SLA o un objeto encontrado sin saber exactamente qué barniz lleva encima, OOMOO 30 te ahorra pruebas fallidas y dinero tirado. En cambio, si tu maestro es metacrilato cortado a láser o una pieza ya curada de resina epoxi pulida y buscas producir 50 unidades, da el salto directo a una silicona de platino."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar Smooth-On OOMOO 30",
+    "paragraphs": [
+      "Antes de añadir el kit Trial de Smooth-On OOMOO 30 al carrito, calcula el volumen real de tu caja de encofrado (largo × ancho × alto en centímetros, restando el volumen aproximado de tu pieza maestra). El envase Trial estándar trae aproximadamente 1,27 kg (unos 940 ml totales combinados), suficiente para dos moldes medianos de posavasos o un bloque de 10 × 10 × 9 cm.",
+      "Verifica también la fecha de fabricación o rotación del vendedor en Amazon: al ser una silicona de condensación, un lote almacenado durante más de un año en almacenes húmedos puede venir con el catalizador espesado. Si vas a trabajar en interiores sin extracción, recuerda usar guantes de nitrilo de 6–8 mil y mantener una ventana abierta durante el mezclado y las primeras horas de curado, ya que los subproductos alcohólicos de la condensación tienen un olor más perceptible que las siliconas de platino."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar Smooth-On OOMOO 30 para hacer moldes de piezas impresas en 3D SLA?",
+      "answer": "Sí, es precisamente uno de sus mejores usos. Al ser una silicona de condensación catalizada por estaño, no sufre inhibición de curado por los fotoiniciadores residuales de las resinas 3D SLA o DLP, a diferencia de las siliconas de platino. Basta con lavar bien la pieza en alcohol isopropílico y curarla bajo luz UV."
+    },
+    {
+      "question": "¿Sirve OOMOO 30 para moldes en contacto con alimentos o repostería?",
+      "answer": "No. Las siliconas catalizadas con estaño como OOMOO 30 no son aptas para contacto alimentario ni piel prolongada. Para moldes de chocolate, hielo o repostería debes utilizar exclusivamente una silicona de platino certificada grado alimentario (por ejemplo Smooth-Sil 940 o Sorta-Clear)."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en desmoldarse y cuándo puedo verter resina epoxi?",
+      "answer": "Puedes desmoldar la pieza maestra tras 6 horas de curado a 23 °C. Sin embargo, para verter resina epoxi dentro del molde nuevo conviene esperar 24 horas completas para que la condensación estabilice la superficie y se disipen los subproductos volátiles."
+    }
+  ],
+  "relatedSlugs": [
+    "como-arreglar-molde-silicona-doblado-o-deformado",
+    "mejores-desmoldantes-cintas-sellado-resina",
+    "cuando-desmoldar-resina-epoxi-sin-deformar-pieza",
+    "mejores-moldes-silicona-resina-epoxi"
+  ]
+}

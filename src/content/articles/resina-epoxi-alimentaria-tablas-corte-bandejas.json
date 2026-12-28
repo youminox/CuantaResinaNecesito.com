@@ -1,0 +1,260 @@
+{
+  "id": 105,
+  "slug": "resina-epoxi-alimentaria-tablas-corte-bandejas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Mejor Resina Epoxi Alimentaria para Tablas y Bandejas",
+  "metaDescription": "Qué resinas epoxi cumplen FDA 21 CFR 175.300 para contacto indirecto con alimentos en bandejas, barras y tablas de charcutería.",
+  "primaryKeyword": "resina epoxi alimentaria certificada",
+  "secondaryKeywords": [
+    "resina epoxi alimentaria certificada amazon",
+    "resina epoxi alimentaria certificada opiniones",
+    "ArtResin Food Safe ficha tecnica",
+    "precio resina epoxi alimentaria certificada"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir ArtResin Food Safe, Nazza Epoxi Alimentaria, TotalBoat TableTop en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "ArtResin Food Safe",
+    "Nazza Epoxi Alimentaria",
+    "TotalBoat TableTop",
+    "Pro Marine Table Top",
+    "MAS Epoxies Table Top Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "1:1 en volumen o según ficha certificada",
+    "maxPourThickness": "Capas de recubrimiento de 2–5 mm / Tablas de servir",
+    "cureTime": "7 a 14 días de curado total antes de contacto con alimentos",
+    "recommendedFor": "Tablas de charcutería, bandejas de servir, posavasos y barras de cocina",
+    "safetyAlert": "Ninguna resina curada es apta para cortar encima con cuchillo ni para horno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1643,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tablas de servir, bandejas y encimeras en contacto ocasional con alimentos, ArtResin es la referencia internacional certificada bajo ASTM D-4236 y normativa alimentaria cuando cura por completo, mientras que Nazza Epoxi Alimentaria ofrece certificación europea específica para contacto alimentario (Reglamento UE 10/2011) y TotalBoat TableTop destaca por su dureza frente al rayado en barras.",
+  "comparisonTable": {
+    "caption": "Comparativa de resinas epoxi aptas para contacto indirecto con alimentos",
+    "headers": [
+      "Modelo",
+      "Certificación / Norma",
+      "Proporción",
+      "Resistencia térmica aprox.",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "ArtResin Crystal Clear",
+        "ASTM D-4236 / Food Safe (FDA 21 CFR 175.300)",
+        "1:1 en volumen",
+        "~50 °C (uso ambiente/frío)",
+        "Bandejas de servir, cuadros y posavasos"
+      ],
+      [
+        "Nazza Epoxi Alimentaria",
+        "Certificado europeo UE 10/2011",
+        "100:50 o según kit",
+        "~60 °C tras curado total",
+        "Depósitos, encimeras y tablas en España"
+      ],
+      [
+        "TotalBoat TableTop",
+        "FDA 21 CFR 175.300 (curada)",
+        "1:1 en volumen",
+        "~57 °C",
+        "Barras de bar, mesas y tablas de charcutería"
+      ],
+      [
+        "Pro Marine Supplies Table Top",
+        "FDA 21 CFR 175.300 (curada)",
+        "1:1 en volumen",
+        "~55 °C",
+        "Encimeras económicas y mesas de comedor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ArtResin Epoxy Resin (Fórmula Food Safe)",
+      "badge": "Referencia Mundial Sin COV",
+      "bestFor": "Bandejas de aperitivos, tablas decorativas y arte funcional",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–4 mm por capa",
+      "cureTime": "24h tacto / 7 días contacto alimentario",
+      "priceRange": "42–115 € / $39–$110",
+      "keySpecs": [
+        "Cero COV y sin disolventes añadidos",
+        "Cumple ASTM D-4236 y seguridad alimentaria curada",
+        "Estabilizadores HALS anti-amarilleo"
+      ],
+      "pros": [
+        "Fórmula no tóxica sin olores agresivos ideal para trabajar en estudios domésticos",
+        "Acabado autonivelante muy brillante y resistente al amarilleamiento",
+        "Documentación técnica clara y transparente sobre ensayos de seguridad"
+      ],
+      "cons": [
+        "Dureza algo más moderada (~75–80 Shore D); no sirve para cortar encima",
+        "Precio por litro más elevado que las resinas industriales"
+      ],
+      "analysis": "ArtResin fue una de las primeras marcas en someter su formulación a pruebas independientes de toxicidad y migración química bajo normativa ASTM D-4236 y FDA 21 CFR 175.300. Al no incorporar disolventes volátiles ni nonilfenol, resulta mucho más agradable de aplicar en interior y segura para bandejas de servicio, platos decorativos y tablas de quesos una vez completado su curado íntegro de siete días. Su viscosidad 1:1 en volumen facilita un recubrimiento uniforme de unos 3 mm con excelente nivelación y brillo espejo. Eso sí, como ocurre con cualquier epoxi de arte, no soporta ollas recién salidas del fuego ni cortes directos de cuchillo de sierra.",
+      "queryES": "artresin resina epoxi transparente",
+      "queryUS": "artresin epoxy resin food safe"
+    },
+    {
+      "name": "Nazza Resina Epoxi Alimentaria 100 % Sólidos",
+      "badge": "Mejor Certificación Europea (UE)",
+      "bestFor": "Encimeras, depósitos y tablas vendidas en Europa",
+      "mixRatio": "Según formato (peso)",
+      "maxPour": "Capas de recubrimiento fino/medio",
+      "cureTime": "7 días curado químico total",
+      "priceRange": "32–75 € / No disponible US",
+      "keySpecs": [
+        "Cumple Reglamento (UE) N° 10/2011",
+        "100 % sólidos sin disolventes",
+        "Alta resistencia química a ácidos suaves y alcoholes"
+      ],
+      "pros": [
+        "Respaldo documental europeo específico para contacto con alimentos en España",
+        "Resiste bien el contacto con vino, aceite o vinagre en barras y encimeras"
+      ],
+      "cons": [
+        "Requiere mezcla exacta en peso con báscula y respetar estrictamente los 7 días antes de uso",
+        "Disponibilidad centrada en España y Europa, no en Amazon EE. UU."
+      ],
+      "analysis": "Si vendes tablas de charcutería o revestimientos de encimera en España o la Unión Europea, citar únicamente la normativa estadounidense FDA puede no bastar ante inspecciones locales o clientes exigentes. La resina alimentaria de Nazza está formulada sin disolventes y ensayada conforme al Reglamento Europeo 10/2011 sobre materiales plásticos destinados a entrar en contacto con alimentos. Al curar durante 7 días a 20–23 °C alcanza una reticulación muy cerrada que resiste salpicaduras de vino, café, aceite de oliva y limpieza suave sin absorber olores ni manchas.",
+      "queryES": "nazza resina epoxi alimentaria",
+      "queryUS": "food safe epoxy resin fda approved"
+    },
+    {
+      "name": "TotalBoat TableTop Epoxy",
+      "badge": "Mayor Dureza para Barras y Tablas",
+      "bestFor": "Barras de cocina, mesas de comedor y tablas de servicio intenso",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24h tacto / 7 días uso alimentario",
+      "priceRange": "50–130 € / $45–$119",
+      "keySpecs": [
+        "Cumple FDA 21 CFR 175.300 tras curado completo",
+        "Alta dureza superficial frente a rayaduras",
+        "Autonivelación rápida sin marcas de espátula"
+      ],
+      "pros": [
+        "Más resistente al roce diario de platos, copas y cubiertos que las resinas artísticas blandas",
+        "Sella maderas porosas con una capa base fina y un flood coat grueso encima"
+      ],
+      "cons": [
+        "Tiene ligero olor durante la mezcla; exige ventilación y respirador A1/A2",
+        "Solo permite capas finas de máximo 6 mm por vertido"
+      ],
+      "analysis": "TotalBoat TableTop está pensada para carpinteros que buscan un recubrimiento duro y resistente al agua sobre barras de hostelería, encimeras de madera y tablas de servir. Cumple con la norma FDA 21 CFR 175.300 para contacto incidental con alimentos una vez que el polímero ha completado su reacción química. Frente a ArtResin, sacrifica algo de neutralidad olorosa durante la aplicación a cambio de una mayor dureza superficial que soporta mejor el trasiego constante de copas y bandejas sin perder el brillo.",
+      "queryES": "totalboat tabletop epoxy resina",
+      "queryUS": "totalboat table top epoxy resin"
+    },
+    {
+      "name": "Pro Marine Supplies Table Top Epoxy",
+      "badge": "Mejor Coste en Grandes Superficies",
+      "bestFor": "Encimeras amplias de cocina y barras largas",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–4 mm por capa",
+      "cureTime": "24h tacto / 7 días total",
+      "priceRange": "65–120 € / $55–$99",
+      "keySpecs": [
+        "Cumple FDA 21 CFR 175.300 curada",
+        "Formatos de galón de alto rendimiento",
+        "Acabado vítreo resistente al agua"
+      ],
+      "pros": [
+        "Muy económica por litro en proyectos grandes de cocina o bar",
+        "Mezcla sencilla 1:1 con buena autonivelación"
+      ],
+      "cons": [
+        "Menor resistencia a la radiación UV directa que ArtResin; puede amarillear antes junto a ventanas",
+        "Más propensa a burbujas si no se da una capa selladora previa a la madera"
+      ],
+      "analysis": "Cuando necesitas cubrir varios metros cuadrados de barra o encimera con presupuesto contenido, Pro Marine Supplies Table Top ofrece cumplimiento FDA tras el curado a un precio por galón difícil de igualar. Conviene aplicarla en interiores alejados de luz solar directa o sobre fondos oscuros y marmolados donde un ligero tono cálido con los años pase desapercibido.",
+      "queryES": "pro marine supplies table top epoxy",
+      "queryUS": "pro marine supplies table top epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-fda-21-cfr-175-300",
+      "heading": "Qué significa realmente FDA 21 CFR 175.300 y contacto indirecto",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna resina epoxi es segura para comerla en estado líquido ni tampoco mientras está a medio curar. La norma estadounidense FDA 21 CFR 175.300 (y su equivalente europeo UE 10/2011) evalúa el polímero una vez 100 % curado y reticulado, comprobando que no migran sustancias químicas nocivas al contactar de forma breve o indirecta con alimentos secos o húmedos a temperatura ambiente.",
+        "Esto significa que puedes servir quesos, embutidos, fruta, pan o bollería sobre una bandeja o tabla de charcutería recubierta de epoxi certificado. Sin embargo, no está pensada para almacenar líquidos calientes hirviendo ni para cocinar sobre ella."
+      ]
+    },
+    {
+      "id": "tablas-de-corte-vs-tablas-de-charcuteria",
+      "heading": "Tablas de corte vs tablas de servir: la gran diferencia con los cuchillos",
+      "level": 2,
+      "paragraphs": [
+        "Existe un mito peligroso en redes sociales: vender tablas de resina epoxi como 'tablas de cortar'. Ninguna resina epoxi del mundo resiste el filo de un cuchillo de cocina sin rayarse. Al picar cebolla o carne sobre epoxi, el cuchillo arranca microvirutas plásticas invisibles que acabarán mezcladas con la comida.",
+        "Si fabricas tablas mixtas de madera y río de resina, diseña la tabla de forma que la zona de corte sea madera maciza tratada con aceite mineral y cera de abejas, dejando las franjas de resina como decoración lateral o asa, o véndelas explícitamente como tablas de presentación y charcutería."
+      ],
+      "callout": {
+        "label": "Etiqueta de Cliente",
+        "text": "Incluye siempre una tarjeta de cuidados con tus bandejas y tablas: lavar a mano con agua tibia y jabón suave, no meter nunca en el lavavajillas, no cortar encima con cuchillos y no apoyar sartenes calientes."
+      }
+    },
+    {
+      "id": "pigmentos-y-curado-completo-7-dias",
+      "heading": "Cuidado con los pigmentos y el plazo obligatorio de 7 a 14 días",
+      "level": 2,
+      "paragraphs": [
+        "Aunque compres una resina certificada como ArtResin o Nazza Alimentaria, la certificación cubre únicamente la mezcla pura de componente A + B medida con exactitud milimétrica. Si añades tintas al alcohol genéricas, purpurinas plásticas o pigmentos industriales no aptos en la capa superficial en contacto con la comida, invalidas la seguridad alimentaria.",
+        "Si quieres color en una tabla de servir, pigmenta la capa base inferior y sella toda la cara superior con una capa transparente pura de 2 mm de resina alimentaria. Después, respeta de 7 a 14 días completos de curado en ambiente cálido (21–23 °C) antes de poner alimentos encima; a las 24 horas la resina está dura al tacto, pero aún sigue liberando trazas residuales de reacción."
+      ],
+      "bullets": [
+        "Un exceso mínimo de endurecedor fuera de proporción impide alcanzar el estado inerte seguro.",
+        "Lava la tabla curada con agua tibia y jabón antes del primer uso con alimentos.",
+        "Evita alimentos muy ácidos o calientes (limón caliente, sopas) directamente sobre resina recién curada."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-encimeras",
+      "heading": "Limpieza y resistencia térmica real en encimeras y bandejas",
+      "level": 2,
+      "paragraphs": [
+        "Las resinas epoxi alimentarias soportan temperaturas continuas de entre 50 °C y 60 °C sin reblandecerse. Apoyar una taza de café templada o un plato servido no suele causar problemas, pero una sartén a 180 °C dejará un cerco blanco o una huella permanente en segundos.",
+        "Para la limpieza diaria basta una bayeta suave con lavavajillas neutro. Evita estropajos metálicos, lejía concentrada o limpiadores con acetona que opacan el brillo espejo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar resina epoxi alimentaria",
+    "paragraphs": [
+      "Exige siempre que el fabricante publique la ficha técnica de seguridad y mencione explícitamente la norma FDA 21 CFR 175.300 (en EE. UU.) o el Reglamento UE 10/2011 (en Europa), evitando resinas genéricas que simplemente ponen un icono de tenedor y cuchillo sin respaldo normativo. Si tu cliente final es un restaurante o tienda gourmet en España, trabajar con marcas documentadas como Nazza Alimentaria o ArtResin te ahorra problemas legales.",
+      "Por último, recuerda que la seguridad alimentaria depende al 50 % del fabricante y al 50 % de tu ejecución en el taller: pesa o mide con precisión absoluta, mezcla raspando paredes y fondo durante 3–4 minutos completos y respeta la semana completa de curado antes de estrenar la pieza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter una bandeja de resina epoxi en el lavavajillas?",
+      "answer": "No. El agua a 65–70 °C combinada con detergentes alcalinos fuertes del lavavajillas ablandará la resina, puede deformar la pieza y opacará el brillo espejo en pocos lavados. Lávala siempre a mano con esponja suave."
+    },
+    {
+      "question": "¿Si mezclo resina alimentaria con polvo de mica sigue siendo apta para alimentos?",
+      "answer": "La mayoría de micas cosméticas no están certificadas para ingestión ni contacto directo prolongado. Lo más seguro es usar el color en capas inferiores o encapsulado y aplicar encima una capa final transparente pura de resina alimentaria sin aditivos."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar desde que vierto la resina hasta servir comida encima?",
+      "answer": "Aunque puedas desmoldar o tocar la pieza a las 24 horas, debes esperar un mínimo de 7 días completos (y preferiblemente 14 días en resinas de colada media) a temperatura ambiente de 20–23 °C para que complete el 100 % de su reticulación química."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-gramos-es-un-litro-de-resina-epoxi-densidad",
+    "diferencia-mezclar-resina-epoxi-por-peso-vs-volumen",
+    "mejores-resinas-epoxi-principiantes-kits",
+    "por-que-la-resina-epoxi-queda-pegajosa-como-arreglarla"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 57,
+  "slug": "diferencia-mezclar-resina-epoxi-por-peso-vs-volumen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Mezclar Resina Epoxi por Peso vs por Volumen: Diferencias",
+  "metaDescription": "Por qué mezclar en gramos en una resina 1:1 en volumen falla (densidades distintas A y B). Cuándo usar báscula y cuándo vasos medidores.",
+  "primaryKeyword": "mezclar resina epoxi por peso o volumen",
+  "secondaryKeywords": [
+    "mezclar resina epoxi por peso o volumen guia",
+    "mezclar resina epoxi por peso o volumen paso a paso",
+    "mezclar resina epoxi por peso o volumen trucos",
+    "errores mezclar resina epoxi por peso o volumen"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"mezclar resina epoxi por peso o volumen\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Bonvoisin 5000g",
+    "ArtResin 1:1"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resinas 2:1 / 100:45 suelen ser en PESO; resinas 1:1 suelen ser en VOLUMEN",
+    "maxPourThickness": "Tolerancia de error estequiométrico máxima: ±2 %",
+    "cureTime": "Error >5 % en ratio provoca curado blando, pegajoso o amarilleamiento",
+    "recommendedFor": "Todo tipo de proyectos epoxi desde joyería hasta mesas río",
+    "safetyAlert": "Leer siempre la ficha técnica del envase antes de elegir báscula o vaso graduado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1554,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mezclar resina epoxi por peso o por volumen no es intercambiable porque el componente A (densidad ~1,15 g/ml) es más pesado que el componente B (~1,00 g/ml). Si una resina pide 1:1 en volumen y la pesas 1:1 en gramos, pones un 15 % de endurecedor de más; debes seguir estrictamente el método (peso o volumen) que indique el fabricante en su etiqueta.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre dosificación por peso (báscula) y por volumen (vaso)",
+    "headers": [
+      "Criterio",
+      "Mezcla por Peso (Gramos)",
+      "Mezcla por Volumen (Mililitros)"
+    ],
+    "rows": [
+      [
+        "Herramienta necesaria",
+        "Báscula digital con precisión 0,1 g o 1 g",
+        "Vasos medidores graduados o jeringas"
+      ],
+      [
+        "Resinas habituales",
+        "Europeas / industriales (100:50, 100:45, 100:60, 2:1)",
+        "Americanas / arte 1:1 (ArtResin, TotalBoat, Let's Resin 1:1)"
+      ],
+      [
+        "Precisión en lotes pequeños (<30 g)",
+        "Muy alta (con báscula 0,1 g)",
+        "Baja (el líquido pegado a la pared del vaso altera el ratio)"
+      ],
+      [
+        "Rapidez en lotes grandes (>2 kg)",
+        "Muy alta y limpia en un solo cubo",
+        "Lenta y sucia al usar varios vasos medidores"
+      ],
+      [
+        "Error si usas el método opuesto",
+        "Pesar una 1:1 volumen → exceso de B (+15 %)",
+        "Medir en ml una 100:50 peso → falta de B (-13 %)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin 5000g",
+      "badge": "Báscula Precisión Taller",
+      "bestFor": "Pesar tanto lotes pequeños de joyería como garrafas grandes de mesas río",
+      "mixRatio": "Capacidad 5.000 g con resolución de 0,1 g",
+      "maxPour": "Plato de acero inoxidable fácil de proteger con film transparente",
+      "cureTime": "Lectura instantánea estable sin autoapagado agresivo",
+      "priceRange": "28–38 € / $28–$36",
+      "keySpecs": [
+        "Resolución de 0,1 g real en todo el rango hasta 5 kg",
+        "Función TARA inmediata para pesar A y B en el mismo vaso",
+        "Alimentación dual (pilas o adaptador de corriente)"
+      ],
+      "pros": [
+        "Sirve para pesar 15 g de bisutería y 4 kg de colada profunda con una sola báscula",
+        "Su respuesta rápida evita pasarte echando endurecedor"
+      ],
+      "cons": [
+        "No es resistente al agua: hay que envolverla siempre en film plástico",
+        "Más grande que una báscula de bolsillo para joyería"
+      ],
+      "analysis": "La mayoría de las básculas de cocina solo miden de 1 en 1 gramo y tardan dos segundos en actualizar la pantalla, lo que provoca que te pases de endurecedor al hacer lotes pequeños. Una báscula de laboratorio/taller como la Bonvoisin 5000g (0,1 g) te permite tarar el vaso, verter el componente A con exactitud decimal y añadir el B sin errores, incluso si estás mezclando 12 gramos para un par de pendientes.",
+      "queryES": "Bonvoisin bascula 5000g 0.1g precision",
+      "queryUS": "Bonvoisin lab scale 5000g 0.1g"
+    },
+    {
+      "name": "ArtResin 1:1",
+      "badge": "Estándar 1:1 en Volumen",
+      "bestFor": "Recubrimientos de cuadros, tablas y arte fluido sin necesidad de báscula",
+      "mixRatio": "1:1 en volumen (equivalente aprox. a 100:86 en peso)",
+      "maxPour": "Capas de hasta 3–6 mm sobre superficie",
+      "cureTime": "24 horas de curado al tacto; 72 h total",
+      "priceRange": "32–42 € / $28–$36",
+      "keySpecs": [
+        "Formulada específicamente para medirse en partes iguales en volumen (ml o fl oz)",
+        "Si la pesas 100:100 en gramos estarás echando demasiado endurecedor",
+        "Alta viscosidad autonivelante y cero compuestos orgánicos volátiles (VOC)"
+      ],
+      "pros": [
+        "Comodísima para principiantes que prefieren dos vasos idénticos en volumen",
+        "Acabado vítreo de gran resistencia al amarilleamiento"
+      ],
+      "cons": [
+        "No apta para coladas profundas de más de 1 cm",
+        "Si se mide por peso 1:1 sin convertir densidad puede quedar ligeramente blanda"
+      ],
+      "analysis": "ArtResin es el ejemplo clásico de por qué hay que leer la etiqueta. Al ser una resina norteamericana diseñada para arte fluido, su proporción oficial es 1:1 en volumen (por ejemplo, 100 ml de resina + 100 ml de endurecedor). Si alguien acostumbra a usar báscula y pesa 100 g de A + 100 g de B, estará alterando la estequiometría en casi un 14–15 % por la menor densidad del endurecedor. Si prefieres pesarla en báscula por comodidad, la conversión exacta de ArtResin en peso es 100 g de A por 86 g de B.",
+      "queryES": "ArtResin resina epoxi 1:1",
+      "queryUS": "ArtResin epoxy resin 1:1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-estequiometria-no-perdona",
+      "heading": "1. Por qué la proporción exacta es innegociable en epoxi",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi no 'seca' por evaporación como una pintura o un barniz al agua; cura mediante una reacción química de polimerización cruzada. Cada molécula de epóxido (componente A) necesita un número exacto de moléculas de amina (componente B) para enlazarse y formar una red sólida.",
+        "Si sobra A o sobra B por encima de un margen del ±2–3 %, esas moléculas sueltas nunca reaccionan. Quedan atrapadas dentro del plástico formando zonas pegajosas, blandas, aceitosas o propensas a amarillear y deformarse con el calor."
+      ],
+      "bullets": [
+        "Añadir 'un chorrito extra de endurecedor para que seque antes' es un mito peligroso: lo único que logra es dejar la resina blanda y grasienta.",
+        "La velocidad de curado depende de la temperatura del taller y de la fórmula, nunca de echar más catalizador."
+      ]
+    },
+    {
+      "id": "como-convertir-volumen-a-peso-sin-fallar",
+      "heading": "2. Cómo pasar una resina de volumen a peso si prefieres usar báscula",
+      "level": 2,
+      "paragraphs": [
+        "Muchos artesanos prefieren pesar todo en báscula porque es más limpio y preciso en lotes pequeños que manchar dos vasos medidores. Puedes hacerlo perfectamente con una resina 1:1 en volumen, siempre que apliques la densidad real de cada bote en lugar de usar un 1:1 en gramos.",
+        "En la mayoría de resinas 1:1 en volumen (como ArtResin o muchas marcas de EE. UU.), la densidad de A es ~1,15 g/ml y la de B es ~0,98–1,00 g/ml. Eso significa que 100 ml de A pesan ~115 g y 100 ml de B pesan ~99 g: la proporción equivalente en peso es aproximadamente 100 g de A por cada 86 g de B."
+      ],
+      "bullets": [
+        "Consulta la ficha técnica (TDS) de tu marca para ver la gravedad específica exacta de A y B.",
+        "Si no tienes el dato exacto, mide una sola vez 100 ml de A y pésalos, y haz lo mismo con 100 ml de B: ya tendrás tu ratio en peso exacto para todo el bote."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Anota con rotulador permanente directamente sobre la botella B el ratio equivalente en peso (ej. '100A : 86B en gramos') para no volver a dudar nunca."
+      }
+    },
+    {
+      "id": "errores-al-medir-en-vasos-graduados",
+      "heading": "3. El error invisible de los vasos medidores en lotes pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Medir por volumen funciona bien cuando preparas 200 ml o más, pero falla estrepitosamente en lotes pequeños de bisutería (10–30 ml). La resina A es mucho más viscosa y pegajosa que el endurecedor B: al volcar el vaso medidor de A al vaso de mezcla, se queda pegada mucha más resina en las paredes que endurecedor.",
+        "Además, las líneas impresas de muchos vasos desechables baratos tienen tolerancias de hasta 2–3 mm de error, lo que en un vasito de 30 ml supone un fallo de proporción superior al 10 %."
+      ],
+      "bullets": [
+        "Si mides por volumen, usa dos jeringas sin aguja separadas (una para A, otra para B) en lotes pequeños.",
+        "Vierte primero el componente menos viscoso o raspa con espátula de silicona ambos vasos por completo."
+      ]
+    },
+    {
+      "id": "errores-al-pesar-en-bascula",
+      "heading": "4. Errores típicos al usar báscula digital (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "La báscula es el método más fiable, pero también tiene sus trampas. La más habitual es usar una báscula de cocina que se apaga automáticamente a los 60 segundos mientras estás buscando el bote B o limpiando una gota, perdiendo la referencia de tara.",
+        "También ocurre que algunas básculas económicas no detectan los primeros 2 o 3 gramos hasta que echas un chorro grande, disparando el peso."
+      ],
+      "bullets": [
+        "Envuelve la báscula en film transparente limpio para no manchar los botones ni la pantalla.",
+        "Pesa sobre una superficie rígida y nivelada, nunca encima de un mantel blando o cartón ondulado.",
+        "Anota el peso echado de A en un papel antes de pulsar TARA por si la báscula se apaga sola."
+      ]
+    },
+    {
+      "id": "tecnica-doble-vaso-despues-de-medir",
+      "heading": "5. El paso obligatorio tras pesar o medir: mezcla y doble vaso",
+      "level": 2,
+      "paragraphs": [
+        "Ni la mejor báscula del mundo salva una mezcla mal removida. Remueve lentamente durante 3 minutos completos raspando las paredes laterales, la esquina inferior y la propia espátula.",
+        "Después, trasvasa toda la mezcla a un segundo vaso completamente limpio (técnica de doble vaso) y remueve 1 minuto más. De lo contrario, la película sin mezclar que quedó pegada en las paredes del primer vaso caerá al molde al verter y dejará manchas pegajosas."
+      ],
+      "bullets": [
+        "Usa vasos lisos sin estrías interiores para que la espátula raspe al 100 %.",
+        "No rebañes el segundo vaso al final si ves vetas sin disolver."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta de medición elegir para tu taller",
+    "paragraphs": [
+      "Si trabajas con resinas europeas o de colada profunda (que casi siempre vienen en peso: 100:50, 100:45, 100:60), una báscula de 0,1 g de resolución con buena capacidad como la Bonvoisin 5000g es obligatoria desde el primer día.",
+      "Si prefieres la simplicidad visual de las resinas 1:1 en volumen como ArtResin, usa vasos medidores de silicona reutilizables con escala grabada en relieve (no impresa con tinta que se borra) o convierte su ratio a peso una sola vez para trabajar con báscula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una báscula de cocina normal de 1 gramo de precisión?",
+      "answer": "Sirve para lotes medianos o grandes (más de 150–200 gramos), pero es peligrosa para lotes pequeños de joyería o pruebas de color de 20 gramos, donde un redondeo de 1 gramo supone un 5–10 % de error. Para lotes pequeños necesitas resolución de 0,1 g."
+    },
+    {
+      "question": "¿Qué pasa si me pasé 3 gramos de endurecedor en una mezcla de 100 gramos?",
+      "answer": "Depende de la tolerancia de la resina. Si la mezcla pedía 50 g de B y echaste 53 g (un 6 % de desviación sobre B), puedes añadir proporcionalmente los gramos correspondientes de A (6 g de A en un ratio 100:50) antes de empezar a remover para salvar la estequiometría."
+    },
+    {
+      "question": "¿Por qué las resinas de colada profunda casi nunca son 1:1 en volumen?",
+      "answer": "Porque los endurecedores de reacción lenta necesarios para evacuar el calor en capas de 5–10 cm tienen un peso molecular y una estequiometría distinta, requiriendo proporciones como 2:1 o 100:45 en peso para lograr baja exotermia y dureza final."
+    }
+  ],
+  "relatedSlugs": [
+    "epodex-pro-plus-resina-epoxi-analisis",
+    "artresin-resina-epoxi-no-toxica-analisis",
+    "resin-pro-icrystal-analisis",
+    "como-calcular-cuanta-resina-epoxi-necesito-molde"
+  ]
+}

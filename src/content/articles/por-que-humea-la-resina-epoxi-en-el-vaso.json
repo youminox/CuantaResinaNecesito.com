@@ -1,0 +1,198 @@
+{
+  "id": 220,
+  "slug": "por-que-humea-la-resina-epoxi-en-el-vaso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Qué Hacer Si la Resina Empieza a Humear en el Vaso",
+  "metaDescription": "Protocolo inmediato de seguridad ante reacción exotérmica descontrolada: evacuación al exterior, bandeja metálica y nunca echar agua.",
+  "primaryKeyword": "resina epoxi humea vaso que hacer",
+  "secondaryKeywords": [
+    "resina epoxi humea vaso que hacer guia",
+    "resina epoxi humea vaso que hacer paso a paso",
+    "resina epoxi humea vaso que hacer trucos",
+    "errores resina epoxi humea vaso que hacer"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina epoxi humea vaso que hacer\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "3M 6200 Media Cara",
+    "Epodex PRO+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Peligro por exceso de masa o error de catalizador",
+    "maxPourThickness": "Nunca dejar > 200 g de resina rápida en un vaso estrecho",
+    "cureTime": "Reacción térmica descontrolada ocurre en 5–20 minutos",
+    "recommendedFor": "Protocolo de emergencia y prevención en taller de epoxi",
+    "safetyAlert": "Evacuar el vaso al exterior de inmediato; NUNCA echar agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la resina epoxi empieza a calentarse y humear en el vaso, sufre una reacción exotérmica descontrolada (flash cure) que libera vapores irritantes y puede superar los 150 °C. Ponte guantes gruesos o usa tenazas, saca el vaso inmediatamente al exterior sobre una superficie metálica o de hormigón lejos de materiales inflamables, ventila la habitación y jamás eches agua encima.",
+  "comparisonTable": {
+    "caption": "Causas principales de sobrecalentamiento en el vaso y cómo evitarlas",
+    "headers": [
+      "Causa del flash cure",
+      "Por qué ocurre",
+      "Prevención directa"
+    ],
+    "rows": [
+      [
+        "Demasiada masa en un vaso estrecho",
+        "La resina rápida retiene su propio calor y se retroalimenta",
+        "Usar cubos anchos o verter inmediatamente tras mezclar"
+      ],
+      [
+        "Resina inadecuada para colada gruesa",
+        "Usar epoxi 1:1 o 2:1 en lotes de > 400 g esperando en el vaso",
+        "Pasar a resina Deep Pour (colada lenta) para volúmenes altos"
+      ],
+      [
+        "Taller demasiado caliente (> 26 °C)",
+        "Cada +10 °C duplica la velocidad de reacción química",
+        "Trabajar entre 18 y 22 °C y no precalentar en exceso"
+      ],
+      [
+        "Exceso de endurecedor (error de pesado)",
+        "Acelera el pico térmico de forma impredecible",
+        "Pesar siempre con báscula digital calibrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Máscara 3M 6200 Media Cara + Filtros 6055/6001",
+      "badge": "EPI Esencial de Seguridad",
+      "bestFor": "Proteger las vías respiratorias frente a vapores orgánicos y picos de humo epoxi",
+      "mixRatio": "Filtros A2 (Europa) / 6001 OV (EE. UU.)",
+      "maxPour": "Uso obligatorio en mezcla y situaciones de calor",
+      "cureTime": "Reemplazar filtros cada 40h de uso o al notar olor",
+      "priceRange": "28–42 € / $25–$38",
+      "keySpecs": [
+        "Sellado facial hermético de elastómero",
+        "Filtros de carbón activado para vapores orgánicos (OV/A2)",
+        "Compatible con gafas de seguridad antivaho"
+      ],
+      "pros": [
+        "Detiene eficazmente los vapores irritantes si un lote entra en exotermia",
+        "Muy cómoda para sesiones largas de taller"
+      ],
+      "cons": [
+        "Los filtros deben guardarse en bolsa hermética tras cada uso para no saturarse"
+      ],
+      "analysis": "Cuando una mezcla de epoxi entra en ebullición exotérmica, libera una concentración alta de aminas volátiles y humo tóxico. Contar con una máscara 3M 6200 equipada con filtros para vapores orgánicos marca la diferencia entre una anécdota controlada y una irritación respiratoria severa.",
+      "queryES": "3M 6200 mascara filtros 6055 vapores organicos",
+      "queryUS": "3M 6200 respirator mask 6001 cartridges"
+    },
+    {
+      "name": "Epodex PRO+ Resina Alto Espesor",
+      "badge": "Solución Preventiva para Grandes Lotes",
+      "bestFor": "Sustituir resinas rápidas cuando necesitas mezclar más de 500 g de una vez",
+      "mixRatio": "100:40 en peso",
+      "maxPour": "Hasta 5 cm por capa",
+      "cureTime": "48–72 horas de curado lento",
+      "priceRange": "28–140 € / $34–$165",
+      "keySpecs": [
+        "Reactividad muy lenta que evita el flash cure en el cubo",
+        "Permite preparar varios kilos sin picos térmicos",
+        "Ideal para mesas y moldes profundos"
+      ],
+      "pros": [
+        "Apenas genera calor en el recipiente durante la mezcla",
+        "Da más de 90 minutos de tiempo de trabajo tranquilo"
+      ],
+      "cons": [
+        "No sirve para capas finas rápidas de 1–2 mm"
+      ],
+      "analysis": "La mayoría de incidentes de vasos humeando ocurren por intentar mezclar 500 g o 1 kg de resina rápida de recubrimiento. Cambiar a una formulación de colada lenta como Epodex PRO+ elimina el riesgo de ebullición en el cubo cuando trabajas volúmenes medianos o grandes.",
+      "queryES": "Epodex PRO+ resina epoxi alto espesor",
+      "queryUS": "Epodex PRO+ deep pour epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-humea-la-resina-exotermia",
+      "heading": "Por qué humea la resina epoxi: la reacción exotérmica descontrolada",
+      "level": 2,
+      "paragraphs": [
+        "La polimerización entre la resina epoxi (A) y el endurecedor de amina (B) es una reacción química exotérmica: libera calor mientras las moléculas se enlazan. Cuando la mezcla está extendida en una capa fina de 2 mm sobre una tabla, ese calor se disipa al aire sin problema.",
+        "Sin embargo, si dejas 300 gramos de resina rápida concentrados dentro de un vaso alto y estrecho, la superficie de enfriamiento es mínima frente al volumen. El calor atrapado acelera aún más la reacción química, generando un círculo vicioso llamado flash cure: en cuestión de minutos la mezcla supera los 140–180 °C, burbujea, derrite vasos de plástico fino y suelta un humo blanco acre y muy irritante."
+      ]
+    },
+    {
+      "id": "protocolo-emergencia-paso-a-paso",
+      "heading": "Protocolo inmediato de seguridad si el vaso empieza a humear",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto notes que el vaso está muy caliente al tacto o empiece a salir el primer hilo de humo, actúa con calma pero sin dudar. No intentes verter esa resina en tu molde: ya está gelificando y arruinará la pieza o derretirá la silicona.",
+        "Sigue estos pasos en orden estricto para evitar quemaduras químicas o térmicas:"
+      ],
+      "bullets": [
+        "1. Ponte guantes gruesos o coge el vaso por el borde superior con unas tenazas o trapo seco (el fondo puede quemar a más de 130 °C).",
+        "2. Saca el vaso inmediatamente al exterior (balcón, patio o jardín), lejos de niños, mascotas, cortinas o botes de acetona.",
+        "3. Colócalo sobre una bandeja metálica, baldosa cerámica o suelo de hormigón, nunca sobre madera o plástico.",
+        "4. Abre todas las ventanas y puertas del taller para ventilar y sal de la zona hasta que el bloque se solidifique y enfríe por completo."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica",
+        "text": "NUNCA eches agua sobre resina epoxi humeando. El agua no detiene la reacción química interna, hierve al instante al contacto con la masa caliente y puede proyectar salpicaduras ardientes de resina líquida hacia tu cara o brazos."
+      }
+    },
+    {
+      "id": "que-hacer-con-la-habitacion-y-los-vapores",
+      "heading": "Ventilación posterior y qué hacer con el bloque endurecido",
+      "level": 2,
+      "paragraphs": [
+        "El humo generado durante un flash cure contiene vapores de aminas y subproductos de descomposición térmica que irritan ojos y garganta. Si estabas trabajando sin máscara de filtros orgánicos A2/6001, abandona la estancia mientras corre aire cruzado durante al menos 30 a 45 minutos.",
+        "En el exterior, el vaso dejará de humear en unos 10–15 minutos una vez que consuma los reactivos y solidifique en un bloque duro (a menudo lleno de grietas y burbujas amarillentas). Espera al menos dos horas hasta que esté completamente frío al tacto antes de desecharlo en la basura convencional."
+      ]
+    },
+    {
+      "id": "como-dividir-lotes-para-no-repetir-el-susto",
+      "heading": "Cómo evitar que vuelva a ocurrir: regla de volumen y recipientes anchos",
+      "level": 2,
+      "paragraphs": [
+        "La prevención es muy sencilla si adaptas el tamaño del lote al tipo de resina. Con resinas rápidas de recubrimiento o joyería (tiempo de trabajo de 25–40 minutos), no mezcles más de 150–200 gramos en un mismo vaso, y utiliza recipientes anchos y bajos en lugar de vasos altos.",
+        "Si necesitas cubrir una mesa grande con 1 kg de resina rápida, divide la mezcla en cinco lotes pequeños de 200 g conforme vayas vertiendo, o bien vierte toda la mezcla sobre la superficie del tablero en los primeros 4 minutos para romper la masa térmica antes de que se caliente."
+      ]
+    },
+    {
+      "id": "frio-y-bano-maria-como-frenar-reaccion",
+      "heading": "Mito del congelador y baño frío: cuándo sirve y cuándo es peligroso",
+      "level": 2,
+      "paragraphs": [
+        "Algunos aficionados meten el vaso caliente en el congelador o en un cubo con agua fría para intentar salvar la resina. Si la resina ya empezó a humear o espesar como miel densa, es demasiado tarde: el núcleo seguirá reaccionando y contaminarás tu nevera con vapores tóxicos.",
+        "El baño de agua fría solo funciona como medida preventiva antes de que empiece el pico térmico (por ejemplo, cuando mezclas en verano a 30 °C) sumergiendo la base del cubo en agua fresca mientras remueves, teniendo extremo cuidado de que no caiga ni una gota de agua dentro de la resina."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puede explotar o prenderse fuego un vaso de resina epoxi?",
+      "answer": "En lotes pequeños de 100–300 g es muy raro que prenda llama abierta por sí solo, pero sí puede alcanzar 180 °C, derretir el vaso plástico, carbonizarse y prender papel, trapos o disolventes cercanos. En cubos grandes de varios kilos sí existe riesgo real de ignición."
+    },
+    {
+      "question": "¿Puedo salvar la resina si solo está tibia pero aún no humea?",
+      "answer": "Si está tibia y todavía muy líquida, viértela inmediatamente en capa fina sobre tu molde o extiéndela sobre una bandeja de silicona para disipar el calor. Si ya está espesa como chicle o echando humo, deséchala sacándola al exterior."
+    },
+    {
+      "question": "¿Por qué me humeó la resina UV en el molde?",
+      "answer": "La resina UV también cura por reacción exotérmica rápida bajo la lámpara. Si viertes una capa de más de 4–5 mm de golpe bajo una lámpara muy potente, puede calentarse bruscamente y humear. Haz siempre capas finas de 1 a 2 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "lets-resin-heating-mat-esterilla-termica-analisis",
+    "temperatura-y-humedad-ideal-taller-resina-epoxi",
+    "como-acelerar-secado-resina-epoxi-sin-danar-pieza",
+    "vevor-camara-vacio-3-galones-bomba-analisis"
+  ]
+}

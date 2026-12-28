@@ -1,0 +1,226 @@
+{
+  "id": 60,
+  "slug": "por-que-mascarilla-ffp2-kn95-no-sirve-para-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Por Qué una Mascarilla FFP2 / KN95 NO Filtra Vapores de Resina",
+  "metaDescription": "Diferencia entre filtros de partículas (polvo de lijado) y carbón activado para gases y vapores orgánicos (A2 / OV).",
+  "primaryKeyword": "mascarilla ffp2 sirve para resina epoxi",
+  "secondaryKeywords": [
+    "mascarilla ffp2 sirve para resina epoxi guia",
+    "mascarilla ffp2 sirve para resina epoxi paso a paso",
+    "mascarilla ffp2 sirve para resina epoxi trucos",
+    "errores mascarilla ffp2 sirve para resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"mascarilla ffp2 sirve para resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "3M 6200 + 6055/6001",
+    "GVS Elipse A1P3"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "FFP2/KN95: solo partículas sólidas (>0,3 micras) | 0 % vapores",
+    "maxPourThickness": "Vapores epoxi/UV: tamaño molecular gas (<0,001 micras)",
+    "cureTime": "Filtro correcto: Carbón activado A1/A2 (EU) o OV/6001 (US)",
+    "recommendedFor": "Mezcla, vertido, pistola de calor y lijado con prefiltro P3",
+    "safetyAlert": "Guardar los filtros de carbón activado en bolsa hermética tras cada sesión"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1482,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mascarilla FFP2, KN95 o N95 NO sirve para protegerte de los vapores de la resina epoxi ni de la resina UV porque es un filtro mecánico diseñado únicamente para partículas sólidas y aerosoles (como el polvo de lijado). Los vapores químicos son gases a escala molecular que atraviesan la tela de una FFP2 al instante; necesitas filtros de carbón activado tipo A2 (6055) u OV (6001).",
+  "comparisonTable": {
+    "caption": "Comparativa de filtración: Mascarilla FFP2/KN95 vs Respirador con Carbón Activado",
+    "headers": [
+      "Tipo de contaminante en taller",
+      "Mascarilla FFP2 / KN95 / N95",
+      "Respirador A2 (6055) o OV (6001)",
+      "Combinado A2P3 / OV+P100"
+    ],
+    "rows": [
+      [
+        "Vapores orgánicos al mezclar A+B",
+        "0 % filtración (pasan libremente)",
+        "99 %+ adsorción por carbón activado",
+        "99 %+ adsorción"
+      ],
+      [
+        "Gases de acrilato de resina UV",
+        "0 % filtración",
+        "99 %+ adsorción",
+        "99 %+ adsorción"
+      ],
+      [
+        "Humos por soplete o calor excesivo",
+        "No protege de gases",
+        "Alta protección frente a vapores",
+        "Protección completa gases + aerosol"
+      ],
+      [
+        "Polvo fino al lijar resina curada",
+        "Sí filtra (≥94 % partículas)",
+        "No (requiere prefiltro de partículas)",
+        "Sí filtra (99,95 % partículas P3/P100)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "3M 6200 + 6055/6001",
+      "badge": "Estándar de Taller",
+      "bestFor": "Filtrar vapores orgánicos de epoxi, resina UV y tintas al alcohol",
+      "mixRatio": "Cuerpo reutilizable 3M 6200 + cartuchos A2 (6055 EU) / OV (6001 US)",
+      "maxPour": "Posibilidad de añadir prefiltros 5935 (P3) para lijado en el mismo equipo",
+      "cureTime": "Vida útil del cartucho: ~40–50 h de uso o al notar olor",
+      "priceRange": "36–48 € / $34–$45",
+      "keySpecs": [
+        "Carbón activado granulado de alta capacidad de adsorción química",
+        "Sellado facial hermético de doble goma sin fugas por la nariz",
+        "Válvula central de exhalación que reduce calor y humedad interior"
+      ],
+      "pros": [
+        "Cuesta menos de 50 € el kit completo y solo repones cartuchos cada varios meses",
+        "Protección real certificada frente a vapores que una FFP2 no detiene"
+      ],
+      "cons": [
+        "Los cartuchos deben guardarse en bolsa zip hermética para que no se saturen con el aire",
+        "Resulta más aparatosa que una mascarilla desechable en trabajos de 5 minutos"
+      ],
+      "analysis": "El conjunto 3M 6200 con filtros 6055 (norma europea A2) o 6001 (norma americana OV) es la referencia más extendida en carpintería con epoxi y talleres de resina por una razón simple: separa el cuerpo de silicona reutilizable de los cartuchos químicos reemplazables. Mientras mezclas, viertes o pasas la pistola de calor, el lecho de carbón activado atrapa las moléculas de gas orgánico antes de que lleguen a tus pulmones.",
+      "queryES": "3M 6200 mascarilla filtros 6055 vapores",
+      "queryUS": "3M 6200 respirator with 6001 cartridges"
+    },
+    {
+      "name": "GVS Elipse A1P3",
+      "badge": "Compacta Todo en Uno",
+      "bestFor": "Talleres pequeños que alternan mezcla de resina (A1) y lijado de piezas (P3)",
+      "mixRatio": "Filtros combinados integrados A1P3 (vapores orgánicos + polvo fino)",
+      "maxPour": "Perfil bajo compatible con gafas de seguridad y pantallas faciales",
+      "cureTime": "Filtros reemplazables de larga duración",
+      "priceRange": "35–46 € / $38–$48",
+      "keySpecs": [
+        "Doble barrera: carbón activado para gases (A1) + filtro plisado P3 para polvo",
+        "Diseño ultracompacto y ligero (apenas pesa sobre el puente nasal)",
+        "Libre de látex y siliconas que puedan causar irritación"
+      ],
+      "pros": [
+        "No necesitas cambiar de mascarilla si pasas de lijar a mezclar resina",
+        "Campo de visión muy despejado para trabajos de precisión en bisutería"
+      ],
+      "cons": [
+        "Capacidad de carbón (A1) menor que unos cartuchos grandes A2 para mesas río gigantes",
+        "Los filtros combinados son algo menos económicos que los prefiltros separados"
+      ],
+      "analysis": "Si trabajas principalmente en joyería, posavasos o piezas pequeñas donde lijas bordes por la mañana y mezclas resina por la tarde, la GVS Elipse A1P3 es comodísima. Su formato compacto cabe debajo de gafas de aumento o pantallas sin empañarlas, y su filtro mixto A1P3 cubre de una sola vez tanto los vapores orgánicos de la resina líquida como el micropolvo del lijado.",
+      "queryES": "GVS Elipse A1P3 mascarilla vapores polvo",
+      "queryUS": "GVS Elipse A1P3 respirator mask"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-particulas-vs-gases",
+      "heading": "1. Partículas vs gases: por qué la FFP2 deja pasar los vapores",
+      "level": 2,
+      "paragraphs": [
+        "Una mascarilla FFP2, KN95 o N95 está fabricada con capas de polipropileno fundido cargadas electrostáticamente. Su función es actuar como una red física y electrostática para atrapar partículas sólidas y gotículas líquidas de más de 0,3 micras (polvo de madera, polvo de lijado, virus en aerosoles).",
+        "Los vapores orgánicos que desprende la resina epoxi al mezclarse o la resina UV bajo la lámpara no son partículas sólidas: son moléculas individuales en estado gaseoso, miles de veces más pequeñas que los poros de una FFP2. Para una molécula de gas, una mascarilla FFP2 es tan abierta como una valla de alambre para un mosquito."
+      ],
+      "bullets": [
+        "Si hueles el aroma químico de la resina o el alcohol a través de la mascarilla, los vapores están entrando en tus pulmones.",
+        "Ninguna mascarilla quirúrgica, higiénica o FFP2/FFP3 sin carbón activado filtra gases orgánicos."
+      ]
+    },
+    {
+      "id": "como-funciona-carbon-activado-a2-ov",
+      "heading": "2. Cómo funciona el carbón activado en los filtros A1 / A2 / OV",
+      "level": 2,
+      "paragraphs": [
+        "Para detener gases necesitas un proceso llamado adsorción química. Los cartuchos para vapores orgánicos (identificados con una banda marrón en Europa bajo código A1 o A2, como los 3M 6055, y como OV / Organic Vapor en EE. UU., como los 3M 6001) contienen cientos de gramos de carbón activado microporoso.",
+        "Cuando inhalas a través del cartucho, las moléculas de gas orgánico quedan atrapadas químicamente en la enorme superficie interna de los poros del carbón, dejando pasar únicamente aire limpio."
+      ],
+      "bullets": [
+        "Código A1: capacidad estándar para talleres pequeños y sesiones cortas.",
+        "Código A2 (como 3M 6055): mayor cantidad de carbón activado, recomendado para coladas grandes, mesas río y uso frecuente.",
+        "Prefiltro P3 / P100: capa blanca adicional para partículas si también lijas."
+      ],
+      "callout": {
+        "label": "Dato Clave de Mantenimiento",
+        "text": "El carbón activado sigue absorbiendo humedad y olores ambientales incluso cuando la máscara está colgada en la pared. Guárdala siempre dentro de una bolsa hermética tipo zip nada más terminar de trabajar."
+      }
+    },
+    {
+      "id": "cuando-si-sirve-la-ffp2-en-resina",
+      "heading": "3. El único momento en que SÍ sirve una FFP2 / FFP3 en tu taller",
+      "level": 2,
+      "paragraphs": [
+        "No tires tus mascarillas FFP2 o FFP3: tienen una función excelente y necesaria cuando la pieza ya está completamente curada (7 días después) y pasas a la fase de lijado en seco, corte con sierra o pulido mecánico.",
+        "En ese momento el peligro principal ya no son los vapores líquidos sino el polvo sólido fino en suspensión, donde una FFP2/FFP3 bien ajustada (o mejor aún, un respirador con filtro P3) sí bloquea eficazmente las partículas."
+      ],
+      "bullets": [
+        "Mezcla, vertido, tintas al alcohol y pistola de calor → Filtro de vapores orgánicos (A2 / OV).",
+        "Lijado en seco o taladrado de resina curada → Filtro de partículas (FFP2/FFP3 o P3)."
+      ]
+    },
+    {
+      "id": "sellado-facial-y-cuando-cambiar-filtros",
+      "heading": "4. Ajuste hermético y cuándo caducan los filtros de carbón",
+      "level": 2,
+      "paragraphs": [
+        "El mejor filtro del mundo no sirve de nada si el aire entra por los huecos entre la máscara y tu nariz. Al ponerte la semimáscara 3M 6200 o la GVS Elipse, realiza la prueba de sellado: tapa con las palmas las entradas de los filtros e inhala suavemente. La máscara debe pegarse ligeramente hacia tu cara sin que entre aire por los bordes.",
+        "Cambia los cartuchos de carbón activado en cuanto percibas el más mínimo olor químico a través de la máscara, si notas dificultad al respirar o cada 6 meses desde que abriste el paquete sellado de fábrica."
+      ],
+      "bullets": [
+        "Anota con rotulador la fecha de apertura directamente en la etiqueta lateral del cartucho.",
+        "Las máscaras de media cara requieren rostro afeitado o barba muy corta en la zona de apoyo de la goma."
+      ]
+    },
+    {
+      "id": "ventilacion-cruzada-complemento-obligatorio",
+      "heading": "5. La mascarilla no sustituye a la ventilación del espacio",
+      "level": 2,
+      "paragraphs": [
+        "La mascarilla protege tus pulmones mientras estás mezclando, pero si trabajas en una habitación cerrada sin ventilación, los vapores siguen acumulándose en el aire durante las siguientes horas mientras la resina cura.",
+        "Combina siempre el respirador con ventilación cruzada (ventana abierta y un ventilador de extracción apuntando hacia el exterior) y cubre tus moldes con tapas o cajas invertidas durante el curado."
+      ],
+      "bullets": [
+        "Si trabajas en sótanos o estudios sin ventana, añade un purificador de aire con filtro grueso de carbón activado en pellets.",
+        "No te quites la mascarilla nada más soltar el vaso si sigues junto a la bandeja recién vertida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué respirador comprar según tu tipo de taller",
+    "paragraphs": [
+      "Si haces coladas medianas o grandes, mesas río o sesiones frecuentes de resina epoxi y UV, la opción más versátil y económica a largo plazo es la semimáscara 3M 6200 combinada con cartuchos 6055 (A2) o 6001 (OV), a la que puedes acoplar prefiltros de polvo cuando toque lijar.",
+      "Si prefieres un formato ligero y compacto todo-en-uno para joyería y piezas pequeñas donde alternas lijado y mezcla sin cambiar piezas, la GVS Elipse A1P3 es la alternativa más cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una mascarilla FFP2 con filtro de carbón activado de tela fina?",
+      "answer": "Sirve únicamente para 'olores molestos' puntuales (nuisance odor), pero NO está certificada como protección frente a vapores orgánicos peligrosos porque la capa de carbón es finísima y se satura en minutos. Para resina necesitas cartuchos específicos de banda marrón A1/A2 o OV."
+    },
+    {
+      "question": "¿Cuánto duran unos filtros 3M 6055 o 6001 antes de cambiarlos?",
+      "answer": "En un taller doméstico con 2–3 sesiones semanales de una hora y guardando siempre la máscara en una bolsa hermética tipo zip tras usarla, unos cartuchos A2 suelen durar entre 3 y 6 meses (unas 40–50 horas de exposición activa). Cámbialos antes si empiezas a oler la resina."
+    },
+    {
+      "question": "¿Puedo lavar los cartuchos de carbón activado con agua?",
+      "answer": "Nunca. El agua satura e inutiliza el carbón activado al instante. Puedes lavar con agua tibia y jabón neutro el cuerpo de goma de la mascarilla 3M 6200 tras desmontar los cartuchos, pero los filtros químicos son desechables y nunca deben mojarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mascaras-vapores-organicos-resina-epoxi",
+    "mejores-guantes-nitrilo-grosor-resina-epoxi",
+    "mejores-purificadores-aire-carbon-activado-taller-resina",
+    "respirador-3m-6200-filtros-resina-analisis"
+  ]
+}

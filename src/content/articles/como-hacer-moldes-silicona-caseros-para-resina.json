@@ -1,0 +1,198 @@
+{
+  "id": 74,
+  "slug": "como-hacer-moldes-silicona-caseros-para-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Hacer Tus Propios Moldes de Silicona para Resina",
+  "metaDescription": "Tutorial paso a paso: preparación de la pieza maestra brillante, caja de contención sellada y vertido en hilo fino sin vacío.",
+  "primaryKeyword": "como hacer moldes silicona para resina",
+  "secondaryKeywords": [
+    "como hacer moldes silicona para resina guia",
+    "como hacer moldes silicona para resina paso a paso",
+    "como hacer moldes silicona para resina trucos",
+    "errores como hacer moldes silicona para resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como hacer moldes silicona para resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Smooth-On Mold Star 15",
+    "Resin Pro R PRO 20"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Silicona de platino 1:1 en peso o volumen (Shore A 15–20)",
+    "maxPourThickness": "Dejar mínimo 6–10 mm de pared de silicona alrededor de la pieza maestra",
+    "cureTime": "4 a 6 horas de curado a 22 °C antes de desmoldar el maestro",
+    "recommendedFor": "Crear moldes exclusivos de posavasos, llaveros, piezas 3D y bandejas a medida",
+    "safetyAlert": "Evitar contacto con látex, azufre o plastilinas sulfurosas para no inhibir el curado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer moldes de silicona brillantes para resina sin cámara de vacío, elige una silicona líquida de platino de baja viscosidad y dureza 15–20 Shore A (como Smooth-On Mold Star 15 o Resin Pro R PRO 20). Prepara una pieza maestra 100 % pulida a espejo —la silicona copia hasta la última huella—, pégala en el fondo de una caja sellada con silicona caliente y vierte la mezcla en un hilo fino desde 30 cm de altura en una esquina para romper las burbujas.",
+  "comparisonTable": {
+    "caption": "Parámetros clave para elegir la silicona líquida adecuada",
+    "headers": [
+      "Parámetro",
+      "Valor recomendado",
+      "Por qué importa"
+    ],
+    "rows": [
+      [
+        "Tipo de curado",
+        "Adición (Platino)",
+        "Cero contracción, sin olor fuerte y mayor vida útil en resina"
+      ],
+      [
+        "Dureza Shore A",
+        "15 A a 20 A",
+        "Fácil de desmoldar sin desgarrar y suficientemente firme"
+      ],
+      [
+        "Tiempo de trabajo",
+        "30–45 minutos",
+        "Permite que las burbujas suban si no tienes bomba de vacío"
+      ],
+      [
+        "Grosor de pared del molde",
+        "6 a 10 mm mínimo",
+        "Evita que el molde se deforme al llenarlo de resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On Mold Star 15 SLOW (Silicona de Platino 1:1)",
+      "badge": "Referencia Mundial",
+      "bestFor": "Moldes muy elásticos sin cámara de vacío gracias a su tiempo abierto largo",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "Libre",
+      "cureTime": "4 horas a 23 °C",
+      "priceRange": "38–52 € / $34–$46 (0,9 kg)",
+      "keySpecs": [
+        "Dureza blanda-media (15 Shore A) ideal para socavados leves",
+        "Versión SLOW con 50 min de tiempo de trabajo para autodesgasificado",
+        "Cero contracción lineal al curar"
+      ],
+      "pros": [
+        "Medición 1:1 en volumen sumamente cómoda",
+        "Baja viscosidad que copia microdetalles sin atrapar aire"
+      ],
+      "cons": [
+        "Sensible a inhibición por azufre o resinas SLA mal curadas"
+      ],
+      "analysis": "Smooth-On Mold Star 15 Slow es la silicona favorita cuando no tienes bomba de vacío. Sus 50 minutos de vida en mezcla dan tiempo de sobra para que cualquier microburbuja generada al batir suba y reviente antes de que la silicona espese.",
+      "queryES": "smooth on mold star 15 silicona",
+      "queryUS": "smooth on mold star 15 slow silicone"
+    },
+    {
+      "name": "Resin Pro R PRO 20 (Silicona Líquida Platino)",
+      "badge": "Mejor Opción en Europa",
+      "bestFor": "Moldes firmes de posavasos, bandejas y piezas geométricas planas",
+      "mixRatio": "1:1 en peso",
+      "maxPour": "Libre",
+      "cureTime": "3–4 horas a 22 °C",
+      "priceRange": "26–36 € / $32–$42 (1 kg)",
+      "keySpecs": [
+        "Dureza equilibrada de 20 Shore A que mantiene paredes rectas",
+        "Alta resistencia al desgarro y al calor de la resina",
+        "Muy fluida y fácil de verter en hilo fino"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio por kilo",
+        "Acabado brillante fiel al original pulido"
+      ],
+      "cons": [
+        "Requiere báscula digital al medirse en peso"
+      ],
+      "analysis": "Resin Pro R PRO 20 ofrece una dureza de 20 Shore A perfecta para moldes planos de resina epoxi que necesitan mantenerse rígidos sin combarse por los bordes, resistiendo más de 30 coladas antes de perder brillo.",
+      "queryES": "resin pro r pro 20 silicona moldes",
+      "queryUS": "resin pro r pro 20 silicone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-de-la-pieza-maestra-brillante",
+      "heading": "1. El secreto del brillo espejo: preparar la pieza maestra",
+      "level": 2,
+      "paragraphs": [
+        "La silicona líquida de platino es una fotocopiadora microscópica: si tu pieza original (el maestro) tiene un acabado mate, rayas de lija o una huella dactilar, tu molde copiará exactamente ese defecto y todas las piezas de resina que saques saldrán opacas.",
+        "Antes de moldear, pule tu pieza maestra de acrílico, resina o madera lacada hasta obtener un brillo cristalino impecable. Si usas piezas impresas en 3D (filamento PLA o resina SLA), líjalas, aplica barniz brillante en spray y déjalas curar al sol/UV al menos 48 horas para evitar que inhiban la silicona."
+      ]
+    },
+    {
+      "id": "construccion-de-la-caja-de-contencion-sellada",
+      "heading": "2. Cómo construir una caja de contención sin fugas",
+      "level": 2,
+      "paragraphs": [
+        "La caja debe dejar un margen mínimo de 6 a 10 mm alrededor de todos los lados de la pieza maestra y al menos 8 mm por encima de su punto más alto. Puedes construirla rápidamente con piezas de LEGO, láminas de acrílico o cartón pluma plastificado.",
+        "Pega la base de la pieza maestra al fondo de la caja con cinta de doble cara fina o un punto de silicona caliente (asegurando que no quede aire debajo para que la pieza no flote). Después, sella por fuera y por dentro todas las esquinas de la caja con pistola de silicona caliente para que no escape ni una gota."
+      ],
+      "callout": {
+        "label": "Alerta de Inhibición",
+        "text": "Nunca uses guantes de látex al manipular silicona de platino ni plastilina escolar con azufre: el azufre envenena el catalizador y deja la silicona pegajosa para siempre. Usa siempre guantes de nitrilo."
+      }
+    },
+    {
+      "id": "calculo-del-volumen-y-mezcla-lenta",
+      "heading": "3. Cómo calcular cuánta silicona necesitas y mezclarla sin aire",
+      "level": 2,
+      "paragraphs": [
+        "Para no quedarte corto a mitad del vertido ni tirar medio kilo de silicona, calcula el volumen interior de tu caja (largo x ancho x alto en cm), réstale el volumen aproximado de tu pieza maestra y multiplica por 1,15 (densidad de la silicona).",
+        "Pesa o mide los componentes A y B en un vaso amplio y remueve despacio durante 3 minutos rascando bien paredes y fondo con una espátula plana de silicona o plástico, sin levantar la espátula del fondo para no incorporar aire."
+      ]
+    },
+    {
+      "id": "vertido-en-hilo-fino-sin-bomba-de-vacio",
+      "heading": "4. Técnica de vertido en hilo fino para eliminar burbujas sin vacío",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes cámara de vacío, la gravedad es tu mejor aliada. Eleva el vaso a unos 30–40 cm por encima de la caja de contención y vierte la silicona en una esquina (nunca directamente encima de la pieza maestra) formando un hilo continuo y fino como un espagueti.",
+        "Al caer desde altura en hilo delgado, las burbujas atrapadas se estiran y estallan por el camino. Deja que la silicona avance lentamente desde el fondo cubriendo la pieza poco a poco y expulsando el aire hacia arriba."
+      ]
+    },
+    {
+      "id": "curado-y-primer-desmolde-del-maestro",
+      "heading": "5. Desmolde y primer curado antes de usar con epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Deja la caja totalmente quieta sobre una superficie nivelada durante el tiempo indicado por el fabricante (habitualmente 4 a 6 horas, aunque esperar 12 horas garantiza máxima resistencia al desgarro). Desmonta las paredes de la caja, recorta las rebabas superiores con tijeras y extrae suavemente el maestro.",
+        "Antes de verter resina por primera vez en tu nuevo molde casero, déjalo reposar 24 horas al aire o hornéalo 1 hora a 60 °C en un horno dedicado (nunca donde cocinas) para estabilizar por completo su superficie brillante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprar para hacer tu primer molde casero",
+    "paragraphs": [
+      "Empieza con un kit de 1 kg de silicona de curado por adición (platino) con dureza entre 15 y 20 Shore A, como Smooth-On Mold Star 15 o Resin Pro R PRO 20. Evita las siliconas de condensación (estaño) más baratas si buscas moldes duraderos: encogen con los meses y duran la mitad de coladas con resina epoxi.",
+      "Si vas a replicar piezas impresas en 3D con resina fotosensible (SLA), recuerda que muchas resinas 3D inhiben la silicona de platino si no se lavan, se post-curan bien al sol y se sellan con una capa fina de barniz acrílico o spray inhibidor (como Inhibit X)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar silicona de tubo de ferretería y maicena para hacer moldes de resina?",
+      "answer": "La pasta casera de silicona acética + maicena sirve para sellos rápidos o piezas rústicas de arcilla, pero no ofrece acabado brillante espejo, deja textura irregular y se rompe fácilmente al intentar desmoldar resina epoxi rígida. Para resultados limpios necesitas silicona líquida bicomponente."
+    },
+    {
+      "question": "¿Por qué mi molde de silicona quedó pegajoso alrededor de una pieza impresa en 3D?",
+      "answer": "Las resinas de impresión 3D SLA contienen fotoiniciadores con compuestos de azufre y aminas que envenenan el catalizador de platino. Para evitarlo, lava la pieza 3D en alcohol nuevo, cúrala 30 minutos bajo luz solar/UV, déjala reposar 48 h y aplica dos capas finas de barniz acrílico brillante antes de moldear."
+    },
+    {
+      "question": "¿Necesito aplicar desmoldante antes de verter silicona sobre una pieza de resina o acrílico?",
+      "answer": "Sobre acrílico, vidrio o resina curada pulida la silicona no se pega en absoluto y no requiere desmoldante (de hecho, los sprays pueden dejar marcas mates). Solo usa desmoldante específico si el maestro es de otro molde de silicona o un material muy poroso."
+    }
+  ],
+  "relatedSlugs": [
+    "como-limpiar-y-cuidar-moldes-silicona-resina",
+    "cuantos-usos-dura-un-molde-de-silicona-en-resina",
+    "moldes-grandes-hdpe-silicona-mesas-rio",
+    "mejores-moldes-silicona-resina-epoxi"
+  ]
+}

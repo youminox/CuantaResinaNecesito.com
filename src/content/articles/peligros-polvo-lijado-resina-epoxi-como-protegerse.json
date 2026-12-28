@@ -1,0 +1,215 @@
+{
+  "id": 182,
+  "slug": "peligros-polvo-lijado-resina-epoxi-como-protegerse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Por Qué el Polvo de Lijar Resina Es Peligroso y Cómo Evitarlo",
+  "metaDescription": "Lijado en húmedo al agua, aspiración conectada a la roto-orbital y filtros P3/P100 obligatorios para evitar inhalación pulmonar.",
+  "primaryKeyword": "peligro polvo lijado resina epoxi",
+  "secondaryKeywords": [
+    "peligro polvo lijado resina epoxi guia",
+    "peligro polvo lijado resina epoxi paso a paso",
+    "peligro polvo lijado resina epoxi trucos",
+    "errores peligro polvo lijado resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"peligro polvo lijado resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "3M 60921 / 60926 OV+P100",
+    "Makita BO5041"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Polvo fino PM2.5 / PM10 generado al desbastar epoxi curado",
+    "maxPourThickness": "Riesgo crítico incluso en piezas pequeñas de joyería",
+    "cureTime": "Mayor riesgo entre el día 1 y el día 7 antes del curado total",
+    "recommendedFor": "Lijado en húmedo al agua, aspiración HEPA y máscara P3/P100",
+    "safetyAlert": "Un filtro de carbón activo A1/A2/OV sin prefiltro de partículas NO detiene el polvo sólido del lijado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1621,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El polvo generado al lijar resina epoxi está compuesto por micropartículas plásticas no biodegradables y restos de endurecedores amínicos sin reaccionar completamente. Su tamaño inferior a 2.5 micras alcanza los alvéolos pulmonares y provoca irritación crónica, sensibilización alérgica y dermatitis de contacto. Se evita combinando lijado en húmedo al agua, aspiración conectada y respirador con filtro de partículas P3/P100.",
+  "comparisonTable": {
+    "caption": "Nivel de protección respiratoria frente al polvo de lijado de epoxi",
+    "headers": [
+      "Sistema de protección",
+      "Filtra polvo fino (PM2.5)",
+      "Filtra aminas/vapores",
+      "Apto para lijado en seco",
+      "Recomendación taller"
+    ],
+    "rows": [
+      [
+        "Mascarilla quirúrgica o tela",
+        "No (< 20 %)",
+        "No",
+        "Peligroso",
+        "Descartar por completo"
+      ],
+      [
+        "Solo filtro carbón A2 / 6001",
+        "No (solo gases)",
+        "Sí",
+        "Insuficiente sin prefiltro",
+        "Añadir prefiltro P2/P3 o 5N11"
+      ],
+      [
+        "Desechable FFP3 / N95 sellada",
+        "Sí (99 % en FFP3)",
+        "No",
+        "Sí en piezas > 7 días curadas",
+        "Válida para lijado ocasional"
+      ],
+      [
+        "Media máscara + cartucho OV/P100 (A2P3)",
+        "Sí (99.97 %)",
+        "Sí",
+        "Sí, máxima seguridad",
+        "Estándar obligatorio en taller"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "3M 60921 / 60926 OV+P100 (Combinados)",
+      "badge": "Protección Dual Gas + Polvo",
+      "bestFor": "Talleres donde se alterna mezcla de resina líquida con lijado y fresado de piezas curadas",
+      "mixRatio": "Cartucho combinado carbón activo + filtro HEPA P100",
+      "maxPour": "Eficiencia de filtración 99.97 % frente a partículas de 0.3 micras",
+      "cureTime": "Vida útil 40–60 horas de uso o al notar olor/resistencia al respirar",
+      "priceRange": "28–42 € / $26–$38",
+      "keySpecs": [
+        "Acople bayoneta compatible con medias máscaras 3M series 6200, 6502 y 7502",
+        "Protege simultáneamente contra vapores orgánicos y polvo fino de epoxi",
+        "Carcasa sellada resistente a salpicaduras de agua durante el lijado húmedo"
+      ],
+      "pros": [
+        "Evita el error frecuente de lijar llevando solo filtros de gases sin barrera mecánica P100/P3",
+        "Ajuste hermético superior al de las mascarillas desechables cuando se combina con máscara de silicona"
+      ],
+      "cons": [
+        "Más pesados que un filtro de partículas puro",
+        "Exigen guardar la máscara en bolsa hermética para no saturar el carbón activo"
+      ],
+      "analysis": "Uno de los fallos de seguridad más extendidos entre artesanos es utilizar su respirador habitual con cartuchos marrones A1/A2 (6001) para lijar mesas río o joyería. Esos cartuchos retienen vapores orgánicos por adsorción química, pero dejan pasar el polvo sólido microscópico a través de la rejilla. Los cartuchos combinados 3M 60921 o 60926 (equivalentes en Europa a la combinación A2P3) integran una capa plisada P100 de alta eficiencia delante del lecho de carbón activo. De este modo, si lijas una colada a las 48 horas cuando el interior todavía libera trazas de aminas volátiles o fresas madera estabilizada junto al epoxi, bloqueas ambos riesgos con un único cartucho.",
+      "queryES": "filtros 3M 60921 A2P3 mascara",
+      "queryUS": "3M 60921 P100 Organic Vapor Cartridge"
+    },
+    {
+      "name": "Makita BO5041 Lijadora Roto-Orbital",
+      "badge": "Aspiración Integrada",
+      "bestFor": "Desbaste plano y progresión de granos 120 a 3000 conectada a aspirador de taller",
+      "mixRatio": "Órbita de 2.8 mm y disco de 125 mm con 8 orificios de extracción",
+      "maxPour": "Control de velocidad variable 4,000–12,000 OPM",
+      "cureTime": "Reduce hasta un 85 % el polvo en suspensión con aspirador HEPA",
+      "priceRange": "125–155 € / $115–$145",
+      "keySpecs": [
+        "Empuñadura delantera desmontable para controlar la presión sin inclinar el plato",
+        "Puerto trasero compatible con mangueras de aspiración de taller",
+        "Regulador electrónico de revoluciones para no fundir la resina por fricción"
+      ],
+      "pros": [
+        "La extracción activa a través del plato evita que el polvo se compacte en bolas sobre la lija",
+        "Velocidad mínima baja ideal para no sobrecalentar el epoxi"
+      ],
+      "cons": [
+        "La bolsa de tela incluida deja escapar partículas ultrafinas; requiere conectarla a un aspirador real",
+        "No debe usarse directamente con agua abundante si no es modelo neumático"
+      ],
+      "analysis": "Lijar resina epoxi en seco sin aspiración convierte el taller en una nube blanca que tarda horas en depositarse y se acumula en alfombras, ropa y conductos de ventilación. La Makita BO5041 destaca frente a lijadoras económicas por la geometría de su plato de 8 agujeros y el sellado de su tobera trasera: al acoplarla a un aspirador de taller con filtro HEPA o clase M, captura la inmensa mayoría del polvo en el instante mismo en que la lija corta el polímero. Además, mantener bajas revoluciones evita el efecto térmico conocido como 'pilling', donde la resina se reblandece por calor y empasta el abrasivo en segundos.",
+      "queryES": "Makita BO5041 lijadora orbital",
+      "queryUS": "Makita BO5041 Random Orbit Sander"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-toxico-el-polvo-epoxi",
+      "heading": "Qué ocurre realmente en tus pulmones al inhalar polvo de resina",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que, una vez endurecida, la resina epoxi es completamente inerte como un cristal. Aunque un polímero curado al 100 % presenta baja reactividad química, el lijado mecánico rompe cadenas moleculares y pulveriza la superficie en partículas respirables inferiores a 10 micras (PM10) y 2.5 micras (PM2.5). El organismo humano no posee enzimas capaces de disolver este plástico termoestable.",
+        "El problema se agrava cuando se lija antes de completar el curado total (los primeros 5 a 7 días). En esa ventana aún existen grupos epóxido y aminas endurecedoras sin reticular por completo. Al depositarse en las mucosas nasales, bronquios o piel sudorosa, ese polvo reactivo puede desencadenar sensibilización alérgica permanente: tras varias exposiciones, bastará entrar en un taller con polvo residual para sufrir rinitis, urticaria o asma ocupacional."
+      ],
+      "bullets": [
+        "Irritación mecánica alveolar: el polvo microscópico actúa como microcristales que inflaman el tejido pulmonar.",
+        "Sensibilización cruzada: las partículas adheridas al sudor de cuello y antebrazos provocan eccemas persistentes.",
+        "Contaminación doméstica: el polvo de lijado en seco viaja por corrientes de aire hasta sofás, camas y zonas de comida."
+      ]
+    },
+    {
+      "id": "lijado-en-humedo-la-barrera-mas-eficaz",
+      "heading": "Lijado en húmedo al agua: el método más limpio para eliminar el polvo en suspensión",
+      "level": 2,
+      "paragraphs": [
+        "Para joyería, posavasos, bandejas y el acabado fino a partir de grano 400 en tableros, el lijado en húmedo (wet sanding) elimina prácticamente el 100 % del polvo aerotransportado. El agua actúa como agente aglomerante: atrapa cada partícula desprendida formando una pasta lechosa inofensiva que permanece sobre la pieza.",
+        "Además de proteger tus vías respiratorias, el agua refrigera la superficie del epoxi e impide que la fricción derrita el plástico y empaste la lija, multiplicando por tres la duración de cada hoja de carburo de silicio."
+      ],
+      "bullets": [
+        "Usa exclusivamente lijas de carburo de silicio resistentes al agua (dorso impermeable).",
+        "Añade dos gotas de lavavajillas neutro por litro de agua para romper la tensión superficial y lubricar mejor el corte.",
+        "No viertas el agua lechosa llena de microplásticos por el desagüe; fíltrala con un filtro de café o deja evaporar el agua en un cubo antes de desechar el residuo sólido."
+      ],
+      "callout": {
+        "label": "Seguridad Eléctrica",
+        "text": "Nunca lijes con abundante agua usando una lijadora eléctrica de 220V/110V conectada a la red. Para lijado húmedo intensivo usa tacos manuales o discos de malla con pulverizador ligero y lijadora conectada a toma con diferencial."
+      }
+    },
+    {
+      "id": "aspiracion-y-filtros-p3-p100",
+      "heading": "Aspiración en el punto de corte y diferencia entre filtros A2 y P3/P100",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesites desbastar en seco una mesa río con fresadora o lijadora roto-orbital en granos 80 a 240, la única defensa real combina captura en origen y filtración personal. Conecta la herramienta a un aspirador con filtro HEPA (H13/H14) o bolsa de vellón multicapa; un aspirador doméstico antiguo sin filtro fino solo recoge las virutas grandes y expulsa por detrás el polvo PM2.5 a alta velocidad.",
+        "En tu respirador, verifica la etiqueta del filtro. Las siglas A1, A2 u OV (banda marrón) indican protección frente a gases y vapores orgánicos, NO contra polvo. Para lijar resina debes montar filtros P3 en Europa o P100 en América (banda blanca o magenta), o bien un cartucho combinado A2P3 / OV-P100."
+      ]
+    },
+    {
+      "id": "protocolo-ropa-gafas-y-limpieza",
+      "heading": "Ropa de trabajo, gafas estancas y limpieza del taller sin barrer",
+      "level": 2,
+      "paragraphs": [
+        "El polvo de epoxi se adhiere por electricidad estática a tejidos de algodón, pelo y piel. Dedica una bata lavable o delantal impermeable exclusivamente al lijado y quítatelo antes de entrar en zonas habitadas de la casa. Usa gafas de seguridad cerradas (tipo gafa panorámica ventilada indirectamente) porque las partículas proyectadas por una fresadora o lijadora irritan la córnea con facilidad.",
+        "Al terminar la sesión, prohíbe la escoba y el aire comprimido: ambos levantan de nuevo el polvo sedimentado a la altura de tu cara. Limpia mesas y máquinas pasando directamente la boquilla del aspirador HEPA y remata con bayetas de microfibra húmedas."
+      ],
+      "bullets": [
+        "Espera al menos 72 horas (idealmente 7 días en resinas de alto espesor) antes de realizar desbastes agresivos.",
+        "Dúchate o lava antebrazos y cara con agua fría y jabón neutro justo al acabar, ya que el agua caliente abre los poros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento mínimo recomendado para lijar resina con seguridad",
+    "paragraphs": [
+      "No necesitas invertir una fortuna para proteger tu salud: la prioridad número uno es un respirador reutilizable de silicona ajustado a tu cara equipado con filtros P3/P100 o combinados A2P3. Una máscara bien sellada cuesta alrededor de 30–45 € y sus filtros duran meses si los guardas limpios lejos del polvo en suspensión.",
+      "El segundo pilar es adaptar el método al tamaño de la pieza. Para piezas pequeñas de joyería o posavasos, un cubo con agua, dos gotas de jabón y pliegos de lija al agua de grano 400 a 3000 ofrecen un coste cercano a cero y cero polvo en el aire. Para carpintería epoxi en seco, prioriza siempre una lijadora con buen puerto de extracción conectada a un aspirador con filtro HEPA."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo esperar para lijar una pieza de resina de forma segura?",
+      "answer": "Aunque muchas resinas permiten el desmolde a las 24 horas, su dureza superficial y reticulación química aún son incompletas. Espera al menos 48 a 72 horas en resinas rápidas y entre 5 y 7 días en coladas profundas antes de lijar; así evitarás empastar las lijas y reducirás la presencia de aminas libres en el polvo."
+    },
+    {
+      "question": "¿Sirve una mascarilla FFP2 o KN95 para lijar resina epoxi?",
+      "answer": "Una FFP2 o N95/KN95 ofrece una filtración aceptable (94–95 %) solo si la pieza lleva más de una semana curada, se lija al aire libre o en húmedo y la mascarilla sella perfectamente sin fugas por la nariz. Sin embargo, para lijado en seco en interiores o con herramientas eléctricas, es muy recomendable usar FFP3 o media máscara con filtros P3/P100."
+    },
+    {
+      "question": "¿Puedo tirar el agua sucia del lijado en húmedo por el fregadero?",
+      "answer": "No es aconsejable. Aunque sea pequeña cantidad, ese lodo blanquecino contiene miles de micropartículas plásticas de resina epoxi no biodegradables que acaban en la red hídrica. Deja reposar el agua en un recipiente hasta que el polvo decante o fíltralo con papel absorbente y tíralo a la basura sólida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mascaras-vapores-organicos-resina-epoxi",
+    "mejores-guantes-nitrilo-grosor-resina-epoxi",
+    "mejores-purificadores-aire-carbon-activado-taller-resina",
+    "respirador-3m-6200-filtros-resina-analisis"
+  ]
+}

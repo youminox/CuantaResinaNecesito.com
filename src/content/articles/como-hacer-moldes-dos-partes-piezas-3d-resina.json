@@ -1,0 +1,221 @@
+{
+  "id": 202,
+  "slug": "como-hacer-moldes-dos-partes-piezas-3d-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Hacer Moldes de Silicona en Dos Partes para Piezas 3D",
+  "metaDescription": "Cama de plastilina libre de azufre, llaves de registro, desmoldante entre mitades y respiraderos para figuras y pomos.",
+  "primaryKeyword": "molde silicona dos partes resina 3d",
+  "secondaryKeywords": [
+    "molde silicona dos partes resina 3d guia",
+    "molde silicona dos partes resina 3d paso a paso",
+    "molde silicona dos partes resina 3d trucos",
+    "errores molde silicona dos partes resina 3d"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"molde silicona dos partes resina 3d\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Smooth-On Mold Star 15",
+    "Smooth-On Ease Release 200"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Silicona platino 1A:1B (Shore 15A)",
+    "maxPourThickness": "Cobertura mínima 1,5 cm por cara",
+    "cureTime": "4–6 h por mitad / 24 h total",
+    "recommendedFor": "Figuras 3D, pomos, mangos y piezas con socavados",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1660,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un molde de silicona en dos partes para piezas 3D sin que las mitades se suelden entre sí, entierra la mitad del modelo en plastilina sin azufre, crea llaves de registro cónicas en el perímetro, vierte la primera mitad de silicona de platino (15A–20A), retira la plastilina tras curar y aplica obligatoriamente desmoldante específico (como Ease Release 200) sobre toda la silicona curada antes de verter la segunda mitad.",
+  "comparisonTable": {
+    "caption": "Materiales esenciales para un molde bivalvo (dos partes) libre de fallos",
+    "headers": [
+      "Elemento",
+      "Especificación correcta",
+      "Error habitual que arruina el molde"
+    ],
+    "rows": [
+      [
+        "Plastilina de cama",
+        "Sin azufre (Monster Clay, Chavant NSP)",
+        "Usar plastilina escolar con azufre (inhibe curado)"
+      ],
+      [
+        "Silicona de moldeo",
+        "Platino 1:1 dureza Shore 15A–25A",
+        "Silicona muy dura (> 40A) que rompe detalles 3D"
+      ],
+      [
+        "Desmoldante entre mitades",
+        "Spray Ease Release 200 o vaselina fina",
+        "Olvidarlo: silicona nueva se funde con silicona curada"
+      ],
+      [
+        "Llaves de registro",
+        "4–6 muescas cónicas o bolitas en el borde",
+        "Superficie plana: las dos mitades resbalan al cerrar"
+      ],
+      [
+        "Canales de colada y aire",
+        "Bebedero ancho + respiraderos en puntos altos",
+        "Un solo agujero: atrapa bolsas de aire en la resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On Mold Star 15 SLOW Silicona de Platino",
+      "badge": "Estándar Profesional",
+      "bestFor": "Moldes bivalvos flexibles de figuras 3D, pomos y réplicas con detalles finos",
+      "mixRatio": "1A:1B en volumen (o peso)",
+      "maxPour": "Baja viscosidad, desgasifica fácil",
+      "cureTime": "Pot life 50 min / Curado 4 horas",
+      "priceRange": "38–52 € / $36–$48",
+      "keySpecs": [
+        "Dureza Shore 15A muy flexible y resistente al desgarro",
+        "Proporción 1:1 en volumen sin necesidad obligatoria de báscula",
+        "Contracción prácticamente nula (< 0,01%)"
+      ],
+      "pros": [
+        "Copia texturas microscópicas sin atrapar burbujas en la superficie gracias a su baja viscosidad",
+        "Permite desmoldar piezas con ligeros socavados sin rasgar las orejas o salientes",
+        "Larga vida útil en coladas sucesivas de resina epoxi y poliuretano"
+      ],
+      "cons": [
+        "Sensible a inhibición por azufre, látex y resinas SLA de impresión 3D recién impresas",
+        "Precio superior al de siliconas genéricas de estaño"
+      ],
+      "analysis": "Smooth-On Mold Star 15 SLOW es una de las siliconas de platino más fiables para iniciarse y producir moldes en dos partes. Su dureza Shore 15A ofrece el equilibrio justo: es suficientemente firme para mantener la geometría del molde al cerrarlo con gomas elásticas, pero bastante elástica para liberar salientes complejos de figuras o pomos tallados. Además, su versión SLOW otorga 50 minutos de tiempo de trabajo, margen de sobra para mezclar con calma y verter en hilo fino desde una esquina para que la silicona cubra el modelo sin atrapar aire.",
+      "queryES": "smooth on mold star 15 silicona platino",
+      "queryUS": "smooth on mold star 15 slow platinum silicone"
+    },
+    {
+      "name": "Smooth-On Ease Release 200 Desmoldante en Spray",
+      "badge": "Imprescindible Entre Mitades",
+      "bestFor": "Separar silicona contra silicona en moldes de dos partes y proteger el molde con epoxi",
+      "mixRatio": "Aplicación directa en aerosol",
+      "maxPour": "2 capas finas cruzadas",
+      "cureTime": "Secado al aire en 5 min",
+      "priceRange": "20–28 € / $18–$26",
+      "keySpecs": [
+        "Fórmula específica silicona-sobre-silicona",
+        "No altera detalles finos si se pulveriza fino",
+        "Alarga la vida del molde frente a coladas de resina epoxi"
+      ],
+      "pros": [
+        "Evita al 100% que la segunda mitad de silicona se suelde químicamente con la primera",
+        "Secado rápido que permite verter la segunda mitad en pocos minutos",
+        "Reduce la formación de microburbujas superficiales en resina epoxi"
+      ],
+      "cons": [
+        "No debe aplicarse en exceso o dejará textura mate en la superficie de la pieza",
+        "Contiene propelentes inflamables: usar en zona ventilada"
+      ],
+      "analysis": "El fallo más frustrante al hacer un molde en dos partes es verter la segunda mitad de silicona directamente sobre la primera curada: la silicona nueva se une químicamente a la antigua formando un bloque sólido imposible de abrir sin destruirlo a cuchillo. Smooth-On Ease Release 200 crea una película microscópica antiadherente entre ambas mitades. Basta rociar una capa ligera, cepillar suavemente los recovecos con un pincel seco para evitar charcos y dejar secar cinco minutos antes de verter la segunda parte.",
+      "queryES": "smooth on ease release 200 desmoldante",
+      "queryUS": "smooth on ease release 200 mold release spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-molde-bivalvo",
+      "heading": "Cuándo una pieza 3D exige un molde en dos partes en lugar de uno abierto",
+      "level": 2,
+      "paragraphs": [
+        "Un molde abierto de una sola pieza funciona perfecto para posavasos, bandejas o colgantes con una cara trasera plana. Pero en cuanto quieres reproducir un objeto completamente tridimensional —como un pomo de puerta, un mango de herramienta, una figurita, una calavera o una cuenta esférica—, un molde cerrado de una sola pieza te obligará a cortarlo con bisturí en zigzag para poder sacar el original y las copias.",
+        "El molde en dos partes (o bivalvo) divide la pieza por su plano ecuatorial natural desde el diseño. Esto permite abrir el molde limpiamente como una almeja, limpiar cada detalle, cerrar ambas mitades alineadas y verter la resina por un canal superior dejando una línea de junta mínima muy fácil de repasar."
+      ],
+      "bullets": [
+        "Piezas con socavados en todas las caras (esferas, bustos, empuñaduras).",
+        "Objetos donde todas las caras deben quedar brillantes y sin cara trasera plana."
+      ]
+    },
+    {
+      "id": "cama-plastilina-y-llaves-registro",
+      "heading": "Paso 1 y 2: Cama de plastilina libre de azufre y llaves de registro",
+      "level": 2,
+      "paragraphs": [
+        "Construye una caja de contención estanca alrededor de tu pieza dejando al menos 1,5 cm de margen libre por todos los lados (puedes usar piezas de LEGO, metacrilato o cartón pluma sellado con silicona caliente). Rellena la mitad inferior de la caja con plastilina técnica libre de azufre e incrusta la pieza 3D exactamente hasta la línea divisoria que hayas elegido.",
+        "Alisa muy bien la superficie de la plastilina alrededor de la pieza con un palillo redondeado para que no queden rendijas donde pueda colarse la silicona por debajo. A continuación, presiona el mango redondeado de un pincel o coloca pequeñas medias esferas en cuatro o seis puntos del borde de la plastilina: esos huecos formarán las llaves de registro macho-hembra que encajarán ambas mitades del molde como un puzle."
+      ],
+      "bullets": [
+        "Usa solo plastilina industrial sin azufre (Monster Clay, Chavant o plastilina epoxi/polimérica curada).",
+        "Si tu pieza viene de una impresora 3D de resina (SLA/DLP), lávala, cúrala al sol/UV varias horas y séllela con imprimación acrílica o laca Inhibit X para evitar que envenene la silicona de platino."
+      ],
+      "callout": {
+        "label": "Alerta Química",
+        "text": "La plastilina infantil tradicional contiene compuestos de azufre que inhiben de forma irreversible el curado de la silicona de platino, dejándola pegajosa para siempre en la zona de contacto."
+      }
+    },
+    {
+      "id": "primera-mitad-y-desmoldante",
+      "heading": "Paso 3 y 4: Vertido de la primera mitad, volteo y aplicación de desmoldante",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla la primera tanda de silicona de platino raspando bien paredes y fondo durante 3 minutos. Vierte la mezcla en un hilo muy fino desde una esquina de la caja, dejando que la silicona avance lentamente por gravedad y cubra la pieza sin atrapar aire; el grosor sobre el punto más alto del modelo debe ser de al menos 1,5 cm.",
+        "Una vez curada por completo (4 a 6 horas según el fabricante), voltea la caja, retira las paredes y despega con cuidado toda la plastilina hasta dejar expuesta la otra mitad del modelo 3D y las llaves de silicona recién formadas. Limpia cualquier resto mínimo de plastilina con alcohol isopropílico si es compatible, vuelve a montar la caja alrededor y aplica dos capas ligeras de desmoldante Ease Release 200 sobre toda la silicona expuesta (sin encharcar el modelo)."
+      ],
+      "bullets": [
+        "No retires nunca el modelo original de la primera mitad de silicona antes de verter la segunda.",
+        "Respeta 5–10 minutos de secado del desmoldante antes de echar la segunda tanda."
+      ]
+    },
+    {
+      "id": "bebedero-respiraderos-y-colada",
+      "heading": "Paso 5: Cómo diseñar el bebedero de entrada y los respiraderos de aire",
+      "level": 2,
+      "paragraphs": [
+        "Antes de verter la segunda mitad de silicona, debes decidir por dónde entrará la resina en tus futuras copias y por dónde saldrá el aire desplazado. Pega con una gota de pegamento un pequeño cono de plastilina o un tubo de pajita gruesa en la parte superior menos visible de la pieza para formar el bebedero de colada.",
+        "Además, coloca dos o tres palillos de brocheta o alambres finos en los puntos altos secundarios donde el aire podría quedar atrapado (como la punta de una oreja o el extremo de un cuerno) llegando hasta el borde superior de la caja. Al curar la segunda mitad y retirar esos palillos, quedarán canales respiraderos finos que permiten que la resina llene hasta el último milímetro sin burbujas."
+      ],
+      "bullets": [
+        "El bebedero de entrada debe tener al menos 8–12 mm de diámetro para resinas epoxi viscosas.",
+        "Los respiraderos pueden tener solo 1,5–2 mm: dejan salir el aire y avisan cuando el molde está lleno."
+      ]
+    },
+    {
+      "id": "cierre-y-sujecion-del-molde",
+      "heading": "Cómo cerrar el molde al verter la resina sin deformarlo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vayas a colar resina epoxi dentro del molde bivalvo ya terminado, nunca ates las gomas elásticas directamente sobre la silicona desnuda: la presión de las gomas hundirá las paredes flexibles, ovalará la pieza y abrirá grietas por la línea de junta.",
+        "Corta dos tablillas rígidas de madera MDF o metacrilato del tamaño exterior del molde, úsalas como sándwich por ambas caras externas y coloca las gomas elásticas o sargentos suaves sobre las maderas. Así la presión se reparte de forma uniforme, las llaves de registro mantienen el alineamiento exacto y las copias salen con una rebaba mínima."
+      ],
+      "bullets": [
+        "Usa dos tablillas planas como prensa externa siempre que cierres un molde blando.",
+        "Para eliminar por completo las microburbujas en piezas 3D cerradas, introduce el molde en un tanque de presión a 40–50 PSI."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué se me pegó la segunda mitad de silicona a la primera?",
+      "answer": "Porque la silicona nueva se enlaza químicamente con la silicona curada del mismo tipo si no hay una barrera física entre ellas. Es obligatorio aplicar un desmoldante específico (como Ease Release 200 o una capa muy fina de vaselina líquida) sobre la silicona curada antes de verter la segunda mitad."
+    },
+    {
+      "question": "¿Puedo hacer un molde de dos partes de una pieza impresa en 3D con resina?",
+      "answer": "Sí, pero ten mucho cuidado con las impresiones 3D en resina UV (SLA/DLP). Suelen liberar compuestos de azufre y aminas que inhiben la silicona de platino. Lava la pieza a fondo en alcohol, cúrala bajo luz UV prolongada, hornéala suave a 60 °C durante 2 horas y aplica una laca barrera o barniz acrílico antes de hacer el molde."
+    },
+    {
+      "question": "¿Cuántos gramos de silicona necesito para un molde en dos partes?",
+      "answer": "Calcula el volumen interior de tu caja (Largo × Ancho × Alto en cm), réstale el volumen aproximado de tu pieza 3D y multiplica el resultado en cm³ por 1,15 (densidad media de la silicona de platino) para obtener los gramos totales necesarios entre ambas mitades."
+    }
+  ],
+  "relatedSlugs": [
+    "como-limpiar-y-cuidar-moldes-silicona-resina",
+    "cuantos-usos-dura-un-molde-de-silicona-en-resina",
+    "moldes-grandes-hdpe-silicona-mesas-rio",
+    "como-hacer-moldes-silicona-caseros-para-resina"
+  ]
+}

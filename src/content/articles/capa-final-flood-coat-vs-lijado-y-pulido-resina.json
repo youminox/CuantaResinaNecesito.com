@@ -1,0 +1,212 @@
+{
+  "id": 66,
+  "slug": "capa-final-flood-coat-vs-lijado-y-pulido-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Flood Coat (Capa Final) vs Lijado y Pulido en Epoxi",
+  "metaDescription": "Cuándo es más rápido y cristalino verter una capa fina de barnizado final y cuándo el pulido mecánico ofrece mejor control.",
+  "primaryKeyword": "flood coat vs pulido resina epoxi",
+  "secondaryKeywords": [
+    "flood coat vs pulido resina epoxi guia",
+    "flood coat vs pulido resina epoxi paso a paso",
+    "flood coat vs pulido resina epoxi trucos",
+    "errores flood coat vs pulido resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"flood coat vs pulido resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "3M Perfect-It Fast Cut Plus"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:60 o 1:1 para Flood Coat / Sin mezcla para pulido mecánico",
+    "maxPourThickness": "2–3 mm en capa final de sellado",
+    "cureTime": "24–48 h de curado sin polvo en Flood Coat",
+    "recommendedFor": "Mesas río, encimeras, bandejas, cuadros y piezas recién fresadas",
+    "safetyAlert": "Usar mascarilla P3/N95 para polvo de lijado y filtros A2/6055 al verter la capa final"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1349,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Flood Coat (capa final de resina fluida de 2 mm) es más rápido cuando toda la pieza necesita recuperar brillo vítreo tras aplanar con fresadora o lijar al grano 220, logrando profundidad líquida sin horas de lijado fino. En cambio, el lijado progresivo (hasta grano 3000) y pulido mecánico es superior cuando buscas un acabado satinado, bordes afilados sin goterones o cuando no puedes garantizar un ambiente 100 % libre de polvo durante 24 horas.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre capa final (Flood Coat) y lijado + pulido mecánico",
+    "headers": [
+      "Criterio",
+      "Flood Coat (Capa Final)",
+      "Lijado y Pulido Mecánico"
+    ],
+    "rows": [
+      [
+        "Preparación previa",
+        "Lijado hasta grano 180–220 y limpieza",
+        "Lijado progresivo 220 → 3000 al agua"
+      ],
+      [
+        "Tiempo de mano de obra",
+        "Bajo (30–45 min de vertido)",
+        "Alto (3 a 6 horas en una mesa grande)"
+      ],
+      [
+        "Sensibilidad al polvo ambiental",
+        "Muy alta durante 8–12 horas",
+        "Nula una vez terminado el pulido"
+      ],
+      [
+        "Acabado visual",
+        "Brillo húmedo muy profundo (efecto cristal)",
+        "Brillo espejo plano o satinado controlado"
+      ],
+      [
+        "Riesgo principal",
+        "Ojos de pez, mosquitos o goterones en bordes",
+        "Hologramas o quemado del epoxi por calor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente (Ideal para Flood Coat)",
+      "badge": "Acabado Autonivelante",
+      "bestFor": "Aplicar capas finales de 2 mm con alto brillo y resistencia UV",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2 cm (2–3 mm en flood coat)",
+      "cureTime": "24 h tacto seco / 7 días curado total",
+      "priceRange": "24–34 € / $29–$39",
+      "keySpecs": [
+        "Excelente nivelación superficial sin marcas de llana",
+        "Alta transparencia cristalina que no apaga la veta de la madera",
+        "Buena adherencia sobre epoxi lijado al grano 220"
+      ],
+      "pros": [
+        "Elimina en una sola pasada las rayas del fresado grueso",
+        "Sella tanto la madera como el río epoxi de forma uniforme"
+      ],
+      "cons": [
+        "Requiere proteger la pieza bajo carpa o plástico contra el polvo"
+      ],
+      "analysis": "Para un Flood Coat exitoso no debes usar una resina lenta Deep Pour (tardaría demasiado en gelar y acumularía polvo), sino una resina de viscosidad media y curado en 24 horas como Resin Pro Transparente. Su tiempo abierto de 40 minutos permite peinar la superficie con llana dentada, pasar la pistola de calor y dejar una lámina perfectamente nivelada.",
+      "queryES": "resin pro transparente resina epoxi",
+      "queryUS": "resin pro transparent epoxy resin"
+    },
+    {
+      "name": "3M Perfect-It Fast Cut Plus (Pulimento de Acabado)",
+      "badge": "Referencia en Pulido",
+      "bestFor": "Devolver el brillo espejo tras lijar al agua hasta grano 2000–3000",
+      "mixRatio": "Listo para usar con pulidora rotativa/orbital",
+      "maxPour": "N/A",
+      "cureTime": "Inmediato",
+      "priceRange": "34–46 € / $38–$50 (1 L)",
+      "keySpecs": [
+        "Corte rápido que borra marcas de lija P1500–P3000",
+        "Sin siliconas que contaminen el taller",
+        "Uso combinado con boina de espuma verde o lana"
+      ],
+      "pros": [
+        "Permite corregir arañazos localizados sin volver a verter resina",
+        "Control total sobre brillo espejo o acabado satinado"
+      ],
+      "cons": [
+        "Exige completar previamente toda la secuencia de lijado fino"
+      ],
+      "analysis": "Cuando decides pulir mecánicamente una mesa o pieza encapsulada, el pulimento 3M Perfect-It Fast Cut Plus ahorra la mitad de pasadas frente a pastas genéricas. Trabajado a bajas revoluciones (1.200–1.600 rpm) con esponja ligeramente húmeda, levanta un brillo limpio sin recalentar la resina.",
+      "queryES": "3m perfect it fast cut plus",
+      "queryUS": "3m perfect it rubbing compound"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-exactamente-el-flood-coat",
+      "heading": "1. Qué es el Flood Coat y cómo funciona sobre madera y resina",
+      "level": 2,
+      "paragraphs": [
+        "El Flood Coat consiste en verter una capa fina de resina epoxi de viscosidad media (entre 1,5 y 3 mm de espesor) sobre toda la superficie de una mesa, bandeja o cuadro ya curado y lijado. Al autonivelarse por gravedad, la resina rellena instantáneamente todas las microrrayas dejadas por la fresadora o la lija de grano 180–220.",
+        "Esta técnica es el atajo más rápido para obtener un aspecto de vidrio líquido sin invertir una tarde entera cambiando discos de lija hasta grano 3000. Además, encapsula por igual la madera y el río epoxi bajo un mismo escudo impermeable."
+      ],
+      "bullets": [
+        "Consumo aproximado: calcula unos 1,1 kg de resina por cada metro cuadrado a 1 mm de espesor.",
+        "Lija la superficie previa con grano 180 o 220 (nunca más fino) para crear agarre mecánico."
+      ]
+    },
+    {
+      "id": "cuando-gana-el-lijado-y-pulido-mecanico",
+      "heading": "2. Cuándo es mejor lijar y pulir mecánicamente hasta espejo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Flood Coat parece mágico, tiene enemigos claros: las motas de polvo en suspensión, los insectos nocturnos y las variaciones bruscas de temperatura en el taller. Si tu espacio no está herméticamente limpio, una capa final puede arruinarse tras 6 horas de curado.",
+        "El lijado progresivo (220 → 320 → 400 → 600 → 800 → 1200 → 2000 → 3000) seguido de pulidora te da control absoluto. Es la única opción recomendable si quieres que la madera mantenga un tacto natural aceitado (acabado Rubio Monocoat u Osmo) mientras solo el río de resina brilla o queda satinado."
+      ],
+      "bullets": [
+        "No deja goterones ni acumulaciones gruesas en los cantos inferiores.",
+        "Permite reparaciones futuras: cualquier rayón por uso doméstico se pule en 10 minutos.",
+        "Indispensable en cubos, esferas y piezas 3D donde un flood coat chorrearía."
+      ]
+    },
+    {
+      "id": "como-preparar-la-superficie-para-un-flood-coat-sin-ojos-de-pez",
+      "heading": "3. Cómo evitar ojos de pez y cráteres en una capa final",
+      "level": 2,
+      "paragraphs": [
+        "Los cráteres circulares (ojos de pez) aparecen cuando la resina encuentra un punto contaminado con silicona, cera, grasa de dedos o restos de aceite de madera. Para evitarlos, limpia el tablero lijado con un paño sin pelusa humedecido en alcohol isopropílico o acetona pura y deja evaporar 15 minutos.",
+        "Coloca cinta de carrocero de buena calidad bajo todo el perímetro inferior del tablero formando una rebaba colgante para atrapar los goteos. Retira esa cinta unas 3 o 4 horas después del vertido, cuando la resina esté en estado gomoso pero aún no rígida."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas sobre madera porosa, aplica primero una capa muy fina a brocha o espátula (seal coat) 4 horas antes del flood coat principal para sellar los poros y evitar que suelten burbujas."
+      }
+    },
+    {
+      "id": "comparativa-de-resistencia-al-uso-diario",
+      "heading": "4. Durabilidad y resistencia a rayones: epoxi brillante vs aceite",
+      "level": 2,
+      "paragraphs": [
+        "Tanto un Flood Coat recién curado como una resina pulida a espejo tienen exactamente la misma dureza superficial (alrededor de 80–85 Shore D). Ninguno es invulnerable a arrastrar una taza de cerámica sin posavasos o cortar con cuchillo encima.",
+        "La gran diferencia práctica aparece al cabo de un año de uso en una mesa de comedor: en un tablero con Flood Coat completo, los microarañazos se notan más a contraluz y exigen pulir toda la tapa o dar otra capa. En una mesa lijada hasta grano 2000 con acabado satinado y aceite duro en la madera, el desgaste diario pasa mucho más desapercibido."
+      ]
+    },
+    {
+      "id": "estrategia-hibrida-profesional",
+      "heading": "5. El método híbrido que usan los carpinteros profesionales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos talleres combinan ambas técnicas para quedarse con lo mejor de cada mundo. Primero aplican un Flood Coat rápido para tapar cualquier microporo de la madera y lograr nivelación perfecta sin lijar desde grano 80 hasta 1000.",
+        "Una vez curado 72 horas, si cayó alguna mota de polvo, simplemente lijan suavemente con grano 1500–2000–3000 al agua solo la superficie superior y pasan la pulidora 15 minutos. Así consiguen planitud óptica de espejo sin una sola imperfección ambiental."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para decidir tu acabado final",
+    "paragraphs": [
+      "Elige Flood Coat si buscas el máximo efecto profundidad 3D en cuadros, bandejas o mesas con cantos orgánicos difíciles de pulir a máquina, y cuentas con una habitación limpia donde cubrir la pieza durante 24 horas.",
+      "Elige Lijado y Pulido Mecánico si prefieres un tacto natural de madera aceitada combinado con epoxi limpio, si trabajas piezas geométricas con aristas rectas o si tu taller tiene polvo en suspensión imposible de aislar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué grano de lija debo preparar la resina antes de echar un Flood Coat?",
+      "answer": "Lija de forma uniforme con grano 180 o 220. Si lijas más fino (por ejemplo 600 o 1000), la superficie queda demasiado lisa y la capa nueva podría deslizarse o despegarse con el tiempo; las rayas del grano 220 desaparecen al instante al cubrirse con la resina líquida."
+    },
+    {
+      "question": "¿Puedo usar resina Deep Pour para hacer una capa final de Flood Coat?",
+      "answer": "No es recomendable. Las resinas Deep Pour están formuladas para capas gruesas y tardan de 48 a 72 horas en endurecer; en una capa fina de 2 mm tardarían muchísimo en secar, quedarían blandas o atraparían mucho polvo ambiental. Usa siempre una resina de recubrimiento o colada estándar."
+    },
+    {
+      "question": "¿Cuántas horas puedo esperar entre una capa y otra sin tener que lijar?",
+      "answer": "Si aplicas la segunda capa dentro de la ventana química (cuando la primera está firme al tacto pero aún deja huella suave con la uña, normalmente entre 6 y 12 horas según la resina), se unen químicamente sin lijar. Pasadas 24 horas es obligatorio lijar al 220 y limpiar con alcohol."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-lija-agua-pulir-resina-epoxi",
+    "mejores-pulimentos-pastas-brillo-espejo-resina",
+    "como-lijar-y-pulir-resina-epoxi-hasta-brillo-espejo",
+    "progresion-granos-lija-resina-epoxi-120-a-5000"
+  ]
+}

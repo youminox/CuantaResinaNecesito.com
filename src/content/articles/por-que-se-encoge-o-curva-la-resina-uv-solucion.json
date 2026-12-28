@@ -1,0 +1,204 @@
+{
+  "id": 228,
+  "slug": "por-que-se-encoge-o-curva-la-resina-uv-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Por Qué Se Encoge o Curva la Resina UV al Curar",
+  "metaDescription": "Cómo controlar la contracción de polimerización por calor mediante pre-curado suave a distancia y capas finas alternas.",
+  "primaryKeyword": "resina uv se encoge curva solucion",
+  "secondaryKeywords": [
+    "resina uv se encoge curva solucion guia",
+    "resina uv se encoge curva solucion paso a paso",
+    "resina uv se encoge curva solucion trucos",
+    "errores resina uv se encoge curva solucion"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina uv se encoge curva solucion\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Padico Taiyo no Shizuku",
+    "JDiction UV High Gloss"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Monocomponente lista para usar (sin mezcla)",
+    "maxPourThickness": "1–2 mm por capa bajo lámpara UV/LED",
+    "cureTime": "60–120 s por cara (365–405 nm)",
+    "recommendedFor": "Bisutería, marcapáginas planos, biseles abiertos y doming",
+    "safetyAlert": "Usar nitrilo 6-8 mil, gafas con filtro UV y ventilación activa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resina UV se encoge y curva al curar por la contracción volumétrica natural de los monómeros acrílicos al entrelazarse de golpe bajo luz intensa, agravada por el pico de calor exotérmico. Para evitarlo, vierte capas finas de máximo 1,5 mm, realiza un pre-curado suave manteniendo la lámpara a 15–20 cm durante los primeros 20 segundos y alterna el curado por ambas caras.",
+  "comparisonTable": {
+    "caption": "Causas de deformación en resina UV y protocolo de corrección inmediata",
+    "headers": [
+      "Síntoma en la pieza",
+      "Causa física principal",
+      "Espesor máximo seguro",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Bordes levantados en teja (curvatura)",
+        "Curado rápido solo en la cara superior",
+        "1 – 1,5 mm por capa",
+        "Pre-curado a distancia y voltear el molde"
+      ],
+      [
+        "Separación de las paredes del molde",
+        "Contracción térmica (> 5 % en resinas baratas)",
+        "1 – 2 mm por capa",
+        "Usar resina de baja contracción y enfriar entre ciclos"
+      ],
+      [
+        "Base blanda y superficie arrugada",
+        "Exceso de pigmento que bloquea la luz UV",
+        "0,8 – 1 mm con opacos",
+        "Reducir pigmento al 2 % y curar por debajo"
+      ],
+      [
+        "Grietas o tensión en biseles",
+        "Choque térmico por lámpara muy potente de cerca",
+        "1,5 mm por capa",
+        "Ciclos cortos de 30 s con pausa de enfriamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Padico Taiyo no Shizuku",
+      "badge": "Contracción Mínima",
+      "bestFor": "Marcapáginas, piezas finas planas y moldes de alta precisión",
+      "mixRatio": "Monocomponente UV-LED",
+      "maxPour": "2 mm por capa",
+      "cureTime": "30–90 s a 365–405 nm",
+      "priceRange": "22–34 € / $24–$36",
+      "keySpecs": [
+        "Fórmula japonesa de ultra baja contracción",
+        "Curado seco sin película pegajosa",
+        "Transparencia cristalina resistente al amarilleo"
+      ],
+      "pros": [
+        "Prácticamente elimina el efecto teja en láminas delgadas de 1 a 2 mm",
+        "Menor pico de calor al polimerizar bajo lámparas de 36–48 W",
+        "Acabado duro y brillante nada más salir de la lámpara"
+      ],
+      "cons": [
+        "Coste por mililitro más elevado que las marcas genéricas"
+      ],
+      "analysis": "Padico Taiyo no Shizuku (Gota de Sol) es la referencia técnica cuando trabajas con geometrías planas susceptibles de combarse, como marcapáginas, peinetas o colgantes largos. Su química de acrilatos modificados reduce drásticamente el encogimiento lineal durante el paso de líquido a sólido, evitando que la pieza se despegue prematuramente de las paredes del molde o tire de la cinta adhesiva en biseles abiertos.",
+      "queryES": "Padico Taiyo no Shizuku resina UV",
+      "queryUS": "Padico UV LED resin Star Drop"
+    },
+    {
+      "name": "JDiction UV High Gloss",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Joyería general, doming sobre piezas planas y cápsulas",
+      "mixRatio": "Monocomponente UV-LED",
+      "maxPour": "1,5–2 mm por capa",
+      "cureTime": "60–120 s (365–395 nm)",
+      "priceRange": "15–24 € / $16–$25",
+      "keySpecs": [
+        "Baja emisión de olor en curado",
+        "Dureza Shore D > 80 tras curado completo",
+        "Buena fluidez autonivelante para doming"
+      ],
+      "pros": [
+        "Excelente equilibrio entre baja contracción y precio por envase",
+        "Sella bordes con facilidad sin retraerse hacia el centro",
+        "Compatible con la mayoría de lámparas UV/LED de 48 W"
+      ],
+      "cons": [
+        "En piezas de más de 5 cm de largo exige curado por ambas caras para quedar 100 % recta"
+      ],
+      "analysis": "JDiction UV High Gloss ofrece un comportamiento muy estable para producción habitual de pendientes y colgantes. Si se respeta la regla de no superar 1,5 mm por capa y se deja enfriar la pieza 20 segundos antes de aplicar el segundo ciclo de luz, mantiene las esquinas planas y sin ondulaciones, con un brillo superficial notable.",
+      "queryES": "JDiction resina UV transparente alto brillo",
+      "queryUS": "JDiction UV resin crystal clear high gloss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-la-contraccion-uv",
+      "heading": "La física detrás del encogimiento en la resina UV",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la resina epoxi bicomponente, que tarda horas en formar su red y disipa el calor lentamente, la resina UV polimeriza por radicales libres en cuestión de segundos. Cuando los fotoiniciadores reciben luz ultravioleta de 365 a 405 nm, las moléculas sueltas (monómeros) se acercan de golpe para unirse en cadenas largas.",
+        "Ese acercamiento molecular reduce el volumen total de la pieza entre un 3 % y un 7 % según la calidad de la resina. Si la capa es gruesa o recibe luz demasiado intensa de golpe, la cara superior se encoge y endurece mientras el fondo sigue líquido o blando, tirando de los extremos hacia arriba como una hoja seca."
+      ],
+      "bullets": [
+        "A mayor potencia de lámpara a corta distancia, mayor velocidad de contracción y mayor temperatura.",
+        "Los moldes de silicona fina no ofrecen resistencia mecánica y ceden ante la tensión de la resina.",
+        "El calor acumulado dilata el molde primero y luego contrae la resina al enfriarse."
+      ]
+    },
+    {
+      "id": "tecnica-pre-curado-a-distancia",
+      "heading": "Técnica del pre-curado suave a distancia",
+      "level": 2,
+      "paragraphs": [
+        "La solución más efectiva para frenar el arqueo no cuesta dinero: consiste en dosificar la intensidad de la luz durante los primeros segundos. En lugar de meter el molde directamente bajo los LEDs de una lámpara de 48 W o 54 W, sostén la lámpara a unos 15 o 20 centímetros por encima de la pieza durante 15 a 20 segundos.",
+        "Este pre-curado suave inicia la gelificación de forma progresiva y reduce drásticamente el pico de calor. Una vez que la superficie ha perdido su fluidez líquida sin haber alcanzado aún su rigidez máxima, ya puedes bajar la lámpara a su posición normal para completar el curado de 60 segundos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si tu lámpara tiene botón de modo 'Low Heat' (90 s o 99 s de potencia gradual), úsalo siempre en la primera pasada sobre marcapáginas, peinetas o moldes planos largos."
+      }
+    },
+    {
+      "id": "capas-finas-y-curado-alterno",
+      "heading": "Capas finas y curado alterno por ambas caras",
+      "level": 2,
+      "paragraphs": [
+        "Intentar rellenar un molde de 4 mm de profundidad en una sola colada de resina UV es garantía de deformación y de centro blando. Divide siempre el trabajo en capas de 1 a 1,5 mm. Al curar capas delgadas, la luz atraviesa todo el espesor de manera uniforme y la contracción se reparte sin generar tensiones internas.",
+        "Cuando trabajes con moldes translúcidos de silicona, aprovecha la transparencia del propio molde para equilibrar las fuerzas: cura 30 segundos por arriba, voltea el molde con cuidado y cura 30 segundos por la base antes de desmoldar. En piezas planas largas como marcapáginas, retirar la pieza del molde aún tibia y colocarla inmediatamente bajo un libro pesado y plano durante 2 minutos evita que se doble al enfriarse."
+      ]
+    },
+    {
+      "id": "papel-del-pigmento-y-cinta-uv",
+      "heading": "Cómo influyen los pigmentos y la cinta en biseles abiertos",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas opacas, los polvos mica muy densos y las purpurinas oscuras absorben o reflejan la luz ultravioleta, impidiendo que llegue al fondo de la capa. El resultado es una costra superior dura y encogida flotando sobre resina líquida que terminará arrugándose como la piel de la leche.",
+        "En biseles metálicos abiertos, si la resina se encoge demasiado, tira de la cinta adhesiva inferior y deja fugas o bordes cóncavos. Usa cinta específica de polipropileno sin residuo (cinta UV azul o verde bien bruñida sobre una baldosa cerámica fría) y no satures nunca el color por encima del 2 % del peso de la resina."
+      ]
+    },
+    {
+      "id": "como-enderezar-pieza-ya-curvada",
+      "heading": "Cómo recuperar una pieza de resina UV que ya se ha curvado",
+      "level": 2,
+      "paragraphs": [
+        "Si el marcapáginas o colgante ya salió curvado del molde, aún tienes margen de rescate gracias a la termoplasticidad ligera de muchos acrilatos UV. Sumerge la pieza en agua caliente (unos 60–70 °C, nunca hirviendo) durante 30 segundos o aplícale aire templado con secador de pelo hasta que notes que cede ligeramente.",
+        "Sácala, sécala rápido con papel absorbente y colócala sobre una superficie totalmente plana (como un cristal o mármol) poniendo encima un peso plano y uniforme. Déjala enfriar por completo durante 15 minutos antes de levantar el peso; en la mayoría de piezas finas recuperará la planitud sin perder el brillo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué se despega la resina UV de los bordes del molde de silicona?",
+      "answer": "Ocurre por contracción térmica excesiva: la resina se calienta mucho al curar rápido, se encoge hacia el centro y se separa de las paredes del molde. Reduce el espesor de cada capa a 1,5 mm y utiliza el modo de baja temperatura de tu lámpara."
+    },
+    {
+      "question": "¿Sirve una lámpara de uñas de 48 W para evitar que la resina UV se curve?",
+      "answer": "Sí sirve, pero precisamente por su potencia elevada (48 W o más) debes alejarla 15 cm durante los primeros 20 segundos o usar el botón de 99 segundos de potencia progresiva para no provocar un choque térmico."
+    },
+    {
+      "question": "¿La resina UV se encoge más que la resina epoxi bicomponente?",
+      "answer": "Sí. Por su química de acrilatos y su curado instantáneo, la resina UV suele contraer entre un 3 % y un 7 %, frente al 1 % o 2 % de una buena resina epoxi 1:1 o de colada lenta."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-biseles-fornituras-acero-inoxidable-joyeria-resina",
+    "como-hacer-doming-abovedado-resina-uv-epoxi",
+    "lets-resin-uv-resin-hard-type-analisis",
+    "como-usar-biseles-abiertos-cinta-uv-sin-fugas"
+  ]
+}

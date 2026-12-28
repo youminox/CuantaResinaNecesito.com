@@ -1,0 +1,208 @@
+{
+  "id": 118,
+  "slug": "como-evitar-que-se-hunda-la-purpurina-y-mica-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cómo Evitar que Se Hunda la Purpurina y el Polvo Luminiscente",
+  "metaDescription": "Control del punto de gelificación (*gel stage*), elección de resinas de viscosidad media-alta y carga en dos fases.",
+  "primaryKeyword": "evitar que se hunda purpurina resina",
+  "secondaryKeywords": [
+    "evitar que se hunda purpurina resina guia",
+    "evitar que se hunda purpurina resina paso a paso",
+    "evitar que se hunda purpurina resina trucos",
+    "errores evitar que se hunda purpurina resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"evitar que se hunda purpurina resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Art Pro",
+    "Techno Glow"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina de viscosidad media-alta (>800 mPa·s) o reposo 20–30 min",
+    "maxPourThickness": "Colada en capas o espera al punto de gelificación (gel stage)",
+    "cureTime": "Control de suspensión durante las primeras 1–2 horas",
+    "recommendedFor": "Llaveros con glitter, pirámides galaxia, piezas luminiscentes y joyería",
+    "safetyAlert": "Usar mascarilla FFP2/FFP3 al manipular polvos de mica y estroncio muy finos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La purpurina gruesa y el polvo fosforescente (aluminato de estroncio) se hunden porque son más densos que la resina líquida (~1,12 g/cm³). Para lograr una suspensión perfecta en 3D, espera a que la resina alcance el punto de gelificación (textura de miel espesa tras 25–40 min), usa resinas de viscosidad media-alta o añade sílice coloidal espesante.",
+  "comparisonTable": {
+    "caption": "Comportamiento de caída según el tipo de partícula y la viscosidad de la resina",
+    "headers": [
+      "Aditivo / Partícula",
+      "Densidad / Tamaño",
+      "Velocidad de hundimiento",
+      "Técnica recomendada"
+    ],
+    "rows": [
+      [
+        "Mica fina (10–60 micras)",
+        "Baja caída en suspensión",
+        "Lenta (flota horas)",
+        "Resina media-alta; mover a los 20 min"
+      ],
+      [
+        "Purpurina fina PET (0,2 mm)",
+        "~1,38 g/cm³",
+        "Media (30–60 min al fondo)",
+        "Esperar punto de miel antes de verter"
+      ],
+      [
+        "Glitter grueso / hexágonos (1–3 mm)",
+        "~1,38 g/cm³ (gran masa)",
+        "Rápida (< 15 min)",
+        "Verter en 2–3 capas o gel stage"
+      ],
+      [
+        "Polvo luminiscente (estroncio)",
+        "~3,6 g/cm³ (muy pesado)",
+        "Muy rápida (< 5 min)",
+        "Sílice pirógena o resina espesa en capas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Art Pro",
+      "badge": "Viscosidad Ideal Suspensión",
+      "bestFor": "Mantener purpurina, micas y efectos de galaxia suspendidos sin irse al fondo",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "1–2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Viscosidad media-alta diseñada para trabajos artísticos y suspensión",
+        "Tiempo de trabajo controlado que alcanza textura de miel en ~25–35 min",
+        "Acabado brillante que realza los destellos del glitter"
+      ],
+      "pros": [
+        "Frena la caída de partículas mucho mejor que las resinas deep pour muy líquidas",
+        "Permite hacer efectos de espiral de mica que no se deshacen al curar"
+      ],
+      "cons": [
+        "Por su mayor espesor requiere desgasificar despacio o usar pistola de aire"
+      ],
+      "analysis": "El error más frecuente al intentar suspender purpurina es comprar una resina de colada profunda muy fluida (300 mPa·s). Esas resinas tardan tanto en gelificar que todo el glitter cae al fondo en veinte minutos. Resin Pro Art Pro ofrece el cuerpo necesario para que, tras un breve reposo en el vaso, la purpurina quede atrapada en tres dimensiones.",
+      "queryES": "Resin Pro Art Pro resina epoxi",
+      "queryUS": "medium high viscosity art epoxy resin"
+    },
+    {
+      "name": "Techno Glow",
+      "badge": "Luminiscente Alta Carga",
+      "bestFor": "Vetas de mesas río que brillan en la oscuridad, llaveros y piezas nocturnas",
+      "mixRatio": "Máximo 10–15 % en peso respecto a la resina",
+      "maxPour": "Combinar con resina espesa o en base fina",
+      "cureTime": "Brilla hasta 10–12 horas tras carga solar/UV",
+      "priceRange": "16–28 € / $15–$29",
+      "keySpecs": [
+        "Aluminato de estroncio encapsulado resistente al agua y al epoxi",
+        "Disponible en verde agua, azul cielo y violeta de alta luminiscencia",
+        "Granulometría optimizada para mezclar sin formar grumos"
+      ],
+      "pros": [
+        "Luminosidad muy superior a los polvos antiguos de sulfuro de zinc",
+        "No se degrada ni pierde brillo dentro de la resina curada"
+      ],
+      "cons": [
+        "Al ser un mineral muy denso (~3,6 g/cm³), se hunde en minutos en resinas líquidas"
+      ],
+      "analysis": "Techno Glow utiliza aluminato de estroncio puro, un pigmento mineral tres veces más pesado que la resina epoxi. Si lo viertes en una resina fluida recién mezclada, bajará al fondo como arena mojada. Para que ilumine toda la pieza de forma uniforme, debes mezclarlo cuando la resina ya esté en punto de gelificación o aplicarlo en capas finas sucesivas.",
+      "queryES": "Techno Glow polvo fosforescente resina",
+      "queryUS": "Techno Glow glow in the dark powder epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-hunde-el-glitter-ley-de-stokes",
+      "heading": "Por qué se hunden la purpurina y el polvo luminiscente (Ley de Stokes)",
+      "level": 2,
+      "paragraphs": [
+        "Que una partícula flote, quede suspendida o caiga al fondo de tu molde depende de tres factores físicos: la diferencia de densidad entre la partícula y la resina (~1,12 g/cm³), el diámetro de la partícula y la viscosidad del líquido.",
+        "La purpurina de poliéster (PET) tiene una densidad de ~1,38 g/cm³, y el polvo fosforescente de aluminato de estroncio supera los 3,5 g/cm³. Si además usas una resina de colada profunda muy líquida o la calientas demasiado al baño María, la viscosidad cae en picado y las partículas se precipitan al fondo en menos de diez minutos dejando la parte superior totalmente transparente."
+      ],
+      "bullets": [
+        "A mayor tamaño de escama de purpurina, mayor velocidad de caída.",
+        "Calentar la resina acelera el hundimiento porque la vuelve tan fluida como el agua.",
+        "Los polvos de mica ultraligeros permanecen más tiempo en suspensión que el glitter grueso."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si quieres efecto galaxia suspendido en todo el volumen, nunca uses resina de colada profunda (deep pour) para esa capa salvo que trabajes en fases de gelificación."
+      }
+    },
+    {
+      "id": "tecnica-del-punto-de-gelificacion-gel-stage",
+      "heading": "Cómo dominar el punto de gelificación (gel stage) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El método más fiable sin añadir químicos extra consiste en esperar a que la resina comience su transición hacia el estado de gel. Mezcla la Parte A y la Parte B en un vaso ancho y bajo (para que no se sobrecaliente) y añade la purpurina o el polvo luminiscente.",
+        "Deja reposar la mezcla observándola cada 5 minutos. Cuando notes que al levantar la espátula el hilo cae lento y espeso como miel fría, y las burbujas ya casi no suben solas, estás en el punto ideal. Remueve suavemente para redistribuir el pigmento del fondo y vierte en el molde: la alta viscosidad frenará la caída hasta que la pieza cure por completo."
+      ]
+    },
+    {
+      "id": "carga-en-dos-fases-y-capas-sucesivas",
+      "heading": "Estrategia de capas múltiples para moldes profundos y bloques",
+      "level": 2,
+      "paragraphs": [
+        "En moldes altos de pirámides o letras 3D grandes, esperar al punto de gelificación con 500 g de resina en el vaso es arriesgado porque puede dispararse la exotermia. La solución profesional es verter en dos o tres capas finas de 5–8 mm separadas por 4–6 horas.",
+        "Otra variante muy usada en llaveros y mesas río con polvo luminiscente es espolvorear o verter una capa base cargada en el fondo, dejar que gelifique 4 horas y cubrir después con resina transparente pura, creando un efecto de profundidad limpia sin zonas vacías arriba."
+      ]
+    },
+    {
+      "id": "uso-de-silice-pirogena-como-espesante",
+      "heading": "Cómo usar sílice pirógena (Aerosil) para suspender polvos pesados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con polvo fosforescente de estroncio en proyectos técnicos, puedes añadir un 1 % a 2 % en peso de sílice coloidal pirógena (Cab-O-Sil o Aerosil 200) a la resina mezclada. La sílice crea una red tixotrópica microscópica que aumenta la viscosidad en reposo e impide que el polvo pesado caiga al fondo.",
+        "Ten en cuenta que la sílice pirógena aporta un ligero velo translúcido si se añade en exceso, por lo que es perfecta para vetas luminiscentes o efectos opacos, pero no para piezas que deban quedar 100 % cristalinas."
+      ]
+    },
+    {
+      "id": "errores-al-aplicar-calor-con-purpurina",
+      "heading": "Errores con la pistola de calor y el exceso de carga",
+      "level": 2,
+      "paragraphs": [
+        "Pasar la pistola de calor durante varios segundos sobre una pieza cargada de purpurina recién vertida vuelve a licuar la capa superficial y provoca que todo el glitter de arriba caiga en bloque hacia el centro. Limítate a una pasada rápida y lejana o usa alcohol isopropílico en spray fino antes de que espese.",
+        "Tampoco sobrepases el 10–15 % en peso de polvo luminiscente o purpurina respecto a la resina total: una saturación excesiva debilita la unión del polímero y deja la superficie arenosa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué resina y pigmentos elegir si buscas efectos suspendidos",
+    "paragraphs": [
+      "Si tu objetivo es suspender purpurina gruesa o polvo luminiscente, elige una resina artística de viscosidad media-alta (entre 800 y 1.500 mPa·s) con tiempo de trabajo de 30 a 45 minutos, en lugar de resinas de colada profunda muy fluidas.",
+      "Para efectos de galaxia o remolinos de mica, combina pigmentos de mica de grano fino (10–60 micras) con una mínima proporción de glitter fino, removiendo suavemente en el molde justo antes de que empiece a gelificar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar resina UV para que no se hunda la purpurina?",
+      "answer": "Sí, es el método más rápido para joyería pequeña: al ser densa y curar en 60–90 segundos bajo lámpara UV, la purpurina no tiene tiempo material de caer al fondo."
+    },
+    {
+      "question": "¿Qué hago si toda mi purpurina se hundió en la cara vista del molde?",
+      "answer": "En muchos moldes de silicona la cara inferior es precisamente la cara frontal brillante tras desmoldar; si te ocurrió al revés, puedes lijar suavemente la cara trasera y aplicar una capa fina de resina con purpurina para equilibrar el efecto."
+    },
+    {
+      "question": "¿La purpurina de papelería normal sirve para resina epoxi?",
+      "answer": "Algunas purpurinas baratas recubiertas de tintes al agua destiñen o se vuelven plateadas al contacto con el endurecedor o el calor. Usa siempre glitter de poliéster resistente a disolventes."
+    }
+  ],
+  "relatedSlugs": [
+    "tecnica-ocean-art-olas-mar-celdas-resina-epoxi",
+    "tecnica-petri-dish-art-tintas-alcohol-resina",
+    "tecnica-geode-art-cuadros-bandejas-cuarzo-resina",
+    "tintes-liquidos-translucidos-efecto-cristal-resina"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 240,
+  "slug": "joyeria-inclusiva-resina-leche-materna-pelo-cenizas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Joyería Conmemorativa en Resina: Consideraciones Técnicas",
+  "metaDescription": "Requisitos técnicos de deshidratación y estabilización de recuerdos orgánicos para evitar fermentación, humedad o turbidez.",
+  "primaryKeyword": "joyeria commemorativa encapsulado resina",
+  "secondaryKeywords": [
+    "joyeria commemorativa encapsulado resina guia",
+    "joyeria commemorativa encapsulado resina paso a paso",
+    "joyeria commemorativa encapsulado resina trucos",
+    "errores joyeria commemorativa encapsulado resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"joyeria commemorativa encapsulado resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro iCrystal",
+    "JDiction UV High Gloss"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina epoxi 2:1 o UV de alta pureza óptica",
+    "maxPourThickness": "Cabujones 3–10 mm en capas finas",
+    "cureTime": "Pre-secado orgánico: 24–72 h | Epoxi: 24–48 h",
+    "recommendedFor": "Joyería conmemorativa con pelo, cenizas minerales y recuerdos secos",
+    "safetyAlert": "Usar nitrilo, mascarilla FFP2/A2 al manipular cenizas finas y epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El encapsulado de recuerdos orgánicos en joyería conmemorativa exige eliminar por completo la humedad y los lípidos antes del contacto con la resina. Mientras el pelo limpio y las cenizas minerales solo requieren desengrasado o sellado previo para evitar burbujas, los fluidos orgánicos como la leche materna deben someterse a pasteurización y deshidratación completa hasta obtener un polvo seco estable; de lo contrario, fermentan, se pudren y enturbian la pieza.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos de preparación según el tipo de recuerdo encapsulado",
+    "headers": [
+      "Material encapsulado",
+      "Riesgo químico / biológico",
+      "Preparación obligatoria",
+      "Resina recomendada"
+    ],
+    "rows": [
+      [
+        "Leche materna",
+        "Fermentación bacteriana y cambio a marrón",
+        "Pasteurización + deshidratación a polvo seco",
+        "Epoxi cristalina con filtro UV HALS"
+      ],
+      [
+        "Mechón de pelo / bigote",
+        "Microburbujas atrapadas en cutícula y grasa",
+        "Lavado suave + secado 48 h + pre-humectado",
+        "Epoxi fluida o UV en capas de 1 mm"
+      ],
+      [
+        "Cenizas de cremación",
+        "Alcalinidad alta y nube gris si se agitan",
+        "Tamizado fino + sellado en capa base",
+        "Epoxi transparente de baja viscosidad"
+      ],
+      [
+        "Cordón umbilical / pétalos",
+        "Humedad residual y pudrición oscura",
+        "Deshidratación total en gel de sílice 7 días",
+        "Epoxi de colada lenta sin calor excesivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Claridad Joyería",
+      "bestFor": "Cabujones, colgantes conmemorativos y piezas con máxima protección UV",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "1–2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días total",
+      "priceRange": "25–38 € / $27–$41",
+      "keySpecs": [
+        "Transparencia óptica cristalina sin tinte azulado",
+        "Estabilizadores UV reforzados contra el amarilleo",
+        "Baja viscosidad para rodear hebras finas sin burbujas"
+      ],
+      "pros": [
+        "Mantiene intactos los tonos nacarados blancos sin amarillear rápido",
+        "Libera el aire atrapado alrededor de mechones de pelo con facilidad",
+        "Acabado muy duro resistente al roce diario de collares y anillos"
+      ],
+      "cons": [
+        "Exige pesaje preciso en báscula digital de 0,1 g para tandas de joyería"
+      ],
+      "analysis": "En joyería conmemorativa, el amarilleo prematuro arruina el valor sentimental de la pieza, especialmente en tonos perlados claros. Resin Pro iCrystal incorpora filtros UV reforzados y una fluidez limpia que humecta fibras delicadas de pelo o polvo mineral sin generar microburbujas plateadas alrededor.",
+      "queryES": "Resin Pro iCrystal resina epoxi joyeria",
+      "queryUS": "Resin Pro iCrystal jewelry epoxy resin"
+    },
+    {
+      "name": "JDiction UV High Gloss",
+      "badge": "Sellado y Doming",
+      "bestFor": "Biseles cerrados de plata/acero y cúpula brillante final",
+      "mixRatio": "Monocomponente UV-LED",
+      "maxPour": "1,5 mm por capa",
+      "cureTime": "60–90 s bajo lámpara 36–48 W",
+      "priceRange": "15–24 € / $16–$25",
+      "keySpecs": [
+        "Curado seco sin película pegajosa",
+        "Control de flujo preciso para cabujones pequeños",
+        "Bajo olor en mesa de trabajo"
+      ],
+      "pros": [
+        "Permite fijar un mechón de pelo en su sitio en 30 segundos antes de la capa final",
+        "Excelente brillo vítreo para sellar la parte superior del bisel",
+        "No requiere esperar 24 horas entre capas de fijación"
+      ],
+      "cons": [
+        "No debe usarse en capas gruesas sobre polvo muy opaco porque la luz UV no penetra al fondo"
+      ],
+      "analysis": "JDiction UV High Gloss resulta muy práctica como herramienta auxiliar para fijar la composición dentro de un bisel (por ejemplo, sujetar un rizo de pelo en forma de corazón o infinito) antes de sellar el conjunto, logrando una cúpula cristalina sin bordes pegajosos.",
+      "queryES": "JDiction resina UV transparente high gloss",
+      "queryUS": "JDiction UV resin crystal clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-recuerdos-organicos-en-resina",
+      "heading": "Por qué se estropean los recuerdos orgánicos si no se estabilizan",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi es hidrofóbica: rechaza el agua y no detiene la descomposición biológica de un material húmedo. Si introduces leche líquida, un trozo de cordón húmedo o una flor fresca directamente en la resina, el agua libre inhibe la polimerización en la frontera y las bacterias anaerobias siguen actuando dentro de la cápsula.",
+        "En pocas semanas o meses, esa pieza desarrollará manchas marrones, olor desagradable al abrirse o grietas internas por la presión del gas generado durante la fermentación."
+      ],
+      "bullets": [
+        "El contenido de agua en el momento de encapsular debe ser prácticamente del 0 %.",
+        "Los aceites naturales del cabello humano o animal crean microhalos si no se lavan antes.",
+        "La exposición al sol directo acelera el oscurecimiento de cualquier materia orgánica."
+      ]
+    },
+    {
+      "id": "estabilizacion-leche-materna-principios",
+      "heading": "Principios técnicos para encapsular leche materna sin que fermente",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave que circula en tutoriales caseros es mezclar leche materna líquida directamente con resina epoxi o añadir maicena sin tratarla térmicamente. Para que una joya de leche materna permanezca blanca y estable durante años, es imprescindible desnaturalizar las enzimas y eliminar el 100 % del agua.",
+        "El protocolo estándar de taller consiste en pasteurizar suavemente una pequeña muestra junto a un conservante estabilizador específico para joyería (polvo conservante cosmético o grado técnico), deshidratarla en lámina fina sobre papel siliconado o deshidratador a baja temperatura (40–45 °C) durante 24–48 horas hasta obtener escamas completamente secas y triturarlas en mortero limpio hasta lograr un polvo fino. Ese polvo seco se mezcla en proporción controlada (5–10 %) con resina transparente."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Haz siempre una prueba testigo con un pequeño porcentaje de tu polvo deshidratado y guárdala junto a una ventana luminosa dos semanas antes de trabajar con el recuerdo definitivo del cliente."
+      }
+    },
+    {
+      "id": "preparacion-pelo-sin-burbujas-plateadas",
+      "heading": "Cómo preparar mechones de pelo para que no aparezcan burbujas plateadas",
+      "level": 2,
+      "paragraphs": [
+        "El pelo es queratina estable y no se pudre, pero su superficie microscópica en escamas atrapa aire con mucha facilidad y suele tener restos de sebo o acondicionador. Lava el mechón suavemente en agua tibia con una gota de jabón neutro, aclara bien y déjalo secar sobre papel absorbente durante al menos 48 horas.",
+        "Antes de colocarlo en el molde o bisel, sumerge el mechón en una gota de la propia resina ya mezclada sobre un platillo y presiona suavemente con un palillo de silicona para expulsar el aire atrapado entre las hebras. Si usas un rizo fino, puedes atarlo discretamente con un hilo invisible o fijar sus puntas con una microgota de resina UV."
+      ]
+    },
+    {
+      "id": "tecnica-encapsulado-cenizas-cremacion",
+      "heading": "Consideraciones al trabajar con cenizas de cremación",
+      "level": 2,
+      "paragraphs": [
+        "Las cenizas de cremación están compuestas principalmente por fosfato cálcico y minerales inertes, por lo que no fermentan ni cambian químicamente con el tiempo. Sin embargo, son extremadamente porosas y contienen partículas de distinto grosor que pueden soltar chorros de microburbujas al contacto con la resina líquida.",
+        "Trabaja siempre con mascarilla de partículas, guantes de nitrilo y sobre una bandeja dedicada por respeto y limpieza. Tamiza una pizca pequeña si buscas un velo uniforme o selecciona fragmentos minerales concretos para un efecto galaxia; sella el fondo del molde con una primera capa fina transparente o tintada en fase tacky, coloca las cenizas suavemente y cubre con la capa superior sin remover en exceso para no enturbiar todo el volumen."
+      ]
+    },
+    {
+      "id": "cuidado-y-conservacion-joyas-conmemorativas",
+      "heading": "Instrucciones de conservación para piezas conmemorativas",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna joya de resina con inclusiones orgánicas debe sumergirse en agua caliente, piscina con cloro ni recibir perfumes o cremas solares directamente. Estos agentes químicos atacan el brillo superficial y pueden penetrar por las juntas metálicas de los biseles.",
+        "Entrega siempre la pieza en una caja opaca o bolsita de tela junto a una tarjeta de cuidados indicando guardarla lejos de la luz solar directa cuando no se lleve puesta."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede mezclar leche materna líquida directamente con resina epoxi?",
+      "answer": "No. El agua de la leche impide el curado correcto de la resina y las bacterias y grasas naturales fermentarán en pocas semanas, volviendo la joya amarilla, marrón o con olor desagradable. Debe pasteurizarse y deshidratarse hasta quedar en polvo 100 % seco."
+    },
+    {
+      "question": "¿Por qué el pelo se ve plateado o brillante dentro de la resina?",
+      "answer": "Ese efecto plateado son microburbujas de aire adheridas a las escamas de la cutícula del pelo. Se evita lavando y secando bien el mechón y humectándolo previamente con resina en un platillo antes de pasarlo al molde."
+    },
+    {
+      "question": "¿Las cenizas de cremación flotan o se hunden en la resina?",
+      "answer": "Las partículas minerales más pesadas se hunden al fondo y el polvo muy fino queda en suspensión creando una nube grisácea si se mezcla demasiado rápido. Lo ideal es depositarlas sobre una capa base ya gelificada en fase tacky."
+    }
+  ],
+  "relatedSlugs": [
+    "resina-uv-flexible-suave-manualidades",
+    "como-hacer-joyeria-botanica-flores-secas-resina",
+    "linternas-uv-365nm-fijacion-resina-joyeria",
+    "como-secar-flores-para-resina-gel-silice-vs-prensa"
+  ]
+}

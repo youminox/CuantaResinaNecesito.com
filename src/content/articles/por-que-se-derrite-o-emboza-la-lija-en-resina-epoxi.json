@@ -1,0 +1,203 @@
+{
+  "id": 180,
+  "slug": "por-que-se-derrite-o-emboza-la-lija-en-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Por Qué Se Emboza la Lija al Lijar Resina y Cómo Evitarlo",
+  "metaDescription": "Lijar antes del curado mecánico total o a demasiadas RPM ablanda el epoxi por fricción: cómo trabajar en frío y con malla abierta.",
+  "primaryKeyword": "lija se emboza resina epoxi",
+  "secondaryKeywords": [
+    "lija se emboza resina epoxi guia",
+    "lija se emboza resina epoxi paso a paso",
+    "lija se emboza resina epoxi trucos",
+    "errores lija se emboza resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"lija se emboza resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Mirka Abranet",
+    "Bosch GEX 125-1 AE"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Temperatura transición vítrea (Tg) típica epoxi: 45–65 °C",
+    "maxPourThickness": "Esperar curado mecánico total (5 a 7 días) antes de lijar a máquina",
+    "cureTime": "Lijar a bajas RPM (3,500–5,500 OPM) con aspiración o agua",
+    "recommendedFor": "Mesas río, bandejas, tablas de corte, joyería y nivelación de coladas",
+    "safetyAlert": "Usar siempre mascarilla P2/P3 y aspiración directa: el polvo de epoxi fino es irritante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1558,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lija se emboza o forma bolitas pegajosas ('pilling') sobre la resina epoxi por dos razones térmicas y químicas: lijar antes de que la resina alcance su curado mecánico completo (5 a 7 días, aunque ya esté dura al tacto a las 24 h), o superar la temperatura de transición vítrea (45–60 °C) por fricción al usar demasiadas RPM y apretar la lijadora. La solución es esperar el curado total, bajar velocidad y usar malla abierta (Mirka Abranet) con aspiración o lija al agua.",
+  "comparisonTable": {
+    "caption": "Causas del embozamiento de la lija en resina epoxi y solución técnica inmediata",
+    "headers": [
+      "Síntoma en el disco de lija",
+      "Causa raíz física/química",
+      "Solución inmediata en taller"
+    ],
+    "rows": [
+      [
+        "Bolitas blancas pegajosas soldadas al grano",
+        "Fricción excesiva (> 55 °C) que reblandece el epoxi (Tg)",
+        "Bajar RPM al mínimo-medio, no apretar y mover rápido"
+      ],
+      [
+        "Lija empastada en 10 segundos en pieza nueva",
+        "Resina aún semicurada (solo 24–48 h) o mal pesada",
+        "Esperar 5–7 días a 22 °C antes de lijar a máquina"
+      ],
+      [
+        "Polvo apelmazado en círculos sobre papel cerrado",
+        "Abrasivo de papel sin salida de polvo ni aspiración",
+        "Cambiar a malla abierta (Mirka Abranet) + aspirador"
+      ],
+      [
+        "Pasta grisácea que raya la superficie al pulir",
+        "Falta de lubricación en granos finos (P600+)",
+        "Lijar en húmedo con agua y gota de jabón neutro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mirka Abranet Discos de Malla Abrasiva (125 mm / 150 mm)",
+      "badge": "Antiembozamiento Definitivo",
+      "bestFor": "Lijar mesas río y bandejas en seco (P80–P400) sin que el polvo de resina forme bolas",
+      "mixRatio": "Malla de poliamida con miles de micro-orificios",
+      "maxPour": "Compatible con cualquier lijadora roto-orbital Velcro",
+      "cureTime": "Dura 3 a 5 veces más que un disco de papel tradicional",
+      "priceRange": "22–34 € / $24–$36 (caja o surtido)",
+      "keySpecs": [
+        "Estructura de malla abierta con extracción total de polvo en toda la superficie",
+        "Grano de óxido de aluminio de corte frío constante",
+        "Se recomienda usar con protector de plato (pad saver) para cuidar el Velcro"
+      ],
+      "pros": [
+        "Evita la acumulación de calor y el embozamiento por fricción al evacuar la viruta al instante",
+        "Reduce casi a cero el polvo en suspensión si conectas un aspirador de taller",
+        "Elimina las rayas en espiral ('colas de cochino') provocadas por pegotes de resina en el disco"
+      ],
+      "cons": [
+        "Obligatorio usar un protector de plato fino para no quemar los ganchos de la lijadora",
+        "Coste por disco más alto que el papel barato, aunque rinde mucho más"
+      ],
+      "analysis": "Quien ha lijado una mesa río con discos de papel convencionales de 8 agujeros sabe lo frustrante que es cambiar de disco cada dos minutos porque se forman 'píldoras' duras de resina derretida que rayan todo el tablero. Mirka Abranet resuelve este problema de raíz gracias a su soporte de malla tejida: toda la superficie del disco es permeable al aire del aspirador. En cuanto el grano corta una partícula de epoxi, el flujo de aire la succiona hacia el aspirador antes de que pueda calentarse y pegarse al abrasivo.",
+      "queryES": "Mirka Abranet 125mm discos malla resina",
+      "queryUS": "Mirka Abranet 5 inch mesh sanding discs"
+    },
+    {
+      "name": "Bosch GEX 125-1 AE Lijadora Excéntrica con Control de Velocidad",
+      "badge": "Lijadora Fiable con Dial RPM",
+      "bestFor": "Controlar la velocidad baja (7,500–9,000 OPM) para no derretir la resina epoxi al lijar",
+      "mixRatio": "Potencia 250 W / Plato 125 mm / Órbita 2,5 mm",
+      "maxPour": "Apta para nivelación fina y acabado de tableros",
+      "cureTime": "Incluye rueda selectora de 6 velocidades",
+      "priceRange": "75–98 € / $80–$105",
+      "keySpecs": [
+        "Regulador electrónico de velocidad imprescindible para plásticos y epoxi",
+        "Órbita de 2,5 mm equilibrada entre arranque y acabado fino",
+        "Sistema microfiltro y toma directa para aspirador"
+      ],
+      "pros": [
+        "Permite bajar las revoluciones para mantener fría la superficie de resina",
+        "Ligera y ergonómica para trabajar sin presionar con el peso del cuerpo",
+        "Excelente relación calidad-precio para talleres domésticos"
+      ],
+      "cons": [
+        "El depósito microfiltro incluido es pequeño: en resina conviene conectar aspirador externo",
+        "Para desbastar grandes mesas de 2,5 metros una máquina de 150 mm avanza más rápido"
+      ],
+      "analysis": "Muchas lijadoras baratas de bricolaje giran siempre a una única velocidad máxima fija (12,000 OPM). Sobre madera eso funciona bien, pero sobre resina epoxi esa velocidad genera calor instantáneo que ablanda el polímero. La Bosch GEX 125-1 AE incorpora un dial de 6 velocidades que te permite trabajar en el nivel 2 o 3 para mantener la resina fría, logrando un corte limpio sin embozar los discos.",
+      "queryES": "Bosch GEX 125 1 AE lijadora excentrica",
+      "queryUS": "Bosch random orbit sander variable speed 5 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-fisica-del-embozamiento-transicion-vitrea",
+      "heading": "La física detrás del problema: temperatura de transición vítrea (Tg)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la madera, que es una fibra rígida que se convierte en serrín seco al lijarse, la resina epoxi es un polímero termoestable con una temperatura de transición vítrea (Tg) relativamente baja: entre 45 °C y 65 °C en la mayoría de resinas de colada artística.",
+        "Cuando superas esa temperatura por la fricción de la lija, la resina no se funde como la cera, pero pasa de estado vítreo duro a un estado gomoso y pegajoso. En ese instante, el polvo fino de epoxi se suelda entre los granos abrasivos formando pequeños grumos duros. Esos grumos girando a miles de revoluciones por minuto actúan como piedras que aran surcos profundos en tu mesa mientras la lija deja de cortar."
+      ],
+      "bullets": [
+        "Resinas deep pour de curado lento suelen tener una Tg más baja (~45–50 °C) y se embozan más fácil si se calientan.",
+        "La presión excesiva con las manos multiplica el calor sin acelerar el lijado.",
+        "Lijar en el mismo sitio más de 3 segundos dispara la temperatura superficial."
+      ],
+      "callout": {
+        "label": "Test del Tacto en Caliente",
+        "text": "Pasa el dorso de la mano sin guante por la zona que acabas de lijar: si la notas tibia o caliente (> 40 °C), para inmediatamente, deja enfriar 2 minutos y baja la velocidad de la lijadora."
+      }
+    },
+    {
+      "id": "curado-al-tacto-vs-curado-mecanico-real",
+      "heading": "Curado al tacto vs curado mecánico total: cuándo empezar a lijar",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de lijas empastadas en principiantes es la impaciencia. Una resina estándar permite desmoldar a las 24 horas (y una deep pour a las 48–72 horas), pero en ese punto la reticulación química solo ha completado entre el 70% y el 80% de su dureza final.",
+        "Si metes una lijadora a las 24 horas, la resina todavía conserva cierta elasticidad interna y se desgarra en virutas pegajosas. Respeta siempre el tiempo de curado mecánico completo indicado en la ficha técnica: por regla general, espera de 5 a 7 días a 21–24 °C (o incluso 10 días en coladas gruesas de mesa río en invierno) antes de empezar a lijar a máquina."
+      ]
+    },
+    {
+      "id": "cinco-reglas-para-lijar-en-frio-sin-embozar",
+      "heading": "Cinco reglas prácticas para lijar resina epoxi en frío y sin embozar",
+      "level": 2,
+      "paragraphs": [
+        "1) Usa siempre malla abrasiva abierta (tipo Mirka Abranet) conectada a un aspirador para los granos secos (P80 a P400). El flujo constante de aire refrigera la superficie y evacua la viruta al instante.",
+        "2) Reduce la velocidad de tu lijadora roto-orbital al 40–50% de su potencia máxima y muévela de forma continua en pasadas solapadas sin apretar hacia abajo. 3) A partir de grano P500–P600, cambia a lijado en húmedo pulverizando agua con una gota de lavavajillas neutro: el agua disipa el 100% del calor por fricción y mantiene limpio el disco. 4) Limpia los discos con una goma limpiadora de lijas (crepe de caucho) en cuanto veas el primer punto blanco. 5) Si tienes que quitar más de 1 mm de grosor, no lo hagas con lija: usa primero una fresadora con puente nivelador."
+      ],
+      "bullets": [
+        "Granos P80–P400: seco con malla abierta + aspiración + velocidad media-baja.",
+        "Granos P500–P3000: húmedo con agua + jabón neutro + discos de espuma.",
+        "Cambia el disco en cuanto pierda corte: insistir con un disco gastado solo genera calor."
+      ]
+    },
+    {
+      "id": "que-hacer-si-la-resina-sigue-blanda-tras-una-semana",
+      "heading": "Qué hacer si la resina sigue blanda y emboza tras 7 días",
+      "level": 2,
+      "paragraphs": [
+        "Si ha pasado una semana entera a más de 20 °C y al pasar una lija P180 a mano la resina sigue dejando pasta blanda en lugar de polvo seco y blanco, el problema ya no es la fricción: es un error de mezcla o proporción química.",
+        "Cuando falta endurecedor o no se rascó bien el fondo del vaso, las cadenas de epoxi no cierran la red y jamás alcanzarán dureza lijable. En ese caso, intenta primero un post-curado térmico suave (40–45 °C durante 12 horas); si tras enfriarse sigue blanda, la única solución profesional es raspar la zona afectada y verter una capa nueva bien pesada encima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué abrasivos comprar para no volver a tirar discos de lija",
+    "paragraphs": [
+      "Deja de comprar paquetes gigantes de discos de papel rojo o amarillo baratos sin malla para lijar resina epoxi: aunque el disco cueste la mitad, gastarás cinco veces más unidades y arruinarás el acabado con arañazos profundos.",
+      "Invierte en una caja surtida de malla abrasiva Mirka Abranet (P120, P180, P240, P320, P400) junto con un protector de plato, y combínala con una lijadora excéntrica de velocidad variable como la Bosch GEX 125-1 AE o equivalente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué salen rayas en forma de cola de cochino (espirales) al lijar resina?",
+      "answer": "Esas marcas circulares profundas ocurren casi siempre porque un grumo de resina derretida se ha quedado pegado en el disco de lija embozado, o porque pasaste de un grano grueso (P120) a uno demasiado fino (P320) sin pasar por P180 y P240."
+    },
+    {
+      "question": "¿Se puede limpiar un disco de lija embozado con resina o hay que tirarlo?",
+      "answer": "Si el embozamiento es polvo seco apelmazado, puedes limpiarlo en segundos pasando una barra limpiadora de caucho natural mientras gira la lijadora. Si la resina se derritió por calor y se soldó al grano, el disco ya no sirve y debes sustituirlo para no rayar la pieza."
+    },
+    {
+      "question": "¿Es mejor lijar resina epoxi en seco o al agua?",
+      "answer": "Lo más eficiente es combinar ambos métodos: lija en seco con malla abierta y aspirador desde P80 hasta P320–P400 para nivelar rápido y ver bien las imperfecciones, y pasa a lijado en húmedo con agua desde P500 hasta P3000 para evitar el calor y preparar el pulido."
+    }
+  ],
+  "relatedSlugs": [
+    "dremel-3000-4000-lijar-pulir-resina-analisis",
+    "como-lijar-cantos-y-gotas-debajo-bandeja-resina",
+    "rubio-monocoat-oil-plus-2c-mesas-rio-analisis",
+    "como-instalar-patas-insertos-roscados-mesa-rio"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 299,
+  "slug": "epodex-pro-vs-epodex-pro-plus",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Epodex PRO vs Epodex PRO+: Diferencias Clave",
+  "metaDescription": "Cuándo basta con Epodex PRO (hasta 2 cm) y cuándo es obligatorio saltar a Epodex PRO+ (hasta 5–10 cm) para evitar grietas.",
+  "primaryKeyword": "epodex pro vs epodex pro plus",
+  "secondaryKeywords": [
+    "epodex pro vs epodex pro plus amazon",
+    "epodex pro vs epodex pro plus opiniones",
+    "Epodex PRO ficha tecnica",
+    "precio epodex pro vs epodex pro plus"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Epodex PRO vs Epodex PRO+ en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Epodex PRO",
+    "Epodex PRO+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "2:1 en peso (100:50) en ambas",
+    "maxPourThickness": "2 cm (PRO) vs 5–10 cm (PRO+)",
+    "cureTime": "24h (PRO) vs 48–72h (PRO+)",
+    "recommendedFor": "Joyería/encimeras (PRO) y mesas río/bloques profundos (PRO+)",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 durante mezcla y lijado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1395,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave entre Epodex PRO y Epodex PRO+ está en el espesor máximo por colada y la velocidad de curado: elige Epodex PRO para capas de hasta 2 cm, joyería, posavasos y recubrimientos donde quieres desmoldar en 24 horas. Elige Epodex PRO+ exclusivamente cuando necesites verter entre 3 y 10 cm de golpe en mesas río o bloques gruesos sin que la resina hierva o se agriete.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Epodex PRO frente a Epodex PRO+",
+    "headers": [
+      "Parámetro",
+      "Epodex PRO",
+      "Epodex PRO+",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Espesor máximo por vertido",
+        "Hasta 2 cm",
+        "5 cm (verano/ancho) a 10 cm (templado)",
+        "PRO+ admite 3x–5x más grosor"
+      ],
+      [
+        "Proporción de mezcla (peso)",
+        "2:1 (100 g A + 50 g B)",
+        "2:1 (100 g A + 50 g B)",
+        "Idéntica"
+      ],
+      [
+        "Viscosidad de la mezcla",
+        "Media-baja (~600 mPa·s)",
+        "Muy baja (~250–350 mPa·s)",
+        "PRO+ es casi líquida como agua"
+      ],
+      [
+        "Tiempo de trabajo (pot life)",
+        "45 minutos a 22 °C",
+        "3–5 horas a 22 °C",
+        "PRO+ tarda mucho más en gelificar"
+      ],
+      [
+        "Tiempo de desmolde",
+        "24 horas",
+        "48–72 horas",
+        "PRO es 2–3 veces más rápida"
+      ],
+      [
+        "Curado mecánico total",
+        "7 días",
+        "7–14 días según volumen",
+        "PRO+ requiere más paciencia"
+      ],
+      [
+        "Precio aproximado por kilo",
+        "18–24 €/kg",
+        "22–28 €/kg",
+        "PRO es algo más económica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epodex PRO",
+      "badge": "Rápida hasta 2 cm",
+      "bestFor": "Posavasos, bandejas, joyería, recubrimiento de mesas y capas hasta 2 cm",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24h desmolde / 7 días total",
+      "priceRange": "25–38 € / $28–$42",
+      "keySpecs": [
+        "Sistema 2:1 en peso con estabilizadores UV reforzados",
+        "Desmolde limpio en 24 horas a 22 °C",
+        "Viscosidad equilibrada para moldes medianos y recubrimientos"
+      ],
+      "pros": [
+        "Permite desmoldar al día siguiente, agilizando la producción artesanal",
+        "Sirve tanto para capas finas de 2 mm en encimeras como para moldes de hasta 2 cm",
+        "Excelente relación calidad-precio con alta protección anti-amarilleamiento"
+      ],
+      "cons": [
+        "Si se vierte a más de 2,5 cm en masa grande sufre exotermia y puede rajar o amarillear",
+        "Menor tiempo abierto si quieres hacer diseños metálicos muy lentos en ríos"
+      ],
+      "analysis": "Epodex PRO es la resina multiusos de alta transparencia dentro del catálogo alemán. Su gran virtud es la rapidez combinada con claridad óptica: a las 24 horas ya puedes desmoldar posavasos, llaveros, bandejas o capas espejo de mesas sin esperar tres días. Soporta hasta 2 cm por colada en moldes de volumen moderado, lo que cubre la inmensa mayoría de proyectos de manualidades y recubrimientos de madera. Además, su viscosidad media-baja evita que las micas se hundan todas de golpe al fondo del molde, algo que sí ocurre en resinas ultrabajas como la versión PRO+.",
+      "queryES": "Epodex PRO resina epoxi",
+      "queryUS": "Epodex PRO epoxy resin"
+    },
+    {
+      "name": "Epodex PRO+",
+      "badge": "Colada Profunda 5-10 cm",
+      "bestFor": "Mesas río, bloques decorativos, lámparas y encapsulados de 3 a 10 cm",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "5–10 cm por colada",
+      "cureTime": "48–72h desmolde / 10 días total",
+      "priceRange": "34–95 € / $38–$105",
+      "keySpecs": [
+        "Viscosidad ultrabaja para desgasificación espontánea sin bomba de vacío",
+        "Reacción exotérmica controlada para coladas de varios litros",
+        "Mantiene la proporción 2:1 en peso"
+      ],
+      "pros": [
+        "Evita grietas internas, contracción brusca y hervido en mesas río profundas",
+        "Prácticamente cero microburbujas en encapsulados complejos de flores o madera",
+        "Elimina la necesidad de hacer múltiples capas con líneas de unión visibles"
+      ],
+      "cons": [
+        "No sirve para recubrimientos finos de 1–3 mm porque tarda días en curar y queda blanda",
+        "Exige mantener el taller a 20–24 °C constantes durante 72 horas"
+      ],
+      "analysis": "Epodex PRO+ está diseñada para un único propósito donde Epodex PRO fracasa por física química: disipar el calor en grandes volúmenes de resina. Al tener un endurecedor mucho más lento y una viscosidad casi acuosa, permite verter ríos de 4 a 8 cm entre tablones de madera en una sola sesión, dejando que el aire atrapado suba lentamente durante horas sin quedar congelado. Sin embargo, usar PRO+ en un posavasos fino de 5 mm o en un recubrimiento de 2 mm es contraproducente: al no generar masa térmica suficiente, puede tardar cinco días en endurecer y acumular polvo.",
+      "queryES": "Epodex PRO+ resina epoxi colada profunda",
+      "queryUS": "Epodex PRO+ deep pour epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-pasa-si-viertes-epodex-pro-a-5-cm",
+      "heading": "Por qué no puedes usar Epodex PRO a 5 cm ni Epodex PRO+ a 2 mm",
+      "level": 2,
+      "paragraphs": [
+        "El polimerizado de la resina epoxi es una reacción exotérmica: cuanto mayor es el volumen concentrado, más calor genera, y ese calor acelera aún más la reacción en un círculo vicioso. Si viertes Epodex PRO (limitada a 2 cm) en un molde de 5 cm de profundidad, la mezcla puede superar los 120 °C en 40 minutos, humear, amarillear al instante y partirse por choque térmico.",
+        "En el extremo opuesto, Epodex PRO+ necesita masa para generar la temperatura mínima de curado. Si la extiendes en una capa de 2 mm sobre un cuadro, el calor se disipa al ambiente demasiado rápido y la película puede quedarse gomosa o pegajosa durante días."
+      ],
+      "bullets": [
+        "Capa de 1 mm a 2 cm = Epodex PRO (o Epodex ECO si va pigmentada hasta 1 cm).",
+        "Colada de 2,5 cm a 10 cm = Epodex PRO+.",
+        "En verano (> 26 °C en taller), reduce el espesor máximo de PRO+ a 5 cm para mayor seguridad."
+      ],
+      "callout": {
+        "label": "Alerta Térmica",
+        "text": "Si haces una mesa río grande en verano con Epodex PRO+, usa ventiladores suaves alrededor del molde para disipar el calor durante las primeras 24 horas."
+      }
+    },
+    {
+      "id": "efecto-en-pigmentos-y-micas-metalicas",
+      "heading": "Comportamiento con pigmentos metálicos y flores secas",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de viscosidad entre ambas afecta directamente a cómo se comportan los pigmentos. En Epodex PRO+, al ser tan líquida y tardar horas en espesar, los polvos de mica metálica tienden a crear remolinos tridimensionales lentos y parte del pigmento pesado puede decantar hacia el fondo si añades demasiado.",
+        "Para encapsular flores secas enteras en bloques de 5 cm, PRO+ es muy superior porque no aplasta los pétalos ni atrapa burbujas en los pliegues. Para posavasos finos con efecto mármol donde quieres fijar las vetas rápido, Epodex PRO da mayor control."
+      ]
+    },
+    {
+      "id": "como-combinar-pro-y-pro-plus-en-una-mesa-rio",
+      "heading": "Cómo combinar ambas en una mesa río profesional",
+      "level": 2,
+      "paragraphs": [
+        "Los carpinteros que trabajan con Epodex suelen comprar botes de los dos modelos para un mismo tablero. Primero aplican una mano fina de Epodex PRO con brocha sobre los cantos vivos de la madera para sellar los poros en 24 horas.",
+        "Después vierten el río central de 4 o 5 cm de grosor con Epodex PRO+, esperan 72 horas a que cure firme, fresan y lijan todo el conjunto plano, y si quieren un acabado espejo sobre la madera y la resina, aplican una capa fina final de 2 mm con Epodex PRO."
+      ]
+    },
+    {
+      "id": "coste-y-rendimiento-comparado",
+      "heading": "Diferencia de precio y cálculo de consumo",
+      "level": 2,
+      "paragraphs": [
+        "Epodex PRO+ suele costar entre un 15 % y un 25 % más por kilo que Epodex PRO debido a la formulación de su endurecedor de baja exotermia. No obstante, en una colada profunda de 5 cm resulta más rentable que intentar hacer tres capas de 1,7 cm con PRO (ahorras tiempo, lijado entre capas y evitas marcas horizontales visibles).",
+        "Recuerda que ambas comparten una densidad aproximada de 1,12 g/cm³ y la misma proporción 2:1 en peso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para elegir entre Epodex PRO y Epodex PRO+",
+    "paragraphs": [
+      "Mide siempre la profundidad real de tu molde o el grosor del tablón antes de hacer clic en comprar. Si tus piezas tienen menos de 2 cm de grosor (joyería, posavasos, bandejas, recubrimiento de encimeras o cuadros), Epodex PRO es la elección indiscutible: cuesta menos, cura en 24 horas y tiene la viscosidad adecuada para trabajar pigmentos y efecto domo sin esperas eternas.",
+      "Salta a Epodex PRO+ única y exclusivamente cuando el grosor continuo supere los 2,5 cm —como en mesas río de madera maciza, lámparas de bloque, pirámides grandes o ramos de novia encapsulados— y dispongas de un espacio estable a 20–24 °C donde la pieza pueda curar tranquila durante 3 días sin polvo ni corrientes frías."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer una colada de 4 cm con Epodex PRO vertiendo en dos capas de 2 cm?",
+      "answer": "Técnicamente sí, vertiendo la primera capa de 2 cm, esperando unas 8–10 horas a que gelifique firme (sin curar del todo) y vertiendo la segunda capa de 2 cm. Sin embargo, puede quedar una tenue línea de unión lateral visible al trasluz; para un bloque limpio sin juntas es mejor usar Epodex PRO+."
+    },
+    {
+      "question": "¿Epodex PRO+ sirve para hacer posavasos de 7 mm de espesor?",
+      "answer": "No es recomendable. Con solo 7 mm de espesor, Epodex PRO+ no genera suficiente calor interno para polimerizar a ritmo normal, tardará varios días en endurecer y puede quedar demasiado flexible al desmoldar. Para posavasos usa Epodex PRO."
+    },
+    {
+      "question": "¿Las dos tienen la misma protección contra el amarilleamiento?",
+      "answer": "Sí, ambas incorporan estabilizadores UV avanzados dentro de la gama PRO de Epodex. De hecho, en bloques gruesos, PRO+ amarillea mucho menos que PRO precisamente porque evita el sobrecalentamiento interno durante el curado."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-amarillea-la-resina-epoxi-filtros-uv-hals",
+    "resina-epoxi-porcelanato-liquido-suelos",
+    "como-trabajar-resina-epoxi-en-invierno-frio",
+    "resina-epoxi-curado-rapido-produccion-artesanal"
+  ]
+}

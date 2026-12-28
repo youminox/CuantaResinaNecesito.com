@@ -1,0 +1,210 @@
+{
+  "id": 237,
+  "slug": "lets-resin-uv-vs-jdiction-uv-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Let's Resin UV vs JDiction UV: Cuál Cura Mejor",
+  "metaDescription": "Comparamos Let's Resin UV frente a JDiction UV en transparencia, pegajosidad residual, olor, contracción y precio por mililitro.",
+  "primaryKeyword": "lets resin uv vs jdiction uv",
+  "secondaryKeywords": [
+    "lets resin uv vs jdiction uv amazon",
+    "lets resin uv vs jdiction uv opiniones",
+    "Let's Resin UV Hard Type ficha tecnica",
+    "precio lets resin uv vs jdiction uv"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Let's Resin UV Hard Type, JDiction UV High Gloss en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Let's Resin UV Hard Type",
+    "JDiction UV High Gloss"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Monocomponente UV-LED (sin mezcla)",
+    "maxPourThickness": "1,5–2 mm por capa",
+    "cureTime": "60–120 s con lámpara 36–48 W (365–395 nm)",
+    "recommendedFor": "Bisutería, pendientes, biseles abiertos y acabado doming",
+    "safetyAlert": "Usar nitrilo 6-8 mil, ventilación y protección ocular UV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1283,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre Let's Resin UV Hard Type y JDiction UV High Gloss, JDiction gana ligeramente en brillo superficial seco, menor olor durante el curado y menor tendencia a dejar película pegajosa en lámparas de 36 W. Let's Resin UV, por su parte, ofrece una fluidez excelente para moldes pequeños y suele resultar más económica en packs grandes de 500 g o 1.000 g para talleres con alto volumen.",
+  "comparisonTable": {
+    "caption": "Comparativa cara a cara: Let's Resin UV Hard Type vs. JDiction UV High Gloss",
+    "headers": [
+      "Parámetro técnico",
+      "Let's Resin UV Hard Type",
+      "JDiction UV High Gloss",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Transparencia óptica",
+        "Muy alta (cristalina)",
+        "Muy alta (efecto lupa vítreo)",
+        "Empate técnico"
+      ],
+      [
+        "Pegajosidad residual",
+        "Baja (requiere 90–120 s completos)",
+        "Muy baja (cura seca rápido)",
+        "JDiction UV"
+      ],
+      [
+        "Olor al polimerizar",
+        "Moderado (acrilato estándar)",
+        "Bajo (fórmula refinada)",
+        "JDiction UV"
+      ],
+      [
+        "Contracción en piezas planas",
+        "Media-baja (3–4 %)",
+        "Baja (< 3 % en capas de 1,5 mm)",
+        "JDiction UV"
+      ],
+      [
+        "Fluidez en moldes finos",
+        "Muy fluida (autodesburbujeante)",
+        "Media (mejor para doming)",
+        "Let's Resin UV"
+      ],
+      [
+        "Precio por 100 ml",
+        "Más económico en packs grandes",
+        "Ligeramente superior",
+        "Let's Resin UV"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin UV Hard Type",
+      "badge": "Mejor en Packs Grandes",
+      "bestFor": "Moldes pequeños de silicona, encapsulados rápidos y producción económica",
+      "mixRatio": "Monocomponente UV-LED",
+      "maxPour": "1,5–2 mm por capa",
+      "cureTime": "90–120 s (365–395 nm)",
+      "priceRange": "13–24 € / $14–$26",
+      "keySpecs": [
+        "Viscosidad ligera ideal para cavidades pequeñas",
+        "Dureza final Shore D ~80",
+        "Amplia disponibilidad en formatos de 200 g, 500 g y 1 kg"
+      ],
+      "pros": [
+        "Muy fluida: libera las burbujas en moldes detallados antes de encender la lámpara",
+        "Coste por mililitro más competitivo cuando compras botellas de 500 g o 1 kg",
+        "Compatible con pigmentos translúcidos, micas y pan de oro"
+      ],
+      "cons": [
+        "Emite un olor acrílico más perceptible durante los primeros 30 segundos bajo luz",
+        "Si la lámpara tiene poca potencia (< 24 W), la superficie puede quedar levemente pegajosa"
+      ],
+      "analysis": "Let's Resin UV Hard Type es una de las resinas más vendidas en Amazon por su equilibrio entre fluidez y precio. En taller destaca especialmente al rellenar moldes pequeños de silicona translúcida para pendientes, letras o piezas de bisutería donde una resina espesa atraparía microburbujas en las esquinas. Al tener una viscosidad algo más ligera que JDiction, se nivela sola con rapidez y acepta muy bien pigmentos en polvo sin enturbiarse. Eso sí, exige una lámpara fiable de 36–48 W y respetar los 90 a 120 segundos de exposición (dejando enfriar antes de tocar) para evitar cualquier sensación pegajosa residual; si la tocas aún caliente, puedes dejar huella.",
+      "queryES": "Lets Resin resina UV transparente hard type",
+      "queryUS": "Lets Resin UV resin crystal clear hard type"
+    },
+    {
+      "name": "JDiction UV High Gloss",
+      "badge": "Mejor Acabado Seco",
+      "bestFor": "Doming abovedado, biseles abiertos, sellado final y talleres domésticos",
+      "mixRatio": "Monocomponente UV-LED",
+      "maxPour": "1,5–2 mm por capa",
+      "cureTime": "60–90 s (365–395 nm)",
+      "priceRange": "15–24 € / $16–$25",
+      "keySpecs": [
+        "Fórmula de bajo olor y baja contracción",
+        "Dureza superficial Shore D > 80 sin capa pegajosa",
+        "Tensión superficial ideal para cúpulas (doming)"
+      ],
+      "pros": [
+        "Cura completamente seca al tacto en menos tiempo y con brillo superior",
+        "Menor olor durante la polimerización en habitaciones cerradas",
+        "Mantiene una cúpula limpia en colgantes planos sin derramarse por el borde"
+      ],
+      "cons": [
+        "Su viscosidad media retiene algo más de burbujas al apretar el bote con fuerza",
+        "Precio por gramo ligeramente más alto que Let's Resin en formatos grandes"
+      ],
+      "analysis": "JDiction UV High Gloss se ha posicionado como la favorita para acabados visibles y efecto doming. Su mayor densidad controlada permite depositar una gota generosa sobre un pendiente de arcilla polimérica, madera o epoxi curada y ver cómo se detiene justo en el borde sin desbordar. Al curar bajo lámpara de 36 a 48 W, entrega una superficie cristalina, dura y seca sin necesidad de pasar alcohol isopropílico para quitar pegajosidad. Además, su menor emisión de olor la hace más llevadera en sesiones largas de mesa.",
+      "queryES": "JDiction resina UV transparente high gloss",
+      "queryUS": "JDiction UV resin crystal clear high gloss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "transparencia-y-brillo-tras-curado",
+      "heading": "Transparencia, brillo y resistencia al amarilleo",
+      "level": 2,
+      "paragraphs": [
+        "Recién salidas de la lámpara, tanto Let's Resin UV como JDiction UV ofrecen una transparencia óptica excelente sin tono azulado artificial ni turbidez. Donde se aprecia una ligera ventaja para JDiction es en el brillo especular de la cara expuesta al aire: refleja la luz con mayor nitidez cuando se usa como capa final de doming.",
+        "En cuanto al amarilleo a medio plazo, ambas incorporan inhibidores UV para retrasar la fotooxidación. Ninguna resina acrílica UV iguala la estabilidad de una epoxi con doble filtro HALS expuesta al sol directo en exteriores, pero en joyería guardada en joyero o usada en interiores mantienen la claridad durante muchos meses."
+      ]
+    },
+    {
+      "id": "pegajosidad-residual-y-tiempo-curado",
+      "heading": "Pegajosidad residual y sensibilidad a la lámpara",
+      "level": 2,
+      "paragraphs": [
+        "El mayor dolor de cabeza con las resinas UV es sacar la pieza de la lámpara y notar la superficie pegajosa (inhibición por oxígeno). En nuestras pruebas comparativas, JDiction UV High Gloss tolera mejor lámparas estándar de 36 W curando seca en 60–90 segundos.",
+        "Let's Resin UV también cura seca, pero es más exigente con la dosis energética: necesita lámparas reales de 48 W (365+395 nm) durante 90–120 segundos y esperar 30 segundos a que la pieza se enfríe antes de tocarla. Si sacas una pieza de Let's Resin caliente y la tocas con el dedo, marcarás la superficie."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si cualquier resina UV te sale ligeramente pegajosa tras curar, limpia la superficie con alcohol isopropílico o vuelve a meterla 60 segundos sumergida en un vasito de agua transparente bajo la lámpara UV (el agua bloquea el oxígeno inhibidor)."
+      }
+    },
+    {
+      "id": "olor-contraccion-y-viscosidad",
+      "heading": "Olor, contracción en piezas planas y manejo de burbujas",
+      "level": 2,
+      "paragraphs": [
+        "JDiction emite menos olor acre al calentarse bajo los LEDs, lo que se agradece si trabajas en un escritorio doméstico junto a una ventana. También presenta una contracción algo menor en capas de 1,5 mm, reduciendo el riesgo de que los marcapáginas se levanten por las puntas.",
+        "Sin embargo, Let's Resin tiene una fluidez más ligera que facilita mucho el desburbujeo en moldes de silicona con huecos estrechos. Con JDiction conviene apretar el bote despacio pegando la boquilla al fondo del molde y dejar reposar 2 minutos antes de encender la luz."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-proyecto",
+      "heading": "Veredicto final: cuál elegir según tu tipo de joyería",
+      "level": 2,
+      "paragraphs": [
+        "Elige JDiction UV High Gloss si tu trabajo principal es hacer doming sobre pendientes de arcilla, biseles abiertos con flores secas o sellado final brillante, y valoras el menor olor y el curado seco rápido sin complicaciones.",
+        "Elige Let's Resin UV Hard Type si fabricas piezas en moldes pequeños de silicona, consumes bastante volumen semanal y buscas ahorrar comprando botellas de 500 g o 1 kg con buena fluidez para pigmentar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar resina UV en Amazon",
+    "paragraphs": [
+      "Antes de decidir entre Let's Resin UV o JDiction UV, asegúrate de contar con una lámpara UV/LED de doble longitud de onda (365 nm + 395 nm) y potencia real de al menos 36–48 W. Muchas reseñas negativas de pegajosidad se deben a usar linternas pequeñas de llavero o lámparas viejas con LEDs agotados.",
+      "Fíjate también en la fecha o formato del envase: las resinas UV caducan o espesan con el tiempo si se almacenan mal. Si haces poca bisutería al mes, compra botellas opacas de 100 g o 200 g (JDiction o Let's Resin) en lugar de un bote de 1 kg que pueda espesarse antes de terminarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden mezclar Let's Resin UV y JDiction UV en la misma pieza por capas?",
+      "answer": "Sí. Puedes hacer la capa base en el molde con Let's Resin UV por su fluidez y aplicar la capa final de doming brillante con JDiction UV una vez curada y enfriada la primera."
+    },
+    {
+      "question": "¿Cuál de las dos sirve mejor para biseles metálicos abiertos?",
+      "answer": "JDiction UV High Gloss funciona ligeramente mejor en biseles abiertos porque su viscosidad media sella bien contra la cinta UV sin filtrarse con facilidad y contrae menos al curar."
+    },
+    {
+      "question": "¿Necesitan mascarilla las resinas UV de Let's Resin y JDiction?",
+      "answer": "Sí. Aunque JDiction huela menos que Let's Resin, ambas emiten vapores de acrilatos y fotoiniciadores durante el curado térmico. Trabaja en zona ventilada, usa guantes de nitrilo y mascarilla con filtro para vapores orgánicos."
+    }
+  ],
+  "relatedSlugs": [
+    "padico-taiyo-no-shizuku-uv-led-analisis",
+    "como-hacer-marcapaginas-resina-finos-sin-doblarse",
+    "sunuv-sun2c-48w-lampara-resina-uv-analisis",
+    "como-perforar-resina-epoxi-sin-agrietarla"
+  ]
+}

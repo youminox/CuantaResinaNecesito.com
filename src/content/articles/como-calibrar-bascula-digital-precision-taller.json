@@ -1,0 +1,205 @@
+{
+  "id": 178,
+  "slug": "como-calibrar-bascula-digital-precision-taller",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cómo Calibrar y Proteger tu Báscula Digital de la Resina",
+  "metaDescription": "Funda de film transparente sin afectar la tara, pesas de calibración y comprobación rápida con monedas de peso oficial.",
+  "primaryKeyword": "calibrar proteger bascula digital resina",
+  "secondaryKeywords": [
+    "calibrar proteger bascula digital resina guia",
+    "calibrar proteger bascula digital resina paso a paso",
+    "calibrar proteger bascula digital resina trucos",
+    "errores calibrar proteger bascula digital resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"calibrar proteger bascula digital resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Bonvoisin 5000g",
+    "My Weigh KD-8000"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Margen de error admisible en resina epoxi: < ±2% en peso",
+    "maxPourThickness": "Lotes pequeños (< 50 g) exigen báscula de 0,1 g o 0,01 g",
+    "cureTime": "Comprobación rápida de calibración en menos de 60 segundos",
+    "recommendedFor": "Todos los talleres de resina epoxi, joyería, mesas río y suelos",
+    "safetyAlert": "Nunca fuerces ni presiones el plato de acero al limpiar resina seca: dañas la célula de carga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1396,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger tu báscula digital sin alterar la precisión, envuélvela en una bolsa tipo zip transparente o film de cocina bien estirado por debajo del plato (sin que tense los bordes de la plataforma móvil) y pulsa TARA antes de pesar. Para comprobar si está calibrada al instante sin pesas de laboratorio, coloca monedas oficiales limpias: por ejemplo, una moneda de 1 euro pesa exactamente 7,50 g y un cuarto de dólar estadounidense 5,67 g.",
+  "comparisonTable": {
+    "caption": "Pesos oficiales de monedas comunes para verificar la calibración de tu báscula de taller",
+    "headers": [
+      "Moneda / Referencia",
+      "Peso oficial exacto",
+      "Combinación rápida (~50 g)",
+      "Tolerancia aceptable en báscula 0,1 g"
+    ],
+    "rows": [
+      [
+        "1 Euro (EUR)",
+        "7,50 gramos",
+        "10 monedas = 75,0 g",
+        "74,8 – 75,2 g"
+      ],
+      [
+        "2 Euros (EUR)",
+        "8,50 gramos",
+        "6 monedas = 51,0 g",
+        "50,8 – 51,2 g"
+      ],
+      [
+        "50 Céntimos (EUR)",
+        "7,80 gramos",
+        "5 monedas = 39,0 g",
+        "38,9 – 39,1 g"
+      ],
+      [
+        "1 Dólar / Nickel 5c (US)",
+        "5,00 gramos (Nickel 5c)",
+        "10 nickels = 50,0 g",
+        "49,8 – 50,2 g"
+      ],
+      [
+        "Quarter 25c (US)",
+        "5,67 gramos",
+        "10 quarters = 56,7 g",
+        "56,5 – 56,9 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin Báscula de Precisión 5000 g x 0,1 g",
+      "badge": "Precisión de Laboratorio",
+      "bestFor": "Joyeros y artesanos que necesitan 0,1 g de resolución en lotes pequeños y hasta 5 kg",
+      "mixRatio": "Resolución 0,1 g (capacidad máxima 5.000 g)",
+      "maxPour": "Plato amplio de acero inoxidable",
+      "cureTime": "Respuesta instantánea sin autoapagado agresivo",
+      "priceRange": "55–75 € / $50–$68",
+      "keySpecs": [
+        "Célula de carga con calibración externa paso a paso",
+        "Nivel de burbuja integrado y patas regulables para nivelar en mesa",
+        "Lectura estable en gramos, onzas y libras"
+      ],
+      "pros": [
+        "No redondea gramos enteros al dosificar cantidades pequeñas de endurecedor",
+        "Estabilidad excelente incluso al verter en hilo lento",
+        "Fácil de recalibrar con pesa patrón"
+      ],
+      "cons": [
+        "Más cara que una báscula de cocina convencional",
+        "El modelo de 5000 g suele ser justo para cubos de mesas río muy grandes (> 6 kg)"
+      ],
+      "analysis": "Cuando pesas un lote pequeño de 30 gramos de resina 100:50 (20 g A + 10 g B), una báscula de cocina que solo marca de 1 en 1 gramo puede introducir un error real de hasta el 10% en el endurecedor, dejando la pieza blanda para siempre. La Bonvoisin 5000 g con precisión de 0,1 g elimina esa incertidumbre y además incluye nivel de burbuja integrado: un detalle técnico clave porque una báscula inclinada 3 grados sobre una mesa irregular pesa de menos.",
+      "queryES": "Bonvoisin bascula precision 5000g 0.1g",
+      "queryUS": "Bonvoisin lab scale 5000g 0.1g"
+    },
+    {
+      "name": "My Weigh KD-8000 Báscula Digital con Protector de Pantalla",
+      "badge": "Favorita de Talleres",
+      "bestFor": "Uso diario rudo con resina epoxi gracias a su cubierta protectora antisalpicaduras incluida",
+      "mixRatio": "Capacidad 8.000 g x 1 g (muy rápida)",
+      "maxPour": "Apta para cubos grandes de mesas río",
+      "cureTime": "Sin autoapagado molesto cuando está enchufada o en modo continuo",
+      "priceRange": "48–65 € / $42–$58",
+      "keySpecs": [
+        "Incluye protector transparente abatible para teclado y pantalla",
+        "Modo porcentaje (%) útil para proporciones repetitivas",
+        "Funciona con pilas o adaptador de corriente"
+      ],
+      "pros": [
+        "Diseñada específicamente para resistir salpicaduras de líquidos y resinas",
+        "Permite desactivar el autoapagado automático para que no se apague a mitad del vertido",
+        "Plato de acero extraíble muy fácil de limpiar"
+      ],
+      "cons": [
+        "Resolución de 1 g (no recomendada para microlotes de menos de 40 g)",
+        "Requiere pesa de 500 g si necesitas recalibrarla manualmente"
+      ],
+      "analysis": "La My Weigh KD-8000 es un clásico en talleres de carpintería epoxi y jabonería porque resuelve dos pesadillas diarias: el autoapagado a los 60 segundos mientras buscas el bote de endurecedor, y los botones pegados por gotas de resina. Su protector transparente integrado sobre la pantalla y botones permite trabajar sin miedo a manchas, manteniendo una capacidad de 8 kg ideal para coladas medianas y grandes.",
+      "queryES": "My Weigh KD 8000 bascula digital",
+      "queryUS": "My Weigh KD 8000 digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-proteger-bascula-sin-afectar-la-tara",
+      "heading": "Cómo proteger tu báscula de gotas de resina sin falsear el peso",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi curada sobre los botones o filtrada por la rendija entre el plato y la carcasa puede inutilizar una báscula en una sola tarde. El truco más popular es envolver toda la báscula en film transparente o meterla dentro de una bolsa tipo zip grande, pero hay una regla crítica para no estropear la lectura: el plástico no puede quedar tenso sobre los bordes del plato de pesaje.",
+        "Si el film tira hacia abajo de las esquinas del plato o hace puente rígido entre el plato móvil y el cuerpo fijo de la báscula, absorberá parte del peso del vaso y te dará lecturas erróneas de 2 a 5 gramos. Mete la báscula holgada dentro de una bolsa transparente, dobla el sobrante por debajo sin tirar de la parte superior, enciéndela sobre una superficie plana y asegúrate de que al tocar suavemente el plato vuelve a 0,0 g exactos."
+      ],
+      "bullets": [
+        "Alternativa rápida: coloca un tapete de silicona fino centrado encima del plato y pulsa TARA.",
+        "Nunca raspes resina curada con cuchilla haciendo fuerza hacia abajo sobre el plato (doblas el sensor).",
+        "Si cae una gota fresca en el cuerpo plástico, límpiala al instante con alcohol isopropílico."
+      ],
+      "callout": {
+        "label": "Regla del Plato Flotante",
+        "text": "Antes de pesar el endurecedor, verifica que ni la bolsa protectora ni ningún cable toquen los laterales del plato de acero. Si la lectura oscila sola, recoloca la bolsa más holgada."
+      }
+    },
+    {
+      "id": "comprobacion-rapida-con-monedas-y-calibracion",
+      "heading": "Comprobación rápida con monedas y calibración con pesas patrón",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas esperar a que una colada quede blanda para sospechar de tu báscula. Una vez al mes (o tras cualquier golpe o traslado), comprueba su linealidad colocando monedas limpias de peso oficial. En Europa, 10 monedas de 1 euro deben marcar exactamente 75,0 gramos; en Estados Unidos, 10 monedas de 5 centavos (nickels) deben marcar 50,0 gramos exactos.",
+        "Si tu báscula desvía más de un 1–2% (por ejemplo marca 48,5 g en lugar de 50,0 g), es momento de ejecutar la calibración interna. Casi todas las básculas digitales entran en modo calibración manteniendo pulsado el botón MODE o CAL durante 3 segundos hasta que parpadea el peso patrón requerido (por ejemplo 100 g, 200 g o 500 g). Coloca la pesa de calibración certificada en el centro del plato y espera a que muestre PASS."
+      ]
+    },
+    {
+      "id": "por-que-se-descalibra-o-pesa-mal-una-bascula-en-taller",
+      "heading": "Cinco motivos ocultos por los que tu báscula pesa mal la resina",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una báscula recién calibrada puede dar proporciones desastrosas si se usa mal en el taller. El error más frecuente es apoyarla sobre un mantel blando, un tapete de silicona arrugado o una mesa coja: las cuatro patas de la báscula deben apoyar firmemente sobre una superficie rígida y nivelada.",
+        "Otro fallo habitual es dejar las pilas casi agotadas (el voltaje bajo altera la lectura de la célula de carga antes de que salga el aviso Lo), trabajar justo debajo de un ventilador o corriente de aire, o verter tan lento las últimas gotas de endurecedor que la función 'auto-zero tracking' de básculas de cocina baratas ignore incrementos de 0,2 g en 0,2 g."
+      ],
+      "bullets": [
+        "Cambia las pilas cada 6 meses o usa adaptador de corriente si el modelo lo permite.",
+        "Evita básculas de cocina con botones táctiles hipersensibles que se apagan si rozas la mesa.",
+        "Si necesitas pesar menos de 5 g de endurecedor, usa una mini báscula joyera de 0,01 g."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula y accesorios de calibración tener en el taller",
+    "paragraphs": [
+      "Lo ideal en un taller activo de resina es contar con dos básculas complementarias: una de precisión de 0,01 g o 0,1 g (como la Bonvoisin) para joyería, resinas UV pigmentadas y microlotes de menos de 100 gramos; y una báscula robusta de 5 a 10 kg (como la My Weigh KD-8000) para cubos grandes de mesas río o suelos.",
+      "Añade a tu carrito un juego económico de pesas de calibración cromadas (100 g + 200 g + 500 g) por menos de 12 euros; te permitirá recalibrar cualquier báscula del taller en segundos con total fiabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una botella de agua de 500 ml para calibrar mi báscula?",
+      "answer": "No es recomendable para calibración oficial, porque el envase de plástico pesa entre 12 y 20 gramos adicionales y el llenado industrial tiene tolerancias de varios mililitros. Usa pesas de calibración certificadas o, como comprobación rápida, un grupo de monedas limpias de peso oficial."
+    },
+    {
+      "question": "¿La báscula se estropea si la guardo en vertical en un cajón?",
+      "answer": "Guardar una báscula de pie o apilar objetos pesados encima del plato de pesaje somete a tensión constante a la célula de carga interna y puede descalibrarla o dañarla permanentemente. Guárdala siempre en horizontal y sin nada apoyado encima."
+    },
+    {
+      "question": "¿Por qué mi báscula tarda en reaccionar cuando echo resina gota a gota?",
+      "answer": "Muchas básculas domésticas llevan un filtro de estabilidad llamado 'auto-zero' pensado para evitar que la pantalla baile con el viento, pero que ignora adiciones muy lentas menores a 0,5 g. Para dosis mínimas, vierte en el vaso auxiliar o usa una báscula de laboratorio de 0,01 g."
+    }
+  ],
+  "relatedSlugs": [
+    "productos-de-resina-epoxi-mas-rentables-para-vender",
+    "bonvoisin-bascula-precision-5000g-resina-analisis",
+    "my-weigh-kd-8000-bascula-resina-analisis",
+    "como-convertir-proporcion-resina-volumen-a-peso"
+  ]
+}

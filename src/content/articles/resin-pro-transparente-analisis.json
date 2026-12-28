@@ -1,0 +1,233 @@
+{
+  "id": 17,
+  "slug": "resin-pro-transparente-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Resin Pro Transparente 100:60: Análisis y Opiniones",
+  "metaDescription": "Análisis a fondo de Resin Pro Transparente (100:60 en peso): transparencia, burbujas, grosor máximo, pros, contras y frente a Epodex.",
+  "primaryKeyword": "resin pro transparente analisis",
+  "secondaryKeywords": [
+    "resin pro transparente analisis amazon",
+    "resin pro transparente analisis opiniones",
+    "Resin Pro Transparente ficha tecnica",
+    "precio resin pro transparente analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Resin Pro Transparente, Resin Pro iCrystal, Epodex PRO en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Resin Pro iCrystal",
+    "Epodex PRO",
+    "Nazza Cristal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:60 en peso",
+    "maxPourThickness": "1,5 a 2 cm por colada",
+    "cureTime": "18–24 h desmolde / 7 días curado total",
+    "recommendedFor": "Bandejas, posavasos, recubrimientos de madera, suelos decorativos y joyería básica",
+    "safetyAlert": "Usar guantes de nitrilo 6-8 mil y respirador con filtros A2/6055 o 6001"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1661,
+  "requiresImage": true,
+  "image": "/images/articles/resin-pro-transparente-analisis.webp",
+  "imageAlt": "Capa autonivelante de resina epoxi transparente brillante aplicada sobre una bandeja de madera decorativa con reflejo espejo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Resin Pro Transparente (proporción 100:60 en peso) es la resina todoterreno más vendida en Amazon España para recubrimientos de madera, posavasos, bandejas y piezas de hasta 2 cm de grosor. Destaca por su autonivelado uniforme y dureza mecánica, aunque en piezas transparentes sin pigmento exige cuidar el batido lento porque su viscosidad media retiene más aire que la gama iCrystal.",
+  "comparisonTable": {
+    "caption": "Resin Pro Transparente frente a sus dos rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Proporción en peso",
+      "Viscosidad aprox.",
+      "Espesor máximo",
+      "Tiempo desmolde",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Resin Pro Transparente",
+        "100:60",
+        "~900 mPa·s",
+        "1,5–2 cm por capa",
+        "18–24 h",
+        "Todoterreno: recubrimientos, bandejas y moldes"
+      ],
+      [
+        "Resin Pro iCrystal",
+        "100:50 (2:1)",
+        "~600 mPa·s",
+        "2 cm por capa",
+        "24 h",
+        "Joyería cristalina y alto filtro UV"
+      ],
+      [
+        "Epodex PRO",
+        "100:50 (2:1)",
+        "~700 mPa·s",
+        "2 cm por capa",
+        "24 h",
+        "Superficies, arte fluido y moldes medianos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente (Fórmula Clásica 100:60)",
+      "badge": "Producto Analizado",
+      "bestFor": "Recubrimientos sobre madera, bandejas, posavasos y trabajos pigmentados",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "1,5–2 cm por capa",
+      "cureTime": "18–24 h desmolde / 7 días total",
+      "priceRange": "22–32 € (1,6 kg) / $26–$36",
+      "keySpecs": [
+        "Alta resistencia mecánica y brillo superficial tipo barniz cristal",
+        "Tiempo de trabajo manejable (35–40 minutos a 20 °C)",
+        "Compatible con pigmentos en pasta, micas y tintas al alcohol"
+      ],
+      "pros": [
+        "Autonivelado muy limpio sobre tableros, lienzos y bandejas sin formar cráteres",
+        "Excelente relación calidad-precio en formatos de 1,6 kg, 3,2 kg y 8 kg",
+        "Adherencia sobresaliente sobre madera lijada, hormigón y piedra porosa"
+      ],
+      "cons": [
+        "La proporción 100:60 es menos intuitiva de calcular mentalmente que una 2:1",
+        "Viscosidad media-alta que atrapa microburbujas si se mezcla con prisa o en invierno"
+      ],
+      "analysis": "Resin Pro Transparente lleva años liderando las ventas en Europa como resina multipropósito de grosor estándar. Su densidad media (~900 mPa·s a 20 °C) la hace especialmente cómoda para recubrir superficies planas, hacer efecto olas de mar con pistola de calor y llenar moldes de posavasos o bandejas sin que los pigmentos metálicos decanten demasiado rápido al fondo. Donde más brilla es en trabajos con color o sobre sustratos rígidos, porque su resistencia al rayado superficial tras 7 días de curado es notable (en torno a 80–82 Shore D). Sin embargo, en comparación con fórmulas más fluidas como iCrystal o Liquidissima, requiere precalentar ligeramente los envases al baño María en invierno y mezclar despacio durante 3 minutos para que no queden burbujas suspendidas. Además, su proporción 100:60 exige usar siempre báscula digital: por cada 100 gramos de componente A debes añadir exactamente 60 gramos de endurecedor B.",
+      "queryES": "resin pro transparente resina epoxi 100 60",
+      "queryUS": "resin pro transparent epoxy resin 100 60"
+    },
+    {
+      "name": "Resin Pro iCrystal (100:50)",
+      "badge": "Alternativa Cristalina",
+      "bestFor": "Joyería transparente sin pigmento y encapsulados botánicos",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días total",
+      "priceRange": "26–36 € (1,5 kg) / $30–$42",
+      "keySpecs": [
+        "Menor viscosidad (~600 mPa·s) para desgasificado rápido",
+        "Estabilizador UV reforzado para piezas expuestas a luz natural",
+        "Relación 2:1 en peso sencilla de dividir en micro-lotes"
+      ],
+      "pros": [
+        "Menos burbujas atrapadas en moldes de joyería y piezas transparentes",
+        "Retrasa el amarilleo bastante mejor que la gama transparente estándar",
+        "Cálculo de mezcla más cómodo (el endurecedor es la mitad del peso de la resina)"
+      ],
+      "cons": [
+        "Algo más cara por kilogramo que la fórmula Transparente 100:60",
+        "Por su mayor fluidez, los pigmentos densos tienden a moverse más tiempo"
+      ],
+      "analysis": "Dentro del propio catálogo de Resin Pro, la versión iCrystal es el salto lógico si tu prioridad no es recubrir madera o pintar con micas, sino fabricar piezas transparentes tipo cristal donde cualquier microburbuja o ligero tono ámbar estropearía el resultado. Al ser más fluida (~600 mPa·s frente a ~900 mPa·s de la Transparente clásica), las burbujas ascienden con mayor facilidad y la pistola de calor las elimina sin esfuerzo. Su relación 100:50 en peso también reduce errores de pesaje en lotes pequeños de 30 o 50 gramos, haciendo que sea una rival directa dentro de la misma marca.",
+      "queryES": "resin pro icrystal resina epoxi transparente",
+      "queryUS": "resin pro icrystal epoxy resin"
+    },
+    {
+      "name": "Epodex PRO (Fórmula Estándar 2:1)",
+      "badge": "Rival Directo UE",
+      "bestFor": "Encimeras, cuadros, recubrimientos y moldes hasta 2 cm",
+      "mixRatio": "100:50 en peso (2:1)",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días total",
+      "priceRange": "24–34 € (1,5 kg) / $28–$39",
+      "keySpecs": [
+        "Viscosidad media-baja (~700 mPa·s) equilibrada para uso general",
+        "Buena retención de color y bajo olor durante el curado",
+        "Amplia disponibilidad de packs grandes y tintes de la misma marca"
+      ],
+      "pros": [
+        "Proporción 2:1 en peso muy intuitiva para principiantes y talleres",
+        "Menor tendencia a atrapar burbujas que Resin Pro Transparente en frío",
+        "Superficie final con muy buena resistencia química doméstica"
+      ],
+      "cons": [
+        "Tarda ligeramente más en alcanzar el punto de desmolde que Resin Pro en días frescos",
+        "En coladas de más de 2 cm también puede sobrecalentarse si el lote es grande"
+      ],
+      "analysis": "Epodex PRO compite cara a cara con Resin Pro Transparente en el segmento de resinas epoxi multipropósito hasta 2 cm. Su ventaja práctica reside en la proporción 2:1 en peso y en una viscosidad ligeramente más baja (~700 mPa·s), lo que facilita el mezclado manual sin incorporar tanto aire. Por su parte, Resin Pro Transparente suele ofrecer un tacto final algo más rígido cuando se aplica como capa protectora sobre mesas o bandejas y desmolda unas horas antes a 22 °C. Ambas son opciones muy fiables si respetas el pesado en báscula digital.",
+      "queryES": "epodex pro resina epoxi transparente",
+      "queryUS": "epodex pro epoxy resin clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comportamiento-tecnico-100-60",
+      "heading": "Cómo se comporta Resin Pro Transparente 100:60 en el taller",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir los botes de Resin Pro Transparente se percibe enseguida que el componente A tiene una densidad apreciable, típica de las resinas pensadas para recubrimiento y moldes de espesor medio. Esa viscosidad cercana a 900 mPa·s juega a favor cuando trabajas sobre superficies planas porque evita que la resina se escurra de golpe por los cantos y ayuda a mantener los pigmentos en su sitio cuando dibujas vetas u olas.",
+        "Durante los primeros 35 minutos a 20–22 °C la mezcla permanece totalmente manejable. A partir de los 45 minutos empieza a espesar de forma progresiva; si estás haciendo arte fluido o celdas marinas, ese es el punto exacto para trabajar sin que los colores se mezclen en una masa turbia."
+      ],
+      "bullets": [
+        "Proporción obligatoria: 100 g de Componente A por cada 60 g de Componente B.",
+        "Rango térmico óptimo del taller: entre 20 °C y 24 °C con humedad inferior al 65%.",
+        "Espesor seguro por vertido: de 2 mm (recubrimiento) a 1,5 cm (moldes medianos)."
+      ],
+      "callout": {
+        "label": "Cálculo Rápido 100:60",
+        "text": "Para saber cuánto endurecedor necesitas, multiplica los gramos de resina (A) por 0,6. Ejemplo: 150 g de A × 0,6 = 90 g de B (240 g totales)."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-burbujas",
+      "heading": "Rendimiento por metro cuadrado y control de burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Como referencia práctica de taller, un kit de 1,6 kg (1 kg de A + 0,6 kg de B) rinde aproximadamente 1,45 litros de mezcla útil. Aplicado como capa protectora de 1,5 mm sobre un tablero de madera sellado, cubre alrededor de 0,95 metros cuadrados. Si vas a llenar moldes de posavasos de 8 mm de grosor, ese mismo kit te dará para unos 14 a 16 posavasos estándar.",
+        "Debido a su viscosidad media, el error más habitual con esta fórmula es batirla con demasiada energía. Al ser más densa que una resina de colada profunda, las burbujas tardan más en subir. Batir con espátula plana de silicona durante 3 minutos, dejar reposar el vaso 5 minutos antes de verter y pasar la pistola de calor a 15 cm en barridos suaves elimina casi el 95% del aire."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-usar-resin-pro-transparente",
+      "heading": "Los 3 errores más frecuentes con Resin Pro Transparente",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las reseñas negativas sobre resina blanda o pegajosa con Resin Pro Transparente tienen un origen idéntico: intentar medir la proporción 100:60 usando vasos graduados por volumen. Como la densidad del componente A (~1,15 g/cm³) es distinta a la del componente B (~1,00 g/cm³), medir por mililitros altera la estequiometría y deja moléculas sin reaccionar.",
+        "El segundo fallo común es superar los 2 cm de espesor en moldes cerrados o bloques, provocando sobrecalentamiento, ondas superficiales o amarilleo prematuro. El tercero es mezclar en estancias frías por debajo de 16 °C, donde la resina se vuelve espesa como miel, atrapa aire masivo y puede sufrir efecto amine blush (película cerosa opaca en la superficie)."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién merece la pena (y cuándo elegir otra fórmula)",
+      "level": 2,
+      "paragraphs": [
+        "Resin Pro Transparente es una compra excelente si buscas una resina versátil, económica y predecible para recubrir bandejas, cuadros, tableros de madera, hacer posavasos pigmentados o iniciarte en manualidades con moldes poco profundos. Su dureza tras el curado permite lijar y pulir los bordes con facilidad.",
+        "En cambio, si tu objetivo principal es encapsular flores secas en bloques de 4–5 cm, necesitas una resina de alto espesor (como Epodex PRO+ o Epoxytable 5). Y si fabricas joyería transparente minúscula donde la claridad óptica y la resistencia al sol son críticas, te compensará pagar un poco más por Resin Pro iCrystal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tamaño de kit elegir y accesorios indispensables",
+    "paragraphs": [
+      "Si es tu primer proyecto con Resin Pro Transparente, el formato de 1,6 kg (1 kg + 600 g) es el más equilibrado para hacer pruebas, varios juegos de posavasos y una bandeja mediana sin que el endurecedor caduque abierto en la estantería. Si ya tienes experiencia recubriendo mesas o produciendo en serie, el formato de 8 kg reduce el coste por kilogramo en más de un 30%.",
+      "Recuerda que con una proporción 100:60 no puedes prescindir de una báscula digital con resolución mínima de 0,1 g (o 0,01 g para joyería), vasos de mezcla graduados de polipropileno o silicona reutilizable y guantes de nitrilo de 6 a 8 mil de espesor para proteger la piel frente a sensibilizaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Resin Pro Transparente amarillea con el tiempo?",
+      "answer": "Incluye aditivos UV que resisten bien la luz interior normal, aunque como toda resina epoxi estándar, la exposición directa al sol exterior o el sobrecalentamiento al curar aceleran un tono ámbar con los meses. Para máxima resistencia UV en piezas cristalinas, iCrystal aguanta mejor."
+    },
+    {
+      "question": "¿Se puede usar Resin Pro Transparente para mesas río?",
+      "answer": "Solo si aplicas capas finas de máximo 1,5 cm esperando entre 12 y 18 horas entre cada colada, lo cual es lento y arriesgado por las líneas visibles entre capas. Para mesas río reales es mucho mejor usar una resina específica de alto espesor."
+    },
+    {
+      "question": "¿Es apta para contacto con alimentos?",
+      "answer": "Una vez curada al 100% (pasados al menos 7 días a 22 °C) es inerte para contacto ocasional con alimentos secos a temperatura ambiente, como tablas de servir decorativas, pero no debe usarse como tabla de corte ni someterse a bebidas muy calientes."
+    }
+  ],
+  "relatedSlugs": [
+    "artresin-resina-epoxi-no-toxica-analisis",
+    "resin-pro-icrystal-analisis",
+    "como-calcular-cuanta-resina-epoxi-necesito-molde",
+    "cuantos-gramos-es-un-litro-de-resina-epoxi-densidad"
+  ]
+}

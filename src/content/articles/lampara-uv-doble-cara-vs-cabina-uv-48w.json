@@ -1,0 +1,222 @@
+{
+  "id": 245,
+  "slug": "lampara-uv-doble-cara-vs-cabina-uv-48w",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Lámpara UV Doble Cara vs Cabina 48W para Resina",
+  "metaDescription": "Qué tipo de lámpara UV LED conviene más según tus moldes: curado 360° de doble cara frente a potencia bruta de cabina de 48W.",
+  "primaryKeyword": "lampara uv doble cara vs cabina 48w",
+  "secondaryKeywords": [
+    "lampara uv doble cara vs cabina 48w amazon",
+    "lampara uv doble cara vs cabina 48w opiniones",
+    "Let's Resin Dual-Sided UV ficha tecnica",
+    "precio lampara uv doble cara vs cabina 48w"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Let's Resin Dual-Sided UV, SUNUV SUN2C 48W en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Let's Resin Dual-Sided UV",
+    "SUNUV SUN2C 48W"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Longitud de onda óptima: 365 nm – 405 nm (Dual LED)",
+    "maxPourThickness": "Curado ideal en capas de 1,5 mm a 4 mm por ciclo",
+    "cureTime": "60 s – 180 s por ciclo según transparencia del pigmento",
+    "recommendedFor": "Pendientes, colgantes, llaveros de resina UV y sellado de piezas",
+    "safetyAlert": "No mirar directamente a los LED UV activos y usar guantes de nitrilo al manipular resina líquida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lámpara UV de doble cara (como Let's Resin Dual-Sided) gana claramente para joyería en moldes de silicona translúcidos porque cura arriba y abajo a la vez en 60–120 segundos sin tener que voltear las piezas. En cambio, la cabina tradicional de 48W (como SUNUV SUN2C) es mejor opción si trabajas con piezas altas, cúpulas de doming o biseles metálicos opacos por la base.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Lámpara UV Doble Cara vs Cabina UV LED 48W",
+    "headers": [
+      "Criterio de taller",
+      "Let's Resin Dual-Sided UV",
+      "SUNUV SUN2C 48W"
+    ],
+    "rows": [
+      [
+        "Dirección de emisión UV",
+        "Superior + Inferior simultánea (360°)",
+        "Solo superior y laterales internos"
+      ],
+      [
+        "Potencia y longitud de onda",
+        "36W combinados (365–405 nm)",
+        "48W concentrados (365–405 nm)"
+      ],
+      [
+        "Altura útil interior",
+        "Baja (aprox. 3–3,5 cm)",
+        "Alta (aprox. 6,5–7 cm)"
+      ],
+      [
+        "Temporizadores disponibles",
+        "60 s / 180 s / 300 s",
+        "10 s / 30 s / 60 s / 90 s"
+      ],
+      [
+        "Mejor para moldes de silicona",
+        "Excelente (evita base pegajosa)",
+        "Requiere desmoldar y voltear para curar base"
+      ],
+      [
+        "Mejor para biseles cerrados y piezas altas",
+        "Limitada por altura interior",
+        "Excelente espacio y potencia bruta"
+      ],
+      [
+        "Precio aproximado",
+        "28–36 € / $28–$35",
+        "32–42 € / $32–$40"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin Dual-Sided UV",
+      "badge": "Ganadora para moldes de silicona",
+      "bestFor": "Pendientes, llaveros y colgantes en moldes translúcidos sin base pegajosa",
+      "mixRatio": "365–405 nm Dual LED (placa superior + placa inferior)",
+      "maxPour": "Piezas de hasta 3 cm de altura total",
+      "cureTime": "60–180 segundos en modo doble cara",
+      "priceRange": "28–36 € / $28–$35",
+      "keySpecs": [
+        "Diseño plegable magnético con dos paneles LED enfrentados",
+        "36 LEDs distribuidos arriba y abajo para cobertura uniforme",
+        "Temporizador táctil de 60 s, 180 s y 300 s"
+      ],
+      "pros": [
+        "Cura la cara inferior a través del molde de silicona en el primer ciclo",
+        "Reduce drásticamente la necesidad de desmoldar y volver a curar boca abajo",
+        "Ocupa muy poco espacio guardada y funciona con fuente estable"
+      ],
+      "cons": [
+        "Altura útil reducida (~3 cm), insuficiente para esferas grandes o pirámides",
+        "El panel inferior no sirve de nada si usas moldes opacos o bases de metal"
+      ],
+      "analysis": "La lámpara Let's Resin Dual-Sided UV fue diseñada específicamente pensando en quienes trabajan con resina UV de manualidades y no en manicura. Su gran ventaja frente a cualquier cabina convencional es la emisión simultánea desde arriba y desde abajo. Al introducir un molde de silicona transparente con cinco pares de pendientes pigmentados con mica ligera, los LEDs inferiores atraviesan la silicona e inician la polimerización de la cara en contacto con el molde al mismo tiempo que los superiores curan la superficie. Esto elimina casi por completo el clásico problema de la base blanda o pegajosa al desmoldar, ahorrando un ciclo completo de trabajo y evitando marcas de huellas al girar piezas medio curadas.",
+      "queryES": "Lets Resin lampara UV doble cara resina",
+      "queryUS": "Lets Resin dual sided UV resin lamp"
+    },
+    {
+      "name": "SUNUV SUN2C 48W",
+      "badge": "Ganadora en potencia y altura",
+      "bestFor": "Doming de piezas gruesas, biseles metálicos, tazas pequeñas y uso mixto",
+      "mixRatio": "365–405 nm Dual LED (33 diodos de alta potencia)",
+      "maxPour": "Piezas de hasta 6,5 cm de altura",
+      "cureTime": "60–90 segundos por pasada",
+      "priceRange": "32–42 € / $32–$40",
+      "keySpecs": [
+        "48W reales con modo de baja emisión térmica (90 s) para evitar contracción",
+        "Base metálica magnética desmontable y reflectante",
+        "Carcasa acolchada superior muy resistente a golpes"
+      ],
+      "pros": [
+        "Mayor altura interior para introducir piezas montadas o moldes altos",
+        "El modo gradual de 90 segundos reduce el calentamiento brusco y las arrugas",
+        "Potencia concentrada excelente para doming rápido sobre pegatinas y madera"
+      ],
+      "cons": [
+        "Solo emite desde arriba y laterales: en moldes de silicona debes voltear la pieza",
+        "El sensor infrarrojo de manos puede activarse accidentalmente si mueves herramientas cerca"
+      ],
+      "analysis": "La SUNUV SUN2C es una cabina originalmente profesional de manicura que se ha ganado un hueco sólido en talleres de joyería por su fiabilidad eléctrica y su potencia real de 48W. Frente a lámparas plegables baratas de 6W o 18W, sus 33 diodos curan una capa de doming transparente en 60 segundos dejando un acabado vítreo sin tacto pegajoso. Su mayor baza frente a la lámpara de doble cara es el espacio vertical y su modo de 90 segundos de rampa suave, muy útil cuando trabajas con capas algo más gruesas (3–4 mm) que podrían calentarse de golpe y contraerse en los bordes si reciben máxima potencia desde el segundo cero.",
+      "queryES": "SUNUV SUN2C 48W lampara UV resina",
+      "queryUS": "SUNUV SUN2C 48W UV LED lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-curado-360-vs-potencia-vertical",
+      "heading": "Curado 360° de doble cara frente a potencia bruta de 48W",
+      "level": 2,
+      "paragraphs": [
+        "Cuando curas resina UV dentro de un molde de silicona, el propio grosor del molde y cualquier pigmento añadido bloquean parte de la radiación que llega desde arriba. En una cabina convencional de 48W con base metálica, la luz rebota ligeramente, pero la cara inferior de la pieza recibe mucha menos energía que la superior.",
+        "La lámpara de doble cara resuelve ese cuello de botella atacando ambos lados a la vez. Aunque sus vatios totales sean 36W en lugar de 48W, la distancia desde el LED inferior hasta la base del molde es de apenas unos milímetros, logrando una polimerización mucho más equilibrada en piezas planas."
+      ],
+      "bullets": [
+        "En moldes de silicona translúcidos, la doble cara reduce a la mitad el tiempo de ciclo.",
+        "En biseles metálicos cerrados, la luz inferior queda bloqueada y la cabina de 48W resulta más rápida."
+      ]
+    },
+    {
+      "id": "altura-interior-y-tamano-de-piezas",
+      "heading": "Altura interior útil y compatibilidad con tus moldes",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de la lámpara de doble cara es la distancia entre sus dos paneles LED, que suele situarse en torno a los 3 o 3,5 centímetros. Eso basta para la inmensa mayoría de moldes de pendientes, peines, marcapáginas, llaveros y colgantes planos, pero impide meter moldes de posavasos altos, esferas de 4 cm o piezas ya montadas sobre soportes.",
+        "La cabina SUNUV SUN2C de 48W ofrece casi el doble de holgura vertical y permite retirar la bandeja inferior magnética para colocar la lámpara directamente encima de piezas grandes que no caben dentro."
+      ],
+      "bullets": [
+        "Joyería plana y moldes de 5–15 mm: gana Let's Resin Dual-Sided.",
+        "Esferas, doming sobre objetos altos o reparaciones puntuales: gana SUNUV SUN2C."
+      ]
+    },
+    {
+      "id": "control-del-calor-y-deformacion-de-piezas",
+      "heading": "Control del calor exotérmico para evitar pandeos y bordes doblados",
+      "level": 2,
+      "paragraphs": [
+        "La resina UV cura mediante polimerización por radicales libres en segundos, liberando calor de golpe. Si una pieza plana y larga (como un marcapáginas o un pendiente largo) recibe demasiada potencia UV de golpe, la cara superior encoge antes que la inferior y la pieza se curva como una teja.",
+        "En este punto, el modo de baja temperatura (90 s) de la SUNUV SUN2C ayuda a iniciar el curado de forma progresiva. En la lámpara de doble cara, al curar arriba y abajo simultáneamente, las tensiones de contracción se compensan entre ambas caras y las piezas planas salen mucho más rectas."
+      ],
+      "bullets": [
+        "Deja reposar la pieza 2 minutos tras salir de la lámpara antes de desmoldar para que enfríe y no se deforme."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si usas una cabina de 48W con moldes de silicona y notas que la base sale algo blanda, no la toques con los dedos: desmolda sobre papel de horno, dale la vuelta con pinzas y aplica 60 segundos más con la base mirando hacia arriba."
+      }
+    },
+    {
+      "id": "cual-comprar-segun-tu-flujo-de-trabajo",
+      "heading": "Veredicto final: cuál comprar según tu tipo de proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Si tu actividad principal en taller consiste en producir pendientes, colgantes, llaveros de letras o cabujones en moldes de silicona translúcidos, la Let's Resin Dual-Sided UV te ahorrará frustraciones y piezas descartadas por bases pegajosas.",
+        "Si en cambio haces doming sobre madera, cápsulas en biseles metálicos, reparación de piezas o trabajas con moldes opacos de colores donde la luz inferior no penetra, la SUNUV SUN2C de 48W es una máquina más robusta, potente y versátil."
+      ],
+      "bullets": [
+        "Muchos talleres avanzados combinan la doble cara para moldes diarios y dejan una cabina abierta de 48W para doming."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir entre lámpara doble cara o cabina 48W",
+    "paragraphs": [
+      "Antes de comprar tu lámpara UV LED, comprueba dos especificaciones técnicas por encima del diseño exterior: la banda de longitud de onda (debe ser Dual LED 365 nm + 405 nm para curar cualquier marca de resina UV moderna sin dejar película pegajosa) y el tamaño real de la superficie de trabajo.",
+      "Verifica también si tus moldes actuales son translúcidos claros o si tienen silicona teñida opaca (como algunos moldes azules o rosas gruesos). Un molde opaco bloquea el 100% de la luz del panel inferior en una lámpara de doble cara, anulando su principal ventaja. Por último, evita lámparas USB sin adaptador de corriente dedicado cuando trabajes con 36W o 48W, ya que un puerto de ordenador no entrega suficiente amperaje y reduce la potencia real de curado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una lámpara de uñas normal de 48W sirve para resina UV?",
+      "answer": "Sí, siempre que sea tecnología Dual LED (365–405 nm) como la SUNUV SUN2C. Las lámparas antiguas de tubos fluorescentes de 36W o las LED de una sola banda de 405 nm pueden dejar la superficie de ciertas resinas UV pegajosa tras el curado."
+    },
+    {
+      "question": "¿Cuánto duran los LEDs de estas lámparas antes de perder potencia?",
+      "answer": "Los diodos SMD de buena calidad tienen una vida útil nominal de 30,000 a 50,000 horas, lo que equivale a años de uso en taller. Lo que sí reduce su eficacia es manchar los diodos con gotas de resina curada; limpia siempre el interior con alcohol antes de encender."
+    },
+    {
+      "question": "¿Puedo curar resina epoxi normal de dos componentes bajo estas lámparas?",
+      "answer": "No. La resina epoxi bicomponente (A+B) cura por reacción química exotérmica entre resina y endurecedor, no por luz ultravioleta. Meter epoxi en una lámpara UV no acelerará su curado y puede amarillearla."
+    }
+  ],
+  "relatedSlugs": [
+    "joyeria-inclusiva-resina-leche-materna-pelo-cenizas",
+    "mejores-resinas-uv-joyeria-manualidades",
+    "lampara-uv-doble-cara-lets-resin-analisis",
+    "mejores-lamparas-uv-led-curar-resina"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 38,
+  "slug": "como-calcular-costo-de-produccion-pieza-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cómo Calcular el Costo Real de Producción por Pieza",
+  "metaDescription": "Plantilla práctica para contabilizar merma del 10%, vasos, guantes, lijas, electricidad y amortización de moldes en cada pedido.",
+  "primaryKeyword": "costo produccion pieza resina epoxi",
+  "secondaryKeywords": [
+    "costo produccion pieza resina epoxi guia",
+    "costo produccion pieza resina epoxi paso a paso",
+    "costo produccion pieza resina epoxi trucos",
+    "errores costo produccion pieza resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"costo produccion pieza resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Bonvoisin 5000g",
+    "My Weigh KD-8000"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Control por peso exacto (gramos A + B)",
+    "maxPourThickness": "Incluye 10% merma + 5% tasa de fallos",
+    "cureTime": "Contabiliza energía de cabinas UV o calefacción",
+    "recommendedFor": "Estudios artesanales, talleres de bisutería y encargos personalizados",
+    "safetyAlert": "El costo de EPI (guantes nitrilo y filtros carbón) es un costo operativo obligatorio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El costo real de producción de una pieza de resina epoxi no es solo lo que pesa en resina: debes sumar el peso neto en báscula más un 10% de merma en vaso, pigmentos e inclusiones, consumibles desechables (guantes, vasos, lijas), desgaste proporcional del molde, gastos de energía y un 5% de reserva por piezas defectuosas. Sin esta plantilla completa, cualquier margen calculado será ficticio.",
+  "comparisonTable": {
+    "caption": "Plantilla de costos reales por categoría para piezas pequeñas y medianas",
+    "headers": [
+      "Categoría de gasto",
+      "Cómo medirlo en taller",
+      "Impacto típico por pieza"
+    ],
+    "rows": [
+      [
+        "Resina A + B (con merma 10%)",
+        "Peso molde lleno × 1.10 × precio/gramo",
+        "35–50% del costo material"
+      ],
+      [
+        "Aditivos (mica, tinta, flores, pan de oro)",
+        "Costo bote ÷ número estimado de piezas",
+        "5–15% según diseño"
+      ],
+      [
+        "Consumibles y EPI (guantes, vasos, filtros)",
+        "Costo mensual de consumibles ÷ piezas/mes",
+        "0.60–1.50 €/$ por tanda"
+      ],
+      [
+        "Amortización de molde y herramientas",
+        "Precio del molde ÷ 20–25 usos óptimos",
+        "0.30–1.20 €/$ por pieza"
+      ],
+      [
+        "Reserva por fallos / burbujas (5%)",
+        "5% sobre la suma de materiales",
+        "Cubre piezas descartadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "My Weigh KD-8000",
+      "badge": "Estándar de Taller Pro",
+      "bestFor": "Talleres con producción continua que necesitan pesaje rápido y pantalla protegida",
+      "mixRatio": "Capacidad 8 kg / precisión 1 g",
+      "maxPour": "Incluye cubierta protectora contra salpicaduras",
+      "cureTime": "Función porcentaje de panadero / ratios",
+      "priceRange": "48–65 € / $50–$68",
+      "keySpecs": [
+        "Escudo acrílico desmontable sobre los botones y pantalla",
+        "Capacidad hasta 8,000 g ideal para tandas grandes",
+        "Adaptador de corriente incluido para no depender de pilas"
+      ],
+      "pros": [
+        "El protector de pantalla evita que la resina cure sobre los botones",
+        "Plataforma grande y estable para garrafas y jarras de mezcla",
+        "Muy rápida al estabilizar el peso sin retrasos al verter"
+      ],
+      "cons": [
+        "Resolución de 1 g (menos precisa para micro-lotes de joyería de 10 g)",
+        "Ocupa más espacio en mesa que una báscula compacta"
+      ],
+      "analysis": "La My Weigh KD-8000 es una veterana indiscutible en talleres de epoxi, velas y jabones gracias a su cubierta protectora transparente que salva la electrónica de derrames accidentales. Si produces bandejas, posavasos o tablas de servir en serie, su rapidez de lectura te permite dosificar parte A y parte B con exactitud, registrando el consumo exacto en tu hoja de costos sin perder gramos por exceso.",
+      "queryES": "my weigh kd 8000 bascula",
+      "queryUS": "my weigh kd-8000 digital scale"
+    },
+    {
+      "name": "Bonvoisin 5000g",
+      "badge": "Mejor Precisión 0.1 g",
+      "bestFor": "Bisutería, llaveros y medición de pigmentos o cargas pequeñas",
+      "mixRatio": "Capacidad 5 kg / precisión 0.1 g",
+      "maxPour": "Plato de acero inoxidable",
+      "cureTime": "Tara instantánea",
+      "priceRange": "24–34 € / $26–$36",
+      "keySpecs": [
+        "Lectura de 0.1 g indispensable en mezclas menores a 50 g",
+        "Pantalla retroiluminada de alto contraste",
+        "Tamaño compacto para mesas de bisutería"
+      ],
+      "pros": [
+        "Permite medir proporciones 100:60 o 2:1 con error mínimo en lotes pequeños",
+        "Sirve para pesar piezas acabadas y calcular el escandallo real",
+        "Excelente relación precisión-precio"
+      ],
+      "cons": [
+        "No trae escudo acrílico de serie; conviene cubrirla con bolsa fina",
+        "Se apaga rápido si funciona solo con pilas"
+      ],
+      "analysis": "Cuando fabricas piezas de 15 a 40 gramos, una báscula con saltos de 1 gramo puede introducir errores de proporción superiores al 5%, provocando curados blandos que tiran por tierra tu rentabilidad. La Bonvoisin de 5000 g con resolución de 0.1 g resuelve ese problema de raíz y te da la cifra exacta en gramos para tu hoja de cálculo de costos.",
+      "queryES": "bonvoisin bascula 5000g 0.1g",
+      "queryUS": "bonvoisin scale 5000g 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-volumen-y-peso-antes-de-verter",
+      "heading": "Paso 1: Cómo saber cuánta resina gasta un molde antes de mezclar",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el costo antes de aceptar un pedido personalizado, no hace falta desperdiciar resina haciendo una prueba a ciegas. Llena el molde de silicona limpio con agua hasta el borde, viértela en un vaso sobre tu báscula y anota el peso en gramos.",
+        "Como la resina epoxi líquida tiene una densidad media de 1.12 a 1.15 g/cm³ frente a 1.00 g/cm³ del agua, multiplica los gramos de agua por 1.15 y añade un 10% adicional de merma de mezclado. Ese resultado es la cantidad real de resina que consumirás y pagarás."
+      ],
+      "callout": {
+        "label": "Fórmula Rápida",
+        "text": "Gramos a comprar/costear = (Gramos de agua del molde × 1.15) × 1.10 de merma."
+      }
+    },
+    {
+      "id": "costos-ocultos-taller",
+      "heading": "Paso 2: Los 5 costos ocultos que devoran el margen artesanal",
+      "level": 2,
+      "paragraphs": [
+        "Muchos talleres artesanales facturan bien a final de mes y, sin embargo, sienten que nunca queda dinero en la cuenta para reponer material. Eso ocurre cuando los gastos invisibles se pagan del bolsillo sin imputarlos a cada pieza.",
+        "Lleva un registro trimestral de todo lo que compras fuera de la resina principal: cajas de guantes de nitrilo, cartuchos de mascarilla 6055/6001, discos de lija al agua, compuestos de pulido, vasos graduados, palitos, cinta de carrocero y alcohol isopropílico."
+      ],
+      "bullets": [
+        "Guantes de nitrilo grueso: ~0.25–0.40 € por par usado en cada sesión.",
+        "Vasos desechables (doble vaso): ~0.15–0.30 € por tanda si no usas silicona reutilizable.",
+        "Lijas y pulimento: ~0.40–1.00 € por pieza mediana que requiera rectificado de bordes.",
+        "Electricidad: estufa o deshumidificador en invierno para mantener 22 °C durante el curado."
+      ]
+    },
+    {
+      "id": "amortizacion-herramientas-y-moldes",
+      "heading": "Paso 3: Amortización de moldes, lijadoras y cabinas UV",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un molde de silicona por 20 € y solo produces 10 bandejas antes de que la superficie se vuelva mate o se rasgue una esquina, cada bandeja ha consumido 2 € de molde. Dividir el costo del molde entre 20 usos realistas (o entre 10 si trabajas con diseños complejos de aristas finas) protege tu capital.",
+        "Aplica el mismo criterio a equipos eléctricos como pistolas de calor, mezcladores automáticos, lijadoras orbitales o lámparas UV: reserva una pequeña cuota fija por pieza (por ejemplo, 0.30 € a 0.50 €) para el fondo de reposición de maquinaria."
+      ]
+    },
+    {
+      "id": "tasa-de-merma-y-piezas-fallidas",
+      "heading": "Paso 4: Incluir la tasa de errores y piezas descartadas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en talleres experimentados, alguna pieza sale con una mota de polvo incrustada, una burbuja rebelde en una punta o una flor que se oxidó tras el curado. Si tu tasa de descarte es de 1 pieza cada 20, ese 5% de material y tiempo perdido debe repartirse entre las 19 piezas buenas que sí se venden.",
+        "Añadir un recargo fijo del 5% al 8% sobre el subtotal de materiales evita que un fallo puntual borre el beneficio de toda la semana."
+      ]
+    },
+    {
+      "id": "como-reducir-costo-unitario",
+      "heading": "Paso 5: Cómo bajar el costo por pieza sin recortar calidad",
+      "level": 2,
+      "paragraphs": [
+        "La manera más inteligente de mejorar tu rentabilidad no es comprar resina barata que amarillea a los tres meses (lo que genera devoluciones y mala reputación), sino optimizar tu flujo de taller.",
+        "Trabaja por lotes agrupando pedidos de colores similares en una sola mezcla para reducir la merma del doble vaso, utiliza vasos reutilizables de silicona que se pelan en segundos tras curar y estandariza tus diseños más vendidos para acortar el tiempo de lijado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta merma debo calcular al mezclar resina epoxi?",
+      "answer": "En piezas medianas o grandes (posavasos, bandejas, relojes), calcula un 10% adicional sobre el volumen exacto del molde para compensar lo que queda adherido en el doble vaso y la espátula. En joyería diminuta de menos de 20 gramos, la merma puede subir al 15–20%."
+    },
+    {
+      "question": "¿Es mejor usar vasos desechables o vasos de silicona para bajar costos?",
+      "answer": "Para uso frecuente, los vasos graduados de silicona reutilizables reducen casi a cero el costo de envases tras el primer mes. Solo necesitas dejar que el resto de resina cure 24 horas y despegar la película seca con el dedo."
+    },
+    {
+      "question": "¿Cómo incluyo el envío en el costo si ofrezco envío gratis?",
+      "answer": "El envío gratis nunca es gratis: suma el costo real de la caja de cartón, papel burbuja, etiqueta y tarifa de mensajería directamente a tu costo de producción antes de aplicar el margen de beneficio, o inclúyelo dentro del PVP final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-precision-resina-epoxi",
+    "resiners-mezclador-electrico-doble-resina-analisis",
+    "basculas-precision-0-01g-joyeria-resina",
+    "mejores-mezcladores-electricos-resina-sin-burbujas"
+  ]
+}

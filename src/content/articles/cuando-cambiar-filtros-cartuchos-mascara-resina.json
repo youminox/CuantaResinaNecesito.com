@@ -1,0 +1,200 @@
+{
+  "id": 68,
+  "slug": "cuando-cambiar-filtros-cartuchos-mascara-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cada Cuánto Cambiar los Cartuchos de tu Máscara 3M",
+  "metaDescription": "Horas de uso efectivo, saturación pasiva por humedad si no la guardas en bolsa hermética y prueba del olor.",
+  "primaryKeyword": "cuando cambiar filtros mascara resina",
+  "secondaryKeywords": [
+    "cuando cambiar filtros mascara resina guia",
+    "cuando cambiar filtros mascara resina paso a paso",
+    "cuando cambiar filtros mascara resina trucos",
+    "errores cuando cambiar filtros mascara resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuando cambiar filtros mascara resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "3M 6055 / 6001",
+    "3M 6200 Media Cara"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "N/A (Equipamiento de Protección Individual)",
+    "maxPourThickness": "Filtros A2 / 6055 o 6001 obligatorios para vapores orgánicos",
+    "cureTime": "Vida útil media: 40 horas de uso activo o 3–6 meses tras apertura",
+    "recommendedFor": "Mezclado, vertido, uso de pistola de calor y lijado con prefiltro de partículas P2/P3",
+    "safetyAlert": "Guardar los cartuchos en bolsa zip hermética fuera del taller tras cada uso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cartuchos de carbón activado para vapores orgánicos (como los 3M 6055 A2 o 3M 6001) deben cambiarse cada 40 horas de exposición activa o como máximo a los 6 meses desde que abriste su envoltorio sellado, lo que ocurra primero. Si dejas la máscara colgada al aire en el taller, el carbón sigue absorbiendo humedad y gases pasivamente y se satura en pocas semanas.",
+  "comparisonTable": {
+    "caption": "Guía rápida de sustitución según el tipo de filtro y uso en taller de resina",
+    "headers": [
+      "Componente / Filtro",
+      "Qué retiene",
+      "Señal de cambio inmediato",
+      "Vida útil máxima estimada"
+    ],
+    "rows": [
+      [
+        "Cartucho 3M 6055 (A2) / 6001 (OV)",
+        "Vapores orgánicos y aminas del endurecedor",
+        "Percepción de olor químico dentro de la máscara",
+        "40 horas de uso o 6 meses desde apertura"
+      ],
+      [
+        "Prefiltro 3M 5925 / 5N11",
+        "Polvo fino de lijado y nieblas de spray",
+        "Dificultad para respirar o suciedad visible",
+        "15–20 horas de lijado o al notar resistencia"
+      ],
+      [
+        "Filtro combinado 3M 60921 / 60926",
+        "Vapores orgánicos + partículas P100",
+        "Olor químico o aumento de resistencia al inhalar",
+        "40 horas activas o 6 meses en bolsa zip"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Filtros 3M 6055 (Europa A2) / 3M 6001 (EE. UU. OV)",
+      "badge": "Estándar Vapores Epoxi",
+      "bestFor": "Capturar vapores orgánicos durante mezcla, colada y uso de pistola de calor",
+      "mixRatio": "Conexión bayoneta 3M",
+      "maxPour": "Nivel A2 (mayor carga de carbón que A1)",
+      "cureTime": "40 h uso efectivo",
+      "priceRange": "18–26 € / $16–$24 (par)",
+      "keySpecs": [
+        "Carbón activado tratado para compuestos orgánicos",
+        "Compatible con series 3M 6200, 6502QL y 7502",
+        "Admite acoplar prefiltros de partículas con retenedor 501"
+      ],
+      "pros": [
+        "Bloquean eficazmente el olor a aminas y disolventes",
+        "Fáciles de encontrar en repuestos originales"
+      ],
+      "cons": [
+        "No protegen contra polvo de lijado si no llevan prefiltro 5925/5N11"
+      ],
+      "analysis": "Los cartuchos 3M 6055 (normativa europea A2) y 3M 6001 (normativa NIOSH para vapores orgánicos) son el estándar real de protección química en talleres de resina. A diferencia de las mascarillas quirúrgicas o las FFP2/N95 de papel —que solo filtran polvo sólido y dejan pasar el 100 % de los gases—, estos cartuchos atrapan las moléculas volátiles mediante adsorción en carbón activado.",
+      "queryES": "filtros 3m 6055 a2",
+      "queryUS": "3m 6001 organic vapor cartridge"
+    },
+    {
+      "name": "Respirador Media Cara 3M 6200 (Kit con Filtros)",
+      "badge": "Base Económica Fiable",
+      "bestFor": "Empezar con protección real certificada sin gastar demasiado",
+      "mixRatio": "Talla M estándar",
+      "maxPour": "Doble filtro bayoneta",
+      "cureTime": "Cuerpo reutilizable años",
+      "priceRange": "28–38 € / $25–$35",
+      "keySpecs": [
+        "Cuerpo elastomérico ligero y lavable",
+        "Válvula de exhalación central que reduce el calor interior",
+        "Sellado facial adaptable a la mayoría de rostros"
+      ],
+      "pros": [
+        "Muy económica y con repuestos universales",
+        "Cuerpo lavable con agua y jabón neutro"
+      ],
+      "cons": [
+        "El elastómero es algo menos blando que la silicona del 6502QL o 7502"
+      ],
+      "analysis": "La máscara 3M 6200 sigue siendo la puerta de entrada más recomendable para cualquier artesano de resina. Su cuerpo dura años si se limpia regularmente y el único mantenimiento periódico consiste en sustituir los cartuchos de carbón y los prefiltros blancos de polvo.",
+      "queryES": "mascara 3m 6200 filtros 6055",
+      "queryUS": "3m 6200 respirator 6001"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-saturan-los-filtros-aunque-no-los-uses",
+      "heading": "1. El error de colgar la máscara en la pared: saturación pasiva",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activado dentro de un cartucho 3M 6055 o 6001 funciona como una esponja microscópica llena de millones de poros. En el instante en que rompes el precinto de plástico de fábrica, el carbón empieza a adsorber moléculas de humedad, polvo y vapores presentes en la habitación.",
+        "Si dejas tu respirador colgado de un gancho dentro del taller, los filtros siguen trabajando las 24 horas del día incluso cuando estás durmiendo. En menos de tres o cuatro semanas de humedad ambiental y vapores residuales, la capacidad del carbón se agota sin que hayas hecho ni diez proyectos."
+      ],
+      "bullets": [
+        "Desmonta o deja los cartuchos puestos, pero guarda SIEMPRE el respirador dentro de una bolsa zip hermética o táper cerrado fuera de la zona química.",
+        "Escribe con rotulador permanente en el lateral del cartucho la fecha en que abriste el paquete."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Nunca laves los cartuchos de carbón activado con agua ni los soples con aire comprimido: el agua inutiliza el carbón al instante."
+      }
+    },
+    {
+      "id": "regla-de-las-40-horas-y-los-6-meses",
+      "heading": "2. La regla de las 40 horas de uso o 6 meses desde la apertura",
+      "level": 2,
+      "paragraphs": [
+        "En un taller doméstico donde mezclas resina unos 30 minutos al día, un par de filtros bien guardados en bolsa hermética puede durarte varios meses sin problema. Como referencia de seguridad industrial conservadora para resinas epoxi y poliuretanos, el límite máximo de uso efectivo ronda las 40 horas acumuladas.",
+        "Incluso si solo haces dos proyectos al mes, desecha los cartuchos cuando cumplan 6 meses desde su apertura, ya que los ciclos de humedad ambiental degradan su capacidad de retención."
+      ]
+    },
+    {
+      "id": "la-prueba-del-olor-y-el-sellado-facial",
+      "heading": "3. La prueba del olor: señal inequívoca de reemplazo inmediato",
+      "level": 2,
+      "paragraphs": [
+        "El síntoma definitivo de que un filtro de vapores orgánicos ha llegado al final de su vida útil se llama ruptura (breakthrough): empiezas a percibir olor a endurecedor, alcohol isopropílico o acetona mientras tienes la máscara puesta y bien ajustada.",
+        "Antes de culpar a los cartuchos, haz la prueba de presión negativa: tapa ambos filtros con las palmas de las manos e inhala suavemente. La máscara debe succionarse contra tu cara sin que entre aire por el puente de la nariz o la barbilla. Si hay fuga lateral (muy común si tienes barba de varios días), el aire contaminado entra sin pasar por el filtro."
+      ]
+    },
+    {
+      "id": "diferencia-entre-cambiar-cartucho-de-gas-y-prefiltro-de-polvo",
+      "heading": "4. No confundas el cartucho de gases con el prefiltro de partículas",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cambia el cartucho grande de carbón cuando cuesta respirar, o tira las almohadillas blancas de polvo al mismo tiempo que el cartucho. Son elementos independientes con funciones distintas.",
+        "La almohadilla blanca (prefiltro 5925 o 5N11) retiene el polvo sólido del lijado y evita que sature los poros del carbón. Cámbiala cuando la notes grisácea o te cueste inhalar aire; en cambio, el cartucho negro/marrón de carbón se cambia por horas de uso o detección de olor, nunca porque se note duro al respirar."
+      ]
+    },
+    {
+      "id": "donde-desechar-los-cartuchos-usados",
+      "heading": "5. Cómo desechar correctamente los filtros saturados",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que los cartuchos han cumplido su ciclo, los compuestos orgánicos retenidos permanecen atrapados en el carbón. Guárdalos en una bolsa cerrada y llévalos al punto limpio o centro de reciclaje local junto con los envases vacíos de resina o disolventes, evitando tirarlos sueltos en la basura doméstica si has trabajado con altos volúmenes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para comprar tus próximos recambios",
+    "paragraphs": [
+      "Verifica siempre el código de color y norma de tu región: en Europa busca cartuchos con banda marrón tipo A2 (como 3M 6055); en Estados Unidos y Latinoamérica busca cartuchos para Vapores Orgánicos (OV, como 3M 6001) o combinados rosa/negro (3M 60921).",
+      "Si lijas mesas río o piezas con lijadora orbital, añade siempre un paquete de prefiltros P2/P95 y sus retenedores plásticos 3M 501: alargarás la vida de tus cartuchos principales y protegerás tus pulmones del polvo fino de epoxi curado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una mascarilla FFP2 o KN95 normal para trabajar con resina epoxi?",
+      "answer": "No para los vapores químicos. Las mascarillas FFP2/N95 filtran partículas sólidas (como el polvo de lijado), pero sus fibras dejan pasar libremente los gases y vapores orgánicos del endurecedor. Necesitas cartuchos de carbón activado A2 / 6055 o 6001."
+    },
+    {
+      "question": "¿Puedo usar los mismos filtros para verter resina y para lijar?",
+      "answer": "Sí, siempre y cuando acoples encima del cartucho de carbón un prefiltro de partículas (como el 3M 5925 o 5N11) sujeto con el tapón retenedor 501. Sin el prefiltro, el polvo de epoxi se acumulará en la entrada del cartucho."
+    },
+    {
+      "question": "¿Por qué algunas resinas dicen 'sin olor' o 'no tóxicas'? ¿Aun así necesito máscara?",
+      "answer": "Que una resina tenga bajo olor no significa que esté libre de emisiones volátiles o aminas irritantes; simplemente huele menos. Usar respirador con carbón activado y ventilación cruzada sigue siendo la recomendación segura para evitar sensibilización respiratoria a largo plazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guantes-nitrilo-grosor-resina-epoxi",
+    "mejores-purificadores-aire-carbon-activado-taller-resina",
+    "respirador-3m-6200-filtros-resina-analisis",
+    "es-toxica-la-resina-epoxi-riesgos-reales-y-mitos"
+  ]
+}

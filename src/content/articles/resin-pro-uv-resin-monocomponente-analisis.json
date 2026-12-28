@@ -1,0 +1,227 @@
+{
+  "id": 163,
+  "slug": "resin-pro-uv-resin-monocomponente-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Resin Pro UV Monocomponente: Análisis España",
+  "metaDescription": "Análisis de la resina UV monocomponente de Resin Pro disponible en Amazon.es: brillo final, curado solar vs LED y aplicaciones.",
+  "primaryKeyword": "resin pro uv analisis",
+  "secondaryKeywords": [
+    "resin pro uv analisis amazon",
+    "resin pro uv analisis opiniones",
+    "Resin Pro UV ficha tecnica",
+    "precio resin pro uv analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Resin Pro UV, Let's Resin UV, JDiction UV en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Resin Pro UV",
+    "Let's Resin UV",
+    "JDiction UV"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Monocomponente (sin mezcla A+B)",
+    "maxPourThickness": "1–3 mm por capa (curar cada capa)",
+    "cureTime": "60–120 seg lámpara LED 365–405 nm (36W+) / 5–10 min sol",
+    "recommendedFor": "Biseles abiertos, colgantes, doming en joyería y reparaciones rápidas",
+    "safetyAlert": "Olor acrílico fuerte; usar nitrilo 6-8 mil y mascarilla A2 en sala ventilada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1658,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Resin Pro UV monocomponente es una opción muy sólida en Amazon España para bisutería en biseles abiertos, doming en pendientes y encapsulados finos gracias a su viscosidad media controlable y su disponibilidad en formatos de 100 g a 500 g. Cura en 90–120 segundos bajo lámpara UV/LED de 36W+ sin sensación pegajosa, aunque frente a JDiction UV o Let's Resin UV requiere controlar bien capas de máximo 2–3 mm para evitar contracción.",
+  "comparisonTable": {
+    "caption": "Comparativa de Resin Pro UV frente a sus dos rivales directos en Amazon",
+    "headers": [
+      "Resina UV",
+      "Tipo / Viscosidad",
+      "Tiempo de curado (36W+)",
+      "Contracción / Calor",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Resin Pro UV",
+        "Dura / Viscosidad media",
+        "90–120 s por capa (2 caras)",
+        "Media (curar en capas de 2 mm)",
+        "Biseles abiertos, doming joyería, envíos rápidos UE"
+      ],
+      [
+        "Let's Resin UV (Hard Type)",
+        "Dura / Viscosidad baja-media",
+        "60–90 s por capa",
+        "Baja-media",
+        "Moldes transparentes pequeños y burbujas mínimas"
+      ],
+      [
+        "JDiction UV (High Gloss)",
+        "Dura / Baja contracción",
+        "60–120 s por capa",
+        "Muy baja (anti-amarilleo alto)",
+        "Cabujones cristalinos y piezas con máxima transparencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro UV",
+      "badge": "Mejor Disponibilidad España/UE",
+      "bestFor": "Joyería en biseles abiertos, encapsulado de flores prensadas finas y sellado de arcilla polimérica",
+      "mixRatio": "Lista para usar (1 componente)",
+      "maxPour": "2–3 mm por capa",
+      "cureTime": "90–120 s en lámpara 36W–48W / 5–15 min sol directo",
+      "priceRange": "14–29 € / $16–$32 (100 g a 500 g)",
+      "keySpecs": [
+        "Resina acrilato fotoiniciada compatible con espectro 365–405 nm",
+        "Boquilla dosificadora fina integrada en bote opaco negro anti-UV",
+        "Acabado duro tipo cristal tras enfriamiento de 2 minutos post-lámpara"
+      ],
+      "pros": [
+        "Viscosidad media muy equilibrada: no se desborda fácilmente de los biseles ni de la parte trasera de pendientes",
+        "Envío rápido desde almacenes europeos en Amazon.es en formatos de 100 g, 250 g y 500 g",
+        "Buena transparencia y brillo espejo sin necesidad de pulido posterior"
+      ],
+      "cons": [
+        "Olor acrílico bastante perceptible al curar bajo la lámpara (trabajar con ventana abierta)",
+        "Si intentas curar más de 4 mm de golpe en un molde, se calienta y puede despegarse de las paredes por contracción"
+      ],
+      "analysis": "En el catálogo de Amazon España, Resin Pro UV ocupa un lugar muy práctico frente a marcas que sufren roturas de stock frecuentes. Su comportamiento en taller destaca por una viscosidad media ligeramente más densa que otras resinas UV ultrafinas: esto se agradece enormemente cuando trabajas con biseles metálicos sin fondo o cuando haces doming sobre pendientes de arcilla polimérica, ya que la gota se queda sujeta en el borde formando una lente abombada sin escurrirse por los lados. Bajo una lámpara LED estándar de manicura de 48W (doble longitud de onda 365+405 nm), una capa de 2 mm cura completamente en unos 90 segundos; al salir de la lámpara estará caliente y ligeramente blanda durante 60 segundos, alcanzando su dureza final en cuanto vuelve a temperatura ambiente. Para evitar velos pegajosos, siempre conviene dar una última pasada boca abajo si usas molde transparente.",
+      "queryES": "resin pro uv resina monocomponente",
+      "queryUS": "resin pro uv resin clear hard"
+    },
+    {
+      "name": "Let's Resin UV",
+      "badge": "Menos Burbujas en Moldes",
+      "bestFor": "Moldes pequeños de silicona transparente, dijes y llaveros finos",
+      "mixRatio": "Monocomponente (Hard Type)",
+      "maxPour": "2–3 mm por capa",
+      "cureTime": "60–90 s en lámpara 36W+",
+      "priceRange": "16–24 € / $15–$22 (200–250 g)",
+      "keySpecs": [
+        "Viscosidad algo más fluida que facilita el escape de microburbujas",
+        "Boquilla cónica precisa con tapón roscado seguro",
+        "Fórmula mejorada con menor olor residual tras curar"
+      ],
+      "pros": [
+        "Libera burbujas con mucha rapidez tras templar ligeramente el bote en las manos",
+        "Cura muy seca al tacto sin capa de inhibición si la lámpara es de buena potencia",
+        "Excelente relación cantidad-precio en botes de 200–250 g"
+      ],
+      "cons": [
+        "Al ser un poco más líquida, exige más cuidado al hacer doming en bordes muy estrechos",
+        "En piezas gruesas de más de 5 mm también requiere curado por capas"
+      ],
+      "analysis": "Let's Resin UV (versión Hard Type) es el rival directo más popular en Amazon tanto en Europa como en Estados Unidos. Su fluidez ligeramente superior a Resin Pro UV le da ventaja cuando rellenas moldes de silicona transparente con esquinas estrechas o letras pequeñas, porque atrapa menos aire. En cambio, para crear cúpulas gruesas sobre cabujones planos, Resin Pro mantiene un menisco algo más alto. Ambas exigen exactamente la misma disciplina: capas finas, moldes transparentes limpios y esperar a que la pieza enfríe antes de tocarla.",
+      "queryES": "lets resin uv resina transparente",
+      "queryUS": "lets resin uv resin hard type clear"
+    },
+    {
+      "name": "JDiction UV",
+      "badge": "Máxima Transparencia y Baja Contracción",
+      "bestFor": "Piezas donde la claridad cristalina y la resistencia al amarilleo son prioritarias",
+      "mixRatio": "Monocomponente",
+      "maxPour": "2–3 mm por capa",
+      "cureTime": "60–120 s en lámpara UV/LED",
+      "priceRange": "18–26 € / $17–$25 (200 g)",
+      "keySpecs": [
+        "Fórmula High Gloss con menor contracción volumétrica",
+        "Alta resistencia al amarilleamiento prematuro por luz solar",
+        "Acabado muy duro resistente al roce en colgantes"
+      ],
+      "pros": [
+        "Menor curvatura en bases finas y menos despegue en biseles metálicos",
+        "Claridad óptica sobresaliente sin tinte azulado ni amarillento",
+        "Superficie muy dura que no marca huellas al enfriarse"
+      ],
+      "cons": [
+        "Precio por gramo ligeramente superior a Resin Pro en packs grandes",
+        "Menos formatos de 500 g o 1 kg disponibles en España"
+      ],
+      "analysis": "JDiction UV se ha ganado un hueco entre joyeros exigentes por su baja contracción durante el fotocurado. Uno de los fallos típicos de la resina UV barata es que al curar encoge un 4–5% y se despega del aro metálico del bisel dejando una grieta plateada en el borde. JDiction reduce esa contracción y mantiene una transparencia muy limpia frente al paso de los meses, aunque su coste por cada 100 gramos suele ser algo mayor que el de Resin Pro UV.",
+      "queryES": "jdiction uv resin resina",
+      "queryUS": "jdiction uv resin high gloss crystal clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "curado-solar-vs-lampara-led-potencia",
+      "heading": "Curado solar vs lámpara LED UV: por qué la potencia importa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la etiqueta indica que Resin Pro UV cura tanto al sol como con lámpara, el curado solar depende por completo de la estación del año, la nubosidad y la hora del día. En invierno o tras un cristal de ventana (que filtra parte de la radiación UV-A), la pieza puede tardar 20 minutos y quedar superficialmente pegajosa.",
+        "Para resultados repetibles en taller, utiliza una lámpara UV/LED de 36W a 48W con longitud de onda dual (365 nm y 405 nm). Las linternas pequeñas de 3W o 9W sirven únicamente para fijar un segundo una flor o un alambre en su sitio, pero no tienen densidad energética para polimerizar por completo toda la profundidad de la pieza."
+      ],
+      "bullets": [
+        "Coloca la pieza a 3–5 cm de los LEDs durante 90 segundos, dale la vuelta si el molde es transparente y cura otros 60 segundos.",
+        "Si notas la superficie pegajosa al enfriar, aplica una segunda tanda de 60 segundos o limpia con un algodón ligeramente humedecido en alcohol isopropílico."
+      ]
+    },
+    {
+      "id": "truco-del-enfriamiento-no-tocar-en-caliente",
+      "heading": "Rendimiento en taller: la regla de los 2 minutos de enfriamiento",
+      "level": 2,
+      "paragraphs": [
+        "La polimerización por radicales libres de la resina UV es una reacción rápida que libera bastante calor en pocos segundos. Cuando sacas un colgante de la lámpara tras 90 segundos, el plástico está a 50–65 °C y su superficie es vulnerable.",
+        "Muchos principiantes tocan la pieza recién salida de la lámpara para comprobar si está dura y dejan la huella dactilar grabada para siempre, creyendo que la resina no cura bien. Deja reposar la pieza sobre el tapete de silicona 2 minutos sin tocarla: en cuanto enfría a temperatura ambiente queda dura como el vidrio."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas con biseles abiertos (open bezels), usa cinta adhesiva específica para resina UV en la base, aplica una capa finísima de 0,5 mm primero y cúrala 60 segundos para sellar fugas antes de colocar flores o purpurina."
+      }
+    },
+    {
+      "id": "errores-comunes-pigmentos-y-moldes-opacos",
+      "heading": "Errores comunes con Resin Pro UV: moldes opacos y exceso de mica",
+      "level": 2,
+      "paragraphs": [
+        "La resina UV solo polimeriza donde llega la luz ultravioleta. Si viertes Resin Pro UV dentro de un molde de silicona de color oscuro o azul opaco, la luz entrará únicamente por la cara superior y el fondo quedará líquido.",
+        "Lo mismo ocurre si añades demasiado pigmento opaco, polvo de mica o purpurina densa: las partículas actúan como un escudo que bloquea los rayos UV. Para colores sólidos en resina UV, trabaja en capas ultrafinas de 1 mm curando cada capa por separado, o usa tintes líquidos translúcidos específicos."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-resin-pro-uv",
+      "heading": "Para quién merece la pena Resin Pro UV y cuándo usar epoxi bicomponente",
+      "level": 2,
+      "paragraphs": [
+        "Resin Pro UV brilla en proyectos rápidos de menos de 5 cm y poco espesor: pendientes de arcilla polimérica barnizados con doming, llaveros finos, reparación de grietas puntuales o encapsulado de flores prensadas en biseles.",
+        "Si en cambio quieres fabricar posavasos de 10 cm, pirámides, ceniceros o mesas pequeñas, olvídate de la resina UV: gastarás muchísimo dinero por gramo, las capas gruesas se agrietarán por contracción y el calor de la reacción deformará los moldes. Para todo lo que supere los 3–4 mm de grosor o los 6 cm de diámetro, la resina epoxi bicomponente sigue siendo muy superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tamaño de bote y cuidar la resina UV",
+    "paragraphs": [
+      "En Amazon España, Resin Pro UV se vende en botellas de 100 g, 250 g y 500 g. Como la resina UV tiene una vida útil más corta que la epoxi si se expone a luz ambiente (normalmente 9–12 meses una vez abierta), compra el bote de 100 g o 200 g si solo haces piezas ocasionales, y pasa al de 500 g únicamente si produces joyería cada semana.",
+      "Nunca trabajes junto a una ventana con sol directo mientras viertes resina UV en el molde, o empezará a endurecerse en la boquilla del bote y en el palillo antes de que termines de colocar tus inclusiones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda en secar Resin Pro UV al sol sin lámpara?",
+      "answer": "En un día despejado de sol directo puede curar superficialmente en 5 a 10 minutos para capas finas de 1–2 mm. En días nublados o en interior tras un cristal puede tardar 30 minutos o quedar pegajosa, por lo que siempre es recomendable usar una lámpara LED UV de 36W o superior."
+    },
+    {
+      "question": "¿Por qué mi pieza de resina UV sale pegajosa después de meterla en la lámpara?",
+      "answer": "Suele deberse a tres causas: la capa era demasiado gruesa o tenía pigmento opaco que bloqueó la luz, el molde de silicona no era transparente, o la lámpara tiene poca potencia (menos de 24W). Prueba a curar 2 minutos adicionales y limpia con alcohol isopropílico."
+    },
+    {
+      "question": "¿Es tóxica la resina UV de Resin Pro al usarla en casa?",
+      "answer": "Mientras está líquida y durante el curado emite vapores de acrilatos y fotoiniciadores de olor fuerte que pueden irritar ojos y vías respiratorias o sensibilizar la piel. Úsala siempre con guantes de nitrilo de 6–8 mil, ventana abierta con extracción y mascarilla con filtro para vapores orgánicos."
+    }
+  ],
+  "relatedSlugs": [
+    "lets-resin-uv-resin-hard-type-analisis",
+    "como-usar-biseles-abiertos-cinta-uv-sin-fugas",
+    "jdiction-uv-resin-high-gloss-analisis",
+    "como-encapsular-fotografias-papel-impreso-resina"
+  ]
+}

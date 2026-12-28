@@ -1,0 +1,233 @@
+{
+  "id": 219,
+  "slug": "resin-pro-heat-pro-top-coat-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Resin Pro Heat Pro: Análisis Top Coat Anticalor",
+  "metaDescription": "Análisis del recubrimiento Resin Pro Heat Pro (100:75): resistencia térmica real frente a tazas calientes, arañazos y cómo aplicarlo.",
+  "primaryKeyword": "resin pro heat pro analisis",
+  "secondaryKeywords": [
+    "resin pro heat pro analisis amazon",
+    "resin pro heat pro analisis opiniones",
+    "Resin Pro Heat Pro ficha tecnica",
+    "precio resin pro heat pro analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Resin Pro Heat Pro, Resin Pro Transparente, TotalBoat TableTop en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Resin Pro Heat Pro",
+    "Resin Pro Transparente",
+    "TotalBoat TableTop"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:75 en peso (A:B)",
+    "maxPourThickness": "1 a 5 mm (capa de recubrimiento / top coat)",
+    "cureTime": "24h tacto / 7 días para resistencia térmica máxima",
+    "recommendedFor": "Posavasos, mesas de comedor, encimeras de cocina y barras de bar",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Resin Pro Heat Pro es una resina epoxi de recubrimiento formulada en proporción 100:75 para resistir temperaturas de hasta 110–130 °C una vez completado el curado de 7 días. Evita que las tazas de café hirviendo o platos calientes dejen marcas circulares blandas en posavasos y mesas, superando claramente a las resinas transparentes estándar.",
+  "comparisonTable": {
+    "caption": "Comparativa de Resin Pro Heat Pro frente a resinas de recubrimiento estándar",
+    "headers": [
+      "Modelo",
+      "Proporción",
+      "Resistencia térmica (Tg)",
+      "Espesor recomendado",
+      "Dureza Shore D",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Resin Pro Heat Pro",
+        "100:75 en peso",
+        "Hasta 110–130 °C",
+        "1–5 mm (Top Coat)",
+        "84–86 D",
+        "28–42 € / $32–$48 (1,4 kg)"
+      ],
+      [
+        "Resin Pro Transparente",
+        "100:60 en peso",
+        "55–65 °C",
+        "1–20 mm (multiuso)",
+        "80 D",
+        "20–32 € / $24–$36 (1,6 kg)"
+      ],
+      [
+        "TotalBoat TableTop Epoxy",
+        "1:1 en volumen",
+        "65–75 °C",
+        "2–6 mm (Flood Coat)",
+        "82 D",
+        "45–65 € / $45–$65 (1,9 L)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Heat Pro (Top Coat Anticalor)",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Capa final protectora en posavasos, bandejas de desayuno, mesas de centro y encimeras",
+      "mixRatio": "100:75 en peso",
+      "maxPour": "1 a 5 mm por capa",
+      "cureTime": "24 horas seco al tacto / 7 días curado térmico completo",
+      "priceRange": "28–42 € / $32–$48 (formato 1,4 kg)",
+      "keySpecs": [
+        "Temperatura de transición vítrea (Tg) elevada frente a epoxis convencionales",
+        "Alta resistencia al rayado superficial y manchas de café o vino",
+        "Acabado autonivelante de alto brillo espejo"
+      ],
+      "pros": [
+        "Soporta tazas de té o café recién hecho sin ablandarse ni marcar el aro de la base",
+        "Mayor dureza superficial (84–86 Shore D) que reduce los microarañazos de uso diario",
+        "Muy buena nivelación en capas de 2 mm sobre madera o sobre otra resina ya curada"
+      ],
+      "cons": [
+        "Tiempo de trabajo corto (unos 25–30 minutos a 22 °C) comparado con resinas de colada",
+        "No sirve para coladas gruesas superiores a 5–8 mm por riesgo de sobrecalentamiento",
+        "Necesita esperar 7 días completos antes de someterla a calor intenso"
+      ],
+      "analysis": "El mayor punto débil de la resina epoxi convencional es su temperatura de transición vítrea (Tg): alrededor de los 55–60 °C la mayoría de resinas se ablandan temporalmente, haciendo que una taza caliente deje un anillo permanente en un posavasos recién hecho. Resin Pro Heat Pro modifica la densidad de entrecruzamiento del polímero mediante una proporción 100:75 en peso para elevar esa barrera térmica por encima de los 110 °C en contacto puntual. En pruebas de taller sobre tableros y posavasos, su viscosidad media-alta se autonivela muy bien con una espátula dentada y deja una superficie dura y cristalina. Eso sí, al ser una formulación reactiva de alta densidad de red, genera calor rápido si se deja acumulada en el vaso: conviene verterla sobre la pieza en cuanto termines de mezclar.",
+      "queryES": "Resin Pro Heat Pro resina resistente al calor",
+      "queryUS": "Resin Pro Heat Pro heat resistant epoxy resin"
+    },
+    {
+      "name": "Resin Pro Transparente Estándar",
+      "badge": "Alternativa Multiuso Económica",
+      "bestFor": "Piezas decorativas, joyería y rellenos medios donde no haya contacto con objetos calientes",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 horas desmolde / 5–7 días curado total",
+      "priceRange": "20–32 € / $24–$36",
+      "keySpecs": [
+        "Versátil para moldes y recubrimientos decorativos",
+        "Baja viscosidad y fácil desgasificado",
+        "Precio por kilo más contenido"
+      ],
+      "pros": [
+        "Permite verter hasta 2 cm de espesor en una sola tirada",
+        "Más tiempo de trabajo y menor coste para proyectos puramente ornamentales"
+      ],
+      "cons": [
+        "Se marca con facilidad si apoyas una taza hirviendo o una sartén templada"
+      ],
+      "analysis": "Resin Pro Transparente es excelente para la base de un posavasos o el cuerpo de una bandeja, pero carece de la resistencia térmica de Heat Pro. La estrategia más inteligente y rentable en taller es fabricar el cuerpo del posavasos con resina estándar (más barata) y aplicar únicamente los últimos 2 mm superficiales con Heat Pro.",
+      "queryES": "Resin Pro resina epoxi transparente 100 60",
+      "queryUS": "Resin Pro crystal clear epoxy resin"
+    },
+    {
+      "name": "TotalBoat TableTop Epoxy",
+      "badge": "Referencia Americana para Barras",
+      "bestFor": "Barras de bar, mesas de restaurante y recubrimientos gruesos de nivelación rápida",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24 horas tacto / 7 días curado total",
+      "priceRange": "45–65 € / $45–$65",
+      "keySpecs": [
+        "Fórmula 1:1 en volumen muy cómoda en grandes superficies",
+        "Alta resistencia al impacto y humedad",
+        "Gran brillo autonivelante"
+      ],
+      "pros": [
+        "Muy fácil de medir en lotes grandes por volumen",
+        "Excelente durabilidad mecánica frente a golpes de vasos y cubiertos"
+      ],
+      "cons": [
+        "Su límite térmico es inferior al de Heat Pro para tazas muy calientes sin salvamanteles",
+        "Coste elevado en Europa frente a Resin Pro"
+      ],
+      "analysis": "TotalBoat TableTop es un estándar de referencia en Estados Unidos para recubrir tableros y barras de madera. Aunque resiste muy bien el desgaste diario y los arañazos, frente a calor directo prolongado (como teteras o tazas recién hervidas) Resin Pro Heat Pro ofrece un margen térmico superior.",
+      "queryES": "TotalBoat TableTop resina epoxi",
+      "queryUS": "TotalBoat TableTop epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resistencia-termica-real-como-funciona",
+      "heading": "Resistencia térmica real: qué aguanta Heat Pro y qué no",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un mito frecuente en el sector: ninguna resina epoxi comercial es ignífuga ni resiste una olla recién sacada del fuego a 220 °C o la brasa de un cigarrillo sin dejar marca. Lo que sí logra Resin Pro Heat Pro es elevar la temperatura de reblandecimiento por encima de los 100–120 °C.",
+        "En la práctica diaria de un hogar o cafetería, una taza de café recién hecho oscila entre 75 y 88 °C en su base cerámica. Mientras una resina convencional se ablanda y copia la huella del fondo de la taza, Heat Pro permanece completamente rígida sin marcarse, siempre y cuando hayas respetado el periodo completo de maduración de 7 días."
+      ],
+      "bullets": [
+        "Soporta sin marcas: tazas de café/té (80–90 °C), platos calientes y exposición solar moderada.",
+        "Requiere salvamanteles: cacerolas directas del horno, sartenes al rojo (> 150 °C) o planchas de pelo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si haces posavasos para vender, no los pruebes con agua hirviendo a las 48 horas. Aunque estén duros al tacto, la polimerización completa de la red anticalor tarda entre 5 y 7 días a 20–22 °C."
+      }
+    },
+    {
+      "id": "como-aplicar-heat-pro-sobre-mesas-y-posavasos",
+      "heading": "Cómo aplicar Heat Pro como capa final (Top Coat) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Heat Pro está pensada para usarse como capa de sellado o acabado de 1,5 a 3 mm de espesor. Si la aplicas sobre una pieza de resina ya curada (por ejemplo, un posavasos desmoldado o una mesa río ya nivelada), lija primero toda la superficie con grano 240 o 320 en seco para crear agarre mecánico y limpia el polvo con alcohol isopropílico.",
+        "Pesa los componentes en proporción exacta 100:75 (por ejemplo, 100 g de A + 75 g de B), mezcla despacio durante 3 minutos con doble vaso y vierte inmediatamente sobre la superficie horizontal nivelada. Extiende con espátula dentada o llana de plástico y pasa brevemente la pistola de calor a 15 cm para estallar las burbujas atrapadas."
+      ],
+      "bullets": [
+        "Rendimiento aproximado: 1 kg de mezcla cubre unos 0,9 m² a 1 mm de espesor.",
+        "Evita aplicarlo en días con humedad superior al 70 % para prevenir velos superficiales."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-usar-heat-pro",
+      "heading": "Errores comunes al trabajar con resinas anticalor 100:75",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es usar Resin Pro Heat Pro para llenar moldes profundos de 2 o 3 cm de espesor. Debido a su alta densidad de reactividad (100:75), verter demasiado volumen junto dispara la exotermia, haciendo que la resina hierva, amarillee y se agriete dentro del molde.",
+        "Otro fallo frecuente es dejar la mezcla preparada dentro del vaso durante 10 minutos para que suban las burbujas. Con resinas de recubrimiento rápido y anticalor, mantener la masa concentrada en un vaso estrecho acelera la gelificación en pocos minutos. Mezcla y vierte enseguida sobre la superficie amplia."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién merece la pena Resin Pro Heat Pro",
+      "level": 2,
+      "paragraphs": [
+        "Resin Pro Heat Pro es imprescindible si vendes posavasos de resina, bandejas de desayuno, tablas de servir o mesas auxiliares donde los clientes apoyarán bebidas calientes a diario. Evita devoluciones y reclamaciones por marcas circulares tras el primer uso.",
+        "Si en cambio fabricas llaveros, joyería, cuadros de pared o esculturas decorativas que nunca recibirán calor, no tiene sentido pagar el sobrecoste de una fórmula anticalor: una resina cristalina estándar te dará más tiempo de trabajo y mayor capacidad de espesor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un top coat resistente al calor",
+    "paragraphs": [
+      "Antes de comprar un top coat anticalor, comprueba siempre dos datos en la ficha técnica: la temperatura de deflexión térmica (HDT o Tg) después de 7 días de curado y el espesor máximo permitido por capa. Desconfía de resinas genéricas que prometen resistencia al calor sin indicar proporción ni límite de temperatura.",
+      "Calcula también la superficie exacta que vas a cubrir: para 1 m² con una capa de 2 mm necesitarás unos 2,2 kg de mezcla. Comprar el formato adecuado evita tener que abrir un segundo kit a mitad de una mesa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pigmentar Resin Pro Heat Pro con micas o pastas de color?",
+      "answer": "Sí, admite pigmentos líquidos y polvos mica hasta un 3–4 % en peso sin perder sus propiedades térmicas, aunque su uso más habitual es totalmente transparente como capa final protectora sobre diseños ya curados."
+    },
+    {
+      "question": "¿Resin Pro Heat Pro es apta para contacto con alimentos?",
+      "answer": "Una vez curada por completo tras 7 días, es una superficie inerte adecuada para contacto incidental con alimentos secos o tazas, aunque no se debe cortar con cuchillo directamente sobre ella ni usarla como tabla de corte."
+    },
+    {
+      "question": "¿Por qué la proporción de Heat Pro es 100:75 y no 100:60?",
+      "answer": "Porque requiere una mayor proporción de endurecedor poliamínico de alta funcionalidad para crear una red polimérica más densa y rígida capaz de soportar temperaturas superiores a 100 °C sin reblandecerse."
+    }
+  ],
+  "relatedSlugs": [
+    "resina-epoxi-sin-olor-no-toxica-interiores",
+    "como-deshacer-resina-epoxi-cristalizada-envase",
+    "resina-epoxi-resistente-calor-posavasos-encimeras",
+    "diferencias-resina-epoxi-poliester-poliuretano"
+  ]
+}

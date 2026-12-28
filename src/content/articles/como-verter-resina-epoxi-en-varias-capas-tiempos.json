@@ -1,0 +1,214 @@
+{
+  "id": 226,
+  "slug": "como-verter-resina-epoxi-en-varias-capas-tiempos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Verter Resina Epoxi por Capas sin que Se Note Unión",
+  "metaDescription": "Ventana química en fase pegajosa (*tacky*) frente al lijado de anclaje mecánico a grano 220 cuando la capa anterior ya curó.",
+  "primaryKeyword": "verter resina epoxi en varias capas",
+  "secondaryKeywords": [
+    "verter resina epoxi en varias capas guia",
+    "verter resina epoxi en varias capas paso a paso",
+    "verter resina epoxi en varias capas trucos",
+    "errores verter resina epoxi en varias capas"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"verter resina epoxi en varias capas\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Epodex PRO"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Según fórmula: 100:60 o 1:1 en peso",
+    "maxPourThickness": "1–2 cm por capa (colada estándar)",
+    "cureTime": "Ventana química: 4–8 h | Lijado: >24 h",
+    "recommendedFor": "Encapsulados 3D, flores, mesas río y bloques profundos",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 al mezclar y lijar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para verter resina epoxi en varias capas sin que se note la línea de unión, debes aprovechar la ventana de enlace químico vertiendo la siguiente colada cuando la anterior está en fase gel o pegajosa (tacky), generalmente entre 4 y 8 horas tras el primer vertido a 22 °C. Si la capa ya curó por completo (más de 24 horas), es obligatorio lijar con grano 220 y limpiar con alcohol isopropílico para lograr anclaje mecánico y transparencia óptica al verter encima.",
+  "comparisonTable": {
+    "caption": "Ventana de unión química vs. anclaje mecánico según el estado de la capa base (a 22 °C)",
+    "headers": [
+      "Estado de la capa base",
+      "Tiempo aproximado",
+      "Tipo de enlace",
+      "Preparación obligatoria",
+      "Visibilidad de la línea"
+    ],
+    "rows": [
+      [
+        "Líquida o gel temprano",
+        "1 – 3 horas",
+        "Químico directo",
+        "Ninguna (riesgo de hundimiento)",
+        "Cero, pero mezcla pigmentos"
+      ],
+      [
+        "Fase pegajosa (tacky / B-stage)",
+        "4 – 8 horas",
+        "Covalente (enlace químico)",
+        "Ninguna si está libre de polvo",
+        "Invisible ópticamente"
+      ],
+      [
+        "Curado firme al tacto",
+        "12 – 20 horas",
+        "Químico parcial / débil",
+        "Lijado suave P320 recomendado",
+        "Mínima si la capa es transparente"
+      ],
+      [
+        "Curado completo (duro)",
+        "> 24 – 48 horas",
+        "Mecánico exclusivo",
+        "Lijado mateado P220 + IPA",
+        "Invisible si se cubre con epoxi clara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Ideal Multicapa",
+      "bestFor": "Encapsulados en capas de 1 a 2 cm con baja exotermia",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días total",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Viscosidad media-baja (750 mPa·s)",
+        "Ventana tacky predecible a 5–7 horas",
+        "Alta transparencia sin velos entre coladas"
+      ],
+      "pros": [
+        "Funde ópticamente una capa sobre otra si se respeta la fase pegajosa",
+        "Bajo nivel de burbujas en espesores de 10 a 20 mm",
+        "Compatible con pigmentos translúcidos y tintas al alcohol"
+      ],
+      "cons": [
+        "No admite vertidos únicos de más de 2 cm en moldes cerrados sin sobrecalentarse"
+      ],
+      "analysis": "Resin Pro Transparente destaca en trabajos multicapa porque su curva de curado es muy lineal a 20–24 °C. Entre las 5 y 7 horas alcanza una consistencia de goma firme que soporta el peso de objetos encapsulados sin que se hundan al fondo, pero conserva grupos epoxi activos capaces de entrelazarse químicamente con la segunda colada. Esto elimina la línea de refracción lateral que arruina los bloques transparentes.",
+      "queryES": "Resin Pro Transparente resina epoxi 1 kg",
+      "queryUS": "Resin Pro Transparente epoxy resin clear"
+    },
+    {
+      "name": "Epodex PRO",
+      "badge": "Espesores hasta 2 cm",
+      "bestFor": "Bloques profundos, mesas con capas sucesivas y recubrimientos",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24–36 h desmolde",
+      "priceRange": "28–45 € / $30–$48",
+      "keySpecs": [
+        "Estabilizador UV integrado",
+        "Dureza final Shore D 80",
+        "Mezcla sencilla 2:1 en peso"
+      ],
+      "pros": [
+        "Reacción controlada con menor pico exotérmico que las resinas 1:1 rápidas",
+        "Excelente humectación sobre capas previamente lijadas con grano 220",
+        "Acabado vítreo uniforme tras la última capa"
+      ],
+      "cons": [
+        "Requiere báscula gramera precisa porque la proporción 100:50 no perdona errores de volumen"
+      ],
+      "analysis": "Epodex PRO es una alternativa muy fiable cuando necesitas apilar tres o cuatro capas de 1,5 a 2 cm en proyectos grandes. Su menor velocidad de gelificación amplía la ventana de vertido en fase tacky hasta las 7 u 8 horas en talleres templados, reduciendo el riesgo de marcas térmicas entre coladas y manteniendo una claridad óptica homogénea en todo el bloque.",
+      "queryES": "Epodex PRO resina epoxi transparente",
+      "queryUS": "Epodex PRO epoxy resin crystal clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-ve-la-linea-entre-capas",
+      "heading": "Por qué aparece la línea de unión entre dos capas de resina",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viertes una segunda colada de resina epoxi sobre otra que ya ha reticulado por completo, la luz atraviesa dos bloques con un ligero salto de índice de refracción en la frontera. Ese escalón óptico ocurre por dos motivos: la capa inferior formó una película superficial de amina (amine blush) o quedó completamente lisa sin grupos químicos libres para reaccionar.",
+        "Además, si la primera capa contenía pigmentos metálicos, micas o purpurina, las partículas más pesadas decantan hacia el fondo o crean una microtextura en la superficie. Al verter encima sin preparar el soporte, la nueva resina simplemente reposa sobre esa frontera, haciendo visible una línea horizontal cuando miras la pieza de perfil."
+      ],
+      "bullets": [
+        "La diferencia de temperatura entre la capa curada y la mezcla nueva genera tensiones de contracción.",
+        "El polvo ambiental depositado durante el curado actúa como barrera física entre ambas coladas.",
+        "Superar el espesor máximo del fabricante en la primera capa provoca ondulaciones térmicas que delatan la unión."
+      ]
+    },
+    {
+      "id": "ventana-quimica-fase-pegajosa",
+      "heading": "La regla de oro: el vertido en fase pegajosa (tacky)",
+      "level": 2,
+      "paragraphs": [
+        "El enlace químico puro es la única forma de que dos capas de epoxi se comporten como un solo bloque monolítico. Para lograrlo, debes realizar el segundo vertido cuando la primera colada ha pasado de estado líquido a un gel firme pero adherente, conocido en taller como fase tacky o B-stage.",
+        "La prueba del guante es el método más fiable: ponte un nitrilo limpio y presiona suavemente una esquina discreta de la resina. Tu dedo no debe hundirse ni mancharse de líquido, pero al retirarlo debes notar una ligera resistencia pegajosa, similar a la cara adhesiva de una nota post-it. En resinas de colada estándar (100:60 o 1:1) a 22 °C, este punto llega entre las 4 y las 8 horas."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si encapsulas flores secas o figuras 3D, colócalas justo en fase tacky y vierte 2 mm de resina transparente encima para sellarlas antes de la colada principal. Así no flotarán ni atraparán aire."
+      }
+    },
+    {
+      "id": "lijado-mecanico-cuando-ya-curo",
+      "heading": "Qué hacer si la primera capa ya curó más de 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Si por tiempo o planificación la capa base ya está dura al tacto (pasadas 24 horas o más), verter encima directamente es un error grave: la nueva capa puede delaminarse con el tiempo o sufrir efecto ojo de pez. En ese escenario debes recurrir al anclaje mecánico.",
+        "Lija toda la superficie con papel de lija al agua de grano 220 (o 180 en mesas grandes) realizando pasadas uniformes hasta que el brillo desaparezca por completo y la pieza quede mate y blanquecina. No te preocupes por los arañazos blancos: la nueva capa de resina líquida rellenará esos microsurcos y devolverá la transparencia total al instante."
+      ],
+      "bullets": [
+        "Limpia el polvo de lijado con un paño de microfibra sin pelusa y alcohol isopropílico al 99 %.",
+        "Deja evaporar el alcohol al menos 15 minutos antes de mezclar la nueva tanda.",
+        "Si los bordes de la pieza tienen rebabas o menisco cóncavo, rebájalos antes para que la nueva resina nivele."
+      ]
+    },
+    {
+      "id": "control-exotermia-y-temperatura",
+      "heading": "Control de temperatura y espesor en vertidos sucesivos",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al trabajar por capas es acelerar los tiempos con pistola de calor o estufa para alcanzar antes la fase pegajosa. Si aplicas demasiado calor externo, la resina puede sufrir un pico exotérmico que la amarillee o contraiga los bordes separándolos del molde de silicona.",
+        "Mantén el taller entre 20 °C y 24 °C y la humedad relativa por debajo del 55 %. Si necesitas hacer cuatro o cinco capas para un bloque alto, respeta siempre el grosor máximo indicado en la ficha técnica (normalmente 1 a 2 cm en resinas estándar) y cubre el molde con una caja limpia ligeramente elevada para evitar que caigan motas de polvo entre vertido y vertido."
+      ]
+    },
+    {
+      "id": "errores-comunes-multicapa",
+      "heading": "Errores críticos que delatan la unión entre coladas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso respetando los tiempos, ciertos descuidos arruinan el acabado invisible. El más habitual es cambiar de marca o de proporción de resina entre la primera capa y la segunda: cada formulación tiene un índice de refracción y una contracción distintos, lo que crea una línea visible garantizada.",
+        "También debes vigilar la limpieza de los utensilios. Usar el mismo vaso de silicona con restos medio curados o verter resina fría sobre una base templada introduce microburbujas justo en el plano de unión, formando una nube blanquecina imposible de sacar después con el soplete."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo esperar exactamente entre capa y capa de resina epoxi?",
+      "answer": "En resinas estándar de manualidades o recubrimiento (1:1 o 100:60) a unos 22 °C, la ventana ideal está entre las 4 y las 8 horas. Si usas una resina de alto espesor (Deep Pour) para mesas río, esa fase pegajosa tarda entre 18 y 30 horas debido a su curado lento."
+    },
+    {
+      "question": "¿Puedo verter resina epoxi nueva sobre una capa de hace varios días sin lijar?",
+      "answer": "No es recomendable. Pasadas 24 a 48 horas los grupos epoxi superficiales ya han reaccionado y la superficie queda sellada. Si no lijas con grano 220 y desengrasas con alcohol isopropílico, la unión será débil y la capa superior podría despegarse con cambios térmicos o golpes."
+    },
+    {
+      "question": "¿Por qué se ven rayas blancas después de lijar entre capas?",
+      "answer": "El aspecto blanquecino y mate tras lijar con grano 220 es completamente normal e indica que has creado la rugosidad necesaria para el agarre mecánico. En cuanto viertas la nueva capa de resina transparente encima, la resina humectará los microsurcos y el aspecto mate desaparecerá."
+    }
+  ],
+  "relatedSlugs": [
+    "resina-epoxi-curado-rapido-produccion-artesanal",
+    "resina-epoxi-sin-olor-no-toxica-interiores",
+    "como-deshacer-resina-epoxi-cristalizada-envase",
+    "resina-epoxi-resistente-calor-posavasos-encimeras"
+  ]
+}

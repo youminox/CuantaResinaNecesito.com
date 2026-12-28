@@ -1,0 +1,210 @@
+{
+  "id": 194,
+  "slug": "como-cortar-resina-epoxi-curada-sierra-sin-astillar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Cómo Cortar Tableros de Resina Epoxi sin Astillar Bordes",
+  "metaDescription": "Número mínimo de dientes (60–80T), cinta de pintor en la línea de corte y velocidad de avance segura en sierra de mesa o circular.",
+  "primaryKeyword": "como cortar resina epoxi sin astillar",
+  "secondaryKeywords": [
+    "como cortar resina epoxi sin astillar guia",
+    "como cortar resina epoxi sin astillar paso a paso",
+    "como cortar resina epoxi sin astillar trucos",
+    "errores como cortar resina epoxi sin astillar"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como cortar resina epoxi sin astillar\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Makita RT0702C",
+    "Disco Sierra Carburo Dientes Finos"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina epoxi totalmente curada (mínimo 7 días)",
+    "maxPourThickness": "Cortes en tableros de 1 a 5 cm de espesor",
+    "cureTime": "Disco carburo 60–80 dientes (ATB/TCG) + cinta de pintor",
+    "recommendedFor": "Escuadrar mesas río, cortar tablas de embutidos y recortar sobrantes",
+    "safetyAlert": "Usar gafas estancas, protección auditiva y mascarilla P3/P100; las esquirlas de epoxi salen a alta velocidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1448,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar tableros de resina epoxi sin astillar los bordes debes esperar a que la resina esté curada por completo (mínimo 7 días), utilizar un disco de carburo de tungsteno de diente fino (60 a 80 dientes, idealmente geometría TCG o ATB limpio), pegar cinta de pintor tensa sobre la línea de corte, regular la altura del disco para que sobresalga solo 3–5 mm y avanzar de forma continua sin pausas para no fundir el polímero.",
+  "comparisonTable": {
+    "caption": "Elección de herramienta y disco para cortar resina epoxi curada sin desportillados",
+    "headers": [
+      "Herramienta",
+      "Disco / Hoja recomendada",
+      "Calidad del borde",
+      "Riesgo de astillado",
+      "Mejor aplicación"
+    ],
+    "rows": [
+      [
+        "Sierra de mesa / incisión con guía",
+        "Carburo 60–80T (TCG o ATB fino)",
+        "Excelente (corte limpio)",
+        "Muy bajo con cinta",
+        "Escuadrar mesas río y cortes rectos"
+      ],
+      [
+        "Sierra circular con riel guía",
+        "48–60T para aluminio/melamina",
+        "Muy buena (cara buena abajo)",
+        "Bajo si se hace en 2 pasadas",
+        "Tableros grandes difíciles de mover"
+      ],
+      [
+        "Sierra de calar (péndulo desactivado)",
+        "Hoja dientes finos para plástico/metal",
+        "Media (requiere lijado posterior)",
+        "Medio en curvas cerradas",
+        "Cortes curvos y siluetas orgánicas"
+      ],
+      [
+        "Fresadora con fresa helicoidal",
+        "Fresa carburo 2 labios corte recto/downcut",
+        "Impecable (cero astillas)",
+        "Casi nulo en pasadas de 3 mm",
+        "Refilar cantos y redondear bordes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita RT0702C Fresadora / Perfiladora",
+      "badge": "Acabado Cero Astillas",
+      "bestFor": "Refilar bordes de tableros tras un corte basto, hacer chaflanes y perfilar cantos de mesas río sin desportillar",
+      "mixRatio": "Control de velocidad 10,000–30,000 RPM con arranque suave",
+      "maxPour": "Pinzas de 6 mm y 8 mm compatibles con fresas de carburo",
+      "cureTime": "Pasadas progresivas de 3–4 mm de profundidad",
+      "priceRange": "125–160 € / $120–$150",
+      "keySpecs": [
+        "Arranque suave electrónico que evita tirones al apoyar sobre la resina",
+        "Velocidad variable para bajar RPM y no derretir el epoxi por fricción",
+        "Base transparente que permite ver exactamente la línea de fresado"
+      ],
+      "pros": [
+        "El fresado con plantilla deja un canto perfectamente liso listo para lija 240",
+        "Elimina por completo el riesgo de astillado cuando se fresa a favor de corte en pasadas finas"
+      ],
+      "cons": [
+        "Genera viruta muy fina; requiere aspiración conectada y gafas cerradas",
+        "No sustituye a una sierra para dividir un tablero por la mitad"
+      ],
+      "analysis": "Cuando cortas un tablero de resina con sierra, siempre conviene dejar 2 milímetros de margen de seguridad y rematar la línea exacta con una fresadora ligera como la Makita RT0702C montada con fresa de carburo helicoidal. Al poder bajar la velocidad electrónica, la fresa corta virutas limpias en lugar de fundir la resina, dejando un canto tan recto que apenas requiere lija 240 y 400 antes del pulido.",
+      "queryES": "Makita RT0702C fresadora perfiladora",
+      "queryUS": "Makita RT0702C Compact Router"
+    },
+    {
+      "name": "Disco Sierra Circular Carburo 60–80 Dientes (Aluminio/Melamina)",
+      "badge": "Corte Limpio",
+      "bestFor": "Cortes rectos en mesas río, encimeras mixtas madera-epoxi y bloques híbridos",
+      "mixRatio": "Geometría de diente trapezoidal plano (TCG) o alterno fino (ATB)",
+      "maxPour": "Diámetros habituales de 165 mm, 210 mm o 254 mm",
+      "cureTime": "Avance firme y continuo sin detener la sierra",
+      "priceRange": "28–55 € / $25–$50",
+      "keySpecs": [
+        "Dientes de carburo micrograno afilados para plásticos duros y laminados",
+        "Ranuras de dilatación láser para evitar vibraciones laterales que astillan el epoxi",
+        "Ángulo de ataque neutro o ligeramente negativo (-5° a 0°)"
+      ],
+      "pros": [
+        "Reduce drásticamente el desportillado en la cara de salida del diente",
+        "Corta simultáneamente madera dura (nogal/roble) y resina sin desviarse"
+      ],
+      "cons": [
+        "Si se empasta de resina fundida por avanzar muy lento, pierde filo rápido hasta limpiarlo",
+        "Más caro que los discos de obra de 24 dientes"
+      ],
+      "analysis": "Usar un disco de carpintería de 24 o 36 dientes en resina epoxi es garantía de arrancar trozos triangulares de borde como si cortaras vidrio quebradizo. Un disco de 60 a 80 dientes con geometría TCG (Triple Chip Grind, el mismo usado para aluminio y metacrilato) o un ATB muy fino reparte la carga de corte entre muchos filos pequeños, reduciendo la fuerza de impacto sobre cada milímetro de epoxi.",
+      "queryES": "disco sierra 80 dientes aluminio melamina carburo",
+      "queryUS": "80 Tooth Carbide Saw Blade Laminate Plastics"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-astilla-la-resina-al-cortar",
+      "heading": "Por qué se astilla la resina epoxi y qué pasa si cortas antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi curada es un polímero termoestable duro pero relativamente frágil frente a impactos secos en aristas vivas. Cuando un diente de sierra grande (como los de un disco de 24 dientes) golpea el borde inferior al salir del tablero, en lugar de cizallar el material, provoca una microfractura concoidea que arranca un trozo de esquina.",
+        "También ocurre lo contrario si cortas demasiado pronto (a las 24 o 48 horas): el núcleo del epoxi todavía está ligeramente elástico. La fricción del disco calienta esa resina semicurada, la derrite sobre los dientes creando un pegote gomoso y el disco acaba mordiendo y rajando la pieza."
+      ],
+      "bullets": [
+        "Espera mínimo 7 días tras la colada antes de pasar cualquier tablero por la sierra.",
+        "Limpia cualquier resto de resina antigua adherida al disco con limpiador de resinas o disolvente cítrico antes de empezar."
+      ]
+    },
+    {
+      "id": "reglas-de-oro-corte-en-sierra-mesa-y-circular",
+      "heading": "Cinco ajustes clave para cortar con sierra de mesa o circular sin desportillar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un buen disco de 80 dientes, la técnica de corte determina si el borde sale perfecto o astillado. Primero, aplica dos capas superpuestas de cinta de pintor azul o cinta de embalar bien presionadas a lo largo de toda la línea de corte por ambas caras; la cinta sujeta las fibras superficiales en el instante en que sale el diente.",
+        "Segundo, presta atención a la cara buena del tablero. En una sierra circular portátil o de incisión, los dientes suben desde abajo hacia arriba: por tanto, coloca siempre la cara vista hacia ABAJO sobre el banco (protegida sobre un tablero mártir de poliestireno extruido o MDF). En una sierra de mesa estacionaria, los dientes bajan sobre la superficie: coloca la cara vista hacia ARRIBA."
+      ],
+      "bullets": [
+        "Altura del disco: ajusta el disco para que sobresalga apenas 3 a 5 mm por encima del grosor del tablero (cuanto menos ángulo de impacto vertical, menos astillado).",
+        "Corte en dos pasadas (scoring cut): haz una primera pasada superficial de 2–3 mm de profundidad para marcar la línea y luego completa el corte total.",
+        "Velocidad de avance: avanza firme y constante; si vas demasiado lento, la fricción funde la resina y deja marcas quemadas."
+      ],
+      "callout": {
+        "label": "Seguridad Crítica",
+        "text": "Si usas una sierra de mesa sin cuña separadora (riving knife), nunca sueltes un tablero mixto de madera y resina a mitad de corte: las tensiones internas de la madera pueden cerrar la ranura y provocar un retroceso violento (kickback)."
+      }
+    },
+    {
+      "id": "como-cortar-piezas-pequenas-o-curvas",
+      "heading": "Cómo cortar piezas pequeñas, llaveros o curvas con sierra de calar",
+      "level": 2,
+      "paragraphs": [
+        "Para recortar bloques pequeños de torno, sobrantes de moldes o hacer curvas en tablas de servir, la sierra de calar es práctica si desactivas por completo el movimiento pendular (pon la palanca en posición 0). El avance pendular golpea hacia adelante y astilla la resina al instante.",
+        "Monta una hoja de sierra de calar de dientes finos para metales o plásticos (como las Bosch T101AO o T118A), envuelve la zona de corte en cinta de pintor y sujeta la pieza firmemente con sargentos acolchados para que no vibre."
+      ]
+    },
+    {
+      "id": "que-hacer-si-hubo-un-pequeno-astillado",
+      "heading": "Cómo rematar el borde tras el corte y disimular micro-astillas",
+      "level": 2,
+      "paragraphs": [
+        "Tras cualquier corte con sierra, pasa una fresa de chaflán a 45° o un pequeño radio de 2–3 mm con fresadora, o bien mata el canto vivo con lija de grano 180–240. Dejar una arista de epoxi perfectamente afilada a 90° en una mesa es peligroso porque cualquier golpe doméstico futuro la astillará.",
+        "Si durante el corte saltó una pequeña esquirla en el borde, puedes biselar ligeramente ese canto con la fresadora para eliminar la muesca o rellenarla puntualmente con una gota de resina UV transparente antes de lijar al agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué disco o herramienta elegir según tu taller",
+    "paragraphs": [
+      "Si ya tienes sierra circular de riel o sierra de mesa, la mejor inversión que puedes hacer por menos de 45 € es dedicar un disco exclusivo de 60–80 dientes (tipo TCG para aluminio/laminados) únicamente para tus tableros de madera y resina. No lo uses para cortar madera de obra con clavos o melamina sucia para conservar su filo quirúrgico.",
+      "Y si buscas un acabado de carpintería profesional sin rastro de marcas de sierra, combina un corte grueso dejando 2 mm de sobra con un repaso final mediante fresadora perfiladora y regla guía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cortar resina epoxi con una amoladora radial y disco de diamante?",
+      "answer": "No es recomendable para tableros rectos. Una radial gira a más de 10,000 RPM sin guía precisa: funde la resina epoxi generando humo tóxico acre, quema los bordes dejándolos amarillos o negros y proyecta plástico derretido muy peligroso."
+    },
+    {
+      "question": "¿Se puede cortar una pieza fina de resina con láser CO2?",
+      "answer": "No se debe cortar resina epoxi con cortadora láser. Al quemarse con el haz láser, el epoxi libera vapores tóxicos muy densos, carboniza los bordes dejando un filo negro quemado imposible de pulir limpio y puede provocar llamas dentro de la máquina."
+    },
+    {
+      "question": "¿Por qué quedan rayas blancas en el canto después de cortar con sierra?",
+      "answer": "Es completamente normal: el disco deja el canto mate y con micro-estrías por el paso de los dientes. Para devolverle la transparencia cristalina a ese borde cortado, simplemente lija el canto progresivamente desde grano 240 hasta 2500 al agua y aplica pulimento o una capa fina de resina."
+    }
+  ],
+  "relatedSlugs": [
+    "capa-final-flood-coat-vs-lijado-y-pulido-resina",
+    "makita-bo5041-lijadora-resina-epoxi-analisis",
+    "como-quitar-marcas-circulares-pigtails-al-lijar-resina",
+    "bosch-gex-125-1-ae-lijadora-resina-analisis"
+  ]
+}

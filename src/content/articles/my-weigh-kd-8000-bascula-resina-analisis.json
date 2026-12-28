@@ -1,0 +1,226 @@
+{
+  "id": 99,
+  "slug": "my-weigh-kd-8000-bascula-resina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "My Weigh KD-8000: Análisis de la Báscula Favorita",
+  "metaDescription": "Por qué la My Weigh KD-8000 con pantalla protegida abatible y función porcentaje es la favorita de artesanos de resina y jabón.",
+  "primaryKeyword": "my weigh kd 8000 resina analisis",
+  "secondaryKeywords": [
+    "my weigh kd 8000 resina analisis amazon",
+    "my weigh kd 8000 resina analisis opiniones",
+    "My Weigh KD-8000 ficha tecnica",
+    "precio my weigh kd 8000 resina analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir My Weigh KD-8000, Bonvoisin 5000g, Ozeri Pronto en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "My Weigh KD-8000",
+    "Bonvoisin 5000g",
+    "Ozeri Pronto"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Pesa en gramos, porcentaje (%) y onzas hasta 8 kg",
+    "maxPourThickness": "Ideal para lotes de 100 g a 7 kg",
+    "cureTime": "Sin autoapagado configurable durante el vertido",
+    "recommendedFor": "Talleres frecuentes, mesas río, joyería en lote y jabonería",
+    "safetyAlert": "Limpiar salpicaduras en la cubierta plástica con alcohol antes de que curen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1496,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La My Weigh KD-8000 es la báscula más valorada en talleres de resina epoxi porque combina 8 kg de capacidad con resolución de 1 gramo, desactivación del autoapagado para que no se borre la tara mientras buscas el endurecedor, y una cubierta transparente protectora sobre la pantalla y botones. Frente a modelos domésticos como Ozeri Pronto o de laboratorio como Bonvoisin 5000g, resiste años de salpicaduras sin estropearse.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas para mezcla de resina epoxi en taller",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Precisión",
+      "Protección anti-resina",
+      "Autoapagado desactivable"
+    ],
+    "rows": [
+      [
+        "My Weigh KD-8000",
+        "8.000 g",
+        "1 g",
+        "Escudo abatible en pantalla y botones",
+        "Sí (configurable por usuario)"
+      ],
+      [
+        "Bonvoisin 5000g / 0.1g",
+        "5.000 g",
+        "0,1 g",
+        "Sin cubierta frontal (requiere bolsa)",
+        "Sí (modo continuo con cable)"
+      ],
+      [
+        "Ozeri Pronto Digital",
+        "5.000 g",
+        "1 g",
+        "Ninguna (botones expuestos)",
+        "No (se apaga a los 2 min)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "My Weigh KD-8000 Báscula Digital 8 kg",
+      "badge": "Protagonista · Estándar de Taller",
+      "bestFor": "Mezclas medias y grandes, porcentaje automático y uso diario intenso",
+      "mixRatio": "Resolución 1 g / Función %",
+      "maxPour": "Hasta 8.000 g",
+      "cureTime": "Sin autoapagado configurable",
+      "priceRange": "48–68 € / $45–$65",
+      "keySpecs": [
+        "Capacidad 8.000 g con resolución de 1 g",
+        "Cubierta protectora transparente reemplazable",
+        "Funciona con 3 pilas AA o adaptador de corriente"
+      ],
+      "pros": [
+        "Permite desactivar el autoapagado para que nunca pierdas la cuenta en mitad de una mezcla",
+        "Función de pesaje porcentual exclusiva para calcular ratios 100:50 o 100:44 al instante",
+        "Pantalla retroiluminada inclinada y protegida contra gotas de epoxi"
+      ],
+      "cons": [
+        "La precisión de 1 g no sirve para microdosis de joyería de menos de 10 gramos",
+        "El adaptador de corriente suele venderse por separado en algunas regiones"
+      ],
+      "analysis": "Quien ha mezclado resina con una báscula de cocina barata conoce la pesadilla de que la pantalla se apague sola justo cuando estás abriendo la garrafa del endurecedor, perdiendo el peso exacto de la resina que ya habías echado. La My Weigh KD-8000 nació precisamente para eliminar ese fallo y resistir el entorno sucio de un taller de epoxi y jabonería. Su característica más práctica es el escudo transparente abatible que cubre tanto la botonera como el display LCD, permitiendo limpiar gotas de resina con un trapo sin miedo a atascar el botón de Tara. Además, su plataforma extraíble de acero inoxidable soporta cubos pesados de hasta 8 kg con respuesta casi instantánea de la célula de carga, evitando el clásico retardo donde te pasas 15 gramos de endurecedor sin darte cuenta. Por último, el modo porcentaje te deja fijar la resina como el 100 % y ver en pantalla cuándo alcanzas exactamente el 50 % o 60 % de catalizador.",
+      "queryES": "my weigh kd 8000 bascula",
+      "queryUS": "my weigh kd 8000 digital scale"
+    },
+    {
+      "name": "Bonvoisin Báscula de Precisión 5000g x 0.1g",
+      "badge": "Mejor para Joyería y Lotes Pequeños",
+      "bestFor": "Coladas de 10 g a 200 g donde cada décima cuenta",
+      "mixRatio": "Resolución 0,1 g",
+      "maxPour": "5.000 g",
+      "cureTime": "Alimentación a red AC o pilas",
+      "priceRange": "35–55 € / $38–$58",
+      "keySpecs": [
+        "Precisión de laboratorio de 0,1 gramos",
+        "Plato amplio de acero inoxidable",
+        "Función de conteo y calibración externa"
+      ],
+      "pros": [
+        "Precisión diez veces mayor que la KD-8000 para piezas pequeñas de joyería",
+        "Lectura muy rápida y estable cuando se conecta a la red eléctrica"
+      ],
+      "cons": [
+        "No trae protector para la pantalla; obliga a envolverla en film transparente",
+        "Capacidad limitada a 5 kg frente a los 8 kg de la My Weigh"
+      ],
+      "analysis": "Si tu trabajo principal consiste en pendientes, colgantes o llaveros donde mezclas apenas 25 gramos de resina total, una báscula con saltos de 1 gramo tiene demasiado margen de error porcentual. La Bonvoisin de 0,1 g cubre esa necesidad con precisión de laboratorio a un precio muy competitivo, aunque carece del blindaje físico contra salpicaduras de la KD-8000.",
+      "queryES": "bonvoisin bascula precision 5000g 0.1g",
+      "queryUS": "bonvoisin lab scale 5000g 0.1g"
+    },
+    {
+      "name": "Ozeri Pronto Báscula Digital de Cocina",
+      "badge": "Opción Básica de Entrada",
+      "bestFor": "Proyectos esporádicos de fin de semana",
+      "mixRatio": "Resolución 1 g",
+      "maxPour": "5.000 g",
+      "cureTime": "Autoapagado fijo a 2 minutos",
+      "priceRange": "15–22 € / $14–$20",
+      "keySpecs": [
+        "Compacta y ligera de guardar",
+        "Botones táctiles amplios",
+        "Funciona con 2 pilas AAA"
+      ],
+      "pros": [
+        "Muy económica para probar si te gusta trabajar con resina antes de invertir",
+        "Fácil de limpiar si la metes dentro de una bolsa de cierre hermético"
+      ],
+      "cons": [
+        "El autoapagado de 2 minutos es un riesgo constante si te distraes pesando",
+        "Botones desprotegidos que se quedan pegados a la primera gota de epoxi"
+      ],
+      "analysis": "La Ozeri Pronto es una báscula de cocina fiable para uso ligero, pero muestra sus costuras en cuanto haces tres o cuatro coladas seguidas. Su plato pequeño dificulta leer la pantalla cuando apoyas un cubo de 3 litros y el apagado automático no se puede anular, obligándote a anotar siempre el peso bruto del vaso en un papel por si se apaga a mitad de proceso.",
+      "queryES": "ozeri pronto bascula digital",
+      "queryUS": "ozeri pronto digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escudo-protector-y-durabilidad",
+      "heading": "El escudo protector y por qué las básculas de cocina mueren rápido",
+      "level": 2,
+      "paragraphs": [
+        "En un taller de resina, la muerte prematura de las básculas no ocurre por golpearlas, sino por microgotas de resina y endurecedor que se cuelan por las rendijas de los botones de Tara y Encendido. Al curar, bloquean el contacto eléctrico y dejan la báscula inservible.",
+        "La My Weigh KD-8000 resuelve esto con una cubierta abatible de plástico transparente que sella frontalmente tanto el LCD como la botonera, además de incluir fundas de repuesto. Puedes trabajar con guantes manchados, limpiar el escudo con una toallita de alcohol al terminar y mantener el chasis interior intacto durante años."
+      ]
+    },
+    {
+      "id": "funcion-porcentaje-y-tara-sin-autoapagado",
+      "heading": "Función porcentaje (%) y cómo desactivar el autoapagado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores aciertos de la KD-8000 para resinas con proporciones incómodas en peso (como 100:44 o 100:60) es su modo porcentaje. Colocas el vaso, pulsas Tara, viertes tu resina (por ejemplo 347 g) y activas el modo %: la máquina fija esos 347 g como 100 %. Luego pulsas Tara y añades endurecedor hasta leer 44 % o 60 %, sin sacar la calculadora ni manchar el móvil.",
+        "Además, mediante una secuencia sencilla de encendido puedes deshabilitar el temporizador de apagado automático. De este modo, si estás vertiendo despacio o necesitas abrir una garrafa nueva, la lectura permanece fija sin borrarse."
+      ],
+      "callout": {
+        "label": "Nota de Precisión",
+        "text": "Si usas la báscula con frecuencia, comprueba una vez al mes su calibración apoyando un peso conocido (como una botella cerrada de 500 ml o una pesa de 500 g). La KD-8000 permite recalibración manual con pesa patrón."
+      }
+    },
+    {
+      "id": "velocidad-de-respuesta-en-vertido-continuo",
+      "heading": "Velocidad de respuesta de la célula de carga al verter",
+      "level": 2,
+      "paragraphs": [
+        "Muchos artesanos no saben que las básculas baratas filtran la señal con demasiado retraso para ahorrar batería: cuando viertes rápido, los números tardan un segundo en actualizarse y acabas echando 10 gramos de más.",
+        "La célula de carga de la KD-8000 actualiza prácticamente en tiempo real cuando viertes un chorro continuo, especialmente si la alimentas con su transformador de pared en lugar de pilas gastadas. Esto permite apurar el último gramo de catalizador gota a gota con total seguridad."
+      ],
+      "bullets": [
+        "Capacidad de hasta 8 kg: soporta cubos de 5 litros para mesas río sin saturar el sensor.",
+        "Plato amplio de acero inoxidable desmontable para lavarlo aparte.",
+        "Retroiluminación clara visible incluso en garajes con poca luz."
+      ]
+    },
+    {
+      "id": "cuando-no-elegir-la-kd-8000",
+      "heading": "Cuándo NO es la báscula adecuada para ti",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de sus virtudes, la KD-8000 tiene una limitación física clara: su resolución es de 1 gramo (y como en toda báscula digital, el margen de error mínimo es de ±1 g). Si mezclas 15 gramos de resina para un par de pendientes con ratio 100:50, un error de 1 gramo en 5 gramos de endurecedor supone un 20 % de desvío, suficiente para dejar la pieza blanda.",
+        "Para microcoladas inferiores a 40 gramos totales necesitas obligatoriamente una báscula de 0,1 g o 0,01 g. La combinación ideal en cualquier taller es tener una báscula de 0,01 g de bolsillo para joyería y la My Weigh KD-8000 para todo el resto de coladas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar la My Weigh KD-8000",
+    "paragraphs": [
+      "Al comprarla en Amazon, verifica si el paquete que eliges incluye el adaptador de corriente AC compatible con tu país (enchufe europeo o americano) o si solo trae la báscula para usar con 3 pilas AA. Aunque con pilas alcalinas dura muchos meses si apagas la retroiluminación cuando no hace falta, conectarla a un enchufe en tu mesa fija de mezclado te garantiza respuesta constante y cero sustos de batería baja.",
+      "Guarda también en el cajón un par de escudos protectores transparentes extra o coloca un film plástico tenso sobre el plato de acero cuando trabajes con pigmentos muy sucios como pastas negras o tintas al alcohol, manteniendo la báscula como el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La My Weigh KD-8000 sirve para hacer joyería pequeña en resina?",
+      "answer": "Solo si haces lotes de al menos 40–50 gramos de mezcla total. Para dosis muy pequeñas de 10 o 15 gramos, su precisión de 1 gramo no es suficiente y conviene usar una báscula de 0,1 g o 0,01 g."
+    },
+    {
+      "question": "¿Cómo se quita el autoapagado en la My Weigh KD-8000?",
+      "answer": "Con la báscula apagada, mantén pulsado el botón HOLD/MODE mientras la enciendes hasta que aparezca la configuración de apagado en pantalla; ahí puedes elegir desactivarlo (OFF) o fijarlo en 2 o 5 minutos según tu preferencia."
+    },
+    {
+      "question": "¿Se puede limpiar la plataforma de acero con acetona o alcohol?",
+      "answer": "La bandeja superior desmontable es de acero inoxidable y resiste alcohol isopropílico sin problema. Sin embargo, para limpiar la cubierta protectora transparente de plástico de la pantalla usa solo alcohol suave o agua jabonosa, nunca acetona pura porque volvería opaco el plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-precision-resina-epoxi",
+    "resiners-mezclador-electrico-doble-resina-analisis",
+    "basculas-precision-0-01g-joyeria-resina",
+    "mejores-mezcladores-electricos-resina-sin-burbujas"
+  ]
+}

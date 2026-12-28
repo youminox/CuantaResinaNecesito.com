@@ -1,0 +1,234 @@
+{
+  "id": 196,
+  "slug": "como-desechar-resina-epoxi-sobrante-punto-limpio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cómo Desechar Restos de Resina Epoxi de Forma Ecológica",
+  "metaDescription": "Por qué nunca tirar resina líquida al desagüe, cómo solidificar restos mezclados antes de desechar y reciclaje de envases vacíos.",
+  "primaryKeyword": "como desechar resina epoxi sobrante",
+  "secondaryKeywords": [
+    "como desechar resina epoxi sobrante guia",
+    "como desechar resina epoxi sobrante paso a paso",
+    "como desechar resina epoxi sobrante trucos",
+    "errores como desechar resina epoxi sobrante"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como desechar resina epoxi sobrante\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Vasos Silicona Graduados",
+    "Nazza Cristal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Residuo A+B curado vs líquido",
+    "maxPourThickness": "Curar en capas finas < 2 cm",
+    "cureTime": "24–48 h antes de desechar",
+    "recommendedFor": "Talleres domésticos, carpintería epoxi y joyería",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1874,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca viertas resina epoxi ni endurecedor líquido por el fregadero o el inodoro: son compuestos tóxicos para la fauna acuática y pueden polimerizar dentro de las tuberías. La regla de oro es mezclar los restos de Parte A y Parte B en su proporción correcta, dejarlos curar por completo hasta que formen un bloque sólido inerte y desechar ese plástico curado en la fracción resto o punto limpio según tu normativa local.",
+  "comparisonTable": {
+    "caption": "Protocolo de gestión de residuos según el estado de la resina y tipo de envase",
+    "headers": [
+      "Tipo de residuo",
+      "Toxicidad ambiental",
+      "Tratamiento previo obligatorio",
+      "Destino final correcto"
+    ],
+    "rows": [
+      [
+        "Resina A + B mezclada sobrante",
+        "Alta mientras está líquida",
+        "Dejar curar 24–48 h en vaso o molde de desecho",
+        "Basura doméstica (fracción resto) una vez sólida"
+      ],
+      [
+        "Componente A o B suelto caducado",
+        "Muy alta (bisfenol A / aminas)",
+        "No tirar líquido; mezclar A+B si ambos sirven o sellar",
+        "Punto limpio / Centro de residuos peligrosos"
+      ],
+      [
+        "Resina UV líquida en frasco",
+        "Alta (fotoiniciadores y acrilatos)",
+        "Curar bajo lámpara UV o sol directo en capa fina",
+        "Sólida a fracción resto; frasco manchado a punto limpio"
+      ],
+      [
+        "Envases plásticos vacíos con restos",
+        "Media (película sin curar)",
+        "Escurrir, limpiar con alcohol isopropílico o curar el fondo",
+        "Punto limpio (envases contaminados)"
+      ],
+      [
+        "Vasos de silicona reutilizables",
+        "Nula tras retirar película curada",
+        "Dejar curar el sobrante 24 h y pelar la lámina sólida",
+        "Reutilización indefinida en taller"
+      ],
+      [
+        "Polvo de lijado de epoxi curado",
+        "Baja química, alta mecánica",
+        "Aspirar con filtro HEPA y embolsar en húmedo",
+        "Bolsa cerrada en fracción resto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vasos de Silicona Graduados Reutilizables (Pack)",
+      "badge": "Cero Residuos de Vasos",
+      "bestFor": "Reducir plástico de un solo uso y pelar restos curados fácilmente",
+      "mixRatio": "Escala en ml y oz",
+      "maxPour": "100 ml a 500 ml por vaso",
+      "cureTime": "Desmolde de residuo en 24 h",
+      "priceRange": "12–18 € / $13–$20",
+      "keySpecs": [
+        "Silicona antiadherente flexible",
+        "Boquilla de vertido estrecha",
+        "Apto para resina epoxi y UV"
+      ],
+      "pros": [
+        "Permite dejar curar el sobrante en el fondo y extraerlo como una moneda sólida sin rascar",
+        "Elimina el gasto continuo de vasos desechables contaminados con aminas",
+        "Resistente a limpieza puntual con alcohol isopropílico"
+      ],
+      "cons": [
+        "Con el tiempo la silicona se enturbia ligeramente y cuesta leer las marcas grabadas",
+        "No soporta calor extremo directo de soplete al limpiar"
+      ],
+      "analysis": "Cambiar los vasos de plástico desechables por vasos de silicona graduados transforma la gestión de residuos en el taller. En lugar de generar tres o cuatro vasos pegajosos por proyecto que acaban contaminando la bolsa de basura con resina sin curar, simplemente dejas el vaso sobre un cartón nivelado tras el vertido. Pasadas 24 horas, la película residual ha polimerizado por completo; basta flexionar las paredes de silicona para que el disco sólido salte limpio en una sola pieza. Ese disco curado ya es un polímero termoestable inerte, seguro para desechar en la fracción resto, mientras el vaso queda listo para la siguiente colada. Es importante no usar disolventes agresivos como acetona de forma habitual sobre la silicona, ya que resecan el elastómero y acortan su vida útil.",
+      "queryES": "vasos silicona graduados resina epoxi reutilizables",
+      "queryUS": "silicone measuring cups epoxy resin reusable"
+    },
+    {
+      "name": "Nazza Resina Epoxi Cristal Transparente",
+      "badge": "Bajo Desperdicio",
+      "bestFor": "Coladas finas, joyería y aprovechamiento de restos en moldes pequeños",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "1–2 cm por capa",
+      "cureTime": "24 h tacto / 7 días curado total",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Proporción clara 100:60 en peso",
+        "Baja viscosidad para escurrir bien el vaso",
+        "Alta transparencia y resistencia UV"
+      ],
+      "pros": [
+        "Su fluidez permite apurar casi el 98% del contenido del vaso con espátula de silicona",
+        "Ideal para volcar los últimos gramos en moldes de llaveros o posavasos de prueba",
+        "Curado predecible en 24 horas incluso en películas finas sobrantes"
+      ],
+      "cons": [
+        "Requiere báscula de precisión; medir a ojo aumenta el riesgo de restos pegajosos",
+        "No admite grandes espesores en un solo vaso sin riesgo de exotermia"
+      ],
+      "analysis": "Planificar el volumen exacto con una resina de baja viscosidad como Nazza Cristal reduce drásticamente el sobrante al final de cada colada. Gracias a su proporción 100:60 en peso, es sencillo preparar lotes pequeños de 40 o 50 gramos sin desviaciones graves. Cuando inevitablemente quedan 10 o 15 gramos en el fondo del vaso, su tiempo de trabajo cercano a 40 minutos te da margen suficiente para verter ese remanente en moldes secundarios de silicona (peines, fichas, colgantes o muestras de color) en lugar de tirarlo. Así transformas un residuo potencial en piezas útiles o en bloques de prueba para testar pigmentos antes de una mesa río.",
+      "queryES": "nazza resina epoxi cristal transparente",
+      "queryUS": "clear epoxy resin kit low viscosity casting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nunca-al-desague",
+      "heading": "Por qué la resina epoxi líquida nunca debe ir al desagüe ni a la basura",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Parte A (resina basada habitualmente en epiclorhidrina y bisfenol A o F) como la Parte B (endurecedor de poliaminas o poliamidoaminas) están clasificadas como sustancias peligrosas para los organismos acuáticos con efectos nocivos duraderos. Cuando alguien limpia un vaso o una brocha bajo el grifo, esas moléculas no se disuelven en agua: quedan en suspensión, superan con facilidad los filtros domésticos y llegan a las depuradoras, donde dañan la flora bacteriana encargada de depurar el agua.",
+        "Además del impacto ecológico, existe un problema mecánico inmediato en casa. Si restos mezclados de resina y catalizador entran en contacto con el agua del sifón, parte del endurecedor reacciona de forma irregular generando una masa gomosa y pegajosa que se adhiere al PVC de las tuberías, atrapando grasa y cabello hasta provocar atascos imposibles de disolver con desatascadores convencionales."
+      ],
+      "bullets": [
+        "La etiqueta GHS09 (pez y árbol muerto) en las garrafas indica toxicidad acuática aguda y crónica.",
+        "Tirar líquido sin curar a la basura doméstica provoca lixiviados tóxicos en el camión compactador y el vertedero."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "En el taller de resina no se lava nada con agua mientras esté líquido. Limpia espátulas y boquillas con papel absorbente y alcohol isopropílico, o deja curar el resto en seco."
+      }
+    },
+    {
+      "id": "protocolo-solidificar-sobrantes",
+      "heading": "Paso a paso para solidificar restos mezclados de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Si te ha sobrado resina ya mezclada en el vaso, la solución más limpia y legal es permitir que complete su reacción química de polimerización dentro de un recipiente seguro antes de desecharla. Una vez reticulada por completo, la resina epoxi se convierte en un plástico termoestable sólido que no libera lixiviados líquidos.",
+        "Sin embargo, hay un peligro térmico real que muchos pasan por alto: la reacción exotérmica. Si dejas más de 150 o 200 gramos de resina rápida acumulados en un vaso estrecho de plástico fino, la temperatura interna puede superar los 120 °C, deformar o derretir el vaso, liberar vapores irritantes y, en casos extremos, carbonizar el cartón de la mesa."
+      ],
+      "bullets": [
+        "Reparte cualquier sobrante superior a 100 g en bandejas de silicona planas o moldes de desecho para que la capa no supere 1,5 cm de grosor.",
+        "Coloca los recipientes en una zona ventilada, lejos de materiales inflamables y fuera del alcance de niños o mascotas durante 24 a 48 horas.",
+        "Comprueba la dureza clavando la uña o un palillo: solo cuando esté dura y fría al tacto puedes tirarla en la fracción resto."
+      ]
+    },
+    {
+      "id": "que-hacer-con-resina-caducada-o-sin-mezclar",
+      "heading": "Qué hacer con garrafas caducadas o componente A/B sin mezclar",
+      "level": 2,
+      "paragraphs": [
+        "A veces queda un culín de endurecedor amarillento o una garrafa de Parte A cristalizada cuyo componente complementario ya se terminó. Nunca mezcles proporciones aleatorias ni intentes curar Parte A sola al sol: el epoxi de dos componentes no seca sin su catalizador estequiométrico y permanecerá pegajoso indefinidamente.",
+        "Si dispones de ambos componentes en buen estado aproximado aunque estén algo espesos, puedes mezclarlos en pequeñas tandas siguiendo la relación indicada en la ficha técnica para transformarlos en bloques sólidos inertes. Si solo te queda un componente suelto, cierra el tapón herméticamente, introduce el envase en una bolsa sellada para evitar fugas y llévalo al punto limpio municipal o centro de acopio de residuos peligrosos domésticos (junto a pinturas al disolvente y barnices)."
+      ],
+      "bullets": [
+        "En España: busca el Punto Limpio fijo o móvil de tu ayuntamiento en la sección de residuos químicos y pinturas.",
+        "En Latinoamérica y EE. UU.: consulta los centros HHW (Household Hazardous Waste) o puntos verdes municipales de residuos especiales."
+      ]
+    },
+    {
+      "id": "reciclaje-envases-trapos-y-alcohol",
+      "heading": "Gestión de envases vacíos, papel contaminado y alcohol de limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Las garrafas vacías de resina epoxi no deben ir al contenedor amarillo de envases domésticos si conservan una película pegajosa en su interior, ya que contaminan las balas de plástico reciclado en la planta de selección. Si quieres aprovechar al máximo el material y dejar el envase casi limpio, coloca las botellas boca abajo sobre un vaso ancho durante dos horas a 22–25 °C para escurrir hasta la última gota.",
+        "Con el papel absorbente, los guantes de nitrilo manchados y los palos de madera ocurre algo similar. Si tienen exceso de resina fresca, déjalos extendidos sobre un plástico en zona ventilada hasta el día siguiente para que la película endurezca antes de meterlos en la bolsa de basura general. En cuanto al alcohol isopropílico utilizado para limpiar herramientas, guárdalo en un frasco de cristal etiquetado; los restos de resina decantan en el fondo con los días y puedes reutilizar el alcohol superior varias veces antes de llevar el lodo final al punto limpio."
+      ],
+      "bullets": [
+        "Nunca quemes restos de resina ni papel con epoxi en chimeneas o barbacoas: liberan humos tóxicos con compuestos fenólicos.",
+        "Guarda los trapos empapados en alcohol o acetona en un recipiente metálico cerrado hasta su evaporación controlada."
+      ]
+    },
+    {
+      "id": "estrategia-cero-desperdicio-taller",
+      "heading": "Cómo reducir los sobrantes de resina desde el cálculo inicial",
+      "level": 2,
+      "paragraphs": [
+        "La forma más ecológica y económica de desechar resina es no generar residuos desde el primer minuto. Medir el volumen real de moldes irregulares llenándolos previamente con agua y pesando ese agua en gramos te da la cifra exacta en mililitros sin margen de error. A partir de ahí, aplica la densidad media de tu resina (habitualmente 1,10 a 1,15 g/cm³) y añade apenas un 5% extra por adherencia a las paredes del vaso.",
+        "Ten siempre preparados junto a tu mesa dos o tres moldes pequeños de silicona que no requieran estética perfecta: portavasos de prueba, tiradores, peines o cubos para pisapapeles. Cada vez que termines una colada principal, vierte el sobrante del vaso en esos moldes auxiliares y aprovecha para probar nuevas micas o tintas sin desperdiciar ni un gramo."
+      ],
+      "bullets": [
+        "Usa nuestra calculadora de resina antes de abrir las garrafas para ajustar al gramo la Parte A y la Parte B.",
+        "Trabaja con dos vasos (técnica del doble trasvase) solo en el volumen principal y apura el primer vaso con espátula flexible."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo tirar la resina epoxi ya curada a la basura normal?",
+      "answer": "Sí. Una vez que la Parte A y la Parte B han reaccionado por completo durante 24 a 48 horas y el bloque está totalmente duro, frío y sin zonas pegajosas, la resina se considera un plástico termoestable inerte. Debe depositarse en el contenedor de fracción resto (basura general), nunca en el contenedor amarillo de reciclaje de envases."
+    },
+    {
+      "question": "¿Qué pasa si tiro resina líquida al inodoro o fregadero?",
+      "answer": "Provocarás un doble problema: contaminación grave del agua por toxicidad de aminas y bisfenoles, y riesgo real de atasco en las tuberías. Aunque la resina no cura bien bajo el agua, el endurecedor reacciona parcialmente formando grumos pegajosos que se adhieren al PVC del desagüe y atrapan otros residuos sólidos."
+    },
+    {
+      "question": "¿Cómo limpio los restos de resina de un vaso de silicona sin usar agua?",
+      "answer": "No intentes lavarlo en fresco. Deja el vaso en posición horizontal durante 24 horas para que la película residual cure por completo. Al día siguiente, dobla las paredes del vaso y la lámina endurecida se despegará entera en segundos. Si queda algún rastro mínimo en el borde, pásale una servilleta humedecida con alcohol isopropílico."
+    }
+  ],
+  "relatedSlugs": [
+    "trabajar-con-resina-epoxi-en-el-embarazo-precauciones",
+    "3m-6200-vs-3m-7502-resina-epoxi",
+    "seguridad-resina-epoxi-con-mascotas-y-ninos-casa",
+    "guantes-nitrilo-vs-latex-vs-vinilo-resina-epoxi"
+  ]
+}

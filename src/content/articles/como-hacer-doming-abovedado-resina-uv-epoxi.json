@@ -1,0 +1,202 @@
+{
+  "id": 114,
+  "slug": "como-hacer-doming-abovedado-resina-uv-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Técnica de Doming (Abovedado) para Brillo Espejo",
+  "metaDescription": "Cómo aprovechar la tensión superficial para lograr cúpulas brillantes sin desbordamientos en llaveros, pegatinas, chapas y colgantes de resina.",
+  "primaryKeyword": "tecnica doming abovedado resina",
+  "secondaryKeywords": [
+    "tecnica doming abovedado resina guia",
+    "tecnica doming abovedado resina paso a paso",
+    "tecnica doming abovedado resina trucos",
+    "errores tecnica doming abovedado resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tecnica doming abovedado resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Limino UV Resin",
+    "Resin Pro Art Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina UV monocomponente o Epoxi media-alta viscosidad",
+    "maxPourThickness": "Cúpula de 1,5 a 2,5 mm por tensión superficial",
+    "cureTime": "90–120 s (UV) / 24 h (epoxi en fase miel)",
+    "recommendedFor": "Llaveros acrílicos, pegatinas 3D, posavasos, cabujones y colgantes",
+    "safetyAlert": "Nivelar con nivel de burbuja y cubrir con tapa antipolvo durante el curado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El doming o abovedado consiste en depositar una resina de viscosidad media-alta (600–1.500 mPa·s) sobre una pieza plana perfectamente nivelada, aprovechando la tensión superficial para formar una cúpula cristalina de 1,5 a 2 mm sin que rebose por los bordes. La clave es usar resina UV espesa o epoxi tras reposar 25–35 minutos hasta textura de miel.",
+  "comparisonTable": {
+    "caption": "Resina UV frente a Epoxi bicomponente para la técnica de doming",
+    "headers": [
+      "Parámetro",
+      "Resina UV (tipo alta viscosidad)",
+      "Resina Epoxi 1:1 (en fase miel)"
+    ],
+    "rows": [
+      [
+        "Tamaño de pieza ideal",
+        "Pequeñas (< 6 cm): pines, pendientes",
+        "Grandes (> 6 cm): llaveros, posavasos, tablas"
+      ],
+      [
+        "Tiempo de curado",
+        "90–180 segundos con lámpara 36W+",
+        "12–24 horas en superficie nivelada"
+      ],
+      [
+        "Riesgo de desborde",
+        "Bajo (alta viscosidad de bote)",
+        "Alto si se vierte recién mezclada"
+      ],
+      [
+        "Coste por pieza grande",
+        "Alto",
+        "Muy bajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Limino UV Resin",
+      "badge": "Doming Rápido Joyería",
+      "bestFor": "Pines, pendientes, pegatinas pequeñas y biseles planos en 2 minutos",
+      "mixRatio": "Monocomponente lista para usar (no mezclar)",
+      "maxPour": "Cúpula de 1,5–2,5 mm",
+      "cureTime": "2–3 min en lámpara UV 365–405 nm",
+      "priceRange": "18–26 € / $16–$24",
+      "keySpecs": [
+        "Viscosidad alta ideal para mantener el borde abovedado sin escurrirse",
+        "Boquilla fina dosificadora para llevar la gota hasta la esquina exacta",
+        "Acabado duro y vítreo sin capa pegajosa tras curado completo"
+      ],
+      "pros": [
+        "Permite curar al instante en cuanto la cúpula tiene la altura deseada",
+        "Cero desperdicio de mezcla sobrante"
+      ],
+      "cons": [
+        "Demasiado cara para hacer doming en decenas de posavasos o placas grandes"
+      ],
+      "analysis": "Limino UV Resin es una referencia clásica para doming en piezas pequeñas de joyería y papelería. Su densidad natural permite formar un menisco alto en los bordes de acrílicos o cabujones y fijarlo bajo la lámpara UV en apenas dos minutos antes de que la gravedad lo desplace.",
+      "queryES": "Limino resina UV transparente manualidades",
+      "queryUS": "Limino UV resin hard type clear"
+    },
+    {
+      "name": "Resin Pro Art Pro",
+      "badge": "Epoxi Viscosa Cúpula",
+      "bestFor": "Doming en serie de llaveros de metacrilato, posavasos, placas y cuadros",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Capas de 1 a 10 mm con excelente tensión superficial",
+      "cureTime": "24 h desmolde completo",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Viscosidad media-alta diseñada para trabajos artísticos y sellados",
+        "Excelente autonivelación sin formar cráteres ('ojos de pez') en bordes",
+        "Compatible con pigmentos y purpurina sin hundimientos rápidos"
+      ],
+      "pros": [
+        "Coste muy bajo por pieza al hacer tandas de 20 o 30 llaveros a la vez",
+        "No encoge los bordes al curar si la pieza está bien desengrasada"
+      ],
+      "cons": [
+        "Exige esperar 20–30 minutos tras mezclar para ganar cuerpo antes de dosificar"
+      ],
+      "analysis": "Para tandas grandes de llaveros acrílicos o posavasos, la resina epoxi Art Pro resulta mucho más económica que la resina UV. Su viscosidad controlada permite que, tras reposar unos veinte minutos en el vaso, se comporte como miel fluida y forme un borde redondeado perfecto alrededor de toda la silueta sin caer por los cantos.",
+      "queryES": "Resin Pro Art Pro resina epoxi viscosa",
+      "queryUS": "high viscosity doming epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-la-tension-superficial-en-doming",
+      "heading": "La física del doming: tensión superficial y ángulo de borde",
+      "level": 2,
+      "paragraphs": [
+        "El efecto lupa abovedado del doming funciona gracias a la tensión superficial de la resina líquida frente a un borde cortado en ángulo recto (90 grados). Cuando la gota de resina avanza hasta el límite de un llavero de metacrilato, una chapa o una pegatina troquelada, la cohesión interna de las moléculas la frena en el canto formando una cúpula convexa de hasta 2 mm de altura.",
+        "Si el borde de tu pieza está redondeado, biselado o contaminado con grasa de los dedos, la tensión superficial se rompe en ese punto y la resina se desborda formando una lágrima por el lateral."
+      ],
+      "bullets": [
+        "Limpia siempre la superficie con alcohol isopropílico antes de empezar y no la toques sin guantes.",
+        "Comprueba la mesa con un nivel de burbuja en ambos ejes (X e Y).",
+        "Eleva las piezas sobre tapones de botella o soportes de silicona para que, si cae una gota, no quede pegada a la mesa."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si usas llaveros de metacrilato con vinilo adhesivo encima, asegúrate de que el vinilo esté 100 % sellado en los bordes o deja 1 mm de margen acrílico sin vinilo para evitar que la resina se filtre por debajo."
+      }
+    },
+    {
+      "id": "preparacion-y-tiempo-de-espera-en-epoxi",
+      "heading": "Cómo controlar la viscosidad: el punto exacto de miel",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas hacer doming con una resina epoxi muy fluida recién mezclada (200–400 mPa·s), se comportará como agua y escurrirá por las esquinas antes de que puedas nivelarla. La solución es dejar reposar la mezcla en un vaso ancho entre 20 y 35 minutos (según temperatura del taller) hasta que espese ligeramente a textura de miel.",
+        "Ten cuidado de no dejarla en un vaso estrecho y profundo durante ese reposo, o el calor acumulado acelerará el curado en bloque. Reparte la mezcla en vasos bajos de boca ancha o viértela directamente en una jarra de silicona abierta."
+      ]
+    },
+    {
+      "id": "tecnica-paso-a-paso-sin-desbordamientos",
+      "heading": "Aplicación paso a paso con jeringa o palillo sin derrames",
+      "level": 2,
+      "paragraphs": [
+        "Deposita primero un cordón de resina en el centro de la pieza, equivalente a un 70 % de la superficie total. Nunca empieces echando resina directamente sobre el borde exterior.",
+        "Con un palillo de madera, una herramienta de silicona o la propia boquilla fina de una jeringa, ve empujando suavemente el charco central hacia las esquinas y los bordes perimetrales. Cuando la resina toque el canto recto, se detendrá sola creando el menisco brillante. Si notas que en el centro falta altura, añade unas gotas extra justo en el medio y deja que se autonivelen."
+      ]
+    },
+    {
+      "id": "como-eliminar-burbujas-y-ojos-de-pez",
+      "heading": "Cómo evitar microburbujas y 'ojos de pez' (cráteres) en la cúpula",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una capa fina expuesta al aire, las burbujas en doming son muy fáciles de eliminar con una pasada rápida de soplete de cocina a 15 cm o pistola de aire suave. Evita el alcohol isopropílico en aerosol durante el doming, ya que altera la tensión superficial en el borde y puede provocar que la resina salte fuera del límite.",
+        "Si aparece un hueco redondo donde la resina se retira dejando ver el fondo ('ojo de pez'), suele deberse a silicona, grasa de los dedos o restos del protector adhesivo del acrílico. Añade una gota en ese punto tras esperar 15 minutos más o limpia la pieza antes de repetir."
+      ]
+    },
+    {
+      "id": "errores-en-piezas-con-agujero-de-llavero",
+      "heading": "Cómo hacer doming alrededor del agujero de un llavero sin taparlo",
+      "level": 2,
+      "paragraphs": [
+        "En llaveros o colgantes perforados, la resina tiende a invadir el orificio de la anilla. El método más limpio consiste en introducir un pequeño tapón de silicona cónico o un trozo de palillo untado ligeramente en vaselina (o envuelto en cinta de carrocero) antes de verter, o simplemente rodear el agujero dejando un borde seco y perfilar con palillo fino sin tocar la pared del orificio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué resina elegir para doming según tu volumen de producción",
+    "paragraphs": [
+      "Si personalizas piezas unitarias, joyería o pegatinas de menos de 5 cm, una resina UV espesa de alta calidad te permite terminar y empaquetar en cinco minutos sin esperar 24 horas ni preocuparte por el polvo.",
+      "Si produces lotes de 15 a 100 llaveros, placas identificativas o posavasos a la semana, una resina epoxi de viscosidad media-alta (como Art Pro o sistemas 1:1 de recubrimiento) reduce el coste por unidad a menos de una quinta parte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué hago si la resina se derramó por un borde del llavero?",
+      "answer": "Si aún está líquida, limpia la gota inferior con un bastoncillo con alcohol sin tocar la cúpula superior. Si ya curó, recorta la rebaba con un cúter afilado al ras del borde y repasa con una lima fina."
+    },
+    {
+      "question": "¿Por qué la cúpula quedó hundida o con zonas mate al día siguiente?",
+      "answer": "Suele ocurrir si vertiste poca cantidad en el centro o si el sustrato (cartulina, madera o papel fotográfico sin plastificar) absorbió parte de la resina líquida. Sella siempre los papeles con laminado o cola blanca antes del doming."
+    },
+    {
+      "question": "¿Se puede hacer doming sobre vinilo adhesivo normal?",
+      "answer": "Sí, pero asegúrate de que el vinilo lleve al menos 24 horas pegado sobre el acrílico y desengrasa suavemente con un paño seco antes de aplicar la resina para que no se levanten las puntas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-usar-resina-uv-principiantes-guia-completa",
+    "por-que-la-resina-uv-queda-pegajosa-soluciones",
+    "resina-uv-vs-resina-epoxi-dos-componentes-cuando-usar",
+    "resina-uv-flexible-suave-manualidades"
+  ]
+}

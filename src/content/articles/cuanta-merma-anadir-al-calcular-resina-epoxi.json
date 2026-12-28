@@ -1,0 +1,216 @@
+{
+  "id": 136,
+  "slug": "cuanta-merma-anadir-al-calcular-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cuánta Merma Añadir al Mezclar Resina (5%, 10% o 15%)",
+  "metaDescription": "Cuánto producto se queda realmente pegado en vasos pequeños frente a cubos grandes y cómo aprovechar el sobrante en moldes secundarios.",
+  "primaryKeyword": "cuanta merma anadir resina epoxi",
+  "secondaryKeywords": [
+    "cuanta merma anadir resina epoxi guia",
+    "cuanta merma anadir resina epoxi paso a paso",
+    "cuanta merma anadir resina epoxi trucos",
+    "errores cuanta merma anadir resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuanta merma anadir resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Vasos Silicona Graduados",
+    "Bonvoisin 5000g"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Según fabricante (1:1 vol / 100:50 peso)",
+    "maxPourThickness": "Variable según colada",
+    "cureTime": "24–72 h según volumen",
+    "recommendedFor": "Cálculo exacto de desperdicio en vasos y cubos",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En mezclas pequeñas de menos de 150 g debes añadir un 12% a 15% de merma porque la película adherida a las paredes del vaso y la espátula representa una fracción alta del total. En coladas medianas (200 g a 1 kg) basta con un 8% a 10%, mientras que en cubos industriales de más de 3 kg la pérdida relativa baja al 5%.",
+  "comparisonTable": {
+    "caption": "Porcentaje de merma recomendado según volumen de mezcla y tipo de recipiente",
+    "headers": [
+      "Volumen neto del molde",
+      "Merma en vaso plástico",
+      "Merma en vaso silicona",
+      "Uso de doble trasvase",
+      "Cantidad total a preparar (ejemplo)"
+    ],
+    "rows": [
+      [
+        "Menos de 80 g (joyería / llaveros)",
+        "15% – 18%",
+        "12% – 15%",
+        "Sí (+3% extra)",
+        "60 g netos -> preparar 69 g"
+      ],
+      [
+        "80 g – 250 g (posavasos / bandejas)",
+        "10% – 12%",
+        "8% – 10%",
+        "Sí (+2% extra)",
+        "200 g netos -> preparar 220 g"
+      ],
+      [
+        "250 g – 1,000 g (relojes / tablas)",
+        "8% – 10%",
+        "6% – 8%",
+        "Opcional",
+        "800 g netos -> preparar 865 g"
+      ],
+      [
+        "1 kg – 5 kg (mesas río / encimeras)",
+        "5% – 7%",
+        "No aplica (cubo PP)",
+        "Recomendado",
+        "4,000 g netos -> preparar 4,240 g"
+      ],
+      [
+        "Más de 5 kg (vertidos profundos)",
+        "4% – 5%",
+        "No aplica (cubo PP)",
+        "Sí, en cubos de 10 L",
+        "10,000 g netos -> preparar 10,500 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vasos de Silicona Graduados Reutilizables (Pack 100 ml - 500 ml)",
+      "badge": "Menor Desperdicio",
+      "bestFor": "Mezclas pequeñas y medianas donde raspar las paredes ahorra resina",
+      "mixRatio": "Escala en ml y fl oz",
+      "maxPour": "Hasta 500 ml por vaso",
+      "cureTime": "Limpieza en seco tras 24 h",
+      "priceRange": "12–18 € / $13–$20",
+      "keySpecs": [
+        "Silicona antiadherente flexible",
+        "Boquilla vertedora estrecha",
+        "Reutilizable cientos de veces"
+      ],
+      "pros": [
+        "Permite exprimir las paredes con espátula de silicona recuperando hasta un 4% más de producto",
+        "La resina curada se despega de una sola pieza sin disolventes"
+      ],
+      "cons": [
+        "Las marcas impresas se borran con alcohol isopropílico tras varios usos"
+      ],
+      "analysis": "Los vasos de silicona con pared lisa reducen la merma real frente al plástico estriado porque no ofrecen recovecos donde quede resina atrapada. Aunque la graduación impresa sirve como referencia orientativa, en taller siempre conviene apoyar el vaso sobre una báscula gramera y tarar a cero antes de verter los componentes A y B. Cuando termines el vertido principal, deja el vaso boca abajo sobre un tapete de silicona o espera 24 horas para retirar la película curada de un tirón.",
+      "queryES": "vasos silicona graduados resina epoxi reutilizables",
+      "queryUS": "silicone measuring cups epoxy resin reusable"
+    },
+    {
+      "name": "Bonvoisin Báscula Digital de Precisión 5000g x 0.1g",
+      "badge": "Control Exacto",
+      "bestFor": "Dosificar con precisión la merma calculada en peso sin errores de volumen",
+      "mixRatio": "Lectura en gramos (0,1 g)",
+      "maxPour": "Capacidad hasta 5 kg",
+      "cureTime": "Apagado automático configurable",
+      "priceRange": "35–48 € / $38–$52",
+      "keySpecs": [
+        "Resolución de 0,1 g hasta 5,000 g",
+        "Plataforma de acero inoxidable fácil de limpiar",
+        "Función tara rápida y pantalla retroiluminada"
+      ],
+      "pros": [
+        "Evita errores de cálculo porcentual al trabajar con relaciones 100:50 o 100:60 en peso",
+        "Soporta cubos medianos de hasta 5 kg sin perder la décima de gramo"
+      ],
+      "cons": [
+        "El plato de acero requiere protegerse con film plástico para evitar manchas permanentes"
+      ],
+      "analysis": "Calcular un 10% o 12% de merma pierde sentido si luego mides a ojo en vasos graduados con menisco irregular. La Bonvoisin de 5000 g ofrece resolución de 0,1 g en todo su rango, permitiendo ajustar exactamente esos 15 g o 45 g adicionales repartidos entre resina y endurecedor según la proporción gravimétrica de tu ficha técnica. Su respuesta instantánea evita sobrepasarse con el catalizador al final del vertido.",
+      "queryES": "bonvoisin bascula precision 5000g 0.1g",
+      "queryUS": "bonvoisin digital lab scale 5000g 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-varia-merma-segun-tamano",
+      "heading": "Por qué la merma no es un porcentaje fijo en todos los proyectos",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al empezar con resina epoxi consiste en aplicar un 10% automático sin importar el tamaño del molde. Desde el punto de vista geométrico, el volumen de un cilindro crece mucho más rápido que su superficie interior. Eso explica por qué en un vaso pequeño de 50 ml la película viscosa que humedece las paredes y el palito mezclador puede retener entre 7 y 9 gramos reales, lo que equivale al 15% o incluso al 18% de toda la mezcla.",
+        "Por el contrario, cuando preparas 4 kg en un cubo de polipropileno de 5 litros, la capa adherida a las paredes tras escurrir con espátula ronda los 160 a 200 gramos. Aunque parezca mucho producto, en términos relativos apenas supone un 4% o 5% del lote total. Ajustar el porcentaje según la escala evita quedarte corto en piezas pequeñas y te ahorra decenas de euros en proyectos grandes."
+      ],
+      "bullets": [
+        "Viscosidad alta (resinas de recubrimiento o doming): retienen entre un 2% y 3% más en pared que las resinas de colada fluida.",
+        "Vasos con estrías o acanaladuras: atrapan producto difícil de raspar con la espátula.",
+        "Temperatura del taller por debajo de 18 °C: aumenta la viscosidad y multiplica el residuo pegado al recipiente."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Si tu molde necesita exactamente 100 g y usas técnica de doble vaso (mezclar en uno y trasvasar a otro limpio), suma un 3% adicional solo por las paredes del segundo recipiente."
+      }
+    },
+    {
+      "id": "factores-que-aumentan-perdida",
+      "heading": "Cuatro factores ocultos que disparan el desperdicio",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la relación superficie-volumen del vaso, existen variables operativas que consumen resina sin que lleguen al molde. La primera es la división en múltiples vasos de colores: si preparas 300 g en un cubo base y luego los repartes en cinco vasitos para teñir con micas o pastas opacas, pasas de tener una superficie mojada a tener seis. En esos casos, el desperdicio real sube fácilmente del 8% al 14%.",
+        "El segundo factor es la absorción del soporte. En mesas río de madera porosa (como nogal, olmo o roble sin sellar) o en lienzos y tableros MDF, la primera capa penetra en las fibras abiertas. Si no aplicaste una imprimación previa con brocha, calcula un extra fijo de 80 a 150 gramos por metro cuadrado solo para saturar el poro."
+      ],
+      "bullets": [
+        "Uso de herramientas porosas: los depresores de madera absorben más resina que las varillas de silicona o plástico PP.",
+        "Vertidos con efecto lluvia o salpicado: dejan restos en pipetas, jeringas y borde del molde.",
+        "Exceso en bordes de bandejas: en técnicas de recubrimiento abierto (flood coat), entre el 15% y el 25% de la resina cae por los cantos hacia el tapete inferior."
+      ]
+    },
+    {
+      "id": "como-calcular-reparto-a-y-b",
+      "heading": "Cómo recalcular la proporción A+B tras añadir la merma",
+      "level": 2,
+      "paragraphs": [
+        "Nunca añadas la merma solo al componente A ni al ojo después de mezclar. Primero obtén el volumen neto del molde, multiplícalo por la densidad de la resina curada (aproximadamente 1,12 g/cm³ si trabajas en peso) y aplica el factor de merma antes de dividir entre resina y endurecedor. Por ejemplo, para un molde de 180 cm³ equivalentes a 201,6 g netos con un 10% de merma, el objetivo pasa a ser 221,8 g totales.",
+        "Una vez tengas esos 222 g totales, divídelos según la relación gravimétrica de tu ficha técnica. Si tu resina es 100:50 en peso (es decir, 150 partes totales), divide 222 entre 1,5 para obtener 148 g de componente A y los restantes 74 g de componente B. Así mantienes la estequiometría intacta y evitas puntos blandos o pegajosos."
+      ]
+    },
+    {
+      "id": "que-hacer-con-resina-sobrante",
+      "heading": "Cómo aprovechar ese 10% sobrante sin tirarlo a la basura",
+      "level": 2,
+      "paragraphs": [
+        "Añadir merma por seguridad implica que casi siempre te sobrarán entre 15 y 60 gramos de mezcla perfectamente catalizada en el fondo del vaso. Tirarlo a la basura no solo encarece tus piezas, sino que supone un riesgo térmico si dejas una masa gruesa endurecer en un vaso estrecho donde puede entrar en exotermia.",
+        "La solución profesional en cualquier taller es mantener siempre dos o tres moldes secundarios pequeños junto a la zona de trabajo: llaveros geométricos, peines, posavasos de prueba o colgantes botánicos. Vierte ahí cualquier excedente al terminar la colada principal. Con el tiempo acumularás muestras de color útiles para enseñar a clientes o detalles gratuitos para incluir en pedidos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento básico para reducir la merma en cada colada",
+    "paragraphs": [
+      "Invertir en utensilios de pared antiadherente amortiza su coste en apenas tres o cuatro proyectos medianos. Sustituir los vasos desechables estriados por vasos de silicona lisos y espátulas flexibles te permite apurar las esquinas interiores sin arrastrar burbujas excesivas.",
+      "Combina esos recipientes con una báscula digital estable de 0,1 g de resolución y un tapete de silicona amplio donde recoger cualquier goteo de bordes. Si trabajas con madera o piedra porosa, sella primero la superficie con una capa fina de brocha antes de calcular el vertido principal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo raspar las paredes del vaso al final del vertido para aprovechar toda la merma?",
+      "answer": "Solo si usaste la técnica de doble vaso. Si mezclaste en un único recipiente y raspas las paredes tras verter la parte principal, corres el riesgo de arrastrar restos mal mezclados de componente A o B hacia la superficie de tu pieza, provocando zonas que nunca endurecerán del todo."
+    },
+    {
+      "question": "¿Cuánta merma debo sumar en un flood coat o capa de acabado sobre mesa?",
+      "answer": "En capas de acabado sin dique perimetral, donde la resina autonivela y cae libremente por los bordes de la tabla, la merma real oscila entre el 15% y el 25%. Necesitas ese exceso para asegurar que toda la superficie alcance un espesor mínimo uniforme de 1,5 a 2 mm sin zonas calvas."
+    },
+    {
+      "question": "¿Se pierde más resina midiendo por volumen que por peso?",
+      "answer": "La pérdida adherida al vaso es similar, pero medir por peso en báscula elimina el error humano del menisco y las burbujas atrapadas en el componente A denso. Además, te permite calcular exactamente el 8% o 12% adicional sin tener que improvisar marcas intermedias en un vaso graduado."
+    }
+  ],
+  "relatedSlugs": [
+    "vasos-silicona-tapetes-mesas-nivelacion-resina",
+    "productos-de-resina-epoxi-mas-rentables-para-vender",
+    "bonvoisin-bascula-precision-5000g-resina-analisis",
+    "my-weigh-kd-8000-bascula-resina-analisis"
+  ]
+}

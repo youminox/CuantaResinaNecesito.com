@@ -1,0 +1,223 @@
+{
+  "id": 25,
+  "slug": "mejores-discos-lija-agua-pulir-resina-epoxi",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Mejores Lijas al Agua (Grano 400 a 5000) para Resina",
+  "metaDescription": "Selección de abrasivos húmedos y mallas anti-embozo para eliminar rayas circulares (*pigtails*) y preparar el brillo espejo.",
+  "primaryKeyword": "lijas al agua pulir resina epoxi",
+  "secondaryKeywords": [
+    "lijas al agua pulir resina epoxi amazon",
+    "lijas al agua pulir resina epoxi opiniones",
+    "Mirka Abranet ficha tecnica",
+    "precio lijas al agua pulir resina epoxi"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Mirka Abranet, 3M Trizact Hookit P1500/P3000, Discos Carburo Silicio 400-5000 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Mirka Abranet",
+    "3M Trizact Hookit P1500/P3000",
+    "Discos Carburo Silicio 400-5000"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Progresión recomendada: 120 → 240 → 400 → 800 → 1500 → 3000",
+    "maxPourThickness": "Grano de corte en seco: 120–400 | Lijado húmedo fino: 600–5000",
+    "cureTime": "Lijar solo tras curado mecánico total (mínimo 5–7 días a 22 °C)",
+    "recommendedFor": "Mesas río, bloques torneados, joyería mate y eliminación de rayones",
+    "safetyAlert": "El polvo de epoxi es tóxico al inhalar: usa aspiración o lijado húmedo + filtro P3/P100"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1578,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para pulir resina epoxi sin dejar rayas circulares (*pigtails*) es no usar discos baratos de óxido de aluminio que se embozan con resina fundida. Para el desbaste inicial en seco hasta grano 400–600, las mallas Mirka Abranet evitan el recalentamiento; para el afinado final al agua antes de la pasta pulidora, 3M Trizact Hookit (P1500 y P3000) o los discos de carburo de silicio 400–5000 ofrecen el acabado más uniforme.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos abrasivos y lijas al agua para resina epoxi",
+    "headers": [
+      "Modelo / Sistema",
+      "Rango de granos",
+      "Tipo de grano",
+      "Uso seco / húmedo",
+      "Anti-embozo",
+      "Mejor etapa del proceso"
+    ],
+    "rows": [
+      [
+        "Mirka Abranet (Malla)",
+        "P80 a P1000",
+        "Óxido de aluminio / Cerámico",
+        "Seco (con aspirador)",
+        "Excelente (malla abierta)",
+        "Nivelado y desbaste inicial sin *pigtails*"
+      ],
+      [
+        "3M Trizact Hookit Espuma",
+        "P1000, P1500, P3000, P5000",
+        "Carburo de silicio piramidal",
+        "Húmedo (al agua)",
+        "Muy alto (estructura 3D)",
+        "Afinado previo al pulido brillo espejo"
+      ],
+      [
+        "Discos Carburo Silicio 400–5000",
+        "P400 a P5000",
+        "Carburo de silicio",
+        "Húmedo / Seco",
+        "Medio (requiere agua)",
+        "Posavasos, joyería y presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mirka Abranet Discos de Malla (125 mm / 150 mm)",
+      "badge": "Mejor Para Desbaste Sin Embozo",
+      "bestFor": "Lijar mesas río fresadas y eliminar marcas gruesas desde grano 120 hasta 800",
+      "mixRatio": "Malla de poliamida abierta con velcro",
+      "maxPour": "Granos P120, P180, P240, P320, P400, P600",
+      "cureTime": "Dura 3–5× más que un disco de papel",
+      "priceRange": "18–32 € (caja 50 uds o packs surtidos) / $20–$35",
+      "keySpecs": [
+        "Miles de micro-orificios que evacuan el polvo de epoxi al instante",
+        "Evita la acumulación de bolitas de resina fundida (*corning*)",
+        "Compatible con cualquier lijadora roto-orbital estándar con protector de plato"
+      ],
+      "pros": [
+        "Prácticamente elimina las rayas circulares profundas (*pigtails*) causadas por grumos",
+        "Lijado mucho más frío: no ablanda la resina por fricción",
+        "Mantiene la capacidad de corte durante mucho más tiempo por disco"
+      ],
+      "cons": [
+        "Requiere conectar la lijadora a un aspirador para aprovechar la malla",
+        "Conviene poner un pad protector intermedio en el plato de velcro de la máquina"
+      ],
+      "analysis": "Quien ha lijado una mesa río con discos convencionales de papel sabe lo frustrante que es ver cómo a los 30 segundos se forman pequeñas bolitas duras de resina derretida en el disco, que actúan como piedras rayando la superficie en espiral (*pigtails*). Mirka Abranet soluciona este problema de raíz sustituyendo el papel cerrado por una malla tejida abierta. Al conectar la lijadora roto-orbital a un aspirador, todo el polvo de epoxi es succionado a través de la propia malla antes de que pueda calentarse y aglomerarse. Desde grano 120 para borrar marcas de fresadora hasta grano 400 o 600, es el sistema más limpio y rápido para dejar una superficie plana lista para el lijado húmedo o para aplicar una capa final.",
+      "queryES": "mirka abranet discos lija 125mm surtido",
+      "queryUS": "mirka abranet sanding discs 5 inch"
+    },
+    {
+      "name": "3M Trizact Hookit Discos de Espuma P1500 / P3000",
+      "badge": "Estándar Brillo Espejo",
+      "bestFor": "Fase de afinado húmedo antes de pasar la pulidora con pasta de corte",
+      "mixRatio": "Microestructura piramidal sobre soporte de espuma",
+      "maxPour": "Granos P1000, P1500, P3000 y P5000",
+      "cureTime": "Uso húmedo con pulverizador de agua",
+      "priceRange": "14–26 € (pack de 2–5 discos) / $15–$28",
+      "keySpecs": [
+        "Minerales replicados en pirámides 3D que se renuevan al desgastarse",
+        "Base de espuma flexible que absorbe ligeras irregularidades del epoxi",
+        "Reduce a la mitad el tiempo posterior de pulido con máquina"
+      ],
+      "pros": [
+        "Deja un satinado ultrahomogéneo sin rayas sueltas difíciles de sacar con pulimento",
+        "Mucho más duradero que las hojas o discos normales de grano 3000",
+        "Se adapta con suavidad a curvas ligeras y cantos biselados"
+      ],
+      "cons": [
+        "Precio por disco elevado frente a los packs genéricos de Amazon",
+        "Solo cubre granos finos (de 1000 en adelante), no sirve para desbastar"
+      ],
+      "analysis": "Saltar de un grano 1500 barato directamente al pulimento líquido suele dejar una neblina grisácea muy difícil de quitar. Los discos 3M Trizact (importados del detallado automotriz profesional) cambian por completo la etapa final del pulido de resina. Su superficie está formada por miles de micro-pirámides de carburo de silicio que se van desgastando de forma pareja, exponiendo grano nuevo constante mientras lijas con un pulverizador de agua. Pasar Trizact P1500 y luego P3000 con la lijadora roto-orbital a velocidad media deja la resina con un brillo mate sedoso tan fino que dos pasadas de compuesto de corte devuelven el efecto espejo absoluto en minutos.",
+      "queryES": "3m trizact p1500 p3000 discos 150mm 125mm",
+      "queryUS": "3m trizact hookit foam disc 1500 3000"
+    },
+    {
+      "name": "Pack Discos Lija al Agua Carburo de Silicio (Grano 400 a 5000)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Posavasos, joyería, piezas pequeñas y trabajos puntuales con lijado húmedo",
+      "mixRatio": "Soporte de látex impermeable con velcro",
+      "maxPour": "Surtido completo P400, P800, P1000, P1500, P2000, P3000, P5000",
+      "cureTime": "Uso en húmedo a mano o roto-orbital",
+      "priceRange": "12–19 € (70–100 discos) / $11–$18",
+      "keySpecs": [
+        "Grano de carburo de silicio afilado apto para plásticos duros y epoxi",
+        "Respaldo resistente al agua que no se deshace al mojarlo",
+        "Incluye todos los saltos de grano necesarios en una sola caja"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio para tener toda la escala de granos",
+        "Funciona muy bien tanto con roto-orbital como a mano con taco de espuma",
+        "El carburo de silicio corta el epoxi duro mucho mejor que el óxido rojo barato"
+      ],
+      "cons": [
+        "Se desgastan más rápido que 3M Trizact en mesas grandes",
+        "Hay que limpiar el disco y la superficie con frecuencia durante el lijado húmedo"
+      ],
+      "analysis": "Si no fabricas mesas de comedor cada semana sino posavasos, bandejas, bloques de joyería o tablas pequeñas, invertir en cajas individuales de 3M Trizact puede resultar excesivo. Un buen pack surtido de discos de carburo de silicio impermeables (con soporte verde o negro de látex flexible y velcro, nunca papel rojo de carpintería básica) te da toda la escalera desde 400 hasta 5000 por menos de 20 euros. El truco para exprimirlos al máximo sin dejar rayas es cambiar de disco en cuanto notes que patina, pulverizar agua con una gota de jabón neutro y limpiar la pasta blanquecina que se forma entre cada cambio de grano.",
+      "queryES": "discos lija al agua 125mm grano 400 5000 carburo silicio",
+      "queryUS": "wet dry sanding discs 5 inch 400 to 5000 silicon carbide"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-pigtails-en-resina",
+      "heading": "Por qué aparecen rayas circulares (*pigtails*) y cómo evitarlas",
+      "level": 2,
+      "paragraphs": [
+        "Esas diminutas marcas en forma de coma o espiral que solo ves cuando ya has pulido la mesa a contraluz se llaman *pigtails*. Ocurren por dos motivos: usar una lijadora roto-orbital con demasiada presión hacia abajo (lo que frena la rotación y calienta el epoxi) o dejar que un grumo de polvo se pegue en el disco.",
+        "La solución técnica tiene tres reglas: deja que el peso de la máquina haga el trabajo sin apretar, mantén una velocidad constante sin detenerte en un punto y limpia el disco y la pieza con un paño de microfibra húmedo cada vez que subas de grano."
+      ],
+      "bullets": [
+        "Nunca saltes más de un escalón de grano (ejemplo correcto: 400 → 600 → 800 → 1200 → 1500 → 2000 → 3000).",
+        "Lija en patrón cruzado (pasadas horizontales y luego verticales) para borrar todas las marcas del grano anterior.",
+        "Si ves una raya profunda en grano 1500, no sigas subiendo: baja a 600 u 800 y bórrala primero."
+      ],
+      "callout": {
+        "label": "Seguridad Eléctrica",
+        "text": "Si usas lijadora roto-orbital eléctrica (220V/110V) con lijas al agua, nunca encharques la mesa ni metas la máquina en agua: pulveriza solo una fina bruma con spray o usa lijadora neumática/a batería."
+      }
+    },
+    {
+      "id": "progresion-exacta-de-granos-120-a-5000",
+      "heading": "Progresión exacta de granos según el estado de tu pieza",
+      "level": 2,
+      "paragraphs": [
+        "No todas las piezas empiezan en grano 80. Si tu mesa tiene marcas profundas de fresadora o un escalón entre madera y resina, empieza en seco con Mirka Abranet P120 y sube a P180, P240 y P320. Si solo quieres quitar motas de polvo o piel de naranja superficial sobre una colada nivelada, puedes empezar directamente en P400 o P600 húmedo.",
+        "A partir de grano 600–800 es cuando el lijado húmedo (con agua y una gota de lavavajillas como lubricante) marca la diferencia, porque el agua enfría la resina, evita que el disco se emboce y arrastra las partículas cortadas."
+      ]
+    },
+    {
+      "id": "cuando-parar-en-400-y-cuando-llegar-a-3000",
+      "heading": "Cuándo parar en grano 400 y cuándo subir hasta 3000–5000",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar horas lijando hasta grano 5000, pregúntate qué acabado vas a dar al final. Si vas a aplicar una capa fina de resina de recubrimiento (top coat) o barniz de poliuretano para sellar madera y epoxi juntos, debes detenerte en grano 320 o 400 en seco: la nueva resina necesita micro-surcos para anclarse mecánicamente.",
+        "En cambio, si quieres pulir la resina con pasta abrasiva y boina para conseguir brillo espejo directo sin añadir otra capa encima, entonces sí debes completar la escalera húmeda hasta grano 3000 (o 5000) antes de pasar la pulidora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el pack de lijas correcto para tu lijadora",
+    "paragraphs": [
+      "Comprueba primero el diámetro exacto de tu plato roto-orbital (125 mm / 5 pulgadas es el más común en talleres domésticos; 150 mm / 6 pulgadas en carpintería profesional) y el número de agujeros de aspiración si compras discos de papel o película. En el caso de Mirka Abranet, al ser malla completa, funciona con cualquier patrón de agujeros.",
+      "Para proyectos de mesas río, combina una caja surtida de Mirka Abranet (P120 a P400) para el trabajo duro en seco con un set de 3M Trizact P1500 y P3000 para la transición final antes del pulimento. Para joyería o posavasos a mano, un pack surtido de carburo de silicio 400–5000 con un taco de goma blando es suficiente y muy económico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo esperar para lijar la resina epoxi sin que se emboce la lija?",
+      "answer": "Aunque la resina parezca dura al tacto a las 24 horas, el epoxi tarda entre 5 y 7 días a 22 °C en alcanzar su dureza Shore D definitiva. Si lijas antes, la fricción ablandará la superficie y embozará los discos al instante."
+    },
+    {
+      "question": "¿Qué diferencia hay entre lija normal marrón y lija al agua negra/verde?",
+      "answer": "La lija marrón de carpintería suele ser óxido de aluminio sobre papel que se rompe con el agua. La lija al agua de carburo de silicio tiene un grano mucho más duro y afilado sobre soporte impermeable flexible, pensado para plásticos duros, lacas y epoxi."
+    },
+    {
+      "question": "¿Hasta qué grano hay que lijar antes de aplicar pasta pulidora?",
+      "answer": "Como mínimo hasta grano 2000, aunque lo ideal para que el pulido sea rápido y sin veladuras es llegar a grano 3000 (como 3M Trizact P3000) antes de usar un compuesto de corte."
+    }
+  ],
+  "relatedSlugs": [
+    "como-lijar-y-pulir-resina-epoxi-hasta-brillo-espejo",
+    "progresion-granos-lija-resina-epoxi-120-a-5000",
+    "como-quitar-rayones-y-marcas-en-resina-epoxi-curada",
+    "mejores-lijadoras-roto-orbitales-resina-epoxi"
+  ]
+}

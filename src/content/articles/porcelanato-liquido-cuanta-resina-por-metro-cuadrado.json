@@ -1,0 +1,217 @@
+{
+  "id": 250,
+  "slug": "porcelanato-liquido-cuanta-resina-por-metro-cuadrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Porcelanato Líquido: Cuánta Resina Entra por Metro Cuadrado",
+  "metaDescription": "Tabla de consumo en kg/m² según milímetros de espesor, imprimación de porosidad y diferencias entre pintura epoxi y 100% sólidos.",
+  "primaryKeyword": "porcelanato liquido cuanta resina por m2",
+  "secondaryKeywords": [
+    "porcelanato liquido cuanta resina por m2 guia",
+    "porcelanato liquido cuanta resina por m2 paso a paso",
+    "porcelanato liquido cuanta resina por m2 trucos",
+    "errores porcelanato liquido cuanta resina por m2"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"porcelanato liquido cuanta resina por m2\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Nazza Epoxi Suelos 100%",
+    "Epodex ECO"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Consumo base: ~1,10 a 1,15 kg por m² por cada 1 mm de espesor",
+    "maxPourThickness": "Capa autonivelante estándar de 1,5 mm a 3 mm (1,6–3,5 kg/m²)",
+    "cureTime": "24 h tránsito peatonal ligero / 7 días carga pesada",
+    "recommendedFor": "Suelos continuos de baños, cocinas, salones, garajes y locales",
+    "safetyAlert": "Ventilación forzada, calzado con suela de púas y filtros A2/6055 durante todo el vertido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1324,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En porcelanato líquido 100% sólidos, cada milímetro de espesor consume aproximadamente 1,12 kg de resina mezclada por metro cuadrado. Para un suelo decorativo estándar de 2 mm de grosor necesitas 2,25 kg/m² de capa autonivelante, más entre 0,25 y 0,35 kg/m² previos de imprimación para sellar la porosidad del hormigón o la baldosa.",
+  "comparisonTable": {
+    "caption": "Consumo real de resina epoxi 100% sólidos (densidad ~1,12 g/cm³) por metro cuadrado",
+    "headers": [
+      "Aplicación / Espesor",
+      "Consumo teórico (kg/m²)",
+      "Consumo recomendado con merma (+10%)",
+      "Total para 20 m²"
+    ],
+    "rows": [
+      [
+        "Imprimación selladora (0,25 mm)",
+        "0,25 – 0,30 kg/m²",
+        "0,33 kg/m²",
+        "6,6 kg"
+      ],
+      [
+        "Capa fina sellado / pintura epoxi (0,5 mm)",
+        "0,55 kg/m²",
+        "0,60 kg/m²",
+        "12 kg"
+      ],
+      [
+        "Porcelanato líquido estándar (2 mm)",
+        "2,24 kg/m²",
+        "2,45 kg/m²",
+        "49 kg"
+      ],
+      [
+        "Porcelanato líquido alto espesor / 3D (3 mm)",
+        "3,36 kg/m²",
+        "3,70 kg/m²",
+        "74 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nazza Epoxi Suelos 100%",
+      "badge": "Autonivelante técnico suelos",
+      "bestFor": "Pavimentos continuos de alto tránsito en viviendas, garajes y locales",
+      "mixRatio": "Según ficha del sistema (habitualmente 2:1 o 4:1 en peso)",
+      "maxPour": "1,5 a 3 mm en capa autonivelante",
+      "cureTime": "24 h pisable / 7 días resistencia química máxima",
+      "priceRange": "75–110 € (kits 5–10 kg)",
+      "keySpecs": [
+        "Formulación 100% sólidos sin disolventes ni merma por evaporación",
+        "Alta resistencia mecánica a la abrasión y al punzonamiento",
+        "Compatible con pigmentos metálicos y pastas epoxi para suelos"
+      ],
+      "pros": [
+        "No encoge al secar, manteniendo el espesor real calculado en llana dentada",
+        "Fácil limpieza y resistencia frente a aceites, agua y detergentes domésticos",
+        "Soporte técnico en español claro sobre imprimación previa"
+      ],
+      "cons": [
+        "Requiere preparación mecánica del soporte (lijado/diamantado) para adherir bien",
+        "En suelos muy fríos (< 15 °C) pierde fluidez autonivelante"
+      ],
+      "analysis": "Para ejecutar un suelo de porcelanato líquido sin sorpresas en el presupuesto ni zonas calvas, necesitas un sistema epoxi 100% sólidos formulado específicamente para pavimentos. Nazza Epoxi Suelos 100% ofrece la viscosidad y la resistencia a la abrasión necesarias para soportar sillas con ruedas, pisadas diarias y humedad en cocinas o baños. Al no contener disolventes volátiles, cada kilo que viertes en el suelo permanece sólido tras el curado, haciendo exacto el cálculo de 1,12 kg por milímetro y metro cuadrado.",
+      "queryES": "Nazza resina epoxi suelos autonivelante",
+      "queryUS": "Nazza epoxy floor coating resin"
+    },
+    {
+      "name": "Epodex ECO",
+      "badge": "Opción económica para suelos pigmentados",
+      "bestFor": "Imprimación selladora y suelos decorativos de interior en capas de 1,5–2 mm",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "Hasta 10 mm por capa (en suelos 1,5–2 mm)",
+      "cureTime": "24 h tacto / 7 días curado completo",
+      "priceRange": "55–85 € (formatos 5 kg y 10 kg)",
+      "keySpecs": [
+        "Sistema 2:1 muy sencillo de dosificar en obra",
+        "Compatible con toda la gama de pigmentos metálicos y colores sólidos",
+        "Buena nivelación en superficies previamente imprimadas"
+      ],
+      "pros": [
+        "Precio por kilo muy competitivo en garrafas grandes para habitaciones completas",
+        "Excelente adherencia como capa de imprimación o nivelado pigmentado",
+        "Sin olor penetrante durante la aplicación en interiores ventilados"
+      ],
+      "cons": [
+        "Menor dureza frente a impacto industrial pesado que sistemas de poliuretano/epoxi profesional",
+        "Conviene aplicar barniz poliuretano mate o satinado encima si habrá mucho tráfico con calzado de calle"
+      ],
+      "analysis": "Cuando se busca renovar un suelo de baño o una habitación doméstica con presupuesto ajustado usando pigmentos metálicos o efecto mármol, Epodex ECO en formatos de 5 kg o 10 kg resulta una alternativa muy popular. Su relación 2:1 facilita dividir las mezclas en cubos manejables de 3 kg para ir extendiendo por franjas con llana dentada sin que la resina se caliente en el cubo antes de tiempo.",
+      "queryES": "Epodex ECO resina epoxi 5kg suelos",
+      "queryUS": "Epodex ECO epoxy resin 5kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-calcular-kilos-resina-suelo",
+      "heading": "La fórmula exacta para calcular cuántos kilos necesitas en tu suelo",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al hacer porcelanato líquido es confundir litros con kilogramos o quedarse corto de material a dos metros de la puerta. La resina epoxi 100% sólidos tiene una densidad aproximada de 1,12 kg por litro. Como 1 metro cuadrado con 1 milímetro de espesor equivale exactamente a 1 litro de volumen, la fórmula base es directa:",
+        "Kilos necesarios = Superficie (m²) × Espesor deseado (mm) × 1,12 × 1,10 (10% de merma). Por ejemplo, para una habitación de 15 m² donde quieras un acabado autonivelante estándar de 2 mm, el cálculo es: 15 × 2 × 1,12 × 1,10 = 36,96 kg de resina mezclada para la capa principal."
+      ],
+      "bullets": [
+        "Suma aparte la imprimación previa: aproximadamente 0,30 kg/m² (4,5 kg adicionales para 15 m²).",
+        "No incluyas los muebles fijos (bajo armarios de cocina o bañera) si no vas a verter debajo."
+      ]
+    },
+    {
+      "id": "por-que-la-imprimacion-ahorra-resina-y-burbujas",
+      "heading": "Por qué la imprimación previa te ahorra kilos de resina y burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Si viertes la capa autonivelante directamente sobre cemento poroso o mortero autonivelante sin sellar, el soporte absorberá resina de forma irregular creando hoyos y expulsando aire desde los poros durante horas. Esas burbujas tardías aparecen cuando la capa ya está gelificando y dejan cráteres permanentes.",
+        "Aplicar una mano previa de imprimación epoxi a rodillo (unos 250–350 g/m²) sella el poro, fija el polvo residual y crea una película continua. Deja curar la imprimación entre 12 y 18 horas (dentro de su ventana de repintado) antes de verter la capa gruesa de porcelanato líquido."
+      ],
+      "bullets": [
+        "Sobre baldosa cerámica vidriada, abre el poro primero con disco de diamante o lija gruesa y usa imprimación puente de adherencia."
+      ]
+    },
+    {
+      "id": "pintura-epoxi-vs-porcelanato-liquido-100-solidos",
+      "heading": "Pintura epoxi al agua vs porcelanato líquido 100% sólidos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios confunden la pintura epoxi de rodillo (a menudo base agua o con disolventes) con el porcelanato líquido autonivelante. Una pintura epoxi de dos manos deja un espesor seco de apenas 0,15 a 0,25 mm, copiando todas las juntas de las baldosas y las imperfecciones del cemento.",
+        "El porcelanato líquido verdadero es un sistema 100% sólidos sin evaporación que se vierte y se reparte con llana dentada de 4–6 mm (que deja un espesor nivelado de 2–3 mm) y se desairea con rodillo de púas. Ese espesor permite autonivelar pequeñas irregularidades y lograr el efecto vítreo profundo."
+      ],
+      "bullets": [
+        "Pintura epoxi: 0,2–0,4 kg/m² en total, aspecto pintado fino.",
+        "Porcelanato líquido: 2,2–3,5 kg/m² en total, aspecto cristalino continuo sin juntas."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si tienes juntas profundas entre baldosas antiguas, rellénalas antes con masilla epoxi o mortero fino y lija al ras; aunque viertas 2 mm de porcelanato líquido, la resina copiará ligeramente el hundimiento de las juntas anchas si no las nivelas antes."
+      }
+    },
+    {
+      "id": "herramientas-vertido-llana-dentada-rodillo-puas",
+      "heading": "Herramientas obligatorias: llana dentada, rodillo de púas y zapatos",
+      "level": 2,
+      "paragraphs": [
+        "Un suelo de resina no se puede extender con un rodillo de pintura normal si buscas 2 mm de grosor homogéneo. Necesitas una llana dentada calibrada (dientes en V de 4–5 mm suelen dejar unos 2 mm reales tras nivelar) para dosificar el espesor por toda la estancia.",
+        "Inmediatamente después de extender cada franja, entra caminando con zapatos de suela de púas y pasa un rodillo desaireador de púas plásticas en pasadas cruzadas para romper las burbujas atrapadas y borrar las marcas de la llana."
+      ],
+      "bullets": [
+        "Mezcla en lotes de 4 a 5 kg máximo cada vez; un cubo de 20 kg mezclado de golpe hervirá en menos de 10 minutos."
+      ]
+    },
+    {
+      "id": "proteccion-final-barniz-poliuretano",
+      "heading": "Cómo proteger el brillo del suelo contra arañazos diarios",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la resina epoxi curada tiene una dureza muy alta, los granos de arena en la suela de los zapatos acaban creando microrrayas en un acabado espejo puro en pocos meses. En viviendas y locales, aplicar una capa final ultrafina de barniz de poliuretano alifático bicomponente (satinado o mate, unos 100 g/m²) protege contra el rayado y evita además el amarilleamiento por luz solar."
+      ],
+      "bullets": [
+        "El poliuretano alifático aporta resistencia extra a los rayos UV junto a ventanales."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar porcelanato líquido en 1 mm de espesor para ahorrar resina?",
+      "answer": "En 1 mm (1,12 kg/m²) la resina apenas tiene masa suficiente para autonivelar por sí sola y cualquier defecto del suelo se notará. El mínimo recomendable para un acabado liso y continuo es de 1,5 a 2 mm sobre un soporte perfectamente nivelado e imprimado."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados cubre un kit de 5 kg de resina epoxi?",
+      "answer": "A un espesor estándar de 2 mm (2,45 kg/m² con merma), un kit de 5 kg cubre exactamente unos 2 metros cuadrados. Si solo vas a dar una mano fina de sellado a rodillo (0,4 kg/m²), ese mismo kit cubrirá entre 11 y 12 m²."
+    },
+    {
+      "question": "¿Se puede aplicar porcelanato líquido encima de azulejos sin quitarlos?",
+      "answer": "Sí, es uno de sus usos más habituales en reformas sin obra. Debes desengrasar bien, lijar el esmalte con diamante o lija de carburo, rellenar las juntas con masilla epoxi para que no se marquen y aplicar una imprimación específica para soportes no porosos antes de verter."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-amarillea-la-resina-epoxi-filtros-uv-hals",
+    "resina-epoxi-porcelanato-liquido-suelos",
+    "como-trabajar-resina-epoxi-en-invierno-frio",
+    "resina-epoxi-curado-rapido-produccion-artesanal"
+  ]
+}

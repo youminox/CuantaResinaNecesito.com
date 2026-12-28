@@ -1,0 +1,225 @@
+{
+  "id": 64,
+  "slug": "como-empezar-emprendimiento-resina-epoxi-desde-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cómo Empezar un Negocio Rentable de Resina desde Casa",
+  "metaDescription": "Inversión inicial realista, productos con mayor rotación y margen, errores de principiante y cómo evitar stock muerto.",
+  "primaryKeyword": "emprendimiento resina epoxi desde casa",
+  "secondaryKeywords": [
+    "emprendimiento resina epoxi desde casa guia",
+    "emprendimiento resina epoxi desde casa paso a paso",
+    "emprendimiento resina epoxi desde casa trucos",
+    "errores emprendimiento resina epoxi desde casa"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"emprendimiento resina epoxi desde casa\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Let's Resin Starter Kit",
+    "3M 6200 Media Cara",
+    "Bonvoisin 5000g"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Variable según producto (1:1 o 100:60 con báscula digital)",
+    "maxPourThickness": "0,5 a 2 cm en producción de piezas pequeñas y medianas",
+    "cureTime": "24 h desmolde / 5–7 días antes de empaquetar para envío",
+    "recommendedFor": "Llaveros personalizados, placas identificativas, posavasos y recuerdos de eventos",
+    "safetyAlert": "Separar la zona de trabajo de áreas de comida y usar respirador 3M con filtros A2/6055"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1329,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lanzar un emprendimiento rentable de resina epoxi desde casa necesitas una inversión inicial realista de 120 a 220 euros (resina de colada fiable, báscula gramera, moldes de alta rotación y EPI real). En lugar de producir inventario sin comprador, enfócate en piezas personalizables bajo pedido (llaveros con iniciales, placas para mascotas, recuerdos de bodas y posavasos) donde el margen bruto supera el 65 % sin inmovilizar capital.",
+  "comparisonTable": {
+    "caption": "Presupuesto realista y margen estimado por categoría de producto",
+    "headers": [
+      "Producto",
+      "Resina por unidad",
+      "Coste material aprox.",
+      "Precio venta habitual",
+      "Rotación"
+    ],
+    "rows": [
+      [
+        "Llavero inicial personalizado",
+        "12–18 g",
+        "1,10–1,60 €",
+        "8–14 €",
+        "Muy alta (bajo pedido)"
+      ],
+      [
+        "Placa identificativa mascota",
+        "6–10 g",
+        "0,80–1,20 €",
+        "9–15 €",
+        "Muy alta"
+      ],
+      [
+        "Set 4 posavasos geoda",
+        "240–300 g",
+        "6,50–8,50 €",
+        "28–42 €",
+        "Media-alta"
+      ],
+      [
+        "Bandeja decorativa con asas",
+        "350–450 g",
+        "10–14 €",
+        "38–55 €",
+        "Media (por encargo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin Starter Kit (Para validar primeros diseños)",
+      "badge": "Prueba Inicial",
+      "bestFor": "Validar técnica y fotografía de catálogo con baja inversión",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "1,2 cm",
+      "cureTime": "24 h desmolde",
+      "priceRange": "28–38 € / $26–$36",
+      "keySpecs": [
+        "Incluye moldes básicos y tintes para prototipos",
+        "Permite producir las primeras 15–20 piezas de muestra",
+        "Bajo olor para habitaciones ventiladas"
+      ],
+      "pros": [
+        "Evita gastar de más antes de tener los primeros clientes",
+        "Fácil de dosificar en tiradas de prueba"
+      ],
+      "cons": [
+        "Para producción continua conviene pasar a garrafas de 3–5 kg"
+      ],
+      "analysis": "Antes de comprar envases industriales de 10 kilos, un kit de iniciación permite dominar los tiempos de gelificación de tu taller, probar la compatibilidad de tus tintes y crear las fotos reales de catálogo. Una vez valides qué modelos tienen demanda, pasarás a comprar resina a granel para reducir el coste por gramo a la mitad.",
+      "queryES": "lets resin kit principiantes resina epoxi",
+      "queryUS": "lets resin epoxy resin starter kit"
+    },
+    {
+      "name": "Bonvoisin Báscula Digital de Precisión 5000g / 0,1g",
+      "badge": "Herramienta Obligatoria",
+      "bestFor": "Estandarizar recetas y evitar pérdidas por mezclas fallidas",
+      "mixRatio": "Lectura exacta en gramos (0,1 g)",
+      "maxPour": "Capacidad hasta 5 kg",
+      "cureTime": "N/A",
+      "priceRange": "32–45 € / $34–$48",
+      "keySpecs": [
+        "Resolución de 0,1 g indispensable en lotes pequeños",
+        "Plato amplio de acero inoxidable fácil de limpiar",
+        "Función tara rápida para varios pigmentos"
+      ],
+      "pros": [
+        "Elimina piezas pegajosas por errores de medición",
+        "Sirve tanto para 15 g de joyería como para bandejas de 1 kg"
+      ],
+      "cons": [
+        "Debe protegerse con film o tapete de silicona de salpicaduras"
+      ],
+      "analysis": "En un negocio en casa, cada gramo mal medido es dinero tirado y tiempo perdido. Una báscula de 0,1 g de precisión como la Bonvoisin garantiza repetibilidad exacta: sabes cuánto cuesta cada pieza y aseguras que el lote cure con la misma dureza en verano o invierno.",
+      "queryES": "bonvoisin bascula 5000g 0.1g",
+      "queryUS": "bonvoisin lab scale 5000g 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "espacio-de-trabajo-seguro-en-casa",
+      "heading": "1. Cómo acondicionar un rincón de trabajo seguro dentro de casa",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar con resina epoxi en casa exige separar estrictamente la zona química de la cocina, el dormitorio y las áreas frecuentadas por mascotas o niños. No necesitas una nave industrial, pero sí una habitación con ventana abatible hacia el exterior y una mesa nivelada cubierta con tapete de silicona.",
+        "Controla dos variables ambientales desde el primer día con un termohigrómetro barato: la temperatura (ideal entre 21 °C y 25 °C) y la humedad relativa (por debajo del 65 %). Si trabajas en un piso frío, una pequeña esterilla térmica de curado te ahorrará decenas de horas de espera y defectos superficiales."
+      ],
+      "bullets": [
+        "Utiliza respirador de media cara (como 3M 6200) con filtros A2/6055 o 6001 durante el mezclado y el lijado.",
+        "Guarda las piezas recién vertidas dentro de cajas plásticas invertidas o vitrinas antipolvo mientras curan."
+      ]
+    },
+    {
+      "id": "inversion-inicial-realista-sin-stock-muerto",
+      "heading": "2. Inversión inicial realista: en qué gastar y qué no comprar todavía",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quien empieza un emprendimiento de resina es gastar 300 euros en cincuenta moldes de silicona distintos, veinte botes de purpurina y flores que nunca vende. El capital inicial debe concentrarse en cuatro pilares: resina de calidad con filtro UV, báscula de 0,1 g, equipamiento de protección (guantes de nitrilo y mascarilla) y 3 o 4 moldes de alta demanda.",
+        "Con un presupuesto de entre 120 y 220 euros puedes montar un taller funcional capaz de producir tus primeros 30 a 40 pedidos."
+      ],
+      "bullets": [
+        "Resina epoxi (1,5–2 kg): 35–45 €.",
+        "EPI (respirador + filtros + caja de 100 guantes de nitrilo): 45–55 €.",
+        "Báscula 0,1 g + vasos de silicona + pistola de calor básica: 35–45 €.",
+        "3 moldes clave (letras para llaveros, placas de mascota, posavasos): 25–35 €."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "No compres un molde nuevo hasta que hayas amortizado al menos el triple del coste de los moldes que ya tienes."
+      }
+    },
+    {
+      "id": "productos-con-mayor-rotacion-y-margen",
+      "heading": "3. Nichos con mayor rotación y cómo evitar el stock muerto",
+      "level": 2,
+      "paragraphs": [
+        "Los objetos genéricos sin personalización compiten directamente contra precios de importación masiva y se acumulan en estanterías. En cambio, la personalización convierte 15 gramos de resina en un regalo único por el que el cliente paga con gusto entre 10 y 18 euros.",
+        "Trabaja bajo modelo de producción bajo pedido (made-to-order): fotografía 4 o 5 muestras bien terminadas, publica las opciones de color y tipografía en Instagram, TikTok, Etsy o Wallapop, y fabrica únicamente cuando entra el pago."
+      ],
+      "bullets": [
+        "Llaveros con inicial, nombre en vinilo adhesivo y borla metálica.",
+        "Placas identificativas de resina para perros y gatos con teléfono encapsulado.",
+        "Recuerdos personalizados para bautizos, comuniones y bodas en lotes de 20 a 50 unidades.",
+        "Preservación de flores de ramos de novia (ticket alto de 80 a 200 €, requiere más práctica previa)."
+      ]
+    },
+    {
+      "id": "como-calcular-costos-y-tiempos-de-envio",
+      "heading": "4. Cálculo real de costes y el peligro de enviar piezas sin curar",
+      "level": 2,
+      "paragraphs": [
+        "Para que el negocio sea rentable no basta con sumar el precio de la resina y el molde. Debes incluir herrajes metálicos (anillas, cadenas), consumibles (lijas, alcohol, guantes, vasos), embalaje protector, comisiones de plataforma y tu tiempo de mano de obra.",
+        "Además, muchas devoluciones ocurren por prisas: aunque una pieza salga dura del molde a las 24 horas, el curado químico completo tarda de 5 a 7 días. Si envías un posavasos dentro de plástico burbuja al segundo día, el calor del transporte dejará la textura del plástico grabada para siempre en la resina."
+      ]
+    },
+    {
+      "id": "errores-que-frenan-las-primeras-ventas",
+      "heading": "5. Tres errores frecuentes que frenan el crecimiento al inicio",
+      "level": 2,
+      "paragraphs": [
+        "El primero es descuidar los acabados de los bordes: una rebaba afilada en el reverso de un llavero delata falta de profesionalidad. Dedica dos minutos a biselar bordes con lija fina o herramienta rotativa y aplica una capa fina de doming si es necesario.",
+        "El segundo error es fotografiar con luz amarilla de interior o reflejos de flash. Usa luz natural indirecta junto a una ventana y fondo neutro para que la transparencia cristalina sea la protagonista. El tercero es cobrar barato para conseguir clientes: competir por precio bajo te agotará antes de generar beneficios reales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Hoja de ruta práctica para tu primera semana",
+    "paragraphs": [
+      "Dedica los primeros tres días a calibrar tu espacio de trabajo, pesar lotes pequeños con exactitud y dominar la eliminación de burbujas en los moldes que hayas elegido. Anota en una libreta cuánta resina exacta consume cada molde para no desperdiciar mezcla sobrante.",
+      "Una vez tengas 6 piezas con acabado impecable de espejo, realiza una sesión de fotos con luz natural, calcula tu precio multiplicando el coste directo de materiales por 3 o 4 (más tu tarifa por hora de trabajo en acabados) y abre tus primeros canales de venta bajo pedido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dinero se necesita como mínimo para empezar a vender piezas de resina?",
+      "answer": "Con unos 120 a 150 euros puedes adquirir un kit de resina de 1,5 kg, una báscula digital de 0,1 g, guantes de nitrilo, mascarilla con filtros de carbono y tres moldes versátiles de alta demanda como letras para llaveros y placas de mascotas."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de enviar una pieza vendida por correo?",
+      "answer": "Aunque puedas desmoldar a las 24 horas, espera entre 5 y 7 días antes de envolverla y enviarla por mensajería. En ese plazo la resina completa su reticulación química y evita marcarse con el papel burbuja si la caja sufre calor durante el transporte."
+    },
+    {
+      "question": "¿Qué se vende más rápido al principio: mesas, cuadros o piezas pequeñas?",
+      "answer": "Las piezas pequeñas personalizadas (llaveros con nombre, placas para mascotas, marcapáginas y recuerdos de eventos) se venden mucho más rápido porque tienen un precio de impulso de 10 a 20 euros, consumen poca resina y permiten envíos económicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mezcladores-electricos-resina-sin-burbujas",
+    "como-calcular-precio-de-venta-artesanias-resina-epoxi",
+    "como-calcular-costo-de-produccion-pieza-resina-epoxi",
+    "cuanto-cobrar-por-una-mesa-rio-de-resina-y-madera"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 216,
+  "slug": "como-calcular-cuanta-silicona-necesito-para-un-molde",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Calcular Cuánta Silicona Líquida Necesito por Molde",
+  "metaDescription": "Cálculo del volumen de la caja matriz menos el volumen del objeto maestro multiplicado por la densidad de la silicona (1,12–1,20).",
+  "primaryKeyword": "cuanta silicona necesito hacer molde",
+  "secondaryKeywords": [
+    "cuanta silicona necesito hacer molde guia",
+    "cuanta silicona necesito hacer molde paso a paso",
+    "cuanta silicona necesito hacer molde trucos",
+    "errores cuanta silicona necesito hacer molde"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuanta silicona necesito hacer molde\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Smooth-On Mold Star 15",
+    "Resin Pro R PRO 20"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "1:1 en volumen/peso (según silicona de platino)",
+    "maxPourThickness": "Dejar mínimo 10–15 mm de pared de silicona alrededor del maestro",
+    "cureTime": "4 a 6 horas de curado a 22 °C",
+    "recommendedFor": "Moldes de bloque cerrado o abierto para resina epoxi y poliuretano",
+    "safetyAlert": "Evitar plastilinas con azufre si usas silicona de platino (inhibición)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuánta silicona líquida necesitas para un molde, calcula el volumen interior de la caja de encofrado (Largo × Ancho × Alto en cm), réstale el volumen aproximado del objeto maestro y divide entre 1.000 para obtener los litros netos. Luego multiplica ese volumen por la densidad de la silicona (1,12 a 1,20 kg/litro) y añade un 8 % de margen.",
+  "comparisonTable": {
+    "caption": "Densidad y proporción de las siliconas de platino más usadas para moldes",
+    "headers": [
+      "Silicona de moldeo",
+      "Dureza Shore A",
+      "Proporción de mezcla",
+      "Densidad aproximada",
+      "Peso por 1 litro de hueco"
+    ],
+    "rows": [
+      [
+        "Smooth-On Mold Star 15",
+        "15 A (muy flexible)",
+        "1:1 en volumen",
+        "1,18 g/cm³",
+        "1,18 kg"
+      ],
+      [
+        "Resin Pro R PRO 20",
+        "20 A (equilibrada)",
+        "1:1 en peso",
+        "1,12–1,15 g/cm³",
+        "1,14 kg"
+      ],
+      [
+        "Silicona estándar Shore 30",
+        "30 A (firme)",
+        "1:1 o 100:10",
+        "1,20 g/cm³",
+        "1,20 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On Mold Star 15 Slow",
+      "badge": "Referencia Profesional",
+      "bestFor": "Piezas con contrasalidas o detalles finos donde se agradece dosificar 1:1 en volumen",
+      "mixRatio": "1A:1B en volumen (o peso)",
+      "maxPour": "Pared mínima recomendada: 10 mm",
+      "cureTime": "4 horas desmolde",
+      "priceRange": "32–42 € / $32–$40 (kit ~900 g)",
+      "keySpecs": [
+        "No requiere cámara de vacío obligatoria por su baja viscosidad",
+        "Dureza 15 A con gran resistencia al desgarro",
+        "Curado por adición (platino) sin contracción"
+      ],
+      "pros": [
+        "Proporción 1:1 en volumen que simplifica muchísimo el cálculo con vasos graduados",
+        "Copia texturas microscópicas sin atrapar burbujas en esquinas"
+      ],
+      "cons": [
+        "Sensible a inhibición por azufre, látex o ciertas resinas 3D recién impresas"
+      ],
+      "analysis": "Smooth-On Mold Star 15 es una de las siliconas más cómodas para principiantes y talleres profesionales porque su proporción 1:1 en volumen te permite pasar directamente de los centímetros cúbicos calculados a mililitros en vaso sin complicadas conversiones de densidad.",
+      "queryES": "Smooth-On Mold Star 15 silicona moldes",
+      "queryUS": "Smooth-On Mold Star 15 silicone mold making"
+    },
+    {
+      "name": "Resin Pro R PRO 20 Silicona Platino",
+      "badge": "Mejor Calidad-Precio en Europa",
+      "bestFor": "Moldes de posavasos, bandejas y figuras con buena rigidez lateral",
+      "mixRatio": "1:1 en peso",
+      "maxPour": "Pared recomendada: 10–15 mm",
+      "cureTime": "3–4 horas a 22 °C",
+      "priceRange": "22–34 € / $26–$38 (1 kg)",
+      "keySpecs": [
+        "Dureza 20 Shore A ideal para moldes planos que no deben combarse",
+        "Baja viscosidad (~4.500 cPs) y alta elasticidad",
+        "Sin olor fuerte durante la mezcla"
+      ],
+      "pros": [
+        "Muy económica por kilo en comparación con marcas importadas",
+        "Dureza 20 A perfecta para moldes de resina epoxi que mantienen la forma"
+      ],
+      "cons": [
+        "Se dosifica en peso (1:1), por lo que debes multiplicar el volumen por 1,14"
+      ],
+      "analysis": "Resin Pro R PRO 20 ofrece el equilibrio perfecto entre flexibilidad para desmoldar y firmeza para que las paredes del molde no se abran con el peso de la resina epoxi. Al dosificarse en peso, aplicar la fórmula con densidad 1,14 te garantiza preparar la cantidad exacta.",
+      "queryES": "Resin Pro R PRO 20 silicona para moldes",
+      "queryUS": "platinum silicone mold making 20A"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-matematica-caja-menos-maestro",
+      "heading": "La fórmula exacta: volumen de la caja menos volumen del maestro",
+      "level": 2,
+      "paragraphs": [
+        "Calcular la silicona necesaria se reduce a una resta de volúmenes sencilla: el espacio interior de tu caja de encofrado menos el espacio que ocupa el objeto original (maestro) que quieres clonar. Muchos principiantes calculan solo la caja completa y acaban tirando un 30 % de silicona curada en el vaso o rebosando el molde.",
+        "Para que el molde sea resistente y no se raje al desmoldar, construye la caja dejando entre 10 y 15 mm de margen libre alrededor de todos los lados del objeto, y otros 10 mm por encima del punto más alto."
+      ],
+      "bullets": [
+        "Paso 1: Volumen caja (cm³) = Largo × Ancho × Alto interior de la caja.",
+        "Paso 2: Volumen maestro (cm³) = L × A × H aproximado del objeto (o por desplazamiento de agua).",
+        "Paso 3: Volumen neto de silicona (cm³) = Volumen caja − Volumen maestro.",
+        "Paso 4: Gramos necesarios = Volumen neto (cm³) × Densidad (1,15 g/cm³) × 1,08 (margen del 8 %)."
+      ]
+    },
+    {
+      "id": "como-medir-objetos-irregulares-sin-errores",
+      "heading": "Cómo calcular el volumen de un objeto irregular sin matemáticas complejas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pieza maestra es una figura orgánica, una calavera o un busto, multiplicar largo por ancho por alto dará un volumen ficticio enorme y te quedarás con exceso de silicona. Hay dos trucos de taller infalibles para medir objetos irregulares en dos minutos.",
+        "El primero es el método de Arquímedes (solo si el maestro es impermeable, como plástico o resina): sumérgelo en una jarra graduada con agua y anota cuántos mililitros sube el nivel. Esos mililitros equivalen exactamente a los centímetros cúbicos del objeto. El segundo método, válido para madera o arcilla sin sellar, es meter el maestro en la caja y rellenarlo con arroz o semillas secas hasta la altura deseada: al vaciar el arroz en una jarra medidora obtienes directamente el volumen neto de silicona que ocupará su lugar."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si usas el método del arroz para medir, asegúrate de pasar una brocha seca o aire comprimido por la caja y el maestro antes de verter la silicona para que no quede ni un grano ni polvillo de almidón adherido."
+      }
+    },
+    {
+      "id": "ejemplo-practico-molde-posavasos",
+      "heading": "Ejemplo práctico paso a paso: molde para un posavasos redondo",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que quieres hacer un molde para un posavasos redondo de 10 cm de diámetro y 1 cm de grosor. Construyes una caja cuadrada de 12 × 12 cm de base (dejando 1 cm de pared alrededor) y 2 cm de altura total (1 cm del posavasos + 1 cm de fondo del molde).",
+        "Calculamos la caja: 12 × 12 × 2 = 288 cm³. Ahora calculamos el cilindro del posavasos: π × radio² × altura = 3,1416 × 5² × 1 = 78,5 cm³. Restamos: 288 − 78,5 = 209,5 cm³ de silicona neta. Si usamos Resin Pro R PRO 20 (densidad ~1,14 g/cm³), multiplicamos 209,5 × 1,14 = 238,8 gramos. Sumando un 8 % de margen para lo que se queda en el vaso, preparamos 260 gramos totales (130 g de A + 130 g de B)."
+      ]
+    },
+    {
+      "id": "diferencia-entre-silicona-por-peso-y-volumen",
+      "heading": "Ojo con la densidad: cuándo multiplicar por 1,15 y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "La silicona líquida es más densa que el agua y ligeramente más densa que la resina epoxi. Mientras 1 litro de agua pesa 1.000 gramos, 1 litro de silicona de platino pesa entre 1.120 y 1.200 gramos dependiendo de las cargas minerales que contenga. Las siliconas de estaño o de alta dureza (Shore 30–40) suelen acercarse a 1,20–1,25 kg/litro.",
+        "Si tu silicona se mezcla por volumen (como Smooth-On Mold Star 15), no necesitas multiplicar por la densidad: 210 cm³ de hueco equivalen directamente a 210 ml de mezcla (105 ml de A + 105 ml de B). En cambio, si la ficha técnica indica proporción en peso (como R PRO 20), sí debes multiplicar los cm³ por la densidad para pesar los gramos exactos en la báscula."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-verter-silicona",
+      "heading": "Errores comunes que desperdician silicona o arruinan el molde",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso ocurre cuando la caja de encofrado no está perfectamente sellada en las esquinas inferiores. La silicona tiene una presión hidrostática considerable y encuentra cualquier rendija de medio milímetro, vaciando medio molde sobre la mesa en cuestión de minutos. Sella siempre la unión entre la base y las paredes con cordón continuo de silicona caliente.",
+        "También es habitual olvidar pegar el objeto maestro al fondo de la caja. Si el maestro es de madera, plástico hueco o impresión 3D ligera, flotará en cuanto viertas la silicona líquida y quedará asomando por la superficie, echando a perder el cálculo y el molde."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuánta silicona necesito si quiero hacer un molde de dos partes (bipartito)?",
+      "answer": "Calcula primero la mitad inferior de la caja hasta la línea de partición (normalmente hasta la mitad del maestro más la cama de plastilina), aplica la fórmula y vierte esa parte. Una vez curada y retirada la plastilina, repite el cálculo para el volumen de la segunda mitad."
+    },
+    {
+      "question": "¿Puedo añadir una segunda capa de silicona si me quedé corto al mezclar?",
+      "answer": "Sí. A diferencia de la resina epoxi, la silicona fresca de platino se adhiere químicamente a la silicona de platino ya curada de la misma marca sin necesidad de lijar, siempre que la superficie esté limpia, seca y libre de polvo o desmoldante."
+    },
+    {
+      "question": "¿Qué grosor mínimo debe tener la pared de un molde de silicona?",
+      "answer": "Para piezas pequeñas como joyería o posavasos, basta con 6 a 8 mm de pared lateral y 8 mm de base. Para moldes medianos o grandes que soportarán peso de resina epoxi, deja al menos 12 a 15 mm para evitar deformaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "moldes-posavasos-geoda-agata-resina",
+    "por-que-se-pega-la-resina-al-molde-silicona",
+    "como-limpiar-y-cuidar-moldes-silicona-resina",
+    "cuantos-usos-dura-un-molde-de-silicona-en-resina"
+  ]
+}

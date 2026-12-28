@@ -1,0 +1,208 @@
+{
+  "id": 116,
+  "slug": "como-evitar-que-se-abomben-moldes-profundos-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-encofrado",
+  "title": "Cómo Evitar que Se Abomben los Moldes Grandes de Resina",
+  "metaDescription": "Presión hidrostática de la resina líquida sobre silicona blanda, refuerzos con listones de madera o cinta de fibra y colado en capas.",
+  "primaryKeyword": "evitar abombamiento moldes silicona resina",
+  "secondaryKeywords": [
+    "evitar abombamiento moldes silicona resina guia",
+    "evitar abombamiento moldes silicona resina paso a paso",
+    "evitar abombamiento moldes silicona resina trucos",
+    "errores evitar abombamiento moldes silicona resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"evitar abombamiento moldes silicona resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Let's Resin Pyramid Mold 15cm",
+    "Let's Resin Tray Mold"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Densidad de la resina: ~1,12 kg por cada litro de volumen",
+    "maxPourThickness": "Moldes > 5 cm de alto requieren refuerzo exterior rígido",
+    "cureTime": "Mantener sujeción externa hasta desmolde completo (24–72 h)",
+    "recommendedFor": "Pirámides grandes, cubos florales, letras 3D y bandejas profundas",
+    "safetyAlert": "No apretar las paredes en exceso con sargentos o la pieza quedará cóncava"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los moldes grandes de silicona se abomban por la presión hidrostática que ejerce el peso de la resina líquida (~1,12 g/cm³) sobre paredes flexibles sin soporte. Para evitarlo, coloca el molde dentro de su carcasa rígida original, refuerza los laterales con tablillas de madera o cartón pluma sujetos con cinta de fibra, o vierte en capas sucesivas.",
+  "comparisonTable": {
+    "caption": "Métodos de refuerzo según la geometría del molde de silicona",
+    "headers": [
+      "Tipo de molde",
+      "Riesgo de abombamiento",
+      "Mejor sistema de refuerzo",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Pirámide 15 cm o más",
+        "Muy alto en base y aristas",
+        "Carcasa plástica original + nivelado",
+        "No apretar las caras hacia dentro"
+      ],
+      [
+        "Cubo / Bloque floral (8–12 cm)",
+        "Extremo en las 4 caras",
+        "Caja perimetral de madera o metacrilato",
+        "Sujetar sin deformar esquinas"
+      ],
+      [
+        "Bandeja rectangular larga",
+        "Alto en lados largos",
+        "Listones de madera + pinzas suaves",
+        "Alinear con regla antes de verter"
+      ],
+      [
+        "Letras 3D grandes",
+        "Medio-Alto en tramos rectos",
+        "Cinta de pintor tensada + base rígida",
+        "Comprobar que no levante la base"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin Pyramid Mold 15cm",
+      "badge": "Incluye Carcasa Rígida",
+      "bestFor": "Pirámides grandes de orgonita y encapsulado floral sin deformación de caras",
+      "mixRatio": "Capacidad aprox. 1.000–1.200 ml",
+      "maxPour": "15 cm de altura (verter en 2–3 capas o con deep pour)",
+      "cureTime": "48–72 h desmolde",
+      "priceRange": "18–26 € / $17–$25",
+      "keySpecs": [
+        "Molde interior de silicona platino brillante intercambiable",
+        "Soporte exterior plástico rígido a medida que mantiene la geometría exacta",
+        "Marcas de volumen impresas en el propio molde para calcular la resina"
+      ],
+      "pros": [
+        "El armazón plástico evita por completo que las 4 caras se abomben hacia fuera",
+        "Mantiene la punta de la pirámide perfectamente centrada y recta"
+      ],
+      "cons": [
+        "Si se derrama resina entre la silicona y la carcasa, cuesta separarlos luego"
+      ],
+      "analysis": "El molde de pirámide de 15 cm de Let's Resin soluciona el mayor defecto de los moldes de silicona altos: incluye un exoesqueleto de plástico duro diseñado exactamente con el ángulo de la pirámide. Al colocar la silicona dentro de su marco, la presión del kilo de resina se transfiere al plástico rígido y las cuatro caras quedan planas como un espejo sin necesidad de inventar soportes caseros.",
+      "queryES": "Lets Resin molde piramide 15cm carcasa",
+      "queryUS": "Lets Resin 15cm pyramid silicone mold with frame"
+    },
+    {
+      "name": "Let's Resin Tray Mold",
+      "badge": "Borde Reforzado",
+      "bestFor": "Bandejas rectangulares y hexagonales grandes sin efecto panza en los laterales",
+      "mixRatio": "Capacidad 500–900 ml según modelo",
+      "maxPour": "2,5–3 cm de profundidad",
+      "cureTime": "24–48 h",
+      "priceRange": "14–22 € / $13–$21",
+      "keySpecs": [
+        "Silicona de mayor grosor en pared y labio superior reforzado",
+        "Base plana estable que no se levanta al verter",
+        "Acabado interior brillante listo para desmoldar sin pulido"
+      ],
+      "pros": [
+        "El nervio superior de silicona resiste mejor la presión lateral que los moldes finos",
+        "Fácil de reforzar con dos listones rectos en los lados largos"
+      ],
+      "cons": [
+        "En coladas llenas hasta el borde superior conviene apoyar los lados largos"
+      ],
+      "analysis": "Los moldes de bandeja grandes sufren el clásico efecto 'panza' en sus dos lados más largos cuando se llenan hasta arriba. Los moldes de Let's Resin incorporan un labio superior engrosado que reduce esa flexión, aunque en tiradas completas sigue siendo buena práctica apoyar dos listones rectos en los laterales para garantizar líneas totalmente paralelas.",
+      "queryES": "Lets Resin molde bandeja rectangular grande",
+      "queryUS": "Lets Resin large rectangle tray silicone mold"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presion-hidrostatica-por-que-se-abomban",
+      "heading": "Por qué se abomban los moldes grandes: presión hidrostática y calor",
+      "level": 2,
+      "paragraphs": [
+        "La silicona utilizada en moldes de resina suele tener una dureza Shore A de 15 a 25: es lo bastante blanda para desmoldar con facilidad, pero cede ante el peso de un líquido denso. A diferencia del agua, la resina epoxi pesa alrededor de 1,12 kg por litro; en un cubo de 10 cm de altura, la presión lateral cerca de la base empuja las paredes hacia fuera de forma continua durante horas.",
+        "A esto se suma la dilatación térmica: cuando la resina empieza a calentarse por su reacción exotérmica (alcanzando 40–55 °C), la silicona se vuelve aún más elástica. Si el molde no está contenido por fuera, la pieza curará con las caras convexas y las aristas curvas, imposibles de corregir sin horas de lijado en máquina."
+      ],
+      "bullets": [
+        "Cuanto más alto es el molde, mayor es la presión hidrostática en el tercio inferior.",
+        "La silicona fina (< 3 mm de pared) siempre necesita soporte externo a partir de 4 cm de altura.",
+        "El calor exotérmico ablanda temporalmente la silicona justo antes de que la resina gelifique."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca uses gomas elásticas apretadas directamente sobre un molde de silicona sin poner antes una tabla rígida: la goma clavará una cintura cóncava justo en el medio de la pieza."
+      }
+    },
+    {
+      "id": "sistema-de-cajas-y-listones-rigidos",
+      "heading": "Cómo construir un refuerzo perimetral con listones o cartón pluma",
+      "level": 2,
+      "paragraphs": [
+        "Para bloques cuadrados, rectangulares o bandejas grandes que no traen carcasa plástica, la solución más limpia consiste en rodear las paredes exteriores con cuatro piezas rígidas de madera contrachapada, metacrilato o cartón pluma grueso (5 mm) cortadas a la altura exacta del molde.",
+        "Coloca las cuatro placas rozando suavemente la silicona —sin comprimirla hacia dentro— y rodéalas con cinta de carrocero ancha o cinta americana. De este modo, las paredes de silicona quedan respaldadas por un plano recto perfecto y la resina no puede deformarlas."
+      ]
+    },
+    {
+      "id": "truco-de-la-cinta-de-fibra-y-arena",
+      "heading": "Refuerzo en pirámides y moldes cónicos con cama de arena",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un molde de pirámide grande o un cono sin soporte plástico rígido, puedes usar el truco de la caja con arena seca o arroz: introduce la punta del molde boca abajo dentro de un cubo o caja rellena de arena fina seca (o sal gruesa) hasta cubrir tres cuartas partes de su altura.",
+        "La arena se adapta perfectamente a la inclinación exacta de las caras sin deformarlas, sostiene el peso del litro de resina desde todos los ángulos y permite nivelar la base superior con un nivel de burbuja en cuestión de segundos."
+      ]
+    },
+    {
+      "id": "colado-en-capas-para-reducir-presion",
+      "heading": "Verter en capas sucesivas para eliminar la presión hidrostática",
+      "level": 2,
+      "paragraphs": [
+        "Otra estrategia técnica muy eficaz en moldes altos es dividir el vertido en dos o tres coladas. Si viertes primero un tercio de la altura y dejas que gelifique por completo (8–12 horas según la resina), ese primer bloque endurecido actúa como un núcleo sólido que ya no ejerce presión lateral cuando viertes la segunda capa encima.",
+        "Además, verter en capas reduce drásticamente el pico de temperatura exotérmica, evitando que la silicona se ablande por calor y alargando la vida útil del molde sin perder su brillo interior."
+      ]
+    },
+    {
+      "id": "errores-que-deforman-el-molde-para-siempre",
+      "heading": "Errores que deforman permanentemente tus moldes de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Guardar un molde grande aplastado debajo de otros botes o colgarlo de una esquina acaba creando vicios de forma irreversibles. Guárdalos siempre en plano, con su carcasa puesta o rellenos de papel suave.",
+        "Tampoco apliques soplete directo contra las paredes de silicona para quitar burbujas pegadas al borde: el calor intenso quema la silicona, la suelda químicamente a la resina y deforma la pared para siempre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar moldes grandes de silicona",
+    "paragraphs": [
+      "Siempre que vayas a invertir en moldes de más de 10 cm de altura (pirámides, cubos de conservación floral o letras gigantes), busca modelos que incluyan carcasa plástica exterior a medida o que tengan paredes de silicona gruesas (> 5 mm).",
+      "Si el molde viene solo en silicona flexible, prepara antes de verter cuatro tablillas rectas o una caja de arena seca para asegurar que tus caras salgan planas a la primera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve rodear el molde con cinta de embalar directamente sobre la silicona?",
+      "answer": "No funciona bien por sí sola: la cinta se estira un poco con el calor y puede comprimir las esquinas metiendo el molde hacia dentro. Siempre debe ir apoyada sobre una placa rígida de madera, cartón pluma o plástico."
+    },
+    {
+      "question": "¿Por qué mi bandeja de resina salió curvada por el centro ('efecto barco')?",
+      "answer": "Suele ocurrir por tres causas: mesa desnivelada, exceso de calor exotérmico al usar resina rápida en demasiado grosor, o desmolde prematuro cuando la pieza aún estaba blanda."
+    },
+    {
+      "question": "¿Cómo enderezo un molde grande que llegó doblado en el paquete?",
+      "answer": "Sumérgelo en agua caliente (50–60 °C) durante 5 minutos, colócalo en plano sobre una superficie recta con peso ligero uniforme encima y déjalo enfriar por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "moldes-ajedrez-domino-3d-resina",
+    "como-construir-encofrado-estanco-mesa-rio-sin-fugas",
+    "mejores-moldes-silicona-resina-epoxi",
+    "moldes-silicona-profundos-encapsular-flores"
+  ]
+}

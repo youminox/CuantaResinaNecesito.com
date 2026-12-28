@@ -1,0 +1,205 @@
+{
+  "id": 186,
+  "slug": "como-hacer-marcapaginas-resina-finos-sin-doblarse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Cómo Hacer Marcapáginas de Resina Finos que No Se Doblen",
+  "metaDescription": "Por qué las piezas de menos de 2 mm quedan blandas durante días y qué resinas de alta dureza Shore D curan rígidas.",
+  "primaryKeyword": "marcapaginas resina epoxi sin doblarse",
+  "secondaryKeywords": [
+    "marcapaginas resina epoxi sin doblarse guia",
+    "marcapaginas resina epoxi sin doblarse paso a paso",
+    "marcapaginas resina epoxi sin doblarse trucos",
+    "errores marcapaginas resina epoxi sin doblarse"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"marcapaginas resina epoxi sin doblarse\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro iCrystal",
+    "Molde Marcapáginas"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina de alta dureza superficial (Shore D >= 82–85)",
+    "maxPourThickness": "Grosor óptimo de molde: 2.5 a 3.5 mm (evitar < 1.5 mm)",
+    "cureTime": "48–72 h en molde plano antes de desmoldar",
+    "recommendedFor": "Marcapáginas botánicos, reglas finas y llaveros planos rígidos",
+    "safetyAlert": "Desmoldar un marcapáginas fino a las 12–24 horas provoca que adopte curva permanente por su propia flexibilidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los marcapáginas finos se doblan porque una capa de resina epoxi inferior a 2 mm no genera suficiente masa exotérmica para acelerar su propia reticulación y tarda el doble en endurecer. Para conseguir marcapáginas rígidos que no se comben, usa resinas de alta dureza final (Shore D > 82), llena el molde hasta 2.5–3 mm, cura sobre superficie nivelada a 23–25 °C y espera 48–72 horas antes de desmoldar.",
+  "comparisonTable": {
+    "caption": "Por qué se doblan los marcapáginas según el tipo de resina y el grosor",
+    "headers": [
+      "Tipo de resina / Parámetro",
+      "Dureza Shore D final",
+      "Grosor mínimo rígido",
+      "Tiempo seguro desmolde",
+      "Riesgo de combado"
+    ],
+    "rows": [
+      [
+        "Epoxi estándar lenta (Deep Pour)",
+        "72 – 78 D",
+        "4 – 5 mm",
+        "5 – 7 días",
+        "Muy alto (queda gomosa en láminas finas)"
+      ],
+      [
+        "Epoxi de recubrimiento / joyería rápida",
+        "80 – 85 D",
+        "2.2 – 3 mm",
+        "48 horas a 24 °C",
+        "Bajo si se respeta el curado en plano"
+      ],
+      [
+        "Resina UV rígida en capa fina",
+        "80 – 84 D",
+        "1.5 – 2.5 mm",
+        "Inmediato (2–3 min UV)",
+        "Medio (tiende a curvarse por contracción UV)"
+      ],
+      [
+        "Epoxi alta dureza (ej. iCrystal)",
+        "84 – 88 D",
+        "2 mm",
+        "36 – 48 horas",
+        "Muy bajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Alta Dureza Shore D",
+      "bestFor": "Marcapáginas, posavasos finos, joyería y piezas delgadas que requieren rigidez cristalina",
+      "mixRatio": "100:50 en peso (2:1 exacto)",
+      "maxPour": "1 mm a 2 cm por capa",
+      "cureTime": "24–48 h desmolde (72 h para piezas de 2 mm)",
+      "priceRange": "22–38 € / $25–$40",
+      "keySpecs": [
+        "Formulación de alta densidad de reticulación con dureza Shore D superior a 84",
+        "Resistencia mejorada al amarilleo por filtros UV integrados",
+        "Baja viscosidad que facilita cubrir flores prensadas sin atrapar aire"
+      ],
+      "pros": [
+        "Cura notablemente más rígida en espesores de 2–3 mm que las resinas genéricas 1:1",
+        "Brillo superficial vítreo sin necesidad de capa domo adicional"
+      ],
+      "cons": [
+        "Proporción 100:50 en peso exige pesar con báscula de al menos 0.1 g",
+        "Si se aplica en invierno por debajo de 18 °C también tarda más en alcanzar rigidez"
+      ],
+      "analysis": "No todas las resinas transparentes sirven para piezas planas de menos de 3 milímetros. Las resinas pensadas para mesas río o coladas gruesas permanecen flexibles como una regla de plástico blando cuando se vierten en un molde de marcapáginas. Resin Pro iCrystal, al ser una formulación de recubrimiento y joyería de alta dureza Shore D, alcanza una rigidez estructural mucho mayor en capas finas. Además, su transparencia óptica resalta los detalles de pétalos prensados o pan de oro sin distorsiones amarillentas.",
+      "queryES": "Resin Pro iCrystal resina epoxi",
+      "queryUS": "Resin Pro iCrystal Epoxy Resin"
+    },
+    {
+      "name": "Pack Moldes Silicona Marcapáginas (3–5 Tamaños)",
+      "badge": "Grosor Óptimo",
+      "bestFor": "Fabricar marcapáginas rectangulares con orificio integrado para borla sin taladrar",
+      "mixRatio": "Silicona translúcida brillante compatible con epoxi y UV",
+      "maxPour": "Cavidad estándar de 14 x 2.8 x 0.3 cm (3 mm)",
+      "cureTime": "Desmolde limpio con acabado espejo",
+      "priceRange": "8–14 € / $8–$13",
+      "keySpecs": [
+        "Pivote de silicona integrado para dejar el agujero de la borla moldeado",
+        "Superficie interior pulida a espejo",
+        "Múltiples cavidades por plancha para optimizar cada mezcla de resina"
+      ],
+      "pros": [
+        "El espesor de 3 mm ofrece el equilibrio perfecto entre ligereza para el libro y rigidez",
+        "Permite producir 3 a 5 marcapáginas con apenas 35 gramos de resina"
+      ],
+      "cons": [
+        "Algunos moldes económicos vienen ligeramente alabeados si se guardan enrollados",
+        "Las flores gruesas sin prensar pueden sobresalir de la cavidad de 3 mm"
+      ],
+      "analysis": "Gran parte de los problemas de flexibilidad nacen en moldes demasiado superficiales de apenas 1.2 o 1.5 mm de profundidad, o bien al llenar el molde solo hasta la mitad para ahorrar material. Elegir un molde de silicona gruesa con cavidad de 3 mm (aproximadamente 10–12 gramos de resina por unidad) cambia por completo el resultado: esos 3 milímetros duplican la resistencia mecánica frente a la flexión sin resultar incómodos entre las páginas de un libro.",
+      "queryES": "moldes silicona marcapaginas resina",
+      "queryUS": "Bookmark Silicone Molds for Epoxy Resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-curado-en-capas-finas",
+      "heading": "Por qué las piezas de menos de 2 mm tardan mucho más en endurecer",
+      "level": 2,
+      "paragraphs": [
+        "La polimerización de la resina epoxi es una reacción exotérmica autosostenida: cuanto más calor retiene la masa de resina, más rápido se enlazan las cadenas moleculares hasta alcanzar su dureza máxima. Cuando viertes 100 gramos en un posavasos grueso, la propia masa conserva el calor y cura con fuerza en 24 horas.",
+        "En cambio, un marcapáginas de 1.5 a 2 mm tiene una enorme superficie expuesta al aire y casi nada de volumen interno. El calor se disipa al instante sobre la mesa y la reacción química se ralentiza drásticamente. Por eso, a las 24 horas el marcapáginas parece seco al tacto pero se dobla como goma blanda."
+      ],
+      "bullets": [
+        "Nunca uses resina de alto espesor (Deep Pour) para marcapáginas: puede tardar semanas en dejar de ser flexible.",
+        "Asegúrate de pesar la mezcla con precisión de 0.1 g o 0.01 g; en lotes de 30 g, un error de 1 g de endurecedor impide la rigidez."
+      ]
+    },
+    {
+      "id": "temperatura-y-desmolde-en-plano",
+      "heading": "El truco de la temperatura y el curado en plano durante 72 horas",
+      "level": 2,
+      "paragraphs": [
+        "Para compensar la falta de masa térmica en capas finas, apoya el molde sobre una bandeja rígida (cristal, melamina o baldosa cerámica perfectamente plana) y colócalo en una zona templada a 23–25 °C o sobre una esterilla térmica suave para resina durante las primeras 6 horas.",
+        "La regla de oro para que no salgan arqueados es la paciencia: aunque el fabricante indique desmolde a las 24 horas, no saques un marcapáginas fino hasta pasadas 48 o 72 horas. Si lo desmoldas blando y lo apoyas sobre un borde o en la palma de la mano, adoptará una curvatura permanente al terminar de reticular."
+      ],
+      "callout": {
+        "label": "Cómo Enderezar un Marcapáginas Doblado",
+        "text": "Si ya desmoldaste uno y se curvó, sumérgelo 30 segundos en agua caliente (unos 55 °C, nunca hirviendo), sácalo, sécalo rápido y colócalo entre dos cristales planos con un par de libros pesados encima durante 24 horas."
+      }
+    },
+    {
+      "id": "flores-prensadas-y-grosor-uniforme",
+      "heading": "Encapsulado de flores prensadas y técnica de doble capa sin resaltes",
+      "level": 2,
+      "paragraphs": [
+        "En marcapáginas botánicos, si colocas flores secas que no han sido bien prensadas, sus tallos o centros florales tocarán el fondo y la superficie, creando puntos débiles por donde la pieza puede partirse o quedar áspera. Usa exclusivamente flores prensadas finas (como helechos, margaritas prensadas, pétalos de rosa o verbena).",
+        "Llena primero el molde hasta la mitad (1.5 mm), coloca las flores presionando suavemente con pinzas para expulsar el aire atrapado debajo, y espera 4–5 horas hasta que la base esté en punto de gel pegajoso antes de verter la segunda capa hasta rasar los 3 mm."
+      ]
+    },
+    {
+      "id": "resina-uv-en-marcapaginas-cuidado",
+      "heading": "Por qué la resina UV suele arquear los marcapáginas largos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes intentan hacer marcapáginas de 14 cm con resina UV para ahorrar tiempo, y descubren que salen doblados en forma de plátano nada más sacarlos de la lámpara. La resina UV sufre una contracción volumétrica de entre el 3 % y el 6 % en pocos segundos al recibir luz ultravioleta.",
+        "En una pieza larga y delgada, la cara superior (más cercana a los LED) polimeriza y se encoge antes que la cara inferior, tirando de los extremos hacia arriba como un arco. Para piezas largas planas, el epoxi de dos componentes siempre ofrece mayor estabilidad dimensional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar al comprar resina y moldes para marcapáginas rígidos",
+    "paragraphs": [
+      "Revisa la ficha técnica de la resina y busca dos datos: dureza Shore D igual o superior a 82–85 y viscosidad baja-media para coladas de 1 a 10 mm. Evita cualquier resina que anuncie 'máximo 5 o 10 cm por capa', ya que son formulaciones blandas en láminas delgadas.",
+      "Respecto a los moldes, descarta los moldes ultrafinos de silicona blanca blanda que se deforman con el peso de las pinzas. Elige moldes de silicona firme con cavidad de al menos 2.5 a 3 mm de profundidad y guárdalos siempre planos dentro de una caja rígida para que no cojan memoria curva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi marcapáginas de resina sigue blando después de 3 días?",
+      "answer": "Las dos causas principales son un error al pesar la proporción (especialmente en lotes pequeños de 20–30 g pesados en básculas de 1 g) o haber trabajado en una habitación fría por debajo de 18 °C. Si estuvo bien pesado, colócalo en plano a 25–28 °C durante 24 horas para completar el curado térmico."
+    },
+    {
+      "question": "¿Puedo añadir una capa final domo (doming) para dar más rigidez?",
+      "answer": "Sí, es un recurso excelente. Si tu marcapáginas salió de 1.5 mm y quedó algo flexible, líjalo muy suavemente con grano 600, límpialo con alcohol y vierte encima una capa domo de epoxi de alta dureza. Aumentará el grosor a unos 2.5 mm y lo volverá completamente rígido."
+    },
+    {
+      "question": "¿Cómo evito que la borla o el hilo manchen el libro?",
+      "answer": "Elige borlas de seda sintética o poliéster que no destiñan y pasa un cordón fino a través del orificio moldeado. Asegúrate también de lijar cualquier rebaba afilada en los bordes del marcapáginas con lija al agua de grano 800 a 1500 para no dañar el papel."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-joyeria-botanica-flores-secas-resina",
+    "linternas-uv-365nm-fijacion-resina-joyeria",
+    "como-secar-flores-para-resina-gel-silice-vs-prensa",
+    "como-encapsular-ramo-de-novia-en-resina-paso-a-paso"
+  ]
+}

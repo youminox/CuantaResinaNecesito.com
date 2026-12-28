@@ -1,0 +1,220 @@
+{
+  "id": 244,
+  "slug": "como-hacer-lamparas-nocturnas-madera-resina-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cómo Hacer Lámparas Nocturnas de Madera, Resina y LED",
+  "metaDescription": "Densidad de tinte translúcido que deja pasar la luz LED sin apagar el brillo, bases ranuradas y gestión del calor del diodo.",
+  "primaryKeyword": "lampara madera resina led paso a paso",
+  "secondaryKeywords": [
+    "lampara madera resina led paso a paso guia",
+    "lampara madera resina led paso a paso paso a paso",
+    "lampara madera resina led paso a paso trucos",
+    "errores lampara madera resina led paso a paso"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"lampara madera resina led paso a paso\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Epodex PRO+",
+    "Let's Resin Translucent Dye"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina deep pour 2:1 o 3:1 en peso para bloques de 4–8 cm",
+    "maxPourThickness": "Colada profunda de 4 a 8 cm sin sobrecalentamiento",
+    "cureTime": "48–72 h desmolde / 7 días antes de fresar o pulir",
+    "recommendedFor": "Lámparas nocturnas diorama, bloques madera y resina retroiluminados",
+    "safetyAlert": "Usar tiras LED de 5V USB de baja emisión térmica para no ablandar la resina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fabricar una lámpara nocturna de madera, resina y LED que ilumine de forma uniforme sin apagar el haz de luz, el secreto está en usar tintes líquidos translúcidos en dosis mínimas (2 a 4 gotas por cada 500 ml de resina), fresar una base de madera ranurada para alojar una tira LED de 5V USB fría al tacto y lijar la cara superior o trasera en acabado satinado para difundir el brillo.",
+  "comparisonTable": {
+    "caption": "Transmisión de luz LED según tipo y dosis de colorante en bloque de 5 cm",
+    "headers": [
+      "Tipo de colorante",
+      "Dosis por 500 ml",
+      "Transmisión LED",
+      "Efecto visual"
+    ],
+    "rows": [
+      [
+        "Tinte líquido translúcido",
+        "2–4 gotas",
+        "85–95% (óptima)",
+        "Luz limpia y brillante en todo el bloque"
+      ],
+      [
+        "Tinte líquido translúcido",
+        "12+ gotas",
+        "30–45% (baja)",
+        "Solo ilumina la base; parte superior oscura"
+      ],
+      [
+        "Polvo de mica perlada",
+        "0,2–0,4% en peso",
+        "60–75% (difusa)",
+        "Remolinos luminosos suaves tipo nebulosa"
+      ],
+      [
+        "Pasta opaca",
+        "Cualquier dosis > 0,5%",
+        "< 10% (bloqueo)",
+        "Bloquea el paso de luz; solo útil en zonas sólidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epodex PRO+",
+      "badge": "Deep pour cristalina ideal",
+      "bestFor": "Bloques cúbicos o rectangulares de 4 a 10 cm con madera encapsulada",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "Hasta 5 cm (PRO+ normal) o 10 cm según variante",
+      "cureTime": "48–72 h desmolde / 7 días pulido",
+      "priceRange": "28–36 € / $30–$38",
+      "keySpecs": [
+        "Baja reactividad exotérmica para bloques gruesos sin grietas",
+        "Transparencia óptica elevada que no desvía la luz LED",
+        "Muy fluida para liberar burbujas en madera porosa"
+      ],
+      "pros": [
+        "Permite fundir bloques de lámpara en una sola colada sin líneas entre capas",
+        "Excelente tiempo abierto para colocar figuras o madera sin prisas",
+        "Soporta fresado y pulido espejo sin astillarse"
+      ],
+      "cons": [
+        "Tarda 48–72 horas en endurecer lo suficiente para desmoldar",
+        "Requiere sellado previo de la madera para evitar burbujas continuas"
+      ],
+      "analysis": "Las lámparas nocturnas suelen tener un grosor de 4 a 7 centímetros para ofrecer estabilidad y profundidad visual. Intentar colar ese espesor con una resina rápida de 1 cm provoca ebullición y grietas internas. Epodex PRO+ está formulada específicamente para coladas profundas de baja exotermia, logrando bloques monolíticos completamente transparentes donde la luz de la base LED viaja hasta la parte superior sin distorsiones ni capas intermedias.",
+      "queryES": "Epodex PRO Plus resina epoxi colada profunda",
+      "queryUS": "Epodex PRO Plus deep pour epoxy resin"
+    },
+    {
+      "name": "Let's Resin Translucent Dye",
+      "badge": "Control de transparencia por gotas",
+      "bestFor": "Teñir bloques LED en azul océano, ámbar o esmeralda dejando pasar la luz",
+      "mixRatio": "2–6 gotas por cada 500 ml de resina",
+      "maxPour": "Compatible con epoxi de colada profunda",
+      "cureTime": "No retrasa el curado si se respeta la dosis (< 1%)",
+      "priceRange": "14–19 € / $13–$18",
+      "keySpecs": [
+        "Set de 16–24 frascos con gotero de precisión",
+        "Tintas líquidas traslúcidas libres de partículas sólidas en suspensión",
+        "Alta concentración cromática estable frente a la luz LED fría"
+      ],
+      "pros": [
+        "Mantiene la transparencia total tipo vidrio tintado",
+        "Gotero fino que evita pasarse de dosis en bloques grandes",
+        "Se integra en segundos sin generar burbujas extra"
+      ],
+      "cons": [
+        "Los tonos morados y rosas pueden virar ligeramente si la resina se sobrecalienta",
+        "No aporta efecto perlado a menos que añadas una pizca mínima de mica"
+      ],
+      "analysis": "El fallo más común al hacer lámparas de resina es teñir la mezcla como si fuera una pieza sólida vista con luz reflejada. Al ponerla sobre un LED, un exceso de tinte absorbe todos los lúmenes en el primer centímetro y deja la mitad superior apagada. Los tintes líquidos translúcidos de Let's Resin permiten contar exactamente dos o tres gotas por medio litro de resina, logrando ese azul cristalino o verde bosque que se enciende por completo al conectar el cable USB.",
+      "queryES": "Lets Resin tintes liquidos translucidos resina epoxi",
+      "queryUS": "Lets Resin translucent epoxy resin dye"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-madera-y-sellado-anti-burbujas",
+      "heading": "Preparación de la madera y sellado para evitar burbujas",
+      "level": 2,
+      "paragraphs": [
+        "La madera seca de olivo, nogal o pino contiene miles de microporos llenos de aire. Cuando la resina líquida rodea el tronco o la pieza quebrada, el calor de la reacción química expande ese aire y lo expulsa en forma de columnas de burbujas que quedan congeladas justo cuando la resina gelifica.",
+        "Para evitarlo, aplica dos manos finas de resina epoxi rápida (o goma laca descerada) con brocha sobre toda la cara cortada de la madera antes de fijarla al molde. Deja curar esa imprimación 12 horas; así cerrarás los conductos internos y la colada principal quedará limpia."
+      ],
+      "bullets": [
+        "Usa madera con humedad inferior al 10–12% para evitar velos blanquecinos.",
+        "Fija el bloque de madera al fondo del molde con silicona caliente o sargentos para que no flote."
+      ]
+    },
+    {
+      "id": "densidad-tinte-translucido-luz-led",
+      "heading": "Densidad de tinte translúcido para no apagar el haz LED",
+      "level": 2,
+      "paragraphs": [
+        "En una lámpara retroiluminada, la luz entra desde la base inferior hacia arriba. Si añades tinte hasta que el vaso de mezcla parezca oscuro, el bloque curado bloqueará el paso de la luz. La regla práctica en taller es probar el color iluminando el vaso transparente con la linterna del móvil por debajo antes de verter.",
+        "Para bloques de 5 cm de altura, entre 2 y 4 gotas de tinte translúcido por cada 500 ml de resina suelen ser suficientes. Si quieres añadir humo o efecto nube, mezcla un 0,1% de mica blanca o azul (apenas la punta de un palillo) en una pequeña porción y viértela en espiral."
+      ],
+      "bullets": [
+        "Menos es más: a la luz del día el bloque parecerá muy claro, pero al encender el LED brillará por entero.",
+        "Deja la zona inferior justo encima del LED lo más transparente posible para maximizar la entrada de luz."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si lijas la cara trasera o superior de la lámpara hasta grano 1000 en acabado mate satinado (sin pulirla a espejo), la superficie actuará como un difusor óptico y repartirá la luz de forma mucho más homogénea que un bloque 100% pulido."
+      }
+    },
+    {
+      "id": "diseno-base-ranurada-y-canal-cable",
+      "heading": "Diseño de la base de madera ranurada y alojamiento del cable",
+      "level": 2,
+      "paragraphs": [
+        "La base suele fabricarse en madera maciza de 2 a 3 cm de grosor con un rebaje fresado en el centro donde encaja holgadamente el bloque de resina (deja 0,5 mm de margen por lado). En el fondo de esa ranura se mecaniza un segundo canal más estrecho de 10–12 mm de ancho por 6 mm de profundidad para alojar la tira LED.",
+        "Perfora un orificio trasero de salida para el cable USB y realiza un pequeño rebaje en la parte inferior de la base para que el cable salga plano sin hacer cojear la lámpara sobre la mesita de noche."
+      ],
+      "bullets": [
+        "Pega un trozo de cinta de aluminio reflectante en el fondo del canal antes de colocar la tira LED.",
+        "No pegues el bloque de resina de forma permanente a la base si quieres poder sustituir la tira LED en el futuro."
+      ]
+    },
+    {
+      "id": "gestion-termica-del-diodo-led",
+      "heading": "Gestión del calor del diodo LED para no ablandar la resina",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi curada tiene una temperatura de transición vítreo (Tg) típica entre 50 °C y 65 °C. Si instalas una tira LED de 12V o 24V de alta potencia encerrada en una ranura de madera sin ventilación, el calor acumulado superará los 55 °C, ablandará la base del bloque de resina y amarilleará el polímero en pocas semanas.",
+        "Utiliza exclusivamente tiras LED de 5V alimentadas por USB de bajo consumo (entre 2W y 4W totales) o módulos LED montados sobre una pletina de aluminio disipadora. Mantén una separación de al menos 3–4 mm de aire entre los chips SMD y la cara inferior de la resina."
+      ],
+      "bullets": [
+        "Tiras LED 5V USB blanco cálido (2700K–3000K) realzan mejor la madera natural.",
+        "Los LED RGB permiten cambiar color, pero suelen dar menos intensidad lumínica en blanco puro."
+      ]
+    },
+    {
+      "id": "acabado-corte-lijado-pulido-bloque",
+      "heading": "Corte, lijado y pulido espejo del bloque terminado",
+      "level": 2,
+      "paragraphs": [
+        "Tras esperar 7 días para asegurar dureza total, escuadra el bloque en sierra de mesa con disco de dientes finos para plástico o aluminio, avanzando despacio para no fundir el borde. Después pasa por lijado en húmedo progresivo: 240, 400, 800, 1200, 2000 y 3000.",
+        "Finaliza con pasta pulidora para plásticos o faros de coche aplicada con boina de espuma a bajas revoluciones (1,200–1,500 rpm), evitando presionar demasiado en un solo punto para no quemar la superficie."
+      ],
+      "bullets": [
+        "Aplica aceite de tung o cera de abejas únicamente en las caras de madera expuestas tras el pulido."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo encapsular la tira LED directamente dentro de la resina?",
+      "answer": "No es recomendable. Aunque funcionará al principio, si un diodo se funde o falla el soldado, toda la lámpara quedará inservible. Además, el calor directo dentro de la resina acelera el amarilleamiento local. Es mucho mejor alojar la tira en una base ranurada desmontable."
+    },
+    {
+      "question": "¿Qué madera queda mejor combinada con resina y luz LED?",
+      "answer": "Las maderas con bordes irregulares y contraste oscuro como el nogal, el olivo o el fresno olivo lucen espectaculares con luz cálida o azul. La madera de pino o abedul también funciona bien si se tiñe ligeramente con tinte al aceite antes de sellar."
+    },
+    {
+      "question": "¿Cuánto cuesta en electricidad tener encendida una lámpara LED USB de resina?",
+      "answer": "Una tira LED de 5V y 2,5W consume apenas 0,0025 kWh por hora. Encendida 8 horas cada noche durante todo un año supone menos de 7,5 kWh anuales, es decir, menos de 1,50 € al año en la factura eléctrica."
+    }
+  ],
+  "relatedSlugs": [
+    "como-aplicar-pan-de-oro-plata-en-resina-sin-bolas",
+    "eye-candy-pigments-resina-epoxi-analisis",
+    "como-hacer-resina-negra-opaca-o-ahumada-translucida",
+    "epodex-pigmentos-metalicos-suelos-mesas-analisis"
+  ]
+}

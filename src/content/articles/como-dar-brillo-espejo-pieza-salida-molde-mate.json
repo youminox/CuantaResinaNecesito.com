@@ -1,0 +1,207 @@
+{
+  "id": 158,
+  "slug": "como-dar-brillo-espejo-pieza-salida-molde-mate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Dar Brillo Espejo a una Pieza de Molde Mate",
+  "metaDescription": "Doming fino con epoxi o resina UV frente a barniz acrílico brillante: cuál resiste mejor arañazos y tacto.",
+  "primaryKeyword": "dar brillo espejo pieza molde mate resina",
+  "secondaryKeywords": [
+    "dar brillo espejo pieza molde mate resina guia",
+    "dar brillo espejo pieza molde mate resina paso a paso",
+    "dar brillo espejo pieza molde mate resina trucos",
+    "errores dar brillo espejo pieza molde mate resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"dar brillo espejo pieza molde mate resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Art Pro",
+    "Limino UV Resin"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Doming epoxi 1:1 / 100:60 o Resina UV monocomponente",
+    "maxPourThickness": "Capa superficial de 1–2 mm por tensión superficial",
+    "cureTime": "24 h epoxi doming / 2–4 min lámpara UV 36W",
+    "recommendedFor": "Piezas salidas de moldes mate, llaveros, posavasos y joyería",
+    "safetyAlert": "Limpiar grasa de desmolde con alcohol antes del doming; usar guantes nitrilo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1358,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más rápida y duradera de dar brillo espejo a una pieza de resina salida de un molde mate o desgastado es aplicar una capa fina de doming (1–2 mm) con resina epoxi de alta viscosidad o resina UV transparente tras limpiar la superficie con alcohol isopropílico. Frente al barniz acrílico en spray o el lijado hasta P4000, el doming rellena al instante la microtextura mate con una dureza Shore D idéntica a la pieza.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para transformar una pieza mate en acabado cristal espejo",
+    "headers": [
+      "Método de acabado",
+      "Tiempo de ejecución",
+      "Resistencia a arañazos",
+      "Geometrías ideales",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Doming con resina epoxi espesa",
+        "15 min trabajo + 24 h curado",
+        "Muy alta (Shore D 80–85)",
+        "Posavasos, bandejas, chapas planas",
+        "Derrame por los bordes si no está nivelado"
+      ],
+      [
+        "Doming con resina UV",
+        "3–5 minutos totales",
+        "Alta (puede amarillear antes si es barata)",
+        "Llaveros, pendientes, piezas < 6 cm",
+        "Piel pegajosa si la lámpara tiene poca potencia"
+      ],
+      [
+        "Lijado al agua (P800–P4000) + pulimento",
+        "30–60 min por pieza",
+        "Muy alta (sin capas añadidas)",
+        "Bloques 3D, pirámides, esferas, bordes",
+        "Requiere paciencia para no dejar marcas"
+      ],
+      [
+        "Barniz acrílico brillante en spray",
+        "10 min + secado",
+        "Baja-media (se raya con llaves o tazas)",
+        "Figuras decorativas sin roce",
+        "Efecto piel de naranja o blanqueo por humedad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Art Pro",
+      "badge": "Ideal Doming y Top Coat",
+      "bestFor": "Aplicar capas espejo gruesas y autonivelantes sobre posavasos, bandejas y cuadros",
+      "mixRatio": "100:60 en peso (versión media-alta viscosidad)",
+      "maxPour": "1–3 mm de doming en una sola pasada",
+      "cureTime": "24 horas curado táctil / 7 días dureza máxima",
+      "priceRange": "26–39 € / $29–$42 (kit 1,6 kg)",
+      "keySpecs": [
+        "Viscosidad media-alta que forma menisco abombado en el borde sin desbordar",
+        "Excelente transparencia sin efecto ojo de pez sobre superficies limpias",
+        "Alta resistencia superficial al rayado en uso diario"
+      ],
+      "pros": [
+        "Rellena imperfecciones de moldes mates viejos dejando un efecto lupa cristalino",
+        "Soporta mejor el calor de tazas que cualquier barniz en spray",
+        "Muy buena retención de brillo con el paso de los meses"
+      ],
+      "cons": [
+        "Exige nivelar la mesa al milímetro antes de aplicar el doming",
+        "Necesita 24 horas tapado bajo caja antipolvo para que no caigan motas"
+      ],
+      "analysis": "Cuando un molde de silicona envejece o es de acabado mate de fábrica, el fondo de la pieza sale opaco y sin vida. Usar una resina formulada para arte y recubrimientos como Resin Pro Art Pro permite crear un menisco limpio (doming) de 1,5 mm sobre la cara plana: la resina se detiene justo en el canto vivo por tensión superficial y cura formando una lente brillante sin marcas de brocha ni piel de naranja.",
+      "queryES": "resin pro art pro resina epoxi",
+      "queryUS": "art epoxy resin high viscosity doming"
+    },
+    {
+      "name": "Limino UV Resin",
+      "badge": "Brillo Instantáneo en Joyería",
+      "bestFor": "Dar brillo espejo en 2 minutos a llaveros, colgantes y pendientes salidos de molde mate",
+      "mixRatio": "Monocomponente lista para usar",
+      "maxPour": "Capas finas de 1–2 mm",
+      "cureTime": "2–4 minutos bajo lámpara UV/LED 36W+",
+      "priceRange": "15–22 € / $16–$24 (bote 200 g)",
+      "keySpecs": [
+        "Curado rápido sin mezclar Parte A ni Parte B",
+        "Boquilla de precisión para extender en bordes de letras y llaveros",
+        "Acabado duro y brillante sin sensación gomosa con buena lámpara"
+      ],
+      "pros": [
+        "Ahorras 24 horas de espera y desperdicias cero gramos al no tener que mezclar lotes mínimos",
+        "Perfecta para rescatar piezas pequeñas con arañazos o zonas mates puntuales",
+        "Buena transparencia inicial"
+      ],
+      "cons": [
+        "No recomendable para piezas grandes (> 8 cm) porque puede curvarse por contracción UV",
+        "Olor intenso durante el curado: usar con ventana abierta y mascarilla"
+      ],
+      "analysis": "Si fabricas llaveros de letras o pendientes en moldes mate de AliExpress o Amazon, mezclar 15 gramos de epoxi bicomponente solo para dar brillo es un engorro. Limino UV Resin se aplica directamente del bote en gotas repartidas con un palillo de silicona, se pasa un segundo la mini pistola de calor o mechero rápido para quitar burbujas y en 3 minutos bajo lámpara LED queda lista para montar la anilla.",
+      "queryES": "limino resina uv transparente",
+      "queryUS": "limino uv resin hard type crystal clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-mates-las-piezas-del-molde",
+      "heading": "Por qué una pieza sale mate del molde y cuándo NO conviene lijar",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi copia con exactitud microscópica la textura de la silicona que la contiene. Si el molde viene acabado en mate (muy común en moldes baratos de corte láser o piezas técnicas), o si el molde brillante ya ha sufrido 30 coladas y ha perdido su pátina lisa, la resina saldrá opaca o satinada.",
+        "Antes de sacar las lijas al agua, valora la geometría de la pieza. En caras planas (posavasos, letras, bandejas), lijar y pulir lleva 40 minutos por pieza, mientras que una capa de doming tarda 5 minutos y logra un brillo más profundo. Reserva el lijado y pulido únicamente para figuras 3D (pirámides, dados, esferas) donde la resina líquida escurriría."
+      ]
+    },
+    {
+      "id": "preparacion-obligatoria-antes-del-doming",
+      "heading": "Preparación obligatoria para que el doming no haga cráteres ni se despegue",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar resina nueva sobre una pieza recién desmoldada sin limpiarla suele provocar 'ojos de pez' (cráteres circulares donde la resina se abre dejando huecos sin cubrir). Esto ocurre por restos de desmoldante, grasa de los dedos o el aceite natural que exuda la silicona.",
+        "Limpia primero la superficie mate con alcohol isopropílico y un paño sin pelusa. Si la pieza lleva más de 7 días curada (fuera de su ventana de enlace químico), dale una pasada muy suave con lija P400 o P600 para crear microanclaje mecánico antes de limpiar con alcohol."
+      ],
+      "bullets": [
+        "Fija la pieza sobre tapones de botella o vasos desechables nivelados para que el borde quede elevado respecto al tapete.",
+        "Protege la cara inferior con cinta de carrocero azul si no quieres que una gota desbordada forme estalactitas debajo."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Para piezas planas de menos de 10 cm, aplica el doming empezando por el centro y empuja la resina hacia los bordes con un palillo de silicona sin tocar el filo exterior hasta el final."
+      }
+    },
+    {
+      "id": "doming-epoxi-vs-resina-uv-vs-barniz-acrilico",
+      "heading": "Doming con epoxi vs resina UV vs barniz acrílico en spray",
+      "level": 2,
+      "paragraphs": [
+        "El barniz acrílico brillante en aerosol (tipo Montana, Rust-Oleum o Krylon) parece la salida más tentadora porque se pulveriza en 10 segundos. Sin embargo, su capa de unas pocas micras es blanda frente a llaves en un bolso o tazas en un posavasos, y tiende a dejar una ligera textura de piel de naranja bajo luz directa.",
+        "El doming con epoxi o resina UV crea una capa gruesa y autonivelante de 1 a 2 mm que no solo devuelve la transparencia absoluta, sino que iguala la resistencia al rayado del resto de la pieza. Usa resina UV para piezas pequeñas de joyería y epoxi bicomponente para posavasos, bandejas y cuadros."
+      ]
+    },
+    {
+      "id": "como-pulir-figuras-3d-sin-doming",
+      "heading": "Alternativa para figuras 3D: lijado al agua y pulimento",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pieza es un poliedro, una esfera o un dado de rol salido de un molde mate, no puedes aplicar doming porque la gravedad acumulará goterones en las caras inferiores.",
+        "En ese caso, utiliza papeles de lija al agua o almohadillas de espuma siguiendo la secuencia P800 → P1200 → P2000 → P3000 → P4000 siempre con agua abundante para no calentar el epoxi. Al terminar el P4000, frota con un paño de microfibra y pasta de pulir para plásticos o coches (sin siliconas) hasta recuperar el reflejo espejo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué elegir según el tamaño de tus piezas",
+    "paragraphs": [
+      "Si produces llaveros, pendientes o marcapáginas, ten siempre a mano un bote de 200 g de resina UV dura y una lámpara LED de al menos 36W: rescatarás cualquier pieza mate en tres minutos sin ensuciar vasos mezcladores.",
+      "Para posavasos, tablas o bandejas de más de 10 cm, opta por una resina epoxi de viscosidad media-alta específica para arte y recubrimientos (doming), ya que la resina UV tiende a contraer y arquear piezas planas grandes al curar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar resina epoxi de colada profunda (muy líquida) para hacer doming?",
+      "answer": "No es lo ideal. Las resinas de colada profunda tienen viscosidad muy baja (como agua) y escurren por los bordes de la pieza antes de formar menisco, dejando una capa finísima y manchas en la mesa. Usa una resina de viscosidad media o alta."
+    },
+    {
+      "question": "¿El barniz de poliuretano al agua sirve para dar brillo a la resina?",
+      "answer": "Sirve para proteger madera o dar un satinado uniforme, pero aplicado sobre resina epoxi rara vez alcanza el brillo cristalino profundo del doming y deja ligeras marcas de brocha o rodillo si no se aplica a pistola."
+    },
+    {
+      "question": "¿Por qué me quedan agujeros sin resina en el centro al hacer doming?",
+      "answer": "Se llaman 'ojos de pez' y ocurren por contaminación de silicona, grasa de los dedos o falta de limpieza previa con alcohol isopropílico, o por aplicar una capa demasiado escasa que no logra vencer la tensión superficial."
+    }
+  ],
+  "relatedSlugs": [
+    "como-evitar-que-se-abomben-moldes-profundos-resina",
+    "moldes-letras-numeros-llaveros-marcapaginas-resina",
+    "como-arreglar-molde-silicona-doblado-o-deformado",
+    "mejores-desmoldantes-cintas-sellado-resina"
+  ]
+}

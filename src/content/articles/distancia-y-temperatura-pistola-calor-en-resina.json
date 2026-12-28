@@ -1,0 +1,200 @@
+{
+  "id": 162,
+  "slug": "distancia-y-temperatura-pistola-calor-en-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "A Qué Distancia y Temperatura Pasar la Pistola de Calor",
+  "metaDescription": "Evita ondas superficiales, manchas quemadas y moldes fundidos ajustando el caudal de aire al mínimo y movimientos continuos a 15 cm.",
+  "primaryKeyword": "como usar pistola calor resina epoxi",
+  "secondaryKeywords": [
+    "como usar pistola calor resina epoxi guia",
+    "como usar pistola calor resina epoxi paso a paso",
+    "como usar pistola calor resina epoxi trucos",
+    "errores como usar pistola calor resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como usar pistola calor resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Wagner Furno 500",
+    "Bosch UniversalHeat 600"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "N/A (Control térmico superficial)",
+    "maxPourThickness": "Distancia óptima 15–20 cm / caudal aire mínimo",
+    "cureTime": "Pasadas rápidas 10–15 min tras verter (nunca en gel)",
+    "recommendedFor": "Eliminar microburbujas superficiales en moldes, mesas y cuadros",
+    "safetyAlert": "No detener el chorro sobre moldes de silicona (> 220 °C los quema)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar burbujas en resina epoxi con pistola de calor sin quemar el polímero ni deformar el molde de silicona, ajústala entre 150 °C y 250 °C (nivel bajo/medio) con el caudal de aire al mínimo y realiza pasadas continuas de barrido a 15–20 cm de distancia. Nunca dejes el chorro quieto más de un segundo en el mismo punto ni apliques calor cuando la resina ya haya empezado a gelificar.",
+  "comparisonTable": {
+    "caption": "Parámetros seguros según tipo de herramienta térmica sobre resina epoxi",
+    "headers": [
+      "Herramienta",
+      "Temperatura recomendada",
+      "Distancia de trabajo",
+      "Caudal de aire",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Pistola de calor regulable (ej. Wagner / Bosch)",
+        "150–250 °C",
+        "15–20 cm en barrido continuo",
+        "Nivel 1 (mínimo)",
+        "Ondas en superficie o polvo levantado si hay mucho aire"
+      ],
+      [
+        "Mini pistola de calor 300W (manualidades)",
+        "~200 °C fijos",
+        "10–15 cm en barrido",
+        "Suave (ideal joyería)",
+        "Insuficiente para mesas grandes (> 60 cm)"
+      ],
+      [
+        "Soplete de cocina (butano)",
+        "Llama > 1.000 °C (pasada ultrarrápida)",
+        "20–25 cm sin tocar con la punta azul",
+        "Nulo (no mueve la resina)",
+        "Funde moldes de silicona al instante y quema aminas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wagner Furno 500",
+      "badge": "Control Digital Preciso",
+      "bestFor": "Mesas río, bandejas, cuadros fluid art y talleres que buscan regular temperatura exacta",
+      "mixRatio": "12 niveles temperatura (60 °C a 600 °C) + 2 velocidades",
+      "maxPour": "2.000 W de potencia",
+      "cureTime": "Pantalla LED con memoria y enfriamiento rápido",
+      "priceRange": "48–68 € / $45–$65",
+      "keySpecs": [
+        "Regulación digital desde 60 °C en saltos controlados para no pasar de 250 °C en resina",
+        "Base trasera plana para apoyarla verticalmente en la mesa sin quemar el tapete",
+        "Modo de aire frío para enfriar la resistencia antes de guardar"
+      ],
+      "pros": [
+        "Permite trabajar a 180–200 °C reales en lugar de los 400 °C fijos de pistolas baratas",
+        "Caudal de aire bajo muy estable para no salpicar resina fuera del molde",
+        "Ergonomía equilibrada para sesiones largas en mesas grandes"
+      ],
+      "cons": [
+        "Más voluminosa que una mini pistola de 300W si solo haces pendientes pequeños",
+        "El cable puede estorbar si no se sujeta lejos de la resina fresca"
+      ],
+      "analysis": "La gran ventaja de la Wagner Furno 500 frente a una pistola de decapado barata de dos botones (350 °C / 600 °C) es el control térmico real. Las pistolas básicas salen de fábrica demasiado calientes incluso en su posición mínima, obligándote a trabajar a 35 cm de altura o arriesgándote a dejar manchas amarillas quemadas en resinas blancas. Con la Furno 500 seleccionas 180–200 °C y caudal mínimo, logrando que las burbujas estallen suavemente sin hervir la superficie ni generar ondas permanentes.",
+      "queryES": "wagner furno 500 pistola calor",
+      "queryUS": "wagner furno 500 heat gun"
+    },
+    {
+      "name": "Bosch UniversalHeat 600",
+      "badge": "Fiabilidad y Boquillas",
+      "bestFor": "Talleres polivalentes de carpintería epoxi y eliminación rápida de burbujas en coladas",
+      "mixRatio": "50 °C / 300 °C / 600 °C (3 posiciones)",
+      "maxPour": "1.800 W",
+      "cureTime": "Calentamiento rápido en segundos",
+      "priceRange": "52–72 € / $55–$75",
+      "keySpecs": [
+        "Tres niveles de caudal y temperatura con protección térmica automática",
+        "Empuñadura cerrada antideslizante muy cómoda con guantes de nitrilo",
+        "Boquilla ancha dispersora útil para calentar grandes superficies sin concentrar el foco"
+      ],
+      "pros": [
+        "Construcción robusta pensada para uso frecuente en taller",
+        "La boquilla dispersora reparte el calor en abanico evitando puntos calientes",
+        "Fácil de encontrar en Amazon España con garantía oficial"
+      ],
+      "cons": [
+        "Salta de 50 °C a 300 °C sin paso intermedio de 180 °C, por lo que exige mantener 18–20 cm de distancia",
+        "Algo ruidosa en velocidad alta"
+      ],
+      "analysis": "Bosch UniversalHeat 600 es una pistola sólida muy popular en Europa. Como su segundo escalón ya entrega 300 °C, la clave para usarla con resina epoxi es mantener el caudal bajo y no bajar de 18–20 cm de distancia respecto al molde, moviendo la muñeca en barridos amplios y constantes como si pintaras con spray. Si colocas la boquilla plana de abanico, suavizas aún más la presión del aire sobre la resina líquida.",
+      "queryES": "bosch universalheat 600 pistola calor",
+      "queryUS": "bosch heat gun variable temperature"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-calor-quita-burbujas-y-cuando-falla",
+      "heading": "Cómo actúa la pistola de calor sobre las burbujas y por qué aparecen ondas",
+      "level": 2,
+      "paragraphs": [
+        "El aire caliente no 'succiona' las burbujas desde el fondo: lo que hace es reducir momentáneamente la viscosidad superficial de la resina y dilatar el gas atrapado justo bajo la piel líquida para que la tensión superficial ceda y la burbuja estalle.",
+        "Si pasas la pistola demasiado cerca o a demasiada temperatura, ocurren tres problemas: la resina hierve creando microburbujas nuevas (efecto champán), la presión del aire empuja el líquido formando ondas congeladas, o el calor acelera tanto la reacción que deja una marca mate y amarillenta."
+      ]
+    },
+    {
+      "id": "regla-15-cm-angulo-y-barrido",
+      "heading": "La regla de los 15–20 cm, ángulo de 45° y barrido continuo",
+      "level": 2,
+      "paragraphs": [
+        "Sostén la pistola de calor formando un ángulo aproximado de 45° respecto a la superficie (nunca perpendicular a 90° pegada al molde) y mantén la boquilla a 15–20 cm de altura. Desplázala de izquierda a derecha con un movimiento fluido y constante, saliendo por fuera de los bordes de la pieza en cada cambio de sentido.",
+        "Haz dos o tres pasadas ligeras separadas por 10 minutos entre sí: tras el vertido inicial, espera 10 minutos a que suban las burbujas profundas de forma natural antes de hacer la primera pasada térmica."
+      ],
+      "bullets": [
+        "Limpia la mesa alrededor antes de encenderla: el chorro de aire levanta pelos y serrín que acabarán pegados en tu resina.",
+        "Si haces resina artística con efecto olas (ocean art), aquí sí querrás ángulo rasante y mayor caudal solo para empujar el pigmento blanco."
+      ],
+      "callout": {
+        "label": "Peligro en Moldes",
+        "text": "Si detienes el chorro de aire caliente sobre el borde de un molde de silicona, puedes fundir la silicona contra la resina y dejar el molde pegado de por vida a la pieza."
+      }
+    },
+    {
+      "id": "cuando-no-pasar-mas-la-pistola-punto-gel",
+      "heading": "El límite horario: por qué jamás debes aplicar calor en fase de gel",
+      "level": 2,
+      "paragraphs": [
+        "En resinas estándar de 30–40 minutos de trabajo, la ventana segura para pasar la pistola de calor termina aproximadamente a los 35–45 minutos de haber mezclado. Una vez que la resina empieza a espesar como miel densa o gelatina blanda, pierde su capacidad de autonivelarse.",
+        "Si pasas la pistola en esa fase, el calor arrugará la piel superficial creando cráteres, ondas y una textura similar a la piel de naranja que ya no desaparecerá y te obligará a lijar toda la pieza."
+      ]
+    },
+    {
+      "id": "pistola-de-calor-vs-soplete-vs-alcohol",
+      "heading": "Pistola de calor vs soplete de gas vs alcohol isopropílico",
+      "level": 2,
+      "paragraphs": [
+        "Cada herramienta tiene su sitio en el taller. En mesas río grandes y recubrimientos sobre madera, un soplete de butano pasado rápido a 20 cm rompe la tensión superficial sin mover la resina ni levantar polvo, pero es letal para moldes de silicona.",
+        "En moldes de silicona pequeños (posavasos, letras, joyería), la pistola de calor al mínimo de aire o una mini pistola de 300W son mucho más seguras. Como alternativa sin calor para moldes delicados, una pulverización muy fina de alcohol isopropílico al 99% desde 30 cm rompe las burbujas superficiales sin riesgo de quemar la silicona."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar al elegir una pistola de calor para resina",
+    "paragraphs": [
+      "Descarta las pistolas industriales baratas que solo tienen un interruptor de 350 °C y 600 °C sin control de caudal: soplan con demasiada fuerza y queman la resina al mínimo descuido.",
+      "Busca un modelo con selector progresivo o digital que permita bajar a 150–220 °C con flujo de aire suave, o bien una mini pistola de 300W si únicamente trabajas en moldes pequeños de bisutería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un secador de pelo normal en lugar de una pistola de calor?",
+      "answer": "No es recomendable. El secador de pelo alcanza poca temperatura (60–80 °C) pero tiene un caudal de aire altísimo que empuja la resina fuera del molde, forma ondas enormes y proyecta polvo y pelusas acumuladas en su rejilla trasera."
+    },
+    {
+      "question": "¿Por qué me salen todavía más burbujas cuando paso la pistola de calor?",
+      "answer": "Ocurre por dos razones: o estás aplicando demasiado calor demasiado cerca (haciendo hervir los componentes volátiles o el aire dentro de madera sin sellar), o la madera/piedra del fondo está expulsando aire al calentarse."
+    },
+    {
+      "question": "¿Puedo usar la pistola de calor con resina UV?",
+      "answer": "Sí, pero brevemente y antes de meter la pieza en la lámpara UV. Una pasada rápida de 2 segundos a 15 cm fluidifica la resina UV y sube las microburbujas antes de curar con luz."
+    }
+  ],
+  "relatedSlugs": [
+    "como-mezclar-resina-epoxi-sin-meter-aire-doble-vaso",
+    "alcohol-isopropilico-quitar-burbujas-resina-cuando-usar",
+    "como-usar-camara-de-vacio-resina-sin-que-rebose",
+    "mejores-maquinas-esterillas-curado-rapido-resina"
+  ]
+}

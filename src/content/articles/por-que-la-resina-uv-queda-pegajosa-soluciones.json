@@ -1,0 +1,225 @@
+{
+  "id": 53,
+  "slug": "por-que-la-resina-uv-queda-pegajosa-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-bisuteria",
+  "title": "Por Qué la Resina UV Queda Pegajosa y Cómo Solucionarlo",
+  "metaDescription": "Inhibición por oxígeno en la superficie, lámparas de baja potencia (365-405 nm) o exceso de pigmento opaco. Guía de rescate.",
+  "primaryKeyword": "resina uv queda pegajosa solucion",
+  "secondaryKeywords": [
+    "resina uv queda pegajosa solucion guia",
+    "resina uv queda pegajosa solucion paso a paso",
+    "resina uv queda pegajosa solucion trucos",
+    "errores resina uv queda pegajosa solucion"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina uv queda pegajosa solucion\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "JDiction UV High Gloss",
+    "SUNUV SUN2C 48W"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Causa principal: inhibición por oxígeno o falta de potencia UV",
+    "maxPourThickness": "Capas ≤ 2 mm; longitud de onda óptima 365–405 nm",
+    "cureTime": "Curado final en agua o limpieza con alcohol isopropílico >90 %",
+    "recommendedFor": "Rescate de piezas de bisutería, llaveros y encapsulados pegajosos",
+    "safetyAlert": "No tocar resina pegajosa sin guantes nitrilo: contiene monómeros acrílicos activos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1489,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resina UV queda pegajosa por cuatro causas concretas: inhibición superficial por oxígeno del aire, lámpara con potencia insuficiente (<36 W) o espectro incorrecto (fuera de 365–405 nm), exceso de pigmento opaco que bloquea la luz, o capas de más de 3 mm. Puedes rescatarla limpiando la película pegajosa con alcohol isopropílico o curándola sumergida en agua bajo la lámpara.",
+  "comparisonTable": {
+    "caption": "Diagnóstico y rescate según el tipo de pegajosidad en resina UV",
+    "headers": [
+      "Síntoma en la pieza",
+      "Causa química / técnica",
+      "Método de rescate inmediato",
+      "¿Se puede salvar?"
+    ],
+    "rows": [
+      [
+        "Dura por dentro, pero película fina pegajosa arriba",
+        "Inhibición por oxígeno o lámpara débil",
+        "Curar 90 s sumergida en agua o limpiar con alcohol 99 %",
+        "Sí, al 100 %"
+      ],
+      [
+        "Cara superior dura, cara inferior (del molde) pegajosa",
+        "Molde opaco o no se curó boca abajo",
+        "Desmoldar, limpiar residuo con alcohol y curar esa cara 120 s",
+        "Sí, si no está deformada"
+      ],
+      [
+        "Pegajosa al tacto justo al salir caliente, luego mejora",
+        "Tocar la pieza antes de que enfríe tras el pico térmico",
+        "Dejar reposar 3 min fuera de la lámpara y volver a curar 60 s",
+        "Sí, al 100 %"
+      ],
+      [
+        "Blanda y goteando líquido por dentro al presionar",
+        "Exceso de pigmento opaco (negro/blanco) o capa >4 mm",
+        "Vaciar/limpiar lo líquido con alcohol y rehacer en capas finas",
+        "Solo si se retira el núcleo crudo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JDiction UV High Gloss",
+      "badge": "Baja Inhibición Superficial",
+      "bestFor": "Evitar el tacto pegajoso residual y lograr brillo vítreo sin pulir",
+      "mixRatio": "Monocomponente lista para usar",
+      "maxPour": "Capas de hasta 2,5–3 mm",
+      "cureTime": "60–90 segundos en lámpara de 48 W",
+      "priceRange": "18–26 € / $17–$25",
+      "keySpecs": [
+        "Formulación de curado rápido con mínima capa de inhibición por oxígeno",
+        "Alta dureza Shore D (sin marcas de uñas tras enfriar)",
+        "Baja viscosidad optimizada para liberar burbujas rápido"
+      ],
+      "pros": [
+        "Cura completamente seca al tacto tras enfriar si usas lámpara de 36–48 W",
+        "No requiere repasar con alcohol tras el curado en condiciones normales"
+      ],
+      "cons": [
+        "Sensible a exceso de tintes oscuros como cualquier resina UV",
+        "Su olor durante el curado exige buena ventilación"
+      ],
+      "analysis": "Muchas resinas UV genéricas baratas están formuladas con fotoiniciadores débiles que dejan una película aceitosa tras el curado. JDiction UV High Gloss destaca precisamente por su capacidad de polimerización completa en superficie: bajo una lámpara de 48 W y dejando enfriar dos minutos, la pieza sale con un tacto seco, duro y cristalino que no atrapa polvo ni huellas.",
+      "queryES": "JDiction resina UV alto brillo transparente",
+      "queryUS": "JDiction UV resin high gloss crystal clear"
+    },
+    {
+      "name": "SUNUV SUN2C 48W",
+      "badge": "Lámpara Profesional 48 W",
+      "bestFor": "Garantizar potencia real y espectro dual 365 + 405 nm sin zonas muertas",
+      "mixRatio": "33 LEDs distribuidos estratégicamente (sin puntos ciegos)",
+      "maxPour": "Base magnética desmontable para piezas altas",
+      "cureTime": "Temporizadores 10 s, 30 s, 60 s y modo calor bajo 90 s",
+      "priceRange": "32–42 € / $30–$38",
+      "keySpecs": [
+        "48 W reales con doble longitud de onda 365 nm y 405 nm",
+        "Base metálica reflectante que rebota la luz hacia los laterales",
+        "Modo 90 s de potencia progresiva para evitar calor brusco y deformación"
+      ],
+      "pros": [
+        "Resuelve de raíz el 90 % de los problemas de curado pegajoso por falta de vatios",
+        "El modo progresivo de 90 s reduce burbujas y curvatura en piezas finas"
+      ],
+      "cons": [
+        "Al ser de una sola cara superior, requiere girar moldes de silicona a mitad de ciclo",
+        "Requiere pulsación manual para ciclos superiores a 90 s"
+      ],
+      "analysis": "Una gran parte de las resinas UV que quedan pegajosas no tienen nada malo: el problema es la lámpara. Muchas cabinas baratas anuncian '54 W' pero solo entregan 12 W reales o emiten únicamente a 405 nm cuando tu resina necesita 365 nm. La SUNUV SUN2C entrega 48 W efectivos con LEDs duales de 365 y 405 nm y una bandeja inferior reflectante que multiplica la irradiación sobre biseles y moldes.",
+      "queryES": "SUNUV SUN2C 48W lampara UV LED",
+      "queryUS": "SUNUV SUN2C 48W UV LED lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inhibicion-por-oxigeno-quimica",
+      "heading": "1. Qué es la inhibición por oxígeno y por qué ocurre",
+      "level": 2,
+      "paragraphs": [
+        "La resina UV polimeriza mediante radicales libres activados por la luz. El problema es que el oxígeno presente en el aire reacciona con esos radicales libres en la última micra de la superficie, interrumpiendo la cadena química antes de que endurezca.",
+        "El resultado es una pieza sólida por dentro pero con una capa superficial finísima y pegajosa al tacto, similar a la capa de dispersión de los esmaltes semipermanentes de uñas."
+      ],
+      "bullets": [
+        "Cuanto más débil es la lámpara UV, más gruesa queda esa capa inhibida por el oxígeno.",
+        "Las resinas UV de calidad reciente incorporan aditivos que desplazan el oxígeno, pero si la lámpara no tiene suficiente intensidad, el problema reaparece."
+      ]
+    },
+    {
+      "id": "truco-del-agua-curado-anaerobico",
+      "heading": "2. El truco del curado en agua: adiós a la capa pegajosa en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pieza ya está dura por dentro pero la superficie sigue pegajosa tras varios ciclos de lámpara, el agua es tu mejor aliado. El agua actúa como barrera física que impide el contacto del oxígeno atmosférico con la superficie de la resina mientras deja pasar la luz ultravioleta.",
+        "Llena un recipiente transparente limpio (vidrio o plástico claro) con agua del grifo, sumerge por completo la pieza de resina ya endurecida y coloca el recipiente debajo de la lámpara UV durante 90–120 segundos. Al sacarla y secarla con papel sin pelusa, la pegajosidad habrá desaparecido por completo."
+      ],
+      "bullets": [
+        "Asegúrate de que la pieza esté mayormente sólida antes de meterla al agua; nunca sumerjas resina líquida.",
+        "Saca la pieza, sécala bien y déjala enfriar antes de valorar el acabado final."
+      ],
+      "callout": {
+        "label": "Alternativa Rápida",
+        "text": "Si no quieres mojar una pieza con partes metálicas que puedan oxidarse, empapa un paño sin pelusa en alcohol isopropílico al 99 % y limpia la capa pegajosa superficial; luego aplica un barniz brillante o una capa fina de resina nueva."
+      }
+    },
+    {
+      "id": "potencia-y-longitud-de-onda-lampara",
+      "heading": "3. Lámparas engañosas: vatios reales y espectro 365–405 nm",
+      "level": 2,
+      "paragraphs": [
+        "No todas las resinas UV responden a la misma longitud de onda. Algunas fórmulas utilizan fotoiniciadores que absorben mejor a 365 nm y otras a 395–405 nm. Si usas una linterna barata de un solo espectro, la reacción será incompleta por mucho tiempo que la dejes encendida.",
+        "Además, los LEDs pierden potencia con las horas de uso. Si tu lámpara tiene más de dos años de uso intensivo o está manchada de resina en los diodos, puede estar emitiendo menos del 40 % de su potencia original."
+      ],
+      "bullets": [
+        "Verifica que tu lámpara sea de espectro dual (365 nm + 405 nm) y tenga al menos 36–48 W reales.",
+        "Limpia periódicamente la bandeja reflectante inferior (sin alcohol sobre plásticos acrílicos que se agrietan) para mantener el rebote de luz."
+      ]
+    },
+    {
+      "id": "exceso-pigmentos-y-grosor",
+      "heading": "4. Pigmentos opacos y capas demasiado gruesas",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna lámpara de 48 W ni ningún baño en agua salvará una pieza en la que la luz nunca llegó al interior. Si mezclaste demasiada pasta blanca, tinta negra o purpurina opaca en una capa de 3 mm, la superficie exterior se curará formando una costra dura mientras el centro permanece líquido.",
+        "En pocos días, ese líquido interno acabará filtrándose por las grietas o dejando la pieza blanda."
+      ],
+      "bullets": [
+        "Para colores oscuros u opacos en resina UV, trabaja en capas ultrafinas de 0,5 a 1 mm como máximo.",
+        "Curar bajo la luz solar directa del mediodía durante 10–15 minutos ayuda a rematar piezas difíciles, aunque ten cuidado porque el sol en exceso puede amarillear algunas fórmulas."
+      ]
+    },
+    {
+      "id": "enfriamiento-y-almacenamiento-bote",
+      "heading": "5. El falso pegajoso por tocar en caliente y botes caducados",
+      "level": 2,
+      "paragraphs": [
+        "Al salir de la lámpara UV, la resina está a unos 50–65 °C por la reacción exotérmica. En caliente, su dureza baja temporalmente y la yema del dedo deja marca o sensación gomosa. Espera siempre 2–3 minutos a que vuelva a temperatura ambiente antes de tocarla o desmoldarla.",
+        "Por último, si la resina lleva más de 18–24 meses abierta o sufrió calor extremo en verano, los fotoiniciadores se degradan y ya no polimerizan correctamente."
+      ],
+      "bullets": [
+        "Haz una prueba de una sola gota sobre plástico transparente antes de arruinar un trabajo complejo si el bote lleva mucho tiempo guardado.",
+        "No añadas alcohol ni acetona dentro del bote de resina UV."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo prevenir piezas pegajosas desde el equipo base",
+    "paragraphs": [
+      "El 90 % de las frustraciones con resina UV desaparecen combinando dos elementos fiables: una lámpara de potencia real con espectro 365–405 nm (como la SUNUV SUN2C 48W) y una resina formulada con baja inhibición por oxígeno como JDiction UV High Gloss.",
+      "Añade a tu mesa un bote pequeño de alcohol isopropílico al 99 % y toallitas sin pelusa para cualquier retoque puntual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una capa de resina transparente encima de una pieza pegajosa?",
+      "answer": "Solo si el interior está completamente duro y la pegajosidad es únicamente una película superficial fina por inhibición de oxígeno. En ese caso, limpia la superficie con alcohol isopropílico, deja secar y aplica una capa nueva de 1 mm curando 90 segundos. Si el interior está blando o líquido, la nueva capa no lo arreglará."
+    },
+    {
+      "question": "¿Es normal que huela mucho la resina UV cuando la meto en la lámpara?",
+      "answer": "Sí, al activarse los acrilatos bajo la luz UV liberan un olor más intenso que la resina epoxi de dos componentes. Trabaja siempre en una habitación muy ventilada o con extractor y mascarilla con filtro de vapores orgánicos."
+    },
+    {
+      "question": "¿Cuánto tiempo máximo puedo dejar la pieza bajo la lámpara UV?",
+      "answer": "Curar 2–3 minutos por cara es suficiente. Dejarla 15 o 20 minutos seguidos bajo la lámpara no arregla una mezcla mal pigmentada y puede amarillear la resina o resecar prematuramente tu molde de silicona."
+    }
+  ],
+  "relatedSlugs": [
+    "resina-uv-baja-viscosidad-moldes-detallados",
+    "como-usar-resina-uv-principiantes-guia-completa",
+    "resina-uv-vs-resina-epoxi-dos-componentes-cuando-usar",
+    "mejores-resinas-uv-joyeria-manualidades"
+  ]
+}

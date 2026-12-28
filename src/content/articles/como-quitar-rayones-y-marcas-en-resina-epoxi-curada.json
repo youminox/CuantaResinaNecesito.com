@@ -1,0 +1,204 @@
+{
+  "id": 45,
+  "slug": "como-quitar-rayones-y-marcas-en-resina-epoxi-curada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Cómo Quitar Rayones y Marcas en una Mesa o Pieza de Resina",
+  "metaDescription": "Diferencia entre rayas superficiales que salen solo con pulimento y arañazos profundos que requieren lijado localizado o flood coat.",
+  "primaryKeyword": "quitar rayones resina epoxi curada",
+  "secondaryKeywords": [
+    "quitar rayones resina epoxi curada guia",
+    "quitar rayones resina epoxi curada paso a paso",
+    "quitar rayones resina epoxi curada trucos",
+    "errores quitar rayones resina epoxi curada"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"quitar rayones resina epoxi curada\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Meguiar's PlastX",
+    "3M Perfect-It Fast Cut Plus"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Diagnóstico previo: prueba de la uña",
+    "maxPourThickness": "Micro-rayas: solo pulimento / Profundos: lija 800–3000 + pulido",
+    "cureTime": "Flood coat de reparación: 24–48 h curado",
+    "recommendedFor": "Mesas de comedor, encimeras, bandejas, posavasos y bisutería",
+    "safetyAlert": "No uses estropajos ni limpiadores abrasivos de cocina sobre epoxi brillante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar rayones en resina epoxi curada, pasa primero la yema de la uña por la marca: si no se engancha, es un micro-arañazo superficial que desaparece en minutos aplicando pulimento plástico como Meguiar's PlastX con microfibra. Si la uña se traba en el surco, deberás lijar localmente al agua desde grano 600–800 hasta 3000 y pulir, o aplicar una capa fina de flood coat.",
+  "comparisonTable": {
+    "caption": "Diagnóstico y solución exacta según la profundidad del rayón o marca en epoxi",
+    "headers": [
+      "Tipo de daño",
+      "Prueba de la uña",
+      "Método de reparación",
+      "Tiempo estimado"
+    ],
+    "rows": [
+      [
+        "Micro-rayas de limpieza o polvo",
+        "No se engancha",
+        "Pulimento directo (Meguiar's PlastX o 3M) con paño o esponja",
+        "5–15 min"
+      ],
+      [
+        "Arañazo medio (llaves, vajilla)",
+        "Se nota leve borde",
+        "Lijado al agua 1000 → 1500 → 2000 → 3000 + pulido",
+        "25–45 min"
+      ],
+      [
+        "Surco profundo o quemadura leve",
+        "La uña se traba clara",
+        "Lijado amplio 400–3000 + pulido, o lija 320 + flood coat",
+        "1–2 h (o 24 h con capa nueva)"
+      ],
+      [
+        "Cerco blanco por taza muy caliente",
+        "Superficie algo blanda/opaca",
+        "Pistola de calor suave (si es leve) o lijado 600–3000",
+        "20–40 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Meguiar's PlastX",
+      "badge": "Rápido para Micro-Rayas a Mano",
+      "bestFor": "Mantenimiento rápido de bandejas, joyería y mesas con desgaste ligero",
+      "mixRatio": "Polímero de micro-abrasivo decreciente",
+      "maxPour": "Aplicar con aplicador de espuma o microfibra",
+      "cureTime": "Sin tiempo de espera; retirar exceso en seco",
+      "priceRange": "12–18 € / $10–$16",
+      "keySpecs": [
+        "Formulado para plásticos transparentes, acrílico y epoxi curado",
+        "Abrasivos microscópicos que se rompen al frotar evitando nuevas marcas",
+        "Muy fácil de aplicar a mano sin necesidad de máquina"
+      ],
+      "pros": [
+        "Ideal para quitar arañazos leves de uso diario en 5 minutos",
+        "Seguro en piezas pequeñas donde una pulidora sería peligrosa",
+        "Deja una ligera capa hidrofóbica que facilita la limpieza"
+      ],
+      "cons": [
+        "No tiene fuerza suficiente para borrar marcas de lija 400 o surcos profundos",
+        "En mesas de 2 metros resulta lento si se aplica totalmente a mano"
+      ],
+      "analysis": "Meguiar's PlastX es la solución más práctica para el usuario final o para el mantenimiento de taller cuando una bandeja o joya pierde lustre por el roce cotidiano. Sus micro-abrasivos eliminan la neblina superficial y los remolinos leves sin necesidad de sacar lijas ni máquinas.",
+      "queryES": "meguiars plastx pulimento",
+      "queryUS": "meguiars plastx clear plastic cleaner polish"
+    },
+    {
+      "name": "3M Perfect-It Fast Cut Plus",
+      "badge": "Reparación Tras Lijado Localizado",
+      "bestFor": "Devolver el espejo tras lijar arañazos profundos en mesas y encimeras",
+      "mixRatio": "Compuesto profesional de corte",
+      "maxPour": "Uso con boina o esponja de pulido",
+      "cureTime": "Trabajo en 2 minutos por zona",
+      "priceRange": "32–44 € / $35–$48",
+      "keySpecs": [
+        "Corte rápido capaz de eliminar marcas de grano 2000–3000",
+        "Sin ceras temporales que desaparezcan al lavar la mesa",
+        "Compatible con pulidoras rotativas y roto-orbitales"
+      ],
+      "pros": [
+        "Iguala el brillo de la zona reparada con el resto del tablero",
+        "Elimina marcas blancas de quemaduras leves tras lijar al agua",
+        "Acabado limpio profesional apto para mobiliario de alto valor"
+      ],
+      "cons": [
+        "Requiere haber lijado previamente hasta 2000–3000 si hubo arañazo profundo",
+        "Conviene acompañarlo de un pulimento fino en resinas negras"
+      ],
+      "analysis": "Cuando un arañazo obliga a sacar las lijas al agua sobre una mesa de comedor, necesitas un compuesto de corte real como 3M Perfect-It Fast Cut Plus para igualar el nivel de brillo de la zona reparada con el resto de la pieza sin dejar un parche mate.",
+      "queryES": "3m perfect it fast cut plus",
+      "queryUS": "3m perfect-it fast cut plus compound"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-prueba-una",
+      "heading": "Diagnóstico rápido: la prueba de la uña antes de tocar una lija",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a lijar un rayón y crear una mancha mate enorme en medio de tu mesa brillante, haz siempre la prueba de la uña. Limpia la zona con agua y microfibra y desliza suavemente el borde de tu uña perpendicularmente al rayón.",
+        "Si la uña pasa de largo sin frenarse, el daño está solo en las primeras micras superficiales y saldrá con pulimento directo. Si sientes un 'clic' o escalón claro, hace falta abrasivo progresivo o relleno con resina."
+      ]
+    },
+    {
+      "id": "quitar-rayas-superficiales-sin-lijar",
+      "heading": "Método 1: Quitar marcas leves y opacidad solo con pulimento",
+      "level": 2,
+      "paragraphs": [
+        "Para marcas de vasos, polvo arrastrado al limpiar en seco o pérdida de brillo en bisutería, aplica una cantidad del tamaño de una moneda de Meguiar's PlastX sobre un paño de microfibra limpio.",
+        "Frota en círculos firmes durante 60 a 90 segundos, limpia los restos con un paño seco antes de que se endurezca la pasta y comprueba a contraluz. Repite una segunda pasada si es necesario."
+      ]
+    },
+    {
+      "id": "lijado-localizado-aranazos-profundos",
+      "heading": "Método 2: Lijado localizado en arañazos profundos (técnica de difuminado)",
+      "level": 2,
+      "paragraphs": [
+        "Si la uña se engancha en un arañazo profundo, nunca lijes apretando con la punta del dedo justo encima de la línea: crearás un hoyo óptico que distorsiona los reflejos como una lente.",
+        "Utiliza un taco de goma plano y lija al agua un área de al menos 15 × 15 cm alrededor del rayón para difuminar la transición. Empieza en grano 600 u 800 hasta que desaparezca el fondo del surco, y sube por 1000, 1500, 2000 y 3000 antes de pulir con 3M Perfect-It."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si vas a reparar una mesa muy oscura o negra, amplía el área de pulido final más allá de la zona lijada para fundir el brillo de manera invisible."
+      }
+    },
+    {
+      "id": "reparar-surco-con-resina-o-flood-coat",
+      "heading": "Método 3: Relleno puntual con resina o capa general (flood coat)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una mesa tiene decenas de arañazos profundos, marcas de cuchillo o un impacto que saltó un trozo de epoxi, intentar lijar toda la tabla hasta el fondo del surco puede ser inviable.",
+        "En ese caso, lija toda la superficie con grano 320 para matar el brillo y dar anclaje mecánico, limpia el polvo a fondo con alcohol isopropílico al 99% y vierte una capa fina de recubrimiento (flood coat) de 1.5 mm. La nueva resina rellenará todos los surcos y devolverá el espejo original de fábrica."
+      ]
+    },
+    {
+      "id": "como-prevenir-rayones-epoxi",
+      "heading": "Cómo evitar que tu pieza de resina vuelva a rayarse",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi curada alcanza una dureza de 80–85 Shore D: es resistente a golpes cotidianos, pero más blanda que el vidrio o el cuarzo. La cerámica sin esmaltar de la base de tazas y platos actúa como lija directa al arrastrarse sobre ella.",
+        "Utiliza siempre posavasos, fieltros bajo objetos decorativos, limpia el polvo primero con un plumero o paño húmedo (nunca en seco) y aplica una cera protectora de carnauba cada pocos meses."
+      ],
+      "bullets": [
+        "Nunca uses limpiacristales con amoniaco ni estropajos verdes de cocina.",
+        "Evita apoyar ollas o tazas recién hervidas (> 60 °C) directamente sobre epoxi estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la pasta de dientes para quitar rayones de la resina epoxi?",
+      "answer": "La pasta de dientes blanca clásica contiene carbonato cálcico muy suave que puede disimular levemente un micro-arañazo en una emergencia, pero su tamaño de partícula es irregular y suele dejar un halo mate alrededor. Un pulimento específico como Meguiar's PlastX da resultados muy superiores."
+    },
+    {
+      "question": "¿Puedo rellenar un solo rayón con resina UV sin lijar toda la mesa?",
+      "answer": "En una emergencia puntual en piezas pequeñas sí se puede limpiar el surco con alcohol, rellenar con gota fina de resina UV, curar y lijar al ras de 1000 a 3000; sin embargo, en mesas transparentes grandes a menudo se nota un leve cambio de índice de refracción bajo luz directa."
+    },
+    {
+      "question": "¿Cuánto tarda en curar una capa flood coat de reparación antes de poder usar la mesa?",
+      "answer": "Aunque estará seca al tacto en 24 horas, espera al menos 5 a 7 días completos antes de apoyar objetos pesados o tazas sobre la capa nueva para evitar marcas permanentes por compresión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulimentos-pastas-brillo-espejo-resina",
+    "como-lijar-y-pulir-resina-epoxi-hasta-brillo-espejo",
+    "progresion-granos-lija-resina-epoxi-120-a-5000",
+    "mejores-lijadoras-roto-orbitales-resina-epoxi"
+  ]
+}

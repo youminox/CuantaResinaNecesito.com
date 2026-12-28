@@ -1,0 +1,208 @@
+{
+  "id": 80,
+  "slug": "como-quitar-marcas-circulares-pigtails-al-lijar-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-acabado-espejo",
+  "title": "Cómo Quitar Marcas Circulares (Pigtails) al Lijar Resina",
+  "metaDescription": "Causas mecánicas de los remolinos con lijadora roto-orbital y cómo evitarlos cambiando de grano, limpiando el polvo y regulando la presión.",
+  "primaryKeyword": "marcas circulares pigtails lijar resina",
+  "secondaryKeywords": [
+    "marcas circulares pigtails lijar resina guia",
+    "marcas circulares pigtails lijar resina paso a paso",
+    "marcas circulares pigtails lijar resina trucos",
+    "errores marcas circulares pigtails lijar resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"marcas circulares pigtails lijar resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Mirka Abranet",
+    "Makita BO5041"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina 100 % curada (mínimo 7 días o Shore D > 80)",
+    "maxPourThickness": "Aplicable tras nivelado de mesas río, bandejas y bloques",
+    "cureTime": "Lijar antes de tiempo emboza el disco y multiplica los pigtails",
+    "recommendedFor": "Eliminación de remolinos previos al pulido con pasta abrasiva",
+    "safetyAlert": "Obligatorio mascarilla P2/P3 (N95/P100) y aspiración contra polvo fino de epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las marcas circulares o pigtails aparecen cuando una mota de polvo endurecido o un grano desprendido queda atrapado bajo el disco de la lijadora roto-orbital y dibuja pequeños espirales profundos. Para eliminarlas, limpia la superficie con aire o paño húmedo entre cada grano, usa mallas abrasivas con aspiración como Mirka Abranet, no presiones la máquina y baja un grano respecto al último utilizado.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de marcas circulares (pigtails) y solución en taller",
+    "headers": [
+      "Causa mecánica del pigtail",
+      "Cómo se ve en la resina",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Polvo de epoxi embozado en el disco (corning)",
+        "Espirales profundos en forma de cola de cerdo",
+        "Cambiar disco al instante y usar malla abierta con aspiración"
+      ],
+      [
+        "Resina insuficientemente curada (blanda)",
+        "Bolitas fundidas pegadas al abrasivo y surcos irregulares",
+        "Esperar al curado total (5–7 días) y lijar a menor RPM"
+      ],
+      [
+        "Presión excesiva sobre la lijadora",
+        "Marcas en arco más hondas en un lado del plato",
+        "Dejar trabajar solo el peso de la máquina (1–1,5 kg)"
+      ],
+      [
+        "Salto de grano demasiado grande (ej. 120 a 320)",
+        "Rayas visibles tras llegar al grano 1500 o al pulir",
+        "Retroceder al grano anterior y respetar progresión 120-180-240-320"
+      ],
+      [
+        "Plato de goma desgastado o sin interfaz",
+        "Remolinos intermitentes en bordes y cambios de plano",
+        "Colocar almohadilla de espuma (interface pad) de 5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mirka Abranet",
+      "badge": "Malla anti-embozamiento",
+      "bestFor": "Evitar que el polvo de resina se aglomere y raye la pieza",
+      "mixRatio": "Discos de 125 mm o 150 mm con velcro",
+      "maxPour": "Granos P80 a P1000 para desbaste y afinado",
+      "cureTime": "Uso en seco con aspiración conectada",
+      "priceRange": "28–42 € / $25–$38",
+      "keySpecs": [
+        "Estructura de malla abierta con miles de microporos",
+        "Evacuación total del polvo al conectar aspirador",
+        "Menor calentamiento superficial del epoxi"
+      ],
+      "pros": [
+        "Reduce drásticamente la aparición de pigtails frente al papel cerrado",
+        "Dura hasta 3 veces más que un disco convencional de papel"
+      ],
+      "cons": [
+        "Requiere protector de plato (pad saver) para no dañar el velcro"
+      ],
+      "analysis": "Mirka Abranet resuelve la raíz física del pigtail: el embozamiento. En un disco de papel tradicional con 8 agujeros, el polvo de epoxi se funde por fricción formando pequeñas bolitas duras que arañan el polímero en espiral. La malla abierta permite que el aspirador succione ese polvo en toda la superficie del disco.",
+      "queryES": "Mirka Abranet 125mm malla lijado",
+      "queryUS": "Mirka Abranet 5 inch sanding discs"
+    },
+    {
+      "name": "Makita BO5041",
+      "badge": "Control de velocidad constante",
+      "bestFor": "Lijado de mesas río y tableros sin recalentar la resina",
+      "mixRatio": "Plato de 125 mm, órbita de 2,8 mm",
+      "maxPour": "Regulador electrónico 4.000–12.000 OPM",
+      "cureTime": "Apta para sesiones largas con aspiración externa",
+      "priceRange": "135–165 € / $115–$145",
+      "keySpecs": [
+        "Motor de 300 W con empuñadura delantera ergonómica",
+        "Sistema de frenado del plato al levantar la máquina",
+        "Toma directa para manguera de aspiración"
+      ],
+      "pros": [
+        "El freno de plato evita rayones al apoyar o retirar la lijadora",
+        "Empuñadura frontal ayuda a repartir el peso sin inclinar el disco"
+      ],
+      "cons": [
+        "Conviene añadir una almohadilla interfaz para acabados muy finos"
+      ],
+      "analysis": "La Makita BO5041 incorpora freno de plato y selector de velocidad, dos factores decisivos en resina epoxi. Si una roto-orbital gira en vacío a máximas revoluciones al tocar la superficie, deja arcos profundos en décimas de segundo; trabajar en velocidad 3–4 con aspiración reduce tanto la temperatura como las marcas circulares.",
+      "queryES": "Makita BO5041 lijadora excentrica",
+      "queryUS": "Makita BO5041 random orbit sander"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-los-pigtails-y-por-que-salen",
+      "heading": "Qué son exactamente los pigtails y por qué aparecen en resina",
+      "level": 2,
+      "paragraphs": [
+        "El término pigtail (cola de cerdo) describe esos pequeños bucles o espirales profundos que no siguen el patrón mate uniforme del lijado y que saltan a la vista justo cuando aplicas el pulimento o mojas la pieza con alcohol. A diferencia de la madera, la resina epoxi es un termoplástico termoestable sin veta que disimule errores, y además genera polvo estático muy fino.",
+        "Cuando ese polvo se calienta por fricción bajo un disco saturado, se aglomera formando pequeños gránulos duros llamados corning. Al girar el plato de la roto-orbital en su movimiento excéntrico, ese grano atrapado talla una espiral más honda que el resto del abrasivo."
+      ]
+    },
+    {
+      "id": "reglas-de-oro-evitar-marcas-circulares",
+      "heading": "5 reglas mecánicas para evitar marcas circulares desde el primer grano",
+      "level": 2,
+      "paragraphs": [
+        "Prevenir los pigtails cuesta diez veces menos tiempo que corregirlos después de haber llegado al grano 2000. La regla más importante es conectar siempre la lijadora a un aspirador de taller o trabajar en húmedo a partir del grano 400–600 para evacuar el residuo al instante.",
+        "También es fundamental mantener un ritmo de desplazamiento lento y constante (unos 2 a 3 centímetros por segundo), solapando cada pasada al 50 % y sin inclinar nunca la máquina sobre el canto."
+      ],
+      "bullets": [
+        "Cambia el disco en cuanto notes que deja de cortar rápido o aparecen puntos blancos pegados.",
+        "Limpia la pieza con aspirador y paño de microfibra ligeramente humedecido en alcohol isopropílico entre cada cambio de grano.",
+        "Usa una almohadilla interfaz de espuma blanda (interface pad) a partir del grano 320 para absorber microvibraciones."
+      ]
+    },
+    {
+      "id": "como-eliminar-pigtails-ya-existentes",
+      "heading": "Cómo quitar los pigtails si ya aparecieron antes o durante el pulido",
+      "level": 2,
+      "paragraphs": [
+        "Si descubres marcas circulares al revisar la pieza a contraluz tras llegar al grano 1000 o al pulir, no intentes borrarlas insistiendo con la esponja de pulido ni con el último grano fino. El pulimento solo saca brillo al fondo del surco y lo vuelve todavía más evidente.",
+        "Debes retroceder hasta el grano necesario para igualar la profundidad del arañazo —normalmente grano 240 o 320 en seco con malla limpia, o 400 al agua—, trabajar únicamente esa zona abriendo el radio unos centímetros para no crear hondonadas y volver a subir toda la escala de granos de forma ordenada."
+      ],
+      "callout": {
+        "label": "Truco de inspección a contraluz",
+        "text": "Antes de pasar al siguiente grano, limpia el polvo y rocía ligeramente la resina con alcohol isopropílico o agua con unas gotas de jabón: el líquido rellena los poros y revela al instante cualquier pigtail oculto antes de perder tiempo en granos altos."
+      }
+    },
+    {
+      "id": "velocidad-y-progresion-de-granos",
+      "heading": "Velocidad de la máquina y progresión correcta de granos",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar con la roto-orbital al máximo (velocidad 5 o 6) dispara la temperatura superficial del epoxi, ablanda la capa superior y multiplica el embozamiento del disco. En resinas transparentes conviene regular la máquina entre la velocidad 3 y 4.",
+        "Respecto a los granos, no saltes nunca más de un 50 % el tamaño de partícula: una secuencia fiable para mesas y bandejas tras el cepillado es 120 → 180 → 240 → 320 → 400 → 600 → 800 → 1000 → 1500 → 2000 → 3000 antes de pasar a la pulidora."
+      ]
+    },
+    {
+      "id": "alternativa-flood-coat-si-el-lijado-falla",
+      "heading": "Cuándo conviene aplicar un flood coat en lugar de seguir lijando",
+      "level": 2,
+      "paragraphs": [
+        "Si tras varios intentos sigues encontrando espirales profundos en una tabla grande o el espesor de resina sobre la madera ya es justo, detener el pulido en grano 320 o 400 y aplicar una capa fina de nivelación (flood coat) suele ser más rápido y seguro.",
+        "La resina nueva rellena ópticamente todas las rayas del grano 320 y devuelve el brillo vítreo de una sola vez, siempre que limpies a conciencia el polvo previo con alcohol isopropílico y respetes la temperatura del taller."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué abrasivos y máquina elegir para lijar sin remolinos",
+    "paragraphs": [
+      "El factor que más reduce los pigtails no es la marca más cara de pasta de pulir, sino el uso de discos de malla abierta como Mirka Abranet conectados a un aspirador desde el grano 120 hasta el 600. Para los granos altos (800 a 3000), los discos de película plástica (film) o esponja al agua ofrecen un patrón mucho más uniforme que el papel convencional.",
+      "En cuanto a la lijadora, prioriza modelos con regulación electrónica de velocidad y freno de plato como la Makita BO5041, evitando máquinas sin control de RPM que tienden a marcar arcos al apoyarlas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué solo veo las marcas circulares cuando empiezo a pulir?",
+      "answer": "Porque mientras la superficie está mate (lijada en seco o húmedo), el polvo y la dispersión de luz ocultan los surcos aislados. Al empezar a pulir, la resina recupera transparencia y el contraste entre la superficie lisa y el fondo del pigtail se vuelve muy visible."
+    },
+    {
+      "question": "¿Es mejor lijar en seco o al agua para evitar pigtails?",
+      "answer": "Desde grano 80 hasta 320–400 es más eficiente lijar en seco usando malla abierta con aspiración potente. A partir de grano 600 hasta 3000, el lijado húmedo con agua y una gota de jabón neutro lubrica el disco, evita el calentamiento y elimina casi por completo el riesgo de pigtails."
+    },
+    {
+      "question": "¿Puedo quitar los pigtails lijando a mano en línea recta?",
+      "answer": "Sí, en piezas pequeñas o bordes puedes eliminar remolinos puntuales lijando a mano con taco semirrígido en pasadas rectas cruzadas usando grano 320 o 400 al agua, y después retomar la escala ascendente hasta pulir."
+    }
+  ],
+  "relatedSlugs": [
+    "como-quitar-rayones-y-marcas-en-resina-epoxi-curada",
+    "capa-final-flood-coat-vs-lijado-y-pulido-resina",
+    "makita-bo5041-lijadora-resina-epoxi-analisis",
+    "mejores-lijadoras-roto-orbitales-resina-epoxi"
+  ]
+}

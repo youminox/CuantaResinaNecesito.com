@@ -1,0 +1,190 @@
+{
+  "id": 222,
+  "slug": "como-pegar-resina-epoxi-rota-reparacion-invisible",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Cómo Pegar una Pieza de Resina Epoxi Rota sin que Se Note",
+  "metaDescription": "Unión con la misma resina o UV de índice de refracción similar, prensado limpio y pulido final de la costura.",
+  "primaryKeyword": "pegar resina epoxi rota reparacion",
+  "secondaryKeywords": [
+    "pegar resina epoxi rota reparacion guia",
+    "pegar resina epoxi rota reparacion paso a paso",
+    "pegar resina epoxi rota reparacion trucos",
+    "errores pegar resina epoxi rota reparacion"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"pegar resina epoxi rota reparacion\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Let's Resin UV Hard Type",
+    "Resin Pro iCrystal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina UV directa o epoxi 100:60 según tamaño de la rotura",
+    "maxPourThickness": "Capa ultrafina en la junta + prensado sin burbujas",
+    "cureTime": "2 min con lámpara UV / 24h con epoxi bicomponente",
+    "recommendedFor": "Roturas limpias en llaveros, figuras, bandejas y esquinas de mesas",
+    "safetyAlert": "Evitar cianocrilato (Super Glue) en piezas transparentes: deja velo blanco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pegar una pieza de resina epoxi rota sin que se note la línea de fractura, nunca uses pegamento de cianocrilato porque genera un velo blanco opaco. Únela usando resina UV transparente (en roturas pequeñas o transparentes) o la misma resina epoxi bicomponente con índice de refracción similar (~1,55), presiona las partes con cinta o sargento, limpia el sobrante y lija la costura al agua hasta pulir.",
+  "comparisonTable": {
+    "caption": "Comparativa de adhesivos para reparar resina epoxi rota según acabado y resistencia",
+    "headers": [
+      "Adhesivo utilizado",
+      "Invisibilidad óptica",
+      "Resistencia estructural",
+      "Cuándo elegirlo"
+    ],
+    "rows": [
+      [
+        "Resina UV Hard Type (lámpara 365–405 nm)",
+        "Muy alta en piezas claras",
+        "Media-alta en piezas pequeñas",
+        "Pendientes, figuras finas, llaveros y astillas transparentes"
+      ],
+      [
+        "Misma resina epoxi bicomponente",
+        "Excelente (mismo índice ~1,55)",
+        "Máxima (unión química sólida)",
+        "Bandejas, mesas, piezas gruesas y roturas opacas o de color"
+      ],
+      [
+        "Cianocrilato (Super Glue)",
+        "Mala (efecto escarcha blanca)",
+        "Frágil ante impactos laterales",
+        "Solo recomendable en zonas ocultas o si se va a pintar encima"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin UV Resin Hard Type",
+      "badge": "La Más Rápida en Transparentes",
+      "bestFor": "Unir fracturas limpias de joyería, figuras transparentes y rellenar microastillas",
+      "mixRatio": "Monocomponente lista para usar",
+      "maxPour": "Unión en capa ultrafina entre caras",
+      "cureTime": "60–120 segundos por cada cara con lámpara UV 36 W",
+      "priceRange": "15–22 € / $16–$24",
+      "keySpecs": [
+        "Alta transparencia óptica que iguala el paso de luz de la fractura",
+        "Curado instantáneo mientras sujetas las dos mitades alineadas",
+        "Dureza rígida lijable tras curar"
+      ],
+      "pros": [
+        "No necesitas sujetar la pieza en un tornillo de banco durante 24 horas",
+        "Permite corregir la alineación exacta antes de encender la lámpara UV"
+      ],
+      "cons": [
+        "No cura en roturas de piezas opacas muy oscuras porque la luz UV no penetra al centro"
+      ],
+      "analysis": "Para roturas en piezas transparentes o translúcidas pequeñas, la resina UV de tipo duro (Hard Type) de Let's Resin funciona como un soldador óptico instantáneo: al tener un índice de refracción casi idéntico al epoxi curado, rellena las microfisuras y hace desaparecer la línea blanca de la fractura.",
+      "queryES": "Lets Resin resina UV transparente hard type",
+      "queryUS": "Lets Resin UV resin hard type crystal clear"
+    },
+    {
+      "name": "Resin Pro iCrystal Epoxi 100:60",
+      "badge": "Máxima Fuerza Estructural",
+      "bestFor": "Bandejas, posavasos, letras grandes o piezas opacas donde no entra luz UV",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Juntas estructurales y reconstrucción de esquinas faltantes",
+      "cureTime": "24 horas sujeto con cinta o sargento",
+      "priceRange": "18–28 € / $22–$32",
+      "keySpecs": [
+        "Transparencia cristalina sin amarilleo",
+        "Penetra bien en fracturas irregulares sin dejar burbujas",
+        "Unión mucho más resistente a golpes que la resina UV"
+      ],
+      "pros": [
+        "Sirve tanto para piezas transparentes como para piezas opacas pigmentadas",
+        "Permite teñir la mezcla exacta si la pieza original tenía color"
+      ],
+      "cons": [
+        "Exige inmovilizar la pieza 24 horas mientras polimeriza"
+      ],
+      "analysis": "Cuando se rompe una bandeja pesada, una esquina de posavasos o una pieza negra opaca, la resina UV no puede curar en el interior de la junta. Resin Pro iCrystal ofrece la máxima fuerza cohesiva y puede igualarse con una pizca del mismo pigmento original.",
+      "queryES": "Resin Pro iCrystal resina epoxi transparente",
+      "queryUS": "Resin Pro iCrystal clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-ve-la-raya-blanca-al-pegar",
+      "heading": "Por qué se ve la grieta blanca y por qué el cianocrilato la empeora",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pieza de resina epoxi transparente se parte, la fractura crea millones de microfacetas rugosas que dispersan la luz en todas direcciones, generando esa línea blanca opaca tan visible. Para volverla invisible, el adhesivo tiene que mojar por completo ambas caras y poseer un índice de refracción casi idéntico al de la resina curada (alrededor de 1,54–1,56).",
+        "El cianocrilato común (Super Glue) falla por partida doble: su índice de refracción es más bajo (~1,45) y, además, al evaporarse sus vapores cristalizan alrededor de la junta dejando un halo blanquecino (blooming) muy difícil de quitar sin lijar en profundidad."
+      ]
+    },
+    {
+      "id": "preparacion-y-prueba-en-seco-de-la-fractura",
+      "heading": "1. Limpieza de la fractura y prueba de encaje en seco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar una sola gota de resina, junta las dos piezas en seco para comprobar si encajan al 100 % sin que falten astillas. No lijes nunca las caras internas de una rotura reciente: esa rugosidad microscópica encaja como un puzle y aumenta muchísimo la superficie de agarre.",
+        "Limpia con cuidado ambas caras rotas usando un bastoncillo humedecido en alcohol isopropílico al 99 % para eliminar grasa de los dedos o polvo, y deja evaporar 5 minutos. Si vas a usar resina epoxi bicomponente, ten preparadas tiras de cinta de embalaje transparente o sargentos suaves para sujetar la unión."
+      ]
+    },
+    {
+      "id": "reparacion-con-resina-uv-vs-epoxi",
+      "heading": "2. Unión paso a paso con resina UV o con epoxi bicomponente",
+      "level": 2,
+      "paragraphs": [
+        "Si la pieza es transparente y pequeña (como un colgante o una figura), aplica una gota fina de resina UV en una de las caras, presiona firmemente contra la otra mitad para expulsar cualquier burbuja de aire hacia los bordes y alinea bien los cantos. Limpia el exceso que rebose por fuera con un papel sin pelusa y alcohol antes de curar.",
+        "Enciende la lámpara UV de 365–405 nm durante 60 segundos por delante y 60 segundos por detrás. Si la pieza es opaca o gruesa, repite el mismo proceso pero con 5–10 gramos de resina epoxi bicomponente mezclada (teñida si hace falta), envuelve la junta con cinta de embalaje tensa para mantener la presión y deja curar 24 horas en posición estable."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si falta un trocito triangular en el borde roto, pega cinta adhesiva transparente por debajo y por el lateral reconstruyendo el contorno original, rellena el hueco con resina UV o epoxi en capas finas y desmolda al curar."
+      }
+    },
+    {
+      "id": "lijado-y-pulido-de-la-costura",
+      "heading": "3. Cómo nivelar y pulir la costura para que desaparezca al tacto",
+      "level": 2,
+      "paragraphs": [
+        "Incluso limpiando bien antes de curar, siempre queda un pequeño cordón o escalón de resina sobrante en la línea exterior de la unión. Para dejarlo imperceptible al tacto y a la vista, lija únicamente la zona de la costura en húmedo siguiendo una progresión fina: grano 600, 1000, 1500, 2000 y 3000.",
+        "Una vez que la zona esté completamente lisa al pasar el dedo, pule con un paño de microfibra o disco de fieltro y pasta de pulir plástica hasta recuperar el brillo espejo original. Si la pieza era de acabado brillante y no quieres pulir a mano, también puedes darle una capa finísima de barniz brillante o un doming superficial."
+      ]
+    },
+    {
+      "id": "cuando-no-merece-la-pena-reparar",
+      "heading": "Cuándo una rotura no admite reparación invisible",
+      "level": 2,
+      "paragraphs": [
+        "Si la pieza se rompió porque la resina quedó mal mezclada (blanda o gomosa por dentro), pegarla no solucionará el problema estructural y volverá a partirse por otro sitio. Tampoco es posible lograr invisibilidad al 100 % cuando la fractura ocurrió a través de flores secas encapsuladas o láminas de pan de oro partidas, aunque sí puedes disimularla mucho rellenando el hueco con resina transparente."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede pegar resina epoxi rota con silicona caliente o cola blanca?",
+      "answer": "No. La cola blanca no tiene adherencia sobre plásticos termoestables curados y la silicona caliente deja una línea blanda y visible que se despega con facilidad al mínimo esfuerzo."
+    },
+    {
+      "question": "¿Cómo quito el velo blanco si ya usé Super Glue por error?",
+      "answer": "Si el cianocrilato ya dejó escarcha blanca en la superficie exterior, puedes eliminarla lijando suavemente con lija al agua de grano 1200 y 2000 y puliendo después con pasta abrasiva. Si la mancha quedó atrapada dentro de la junta cerrada, habría que separar o fresar la línea."
+    },
+    {
+      "question": "¿Aguantará el peso un posavasos o bandeja pegada con resina epoxi?",
+      "answer": "Sí, la unión entre resina epoxi curada (ligeramente limpia con alcohol) y resina epoxi fresca crea un enlace mecánico y químico muy sólido, especialmente si la junta tiene bastante superficie de contacto."
+    }
+  ],
+  "relatedSlugs": [
+    "como-instalar-patas-insertos-roscados-mesa-rio",
+    "abrasivos-mirka-abranet-taller-resina-guia",
+    "como-lograr-acabado-mate-satinado-en-resina-epoxi",
+    "por-que-se-derrite-o-emboza-la-lija-en-resina-epoxi"
+  ]
+}

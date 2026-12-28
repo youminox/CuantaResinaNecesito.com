@@ -1,0 +1,265 @@
+{
+  "id": 293,
+  "slug": "mejores-resinas-totalboat-modelos-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Resinas TotalBoat: TableTop, ThickSet y MakerPoxy",
+  "metaDescription": "Guía de toda la gama TotalBoat en Amazon: diferencias entre TableTop, ThickSet Fathom, MakerPoxy y High Performance 2:1.",
+  "primaryKeyword": "resinas totalboat modelos",
+  "secondaryKeywords": [
+    "resinas totalboat modelos amazon",
+    "resinas totalboat modelos opiniones",
+    "TotalBoat TableTop ficha tecnica",
+    "precio resinas totalboat modelos"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir TotalBoat TableTop, TotalBoat ThickSet, TotalBoat MakerPoxy, TotalBoat High Performance en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "TotalBoat TableTop",
+    "TotalBoat ThickSet",
+    "TotalBoat MakerPoxy",
+    "TotalBoat High Performance"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "1:1 vol (TableTop/MakerPoxy), 3:1 vol (ThickSet), 2:1 vol (High Perf.)",
+    "maxPourThickness": "De 3–6 mm (TableTop) a 7,5 cm (ThickSet Fathom)",
+    "cureTime": "24h a 72h según sistema",
+    "recommendedFor": "Barras de bar, mesas río, fluid art y carpintería náutica",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 durante mezcla y lijado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1655,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama estadounidense TotalBoat en Amazon, elige TotalBoat TableTop para recubrimientos gruesos y ultra resistentes en barras y mesas (capas de 3–6 mm); TotalBoat MakerPoxy si haces arte fluido, geodas o tablas de servir con cero olor; TotalBoat ThickSet (y ThickSet Fathom) para mesas río profundas de 2,5 a 7,5 cm; y TotalBoat High Performance 2:1 para laminados estructurales en madera y embarcaciones.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del catálogo de resinas epoxi TotalBoat",
+    "headers": [
+      "Modelo TotalBoat",
+      "Proporción (volumen)",
+      "Espesor máx. por capa",
+      "Tiempo de trabajo",
+      "Resistencia / Uso clave",
+      "Formato habitual"
+    ],
+    "rows": [
+      [
+        "TotalBoat TableTop",
+        "1:1 en volumen",
+        "3 – 6 mm",
+        "20–25 min",
+        "Alta dureza Shore D ~82 para encimeras",
+        "Quart, 1 Galón, 2 Galones"
+      ],
+      [
+        "TotalBoat ThickSet / Fathom",
+        "3:1 en volumen",
+        "2,5 – 7,5 cm",
+        "4–6 horas",
+        "Baja exotermia para mesas río",
+        "1,3 Galones, 4 Galones"
+      ],
+      [
+        "TotalBoat MakerPoxy",
+        "1:1 en volumen",
+        "3 – 6 mm",
+        "35–40 min",
+        "Sin COV, HALS UV, ideal para artistas",
+        "16 oz, 1 Galón"
+      ],
+      [
+        "TotalBoat High Performance 2:1",
+        "2:1 en volumen",
+        "Capas finas laminado",
+        "Según endurecedor (Fast/Medium/Slow)",
+        "Estructural y náutico, sin amine blush",
+        "Quart, 1,5 Galones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TotalBoat TableTop",
+      "badge": "Rey de Barras y Mesas",
+      "bestFor": "Recubrimientos espejo en barras de bar, encimeras y mesas de madera",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa (flood coat)",
+      "cureTime": "24h tacto / 72h uso ligero / 7 días total",
+      "priceRange": "45–110 € / $40–$95",
+      "keySpecs": [
+        "100 % sólidos autonivelante de alto brillo vítreo",
+        "Dosificación directa 1:1 en volumen",
+        "Alta resistencia a humedad, alcohol y rayado doméstico"
+      ],
+      "pros": [
+        "Crea una capa protectora gruesa equivalente a 50 capas de barniz en una sola aplicación",
+        "Excelente resistencia frente a derrames de bebidas en barras de bar",
+        "Muy predecible al usar soplete o pistola de calor para eliminar burbujas"
+      ],
+      "cons": [
+        "Tiempo de trabajo corto (20–25 min): requiere verter y extender rápido",
+        "No apta para coladas profundas superiores a 1 cm"
+      ],
+      "analysis": "TotalBoat TableTop es un clásico indiscutible en Amazon USA para recubrir barras de bar, mesas de comedor y encimeras de madera rústica. Su fórmula 1:1 en volumen está optimizada para lograr una capa autonivelante de unos 3 mm con un brillo profundo tipo cristal líquido. Al curar alcanza una dureza superficial muy alta que soporta bien el roce diario de vasos y platos, aunque —como cualquier epoxi— agradece salvamanteles ante sartenes muy calientes. Su único punto crítico es un pot life corto de unos 20–25 minutos en el cubo, por lo que conviene mezclar tandas manejables de 1 litro y verterlas enseguida sobre la superficie.",
+      "queryES": "TotalBoat TableTop resina epoxi",
+      "queryUS": "TotalBoat TableTop epoxy resin"
+    },
+    {
+      "name": "TotalBoat ThickSet",
+      "badge": "Mesas Río 7,5 cm",
+      "bestFor": "Mesas río, bloques profundos y encapsulados de gran espesor",
+      "mixRatio": "3:1 en volumen",
+      "maxPour": "2,5–3,8 cm (ThickSet) / 5–7,5 cm (Fathom)",
+      "cureTime": "48–72h desmolde / 7–10 días total",
+      "priceRange": "75–180 € / $70–$165",
+      "keySpecs": [
+        "Sistema Deep Pour 3:1 en volumen de viscosidad muy baja",
+        "Polimerización lenta que evita grietas por calor en el núcleo",
+        "Transparencia óptica excelente para teñidos azules y ahumados"
+      ],
+      "pros": [
+        "Libera las burbujas de la madera sin esfuerzo gracias a su fluidez extrema",
+        "Mínima contracción al curar frente a resinas económicas",
+        "Acabado muy limpio para fresar con router sled y pulir"
+      ],
+      "cons": [
+        "Precio más elevado que marcas asiáticas genéricas en Amazon",
+        "Requiere taller climatizado alrededor de 21 °C durante 3 días"
+      ],
+      "analysis": "TotalBoat ThickSet (y su hermana para mayor profundidad, ThickSet Fathom) es la apuesta profesional de la marca para mesas río y encapsulados gruesos. Con una mezcla 3:1 en volumen y una viscosidad casi acuosa, permite que las burbujas atrapadas en cavidades de madera asciendan durante horas sin ayuda mecánica. La versión ThickSet estándar brilla en coladas de 2,5 a 3,8 cm (perfecta para la mayoría de tableros de 4 cm), mientras que ThickSet Fathom llega hasta los 7,5 cm en una sola colada continua. Su estabilidad dimensional y escasa contracción la convierten en favorita de carpinteros profesionales.",
+      "queryES": "TotalBoat ThickSet resina epoxi",
+      "queryUS": "TotalBoat ThickSet deep pour epoxy resin"
+    },
+    {
+      "name": "TotalBoat MakerPoxy",
+      "badge": "Favorita de Artistas",
+      "bestFor": "Arte fluido, geodas, tablas de charcutería, joyería y vasos",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24h tacto / 72h curado",
+      "priceRange": "42–95 € / $38–$88",
+      "keySpecs": [
+        "Desarrollada junto a Jess Crow; 0 COV y prácticamente sin olor",
+        "Contiene estabilizadores UV y HALS de grado superior",
+        "Tiempo de trabajo ampliado a 35–40 minutos"
+      ],
+      "pros": [
+        "Mayor tiempo abierto que TableTop para crear diseños de olas y geodas con calma",
+        "Protección avanzada contra el amarilleamiento en obras de arte blancas o claras",
+        "Segura para trabajar en estudios interiores bien ventilados"
+      ],
+      "cons": [
+        "Más cara por litro que las resinas 1:1 genéricas de manualidades"
+      ],
+      "analysis": "TotalBoat MakerPoxy nació específicamente para artistas y creadores que encontraban TableTop demasiado rápida para trabajar pigmentos y secadores de calor. Con un tiempo abierto de 35 a 40 minutos y mezcla 1:1 en volumen, ofrece una viscosidad media ideal para que los colores metálicos y blancos mantengan sus celdas y trazos sin mezclarse en exceso. Además, incorpora aditivos HALS (estabilizadores de luz por aminas impedidas) que frenan el amarilleamiento en piezas blancas o transparentes, y cumple con estándares de bajas emisiones para uso en taller interior.",
+      "queryES": "TotalBoat MakerPoxy resina epoxi",
+      "queryUS": "TotalBoat MakerPoxy artist epoxy resin"
+    },
+    {
+      "name": "TotalBoat High Performance 2:1",
+      "badge": "Estructural y Náutico",
+      "bestFor": "Carpintería estructural, fibra de vidrio, barcos y pegado de madera",
+      "mixRatio": "2:1 en volumen (con bombas dosificadoras)",
+      "maxPour": "Capas finas de laminado y sellado",
+      "cureTime": "Según catalizador (Fast, Medium o Slow)",
+      "priceRange": "65–140 € / $60–$130",
+      "keySpecs": [
+        "Fórmula no-blushing (no genera película cerosa al curar)",
+        "Compatible con bombas dosificadoras 2:1 para cero errores",
+        "Máxima resistencia mecánica a tracción y humedad marina"
+      ],
+      "pros": [
+        "Permite elegir endurecedor rápido, medio o lento según la temperatura del taller",
+        "No requiere lavar película grasa entre capas consecutivas de laminado",
+        "Adherencia extrema sobre madera, fibra de vidrio y metales preparados"
+      ],
+      "cons": [
+        "Adquiere un ligero tono ámbar natural: no es para piezas cristalinas sin color"
+      ],
+      "analysis": "TotalBoat High Performance 2:1 pertenece a la categoría de epoxis estructurales y marinos, compitiendo directamente con sistemas como West System 105. Su gran ventaja técnica es que no produce amine blush (velo ceroso superficial) al curar, ahorrando lavados y lijados intermedios cuando laminas varias capas de tejido de fibra de vidrio o construyes embarcaciones de madera. Puedes combinarla con endurecedor Fast, Medium o Slow en proporción 2:1 usando bombas calibradas. No debe usarse para joyería transparente, pero es imbatible en resistencia estructural e impermeabilización.",
+      "queryES": "TotalBoat High Performance 2:1 epoxi",
+      "queryUS": "TotalBoat High Performance 2:1 epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-tabletop-y-makerpoxy",
+      "heading": "TableTop vs MakerPoxy: dos resinas 1:1 con objetivos distintos",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común dudar entre TotalBoat TableTop y TotalBoat MakerPoxy porque ambas se mezclan 1:1 en volumen y cubren espesores de unos 3 a 6 mm. La diferencia clave está en el tiempo de trabajo, los aditivos UV y el olor.",
+        "TableTop cura más rápido (20–25 minutos en vaso) y busca máxima dureza mecánica para mesas de bar y encimeras de uso intenso. MakerPoxy extiende el tiempo de trabajo a 40 minutos, reduce el olor al mínimo y refuerza la protección HALS para que los cuadros blancos y piezas artísticas no amarilleen."
+      ],
+      "bullets": [
+        "Elige TableTop para barras de bar, mesas de comedor y recubrimientos duros.",
+        "Elige MakerPoxy para cuadros, olas marinas, tablas de charcutería y arte con pigmentos.",
+        "Para coladas de más de 1 cm de grosor, descarta ambas y pasa a ThickSet."
+      ],
+      "callout": {
+        "label": "Nota de Disponibilidad",
+        "text": "TotalBoat es una marca líder en Amazon USA; en Amazon España suele encontrarse a precio más elevado por importación, frente a alternativas europeas como Resin Pro o Epodex."
+      }
+    },
+    {
+      "id": "thickset-vs-thickset-fathom-para-mesas-rio",
+      "heading": "ThickSet estándar o ThickSet Fathom: cuál necesitas para tu mesa río",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la línea Deep Pour de TotalBoat existen dos variantes: ThickSet original (coladas de hasta 2,5–3,8 cm por capa) y ThickSet Fathom (formulada para alcanzar entre 5 y 7,5 cm en una sola pasada). Si tus tablones de madera tienen 3 cm de grosor, ThickSet original curará antes y con excelente claridad.",
+        "En cambio, si trabajas con tablones gruesos de 5 a 7 cm de nogal o roble y quieres evitar líneas de unión entre dos coladas, ThickSet Fathom disipa mejor el calor de masa y reduce el riesgo de sobrecalentamiento."
+      ]
+    },
+    {
+      "id": "por-que-high-performance-no-es-para-joyeria",
+      "heading": "Por qué TotalBoat High Performance 2:1 no sustituye a una resina cristalina",
+      "level": 2,
+      "paragraphs": [
+        "Quienes vienen del mundo náutico o la carpintería a menudo prueban TotalBoat High Performance 2:1 para un proyecto transparente y se sorprenden de su ligero tono dorado o ámbar. Esto ocurre porque prioriza la resistencia estructural, la tenacidad y la ausencia de amine blush sobre la transparencia óptica.",
+        "Úsala como adhesivo estructural, barrera impermeable en botes de madera o capa base de refuerzo bajo fibra de vidrio, pero nunca como resina cristalina de exposición."
+      ]
+    },
+    {
+      "id": "medicion-por-volumen-en-totalboat",
+      "heading": "Reglas de dosificación por volumen y temperatura en TotalBoat",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las marcas europeas que trabajan por peso, casi toda la gama TotalBoat se formula por volumen exacto (1:1, 2:1 o 3:1). Usa vasos graduados rectos y mide a la altura de los ojos, o emplea las bombas dosificadoras oficiales en el caso de High Performance 2:1.",
+        "Atempera los envases a 21–24 °C antes de mezclar. Si la resina está fría, será más espesa y atrapará burbujas durante el batido; si el taller supera los 28 °C, reduce el espesor máximo de vertido en un 30 % para evitar exotermia rápida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar TotalBoat en Amazon",
+    "paragraphs": [
+      "Antes de elegir un modelo de TotalBoat, ten en cuenta primero tu ubicación geográfica y el tipo de proyecto. En Estados Unidos y Latinoamérica (Amazon.com), TotalBoat ofrece una relación calidad-precio excelente y soporte técnico directo; en España, si el coste de envío internacional encarece demasiado el galón, compara siempre su precio final con equivalentes europeos de especificaciones similares.",
+      "Para recubrir muebles y encimeras, quédate con TotalBoat TableTop; si tu prioridad es el arte con pigmentos y el tiempo de manipulación sin prisas, ve a TotalBoat MakerPoxy. En mesas río profundas, elige ThickSet o ThickSet Fathom según el grosor del tablón, y reserva High Performance 2:1 exclusivamente para carpintería estructural, fibra de vidrio y reparaciones náuticas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿TotalBoat TableTop se puede usar como resina de colada profunda?",
+      "answer": "No. TableTop está diseñada para capas finas de recubrimiento de entre 3 y 6 mm. Si la viertes a 3 o 5 cm de profundidad en un molde, se calentará en exceso, amarilleará y puede agrietarse. Para espesores gruesos debes usar TotalBoat ThickSet."
+    },
+    {
+      "question": "¿TotalBoat MakerPoxy es segura para contacto con alimentos?",
+      "answer": "Una vez completamente curada (7 días a temperatura ambiente) y mezclada en proporción exacta 1:1, MakerPoxy cumple con normativas FDA para contacto incidental con alimentos, siendo muy usada en bandejas y tablas de servir, aunque no debe usarse como superficie de corte con cuchillos."
+    },
+    {
+      "question": "¿Se miden las resinas TotalBoat por peso o por volumen?",
+      "answer": "Toda la gama principal de TotalBoat (TableTop 1:1, MakerPoxy 1:1, High Performance 2:1 y ThickSet 3:1) se mide por volumen, no por peso. Comprueba siempre la etiqueta de tu envase antes de dosificar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-mesa-rio-madera-resina-epoxi-paso-a-paso",
+    "resin-pro-liquidissima-analisis",
+    "mejores-maderas-para-mesas-rio-humedad-ideal",
+    "resin-pro-epoxytable-colada-profunda-analisis"
+  ]
+}

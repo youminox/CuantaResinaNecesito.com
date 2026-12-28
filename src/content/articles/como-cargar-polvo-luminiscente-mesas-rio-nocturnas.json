@@ -1,0 +1,223 @@
+{
+  "id": 256,
+  "slug": "como-cargar-polvo-luminiscente-mesas-rio-nocturnas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cómo Mezclar Polvo Glow in the Dark en Mesas Río",
+  "metaDescription": "Proporción óptima (10–15% en peso) sobre fondo claro y técnica de capa fina para evitar que todo el pigmento decante al fondo.",
+  "primaryKeyword": "polvo luminiscente mesa rio resina",
+  "secondaryKeywords": [
+    "polvo luminiscente mesa rio resina guia",
+    "polvo luminiscente mesa rio resina paso a paso",
+    "polvo luminiscente mesa rio resina trucos",
+    "errores polvo luminiscente mesa rio resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"polvo luminiscente mesa rio resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Techno Glow Aluminato Estroncio",
+    "Epodex PRO+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:50 a 100:60 en peso (según epoxi de colada)",
+    "maxPourThickness": "Capa portadora de 3–5 mm en estado gel",
+    "cureTime": "24–48 h entre capas / 7 días curado total",
+    "recommendedFor": "Mesas río nocturnas, incrustaciones en madera y vetas fotoluminiscentes",
+    "safetyAlert": "Usar mascarilla FFP2/N95 al pesar polvo seco, guantes de nitrilo 6-8 mil y filtro A2/6055"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1588,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cargar polvo luminiscente en una mesa río sin que caiga al fondo, mezcla entre un 10 % y un 15 % en peso de aluminato de estroncio (partícula de 30–70 micras) sobre una resina epoxi de viscosidad media o en una colada fina de 4 mm aplicada cuando la resina base ya alcanzó fase gel. Coloca siempre un fondo blanco o claro debajo para duplicar la emisión nocturna.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos según tamaño de partícula y tipo de pigmento fotoluminiscente",
+    "headers": [
+      "Tipo de pigmento",
+      "Tamaño de partícula",
+      "Carga recomendada",
+      "Tendencia a decantar",
+      "Autonomía lumínica"
+    ],
+    "rows": [
+      [
+        "Aluminato de estroncio (verde/agua)",
+        "30–70 micras",
+        "10–15 % en peso",
+        "Media-alta en resinas muy fluidas",
+        "8–12 horas tras carga UV"
+      ],
+      [
+        "Aluminato de estroncio fino",
+        "10–25 micras",
+        "12–18 % en peso",
+        "Baja (se suspende mejor)",
+        "5–7 horas"
+      ],
+      [
+        "Aluminato grueso efecto estrellas",
+        "80–150 micras",
+        "8–12 % en peso",
+        "Muy alta (requiere fase gel)",
+        "10–14 horas en puntos"
+      ],
+      [
+        "Sulfuro de zinc tradicional",
+        "20–40 micras",
+        "15–20 % en peso",
+        "Media",
+        "1–2 horas (no recomendado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Techno Glow Aluminato de Estroncio (Polvo Fotoluminiscente)",
+      "badge": "Estándar Profesional",
+      "bestFor": "Vetas nocturnas de alto brillo en mesas río de nogal u olivo",
+      "mixRatio": "10 % a 15 % respecto al peso total A+B",
+      "maxPour": "Compatible con coladas finas y medias",
+      "cureTime": "Sin interferencia en el curado epoxi",
+      "priceRange": "22–34 € / $24–$36",
+      "keySpecs": [
+        "Aluminato de estroncio dopado con europio y disprosio",
+        "Granulometría optimizada 35–65 micras",
+        "Libre de fósforo radiactivo y resistente a UV"
+      ],
+      "pros": [
+        "Emisión inicial intensa en tonos verde agua y azul cielo tras 15 minutos de luz solar o LED",
+        "No reacciona con aminas del endurecedor ni amarillea la matriz transparente"
+      ],
+      "cons": [
+        "Su alta densidad (3,6 g/cm³) hace que decante rápido si se vierte en resina recién mezclada de colada profunda"
+      ],
+      "analysis": "El aluminato de estroncio de Techno Glow supera por goleada a los polvos económicos de sulfuro de zinc porque almacena fotones durante más tiempo y mantiene visibilidad residual toda la noche en interiores oscuros. En taller, su densidad exige control estricto de la viscosidad: si lo viertes dentro de una resina de alto espesor muy líquida (200 mPa·s), en dos horas tendrás todo el polvo pegado al molde inferior y un río transparente encima. La clave está en incorporarlo sobre una capa intermedia ligeramente espesada o cuando la base empieza a gelificar.",
+      "queryES": "polvo luminiscente aluminato estroncio resina epoxi",
+      "queryUS": "techno glow strontium aluminate glow powder epoxy resin"
+    },
+    {
+      "name": "Epodex PRO+ Resina Epoxi Transparente",
+      "badge": "Base Cristal Estabilizada",
+      "bestFor": "Capas portadoras y sellado superior transparente sobre vetas luminiscentes",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "Hasta 5 cm en colada media / 2 cm en capa portadora",
+      "cureTime": "24–48 h al tacto / 7 días curado total",
+      "priceRange": "32–55 € / $35–$60",
+      "keySpecs": [
+        "Estabilizadores UV HALS integrados",
+        "Viscosidad equilibrada para suspender mica y polvo fino",
+        "Acabado vítreo de alta transparencia"
+      ],
+      "pros": [
+        "Permite distinguir claramente el color natural del río durante el día sin turbidez",
+        "Buena retención de partículas cuando se espera a que suba la temperatura exotérmica inicial"
+      ],
+      "cons": [
+        "En verano (> 26 °C) acelera rápido su punto de gel y reduce el margen de maniobra para dibujar vetas"
+      ],
+      "analysis": "Una mesa río luminiscente necesita una resina con excelente claridad óptica para que el pigmento reciba radiación UV durante el día sin filtros amarillentos. Epodex PRO+ ofrece un índice de refracción limpio y una curva de curado predecible, lo que facilita esperar ese punto exacto de consistencia tipo miel donde el aluminato de estroncio queda suspendido en tres dimensiones.",
+      "queryES": "epodex pro plus resina epoxi transparente",
+      "queryUS": "deep pour crystal clear epoxy resin river table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-decanta-el-polvo-luminiscente",
+      "heading": "Por qué el polvo luminiscente se hunde al fondo del molde",
+      "level": 2,
+      "paragraphs": [
+        "El aluminato de estroncio tiene una densidad aproximada de 3,6 gramos por centímetro cúbico, más del triple que la resina epoxi mezclada (alrededor de 1,10–1,15 g/cm³). Cuando viertes una colada profunda de mesa río con viscosidad baja para que libere burbujas durante 48 horas, la gravedad empuja las partículas minerales hacia la base antes de que la reticulación química las atrape.",
+        "El resultado de ese error es frustrante: por la cara superior apenas se aprecia un brillo difuso, mientras que al desmoldar descubres una costra verdosa y áspera pegada al fondo de melamina o HDPE. Además, si las partículas se acumulan en una sola lámina compacta, las inferiores quedan bloqueadas por las superiores y apenas reciben luz para cargarse."
+      ],
+      "bullets": [
+        "Densidad epoxi mezclada: ~1,12 g/cm³ frente a ~3,6 g/cm³ del aluminato.",
+        "Una resina de colada profunda tarda 12–24 horas en gelificar; tiempo de sobra para decantar por completo.",
+        "Las partículas gruesas (> 80 micras) caen hasta cuatro veces más rápido que las finas de 25 micras."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Nunca cargues polvo glow directamente en una colada única de 5 cm de espesor. Divide el trabajo en base reflectante, capa portadora en fase gel y encapsulado transparente superior."
+      }
+    },
+    {
+      "id": "tecnica-de-tres-capas-mesas-rio",
+      "heading": "Técnica en tres fases para suspensión perfecta en mesas río",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr ese efecto de río estrellado o veta suspendida en el centro del grosor de la tabla, el método más fiable es trabajar por estratos controlados. En primer lugar, vierte una capa base fina de 3 a 5 mm teñida en blanco opaco, gris perla o azul muy claro. El fondo claro actúa como espejo: refleja hacia arriba la luz que atraviesa el pigmento luminiscente y duplica la intensidad percibida a oscuras.",
+        "Cuando esa base esté firme pero aún pegajosa al tacto (entre 6 y 10 horas según la resina), mezcla un pequeño lote de epoxi de viscosidad media con un 10–15 % en peso de polvo luminiscente. No la viertas enseguida: deja el vaso reposar vigilando la temperatura hasta que la mezcla adquiera textura de miel espesa. En ese instante, viértela en hilos o remolinos sobre la base y completa el grosor restante con resina transparente pura una vez gelificada."
+      ],
+      "bullets": [
+        "Paso 1: Capa base blanca o azul claro (3–5 mm) para rebote lumínico.",
+        "Paso 2: Capa portadora con 10–15 % de aluminato vertida en consistencia espesa.",
+        "Paso 3: Relleno final cristalino para dar profundidad óptica sin enterrar la luz."
+      ]
+    },
+    {
+      "id": "proporcion-exacta-y-mezclado-sin-danar-particulas",
+      "heading": "Proporción en peso y cómo mezclar sin romper los cristales",
+      "level": 2,
+      "paragraphs": [
+        "Calcula la dosis sobre el peso combinado de resina A más endurecedor B. Si preparas 500 gramos de mezcla total, añade entre 50 y 75 gramos de polvo fotoluminiscente. Superar el 20 % vuelve la resina pastosa, atrapa aire imposible de sacar con pistola de calor y da un aspecto turbio grisáceo durante el día.",
+        "Un detalle crítico que muchos carpinteros pasan por alto: jamás uses mezcladores metálicos de alta velocidad con aspas cortantes para batir aluminato de estroncio. La fricción intensa fractura la estructura cristalina del polvo y reduce drásticamente su luminiscencia, además de oscurecer la mezcla con trazas grises de abrasión. Remueve a mano suavemente con espátula de silicona o madera durante 3 minutos, asegurándote de que la resina A y B ya estuvieran homogéneas antes de añadir el polvo."
+      ],
+      "bullets": [
+        "Mezcla primero A + B durante 3 minutos en un vaso limpio.",
+        "Incorpora el polvo poco a poco removiendo suavemente a mano para no generar microburbujas.",
+        "Usa báscula gramera con precisión de 0,1 g para repetir el tono en todo el río."
+      ]
+    },
+    {
+      "id": "carga-uv-y-acabado-superficial",
+      "heading": "Cómo proteger la luminiscencia al lijar y barnizar",
+      "level": 2,
+      "paragraphs": [
+        "El polvo luminiscente necesita excitarse con radiación ultravioleta o luz visible de espectro frío (4000K–6500K). Si aplicas como acabado final un barniz de poliuretano con filtro UV demasiado opaco, o si dejas una película mate sin pulir tras lijar hasta grano 320, el brillo nocturno perderá hasta un 40 % de potencia.",
+        "Lleva el lijado progresivo hasta grano 2000–3000 y pule con pasta abrasiva de automoción o aplica una capa final de resina de recubrimiento (flood coat) transparente. En habitaciones con poca luz natural, una tira LED UV discreta bajo el faldón o un foco frío cercano durante 10 minutos recarga la mesa para toda la velada."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-proyectos-glow",
+      "heading": "Errores habituales que arruinan una mesa río nocturna",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es mezclar polvo luminiscente verde con tintes negros o marrones muy cargados buscando un río oscuro de día y brillante de noche. El pigmento oscuro absorbe los fotones entrantes e impide que lleguen al aluminato. Si deseas un aspecto oscuro diurno, usa un tinte translúcido humo muy ligero (menos del 0,5 %) únicamente en la capa transparente superior, dejando el estrato luminiscente limpio sobre una veta clara.",
+        "El segundo error es usar secador o soplete demasiado cerca sobre una capa cargada de polvo: el calor localizado acelera el curado en puntos concretos y deja marcas en forma de cráter alrededor de los granos minerales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave al elegir polvo luminiscente y resina para mesas río",
+    "paragraphs": [
+      "Exige siempre aluminato de estroncio certificado (libre de sulfuro de zinc) con tamaño de partícula entre 30 y 70 micras si buscas equilibrio entre suspensión y duración del brillo. Para incrustaciones estrechas en grietas de madera puedes subir a 100 micras, ya que la propia pared de madera contiene el movimiento.",
+      "Combínalo con una resina epoxi transparente de baja coloración inicial (bajo índice Gardner) y recuerda pesar el polvo seco con mascarilla FFP2 para evitar inhalar polvo mineral fino en el taller."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el brillo nocturno de una mesa río con aluminato de estroncio?",
+      "answer": "Tras 15 a 30 minutos de exposición a luz solar directa o focos LED fríos, el aluminato de estroncio emite un brillo intenso durante las primeras 2 horas y mantiene una luminiscencia residual visible en oscuridad total entre 8 y 12 horas."
+    },
+    {
+      "question": "¿Qué color de polvo luminiscente brilla más horas en resina epoxi?",
+      "answer": "El verde clásico y el verde agua (aqua) ofrecen la mayor intensidad y duración porque coinciden con el pico de sensibilidad del ojo humano en visión escotópica. Los tonos morados, rojos o naranjas pierden fuerza en menos de 2 horas."
+    },
+    {
+      "question": "¿Puedo mezclar polvo luminiscente con pigmento mica metálico?",
+      "answer": "No es recomendable mezclarlos en el mismo vaso en proporciones altas, ya que las escamas opacas de mica tapan los cristales de aluminato y bloquean la entrada de luz. Si quieres ambos efectos, sepáralos en vetas distintas o aplica una capa fina de mica por debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "polvos-fotoluminiscentes-glow-in-the-dark-resina",
+    "se-puede-tenir-resina-epoxi-con-pintura-acrilica",
+    "pigmentos-camaleon-flakes-holograficos-resina",
+    "como-lograr-efecto-marmol-blanco-vetas-resina"
+  ]
+}

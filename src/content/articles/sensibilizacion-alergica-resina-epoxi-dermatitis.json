@@ -1,0 +1,223 @@
+{
+  "id": 59,
+  "slug": "sensibilizacion-alergica-resina-epoxi-dermatitis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Sensibilización Alérgica a la Resina Epoxi: Por Qué Ocurre",
+  "metaDescription": "Por qué puedes trabajar meses sin guantes y desarrollar de repente dermatitis o irritación crónica irreversible si no te proteges.",
+  "primaryKeyword": "alergia sensibilizacion resina epoxi",
+  "secondaryKeywords": [
+    "alergia sensibilizacion resina epoxi guia",
+    "alergia sensibilizacion resina epoxi paso a paso",
+    "alergia sensibilizacion resina epoxi trucos",
+    "errores alergia sensibilizacion resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"alergia sensibilizacion resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Ansell Microflex 93-260",
+    "3M 6200 Media Cara"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Mecanismo: hipersensibilidad retardada tipo IV (efecto acumulativo)",
+    "maxPourThickness": "Protección mínima: guantes nitrilo 6–8 mil (desechables tras contacto)",
+    "cureTime": "Una vez desarrollada la sensibilización, es permanente de por vida",
+    "recommendedFor": "Prevención de dermatitis de contacto en artesanos y carpinteros",
+    "safetyAlert": "No lavar la piel manchada con alcohol/acetona; usar jabón o crema limpiadora"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1423,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La sensibilización alérgica a la resina epoxi es una reacción inmunológica acumulativa (hipersensibilidad tipo IV): puedes tocar resina sin guantes durante meses sin notar nada hasta que tu sistema inmunitario supera su umbral de tolerancia. A partir de ese día, la mínima exposición a líquido o vapores desencadena dermatitis, ampollas o hinchazón de forma permanente.",
+  "comparisonTable": {
+    "caption": "Diferencia entre irritación puntual y sensibilización alérgica irreversible",
+    "headers": [
+      "Aspecto clínico / taller",
+      "Irritación primaria (leve)",
+      "Sensibilización alérgica (crónica)"
+    ],
+    "rows": [
+      [
+        "Cuándo aparece",
+        "Tras contacto directo prolongado con endurecedor",
+        "De repente, tras meses o años de exposición sin protección"
+      ],
+      [
+        "Síntomas habituales",
+        "Enrojecimiento leve y sequedad localizada",
+        "Picor intenso, eccema, ampollas, hinchazón de párpados/manos"
+      ],
+      [
+        "Dosis necesaria para brotar",
+        "Contacto físico evidente con líquido",
+        "Cantidades microscópicas, incluso vapores o guantes finos rotos"
+      ],
+      [
+        "Evolución al dejar de exponerse",
+        "Cura en días y no deja secuelas",
+        "La piel sana, pero la memoria inmunológica dura toda la vida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ansell Microflex 93-260",
+      "badge": "Barrera Química Tricapa",
+      "bestFor": "Artesanos que trabajan a diario o personas que ya muestran sensibilidad leve",
+      "mixRatio": "Nitrilo + neopreno tricapa de alta resistencia a permeación química",
+      "maxPour": "Grosor 7,8 mil (0,198 mm) con puño extendido",
+      "cureTime": "Resistencia superior a aminas y epóxidos frente a nitrilo fino de 3 mil",
+      "priceRange": "24–34 € / $24–$32 (caja 50 uds)",
+      "keySpecs": [
+        "Diseño tricapa que bloquea la permeación de químicos agresivos y solventes",
+        "Puño largo que protege la muñeca entre el guante y la manga",
+        "Textura en dedos para sujetar vasos y jeringas sin resbalar"
+      ],
+      "pros": [
+        "Tiempo de ruptura química muy superior a los guantes negros finos de supermercado",
+        "Muy cómodos y sin polvo interno para sesiones de mezcla largas"
+      ],
+      "cons": [
+        "Más caros por unidad que cajas genéricas de 4 mil",
+        "Caja de 50 unidades (25 pares) frente a cajas de 100 de guantes finos"
+      ],
+      "analysis": "Muchos talleres creen estar protegidos usando guantes desechables negros finos de 3–4 mil pensados para peluquería o cocina. Frente a los monómeros epóxicos y aminas, un guante de 3 mil puede empezar a permeabilizarse en menos de 15 minutos, sobre todo si se mancha y no se cambia. Los Ansell Microflex 93-260 combinan nitrilo y neopreno en una estructura tricapa de casi 8 mil, ofreciendo una barrera química real que evita el contacto silencioso con la piel.",
+      "queryES": "Ansell Microflex 93-260 guantes nitrilo",
+      "queryUS": "Ansell Microflex 93-260 chemical resistant gloves"
+    },
+    {
+      "name": "3M 6200 Media Cara",
+      "badge": "Escudo Facial y Respiratorio",
+      "bestFor": "Evitar brotes alérgicos por vapores en párpados, cuello y vías respiratorias",
+      "mixRatio": "Compatible con cartuchos 6055 (A2) / 6001 (OV)",
+      "maxPour": "Uso continuo en mezcla, colada y aplicación de calor",
+      "cureTime": "Protección inmediata de mucosas respiratorias",
+      "priceRange": "32–45 € / $30–$42",
+      "keySpecs": [
+        "Bloquea los vapores orgánicos que también disparan reacciones en sensibilizados",
+        "Silicona/elastómero hipoalergénico que no irrita el rostro",
+        "Combinable con gafas cerradas para proteger la zona ocular"
+      ],
+      "pros": [
+        "Reduce la carga química total que absorbe tu organismo en cada sesión",
+        "Imprescindible para seguir trabajando de forma segura si ya eres sensible leve"
+      ],
+      "cons": [
+        "No protege los ojos por sí sola: si hay sensibilidad ocular requiere gafas estancas",
+        "Exige cambiar los filtros de carbón activado periódicamente"
+      ],
+      "analysis": "La sensibilización a la resina epoxi no entra solo por las manos: una vez que el cuerpo ha desarrollado anticuerpos frente a las aminas o los grupos epóxido, los vapores que suben al rostro durante la mezcla o al pasar la pistola de calor pueden provocar hinchazón en los párpados y picores en el cuello. Utilizar una semimáscara 3M 6200 con filtros de carbón activado corta esa vía de exposición aérea.",
+      "queryES": "3M 6200 mascarilla filtros 6055",
+      "queryUS": "3M 6200 respirator 6001 cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-vaso-lleno-inmunologico",
+      "heading": "1. La metáfora del 'vaso que rebosa': por qué ocurre de repente",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso de quien empieza con resina es pensar: 'Llevo seis meses mezclando sin guantes, me mancho un poco los dedos y nunca me ha pasado nada'. La sensibilización alérgica a la resina epoxi no funciona como una quemadura inmediata, sino como un vaso que se llena gota a gota.",
+        "Cada vez que una gota de resina A o endurecedor B toca tu piel, pequeñas moléculas (haptenos) penetran la epidermis, se unen a proteínas cutáneas y son registradas por tus linfocitos T. Durante meses o años no hay síntomas visibles, hasta que un día el sistema inmunitario supera su umbral y declara al epoxi enemigo público."
+      ],
+      "bullets": [
+        "A partir de ese momento, la alergia es de tipo IV (retardada): los síntomas aparecen entre 12 y 48 horas después de tocar una mínima traza.",
+        "No existe vacuna ni desensibilización médica para curar la alergia al epoxi."
+      ]
+    },
+    {
+      "id": "sintomas-de-alarma-temprana",
+      "heading": "2. Síntomas de alerta que nunca debes ignorar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sufrir un brote grave con ampollas, el cuerpo suele enviar avisos sutiles que muchos confunden con sequedad del invierno o estrés. Detectarlos a tiempo y blindar tu equipo de protección puede evitar que tengas que abandonar este oficio para siempre."
+      ],
+      "bullets": [
+        "Picor persistente entre los dedos o en la cara interna de las muñecas después de trabajar.",
+        "Pequeñas vesículas o granitos llenos de líquido transparente en las manos (dishidrosis).",
+        "Enrojecimiento o hinchazón ligera alrededor de los ojos o en el cuello al día siguiente de colar.",
+        "Piel que se agrieta o descama en las puntas de los dedos sin motivo aparente."
+      ],
+      "callout": {
+        "label": "Advertencia Médica",
+        "text": "Si notas hinchazón de cara, labios o dificultad para respirar tras usar resina, detén el trabajo de inmediato, ventila la sala y consulta con un médico o alergólogo."
+      }
+    },
+    {
+      "id": "el-error-de-limpiarse-con-alcohol-o-acetona",
+      "heading": "3. Por qué limpiar la piel con alcohol o acetona multiplica la alergia",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien se mancha un brazo con resina fresca, el instinto rápido es coger un algodón con alcohol isopropílico o acetona para quitar lo pegajoso. Ese gesto es uno de los mayores aceleradores de sensibilización alérgica en los talleres.",
+        "Los disolventes como la acetona y el alcohol disuelven la resina y eliminan la barrera lipídica protectora de la piel, abriendo paso para que los monómeros epóxicos disueltos penetren directamente en las capas profundas de la epidermis."
+      ],
+      "bullets": [
+        "Retira primero el exceso con un trapo seco o papel absorbente.",
+        "Lava la zona con agua tibia, jabón suave o cremas limpiadoras con microgránulos para mecánicos (sin disolventes).",
+        "Usa aceite vegetal (oliva o bebé) en un algodón para arrastrar restos pegajosos antes de lavar con jabón."
+      ]
+    },
+    {
+      "id": "contaminacion-cruzada-en-el-taller",
+      "heading": "4. Contaminación cruzada: el enemigo invisible con guantes puestos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando guantes de nitrilo, muchas personas se sensibilizan por contaminación cruzada. Si tocas los botes de resina con guantes manchados, luego agarras la pistola de calor, el teléfono móvil, el pomo de la puerta o el bote de crema, estás sembrando resina invisible por todo el taller.",
+        "Al día siguiente tocas el móvil o el pomo de la puerta sin guantes y transfieres esos restos directamente a tu cara y manos."
+      ],
+      "bullets": [
+        "Limpia el cuello y el exterior de las botellas de resina después de cada uso con papel.",
+        "Cambia los guantes de nitrilo inmediatamente si se manchan mucho o si llevas más de 30 minutos con ellos puestos.",
+        "Quítate los guantes tirando desde la muñeca hacia dentro para no tocar nunca el exterior contaminado."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-tienes-sensibilizacion",
+      "heading": "5. ¿Se puede seguir trabajando si ya desarrollaste alergia leve?",
+      "level": 2,
+      "paragraphs": [
+        "Depende del grado de reacción y de la indicación de tu dermatólogo. En casos severos, el contacto más mínimo con el ambiente del taller provoca brotes y obliga a dejar el material. En sensibilizaciones leves iniciales, algunos artesanos logran continuar aplicando un protocolo de cero contacto absoluto.",
+        "Esto implica usar guantes tricapa de alta resistencia (como Ansell Microflex 93-260) con guantes finos de algodón debajo, mangas largas, mascarilla 3M 6200 con filtros A2/6055, gafas cerradas y extracción forzada continua."
+      ],
+      "bullets": [
+        "Evita lijar en seco por completo; hazlo siempre bajo agua o con aspiración directa.",
+        "Nunca toques piezas recién desmoldadas (24 h) sin guantes: la polimerización completa tarda hasta 7 días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo blindar tu piel desde la primera colada",
+    "paragraphs": [
+      "La prevención cuesta céntimos por sesión frente a una alergia que dura toda la vida. Sustituye los guantes finos de 3 mil por guantes de nitrilo de al menos 6–8 mil o tricapa como los Ansell Microflex 93-260, especialmente si mezclas más de dos veces por semana.",
+      "Completa la barrera con una mascarilla de media cara 3M 6200 con filtros para vapores orgánicos para proteger mucosas, nariz y contorno facial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda en curar la resina para poder tocarla sin guantes?",
+      "answer": "Aunque muchas resinas permiten desmoldar a las 24 horas, el curado químico completo suele tardar entre 5 y 7 días a 22 °C. Durante las primeras 48–72 horas todavía pueden quedar trazas reactivas en la superficie, por lo que conviene manipular y desmoldar siempre con guantes de nitrilo."
+    },
+    {
+      "question": "¿Las resinas etiquetadas como 'sin olor' o 'ecológicas' también causan alergia?",
+      "answer": "Sí. La ausencia de olor indica que no llevan disolventes volátiles fuertes, pero siguen conteniendo resinas epoxi (bisfenol A/F) y endurecedores de aminas, que son precisamente los responsables de la sensibilización alérgica por contacto."
+    },
+    {
+      "question": "¿Sirve echar crema hidratante antes de ponerse los guantes?",
+      "answer": "No uses cremas hidratantes normales justo antes porque atrapan humedad y algunas pueden debilitar el guante. Existen cremas barrera específicas para talleres químicos, pero la protección real y fiable es siempre un buen guante de nitrilo grueso cambiado con frecuencia."
+    }
+  ],
+  "relatedSlugs": [
+    "respirador-3m-6200-filtros-resina-analisis",
+    "es-toxica-la-resina-epoxi-riesgos-reales-y-mitos",
+    "por-que-mascarilla-ffp2-kn95-no-sirve-para-resina",
+    "mejores-mascaras-vapores-organicos-resina-epoxi"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 230,
+  "slug": "como-hacer-bandejas-cuencos-curvos-desmolde-blando",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Moldear Cuencos y Bandejas Curvas en Fase Blanda",
+  "metaDescription": "El punto exacto de desmolde maleable (10–14 horas) para dar forma ondulada a una lámina plana de resina sobre un bol.",
+  "primaryKeyword": "moldear cuencos resina fase blanda",
+  "secondaryKeywords": [
+    "moldear cuencos resina fase blanda guia",
+    "moldear cuencos resina fase blanda paso a paso",
+    "moldear cuencos resina fase blanda trucos",
+    "errores moldear cuencos resina fase blanda"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"moldear cuencos resina fase blanda\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Let's Resin Tray Mold"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:60 o 1:1 según resina estándar",
+    "maxPourThickness": "4–6 mm para lámina moldeable",
+    "cureTime": "Desmolde blando: 10–14 h | Curado final: 48–72 h",
+    "recommendedFor": "Cuencos ondulados, bandejas geoda curvas y platos vaciabolsillos",
+    "safetyAlert": "Usar nitrilo 6-8 mil al manipular piezas en curado parcial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para moldear cuencos y bandejas curvas sin usar moldes 3D complejos, debes desmoldar una lámina plana de resina de 4 a 6 mm cuando entra en fase blanda o maleable (generalmente entre las 10 y las 14 horas tras el vertido a 22 °C). En ese punto no está pegajosa ni quebradiza: se dobla como goma firme y adopta la forma de un bol o matriz rígida donde terminará de curar hasta quedar completamente dura.",
+  "comparisonTable": {
+    "caption": "Ventana de desmolde blando según tipo de resina y temperatura ambiente",
+    "headers": [
+      "Tipo de resina epoxi",
+      "Espesor de lámina",
+      "Ventana maleable a 22 °C",
+      "Comportamiento al doblar"
+    ],
+    "rows": [
+      [
+        "Resina estándar 1:1 / 100:60",
+        "4 – 5 mm",
+        "10 – 14 horas",
+        "Flexible tipo cuero grueso, sin grietas"
+      ],
+      [
+        "Resina rápida (curado 8–12 h)",
+        "4 – 5 mm",
+        "4 – 6 horas",
+        "Ventana muy corta; vigilar cada 30 min"
+      ],
+      [
+        "Resina Deep Pour (alto espesor)",
+        "5 – 8 mm",
+        "28 – 40 horas",
+        "Demasiado blanda mucho tiempo; poco práctica"
+      ],
+      [
+        "Resina ya curada (> 24 h)",
+        "4 – 6 mm",
+        "Necesita calor a 65 °C",
+        "Riesgo de marcas o tensión si se fuerza en frío"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Ventana Predecible",
+      "bestFor": "Láminas de 4 a 6 mm con transición gradual a fase maleable",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "10–14 h maleable / 24 h rígida",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Transición lenta entre gel y curado duro",
+        "Sin exudación superficial al manipular con guantes",
+        "Mantiene el brillo espejo tras adaptarse al soporte curvo"
+      ],
+      "pros": [
+        "Ofrece un margen cómodo de 2 a 3 horas para dar forma al cuenco sin que parta",
+        "No conserva marcas de huellas si se manipula con nitrilo limpio",
+        "Recupera rigidez cristalina al completar las 48 horas sobre el molde guía"
+      ],
+      "cons": [
+        "En verano a más de 27 °C la ventana se adelanta a las 7–8 horas"
+      ],
+      "analysis": "Resin Pro Transparente es especialmente cómoda para la técnica de desmolde blando porque no pasa de goma pegajosa a cristal quebradizo de forma abrupta. Entre las 10 y las 14 horas a 22 °C mantiene una elasticidad uniforme que permite curvar bordes de geoda o adaptar discos de 25 cm sobre un bol invertido sin que aparezcan microfisuras blancas en la zona de máxima tensión.",
+      "queryES": "Resin Pro Transparente resina epoxi",
+      "queryUS": "Resin Pro Transparente epoxy resin"
+    },
+    {
+      "name": "Let's Resin Tray Mold",
+      "badge": "Molde Base Plano",
+      "bestFor": "Colar láminas circulares u orgánicas de bordes limpios",
+      "mixRatio": "Molde de silicona platino",
+      "maxPour": "8–12 mm altura de pared",
+      "cureTime": "Reutilizable > 40 coladas",
+      "priceRange": "12–20 € / $13–$22",
+      "keySpecs": [
+        "Interior brillante efecto espejo",
+        "Silicona flexible de desmolde temprano sin desgarros",
+        "Bordes redondeados para evitar filos cortantes"
+      ],
+      "pros": [
+        "Permite despegar la lámina en fase blanda sin deformar las paredes del molde",
+        "Acabado liso que no requiere lijado previo antes de curvar",
+        "Disponible en formatos de geoda irregular y círculo perfecto"
+      ],
+      "cons": [
+        "Las láminas de menos de 3 mm pueden estirarse demasiado al sacarlas antes de tiempo"
+      ],
+      "analysis": "Los moldes planos tipo bandeja de Let's Resin facilitan enormemente este método porque su silicona elástica se despega suavemente sin tirar de la resina semi-curada. Al tener paredes bajas de unos 10 mm, puedes controlar con precisión una colada de 5 mm de espesor y extraer el disco intacto en el momento exacto de flexibilidad.",
+      "queryES": "Lets Resin molde silicona bandeja geoda",
+      "queryUS": "Lets Resin silicone tray mold geode"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-fase-blanda",
+      "heading": "Qué es exactamente la fase blanda (y por qué no rompe la resina)",
+      "level": 2,
+      "paragraphs": [
+        "Durante el curado de la resina epoxi, las cadenas poliméricas se van entrelazando progresivamente. Antes de alcanzar su dureza final Shore D 80, la pieza atraviesa una etapa intermedia en la que ya no mancha ni fluye, pero conserva suficiente movilidad molecular para doblarse como una lámina de silicona gruesa o cuero húmedo.",
+        "La ventaja técnica frente a comprar un molde de silicona con forma de cuenco es doble: ahorras mucha resina (solo viertes una lámina plana de 4 a 6 mm en lugar de rellenar paredes verticales gruesas) y puedes controlar el diseño de vetas, flores o micas en horizontal, donde los pigmentos no resbalan por las paredes."
+      ],
+      "bullets": [
+        "Espesor ideal de la lámina plana: entre 4 y 6 mm (menos de 3 mm se arruga; más de 8 mm cuesta doblarla).",
+        "Usa siempre guantes de nitrilo limpios: la resina en fase blanda aún puede absorber grasa de los dedos o marcarse.",
+        "El acabado brillante de la cara expuesta al aire queda intacto si el soporte donde la apoyas está limpio."
+      ]
+    },
+    {
+      "id": "como-detectar-el-minuto-exacto",
+      "heading": "Cómo detectar el punto exacto entre las 10 y las 14 horas",
+      "level": 2,
+      "paragraphs": [
+        "El reloj es solo orientativo, porque 3 °C de diferencia en el taller cambian la ventana en varias horas. Para acertar sin estropear la pieza principal, vierte siempre un pequeño sobrante de 10 ml en un vasito o molde testigo del mismo espesor (4–5 mm) al mismo tiempo que la bandeja.",
+        "A partir de la hora 9, haz la prueba de la uña y del pliegue sobre el testigo. Cuando presiones con el guante y no quede huella hundida, y al doblar el borde del testigo este ceda en curva suave sin blanquearse ni crujir, ha llegado el momento de desmoldar la pieza grande."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si al empezar a levantar una esquina del molde notas que la resina se estira como chicle o se marca con el borde de la silicona, espera 45–60 minutos más antes de sacarla."
+      }
+    },
+    {
+      "id": "tecnica-de-moldeado-sobre-bol",
+      "heading": "Cómo dar forma al cuenco sobre un bol, copa o cilindro",
+      "level": 2,
+      "paragraphs": [
+        "Prepara antes de desmoldar la estructura guía: puede ser un bol de cerámica boca abajo, un recipiente de plástico o un cilindro de cartón forrado con papel film o bolsa de polietileno limpia para que la resina no se pegue si aún está algo reactiva.",
+        "Coloca la lámina plana centrada encima del bol invertido (si quieres bordes caídos con pliegues orgánicos) o dentro de un cuenco ancho (si buscas un plato cóncavo uniforme). Para crear ondas simétricas de tipo flor o pétalo, coloca cuatro vasos o bloques pequeños alrededor como topes de sujeción y asegura la postura con una banda elástica ancha o cinta de carrocero sin apretar en exceso para no marcar el canto."
+      ]
+    },
+    {
+      "id": "rescate-termico-si-se-endurecio",
+      "heading": "Qué hacer si llegaste tarde y la lámina ya endureció",
+      "level": 2,
+      "paragraphs": [
+        "Si pasaste las 16–20 horas y la bandeja ya está rígida al tacto, no la fuerces en frío o se partirá de golpe. Aún puedes darle forma mediante termoformado suave aprovechando que la resina recién curada (menos de 48 horas) tiene una temperatura de transición vítrea relativamente baja.",
+        "Aplica calor uniforme por ambas caras con una pistola de calor a baja potencia o sumerge la lámina en un baño de agua caliente a unos 65 °C durante 1 o 2 minutos. En cuanto recupere flexibilidad, colócala sobre el bol guía con guantes térmicos debajo del nitrilo y mantenla sujeta hasta que vuelva a temperatura ambiente."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-curvar-bandejas",
+      "heading": "Errores frecuentes que deforman o marcan los cuencos",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es apoyar la lámina blanda sobre una toalla de tela o papel de cocina creyendo que no se pegará: la textura del tejido quedará grabada para siempre en la cara inferior de la resina. Usa siempre plástico de polietileno liso, papel de horno siliconado o moldes de silicona limpios.",
+        "Otro fallo habitual es retirar la pieza del bol guía demasiado pronto, a las 20 horas. Aunque parezca dura, el núcleo sigue asentándose y puede abrirse ligeramente con los días. Déjala sobre su soporte al menos hasta cumplir las 48–72 horas de curado completo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuál es el grosor perfecto de resina para moldear un cuenco en fase blanda?",
+      "answer": "Entre 4 y 6 mm es el rango óptimo. Por debajo de 3 mm la lámina tiende a ondularse de forma irregular y resulta frágil; por encima de 8 mm cuesta mucho curvar los bordes sin generar arrugas en el interior del pliegue."
+    },
+    {
+      "question": "¿Se puede usar resina de alto espesor (Deep Pour) para hacer cuencos doblados?",
+      "answer": "No es recomendable. Las resinas Deep Pour curan tan lento en capas finas de 5 mm que permanecen blandas y pegajosas durante más de 30 horas, lo que facilita que se marquen o se estiren al manipularlas."
+    },
+    {
+      "question": "¿Se borran las ondas o pierde brillo la resina al doblarla?",
+      "answer": "Si la doblas dentro de su ventana maleable correcta (10–14 horas) y la apoyas sobre plástico liso o papel siliconado, conserva el 100 % del brillo espejo original sin perder transparencia."
+    }
+  ],
+  "relatedSlugs": [
+    "moldes-silicona-opacos-vs-translucidos-resina-uv",
+    "smooth-on-ease-release-200-desmoldante-analisis",
+    "como-hacer-moldes-dos-partes-piezas-3d-resina",
+    "lets-resin-molde-piramide-15cm-marco-analisis"
+  ]
+}

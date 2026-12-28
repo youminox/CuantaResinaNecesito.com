@@ -1,0 +1,206 @@
+{
+  "id": 290,
+  "slug": "como-sellar-madera-hormigon-papel-antes-de-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Sellar Madera, Papel y Hormigón Antes de la Resina",
+  "metaDescription": "Por qué los materiales porosos escupen burbujas durante horas y la capa selladora (seal coat) que los bloquea al 100%.",
+  "primaryKeyword": "como sellar madera papel antes de resina",
+  "secondaryKeywords": [
+    "como sellar madera papel antes de resina guia",
+    "como sellar madera papel antes de resina paso a paso",
+    "como sellar madera papel antes de resina trucos",
+    "errores como sellar madera papel antes de resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como sellar madera papel antes de resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro EpoxyWood",
+    "Resin Pro Transparente"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:50 o 100:60 en peso",
+    "maxPourThickness": "Capa selladora fina de 0,3 a 0,8 mm",
+    "cureTime": "4–6h mordiente químico / 24h curado",
+    "recommendedFor": "Madera maciza, contrachapado, papel fotográfico, cartón y hormigón",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 en áreas ventiladas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los materiales porosos expulsan aire atrapado en sus capilares conforme la resina epoxi se calienta al reaccionar. Para bloquear esas burbujas al 100 %, aplica una capa selladora (seal coat) muy fina antes de la colada principal: usa epoxi diluido o brochado fino sobre madera, imprimación acrílica o goma laca sobre papel y cartón, y primer epoxi o resina muy fluida sobre hormigón.",
+  "comparisonTable": {
+    "caption": "Protocolo de sellado recomendado según el tipo de sustrato poroso",
+    "headers": [
+      "Material poroso",
+      "Sellador ideal",
+      "Herramienta de aplicación",
+      "Tiempo de espera antes del vertido",
+      "Error crítico a evitar"
+    ],
+    "rows": [
+      [
+        "Madera maciza (canto y veta)",
+        "Resina epoxi fluida a brocha o goma laca descerada",
+        "Brocha de cerdas cortas o espátula",
+        "6–12 horas (en mordiente) o 24h + lija P220",
+        "Aplicar aceites o ceras antes del epoxi"
+      ],
+      [
+        "Papel normal, cartulina o lámina",
+        "Cola blanca PVA diluida (Mod Podge) o spray acrílico",
+        "Brocha suave de espuma o aerosol en 2 capas",
+        "4–6 horas de secado total",
+        "Verter epoxi directo (vuelve translúcido el papel)"
+      ],
+      [
+        "Fotografía impresa (inkjet/láser)",
+        "Laminado plástico frío o barniz acrílico transparente",
+        "Spray acrílico mate/brillo en pasadas finas",
+        "12 horas de evaporación",
+        "Usar sprays con base disolvente que corren la tinta"
+      ],
+      [
+        "Hormigón o mortero seco",
+        "Imprimación epoxi penetrante o epoxi de baja viscosidad",
+        "Rodillo de pelo corto",
+        "12–24 horas",
+        "Sellar sobre solera húmeda sin barrera de vapor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro EpoxyWood",
+      "badge": "Sello para Madera",
+      "bestFor": "Capa selladora penetrante en cantos de mesas río y madera porosa",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "0,5 mm en sello / hasta 2 cm en grietas",
+      "cureTime": "24h curado / 6–8h ventana de mordiente",
+      "priceRange": "28–42 € / $30–$45",
+      "keySpecs": [
+        "Alta capacidad de humectación sobre fibras secas",
+        "Bloquea la desgasificación de maderas de poro abierto",
+        "Compatible con cualquier epoxi de colada profunda posterior"
+      ],
+      "pros": [
+        "Evita que aparezcan microburbujas durante horas en mesas río",
+        "Permite hacer el vertido principal en ventana de mordiente sin tener que lijar"
+      ],
+      "cons": [
+        "No debe diluirse con disolventes baratos porque pierde resistencia mecánica"
+      ],
+      "analysis": "Resin Pro EpoxyWood destaca como capa selladora previa en carpintería con epoxi gracias a su baja viscosidad inicial y excelente anclaje sobre especies porosas como roble, fresno, olmo o nogal. Aplicada con brocha en una capa delgada sobre los cantos vivos y el fondo de grietas, penetra en los vasos superficiales y expulsa el aire mientras aún es una película fina donde las burbujas rompen fácilmente con aire caliente. Cuando pasa a estado pegajoso firme (mordiente), queda lista para recibir la colada gruesa sin riesgo de delaminación.",
+      "queryES": "Resin Pro EpoxyWood sellador madera",
+      "queryUS": "Resin Pro EpoxyWood epoxy sealer"
+    },
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Seal Coat Universal",
+      "bestFor": "Sellado rápido de madera, lienzos y piezas mixtas antes de capa espejo",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "1,5 cm (0,5 mm como sello)",
+      "cureTime": "24h total / 5–7h mordiente",
+      "priceRange": "22–34 € / $25–$36",
+      "keySpecs": [
+        "Curado rápido que agiliza el flujo de trabajo en taller",
+        "Forma una película continua impermeable al aire",
+        "Apta como base antes de capas finales autonivelantes"
+      ],
+      "pros": [
+        "Sella en una sola mano y permite trabajar al día siguiente",
+        "Muy económica para gastar en imprimaciones y capas finas"
+      ],
+      "cons": [
+        "En maderas extremadamente secas y porosas puede requerir una segunda mano fina"
+      ],
+      "analysis": "Resin Pro Transparente cumple a la perfección la función de seal coat económico antes de aplicar una resina de colada profunda o un top coat más caro. Al ser una resina de curado relativamente rápido (24 horas), sella los poros en pocas horas sin tener que esperar los tres días que tardaría una resina Deep Pour en secar si la usaras como imprimación. Basta con preparar 100 o 150 gramos, extenderla estirándola al máximo con brocha o espátula dentada fina y repasar con pistola de calor a los 15 minutos.",
+      "queryES": "Resin Pro Transparente resina epoxi",
+      "queryUS": "Resin Pro Transparent epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-burbujas-horas-despues-de-verter",
+      "heading": "La física detrás de las burbujas tardías: por qué los poros escupen aire",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces terminas de verter la resina, pasas la pistola de calor, dejas la superficie completamente limpia como un espejo y, al volver tres horas después, encuentras un enjambre de microburbujas congeladas en mitad de la capa. Ese aire no proviene de tu batido: estaba alojado dentro de los poros microscópicos de la madera, el papel o el hormigón.",
+        "Cuando la resina epoxi inicia su reacción química exotérmica, genera calor y se expande ligeramente el aire atrapado en el sustrato. Como la presión interna aumenta y la resina que hay encima aún está líquida, ese aire escapa hacia arriba en forma de columnas de burbujas justo cuando la resina empieza a espesarse, dejándolas atrapadas para siempre."
+      ],
+      "bullets": [
+        "La madera de poro abierto (roble, fresno, castaño) contiene miles de tubos capilares llenos de aire.",
+        "El hormigón sin imprimar absorbe resina por capilaridad y libera aire de forma continua.",
+        "El papel no sellado se empapa de resina, se vuelve translúcido y suelta aire atrapado entre fibras."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca confíes en la pistola de calor para arreglar un material sin sellar: puedes eliminar burbujas durante 20 minutos, pero el poro seguirá soltando aire durante 4 horas."
+      }
+    },
+    {
+      "id": "como-hacer-el-seal-coat-en-madera",
+      "heading": "Paso a paso para sellar madera maciza y cantos vivos antes de la colada",
+      "level": 2,
+      "paragraphs": [
+        "El sellado de madera con epoxi (seal coat) consiste en aplicar una película tan delgada (menos de 0,5 mm) que cualquier burbuja que salga del poro rompa inmediatamente en la superficie en lugar de quedar atrapada. Prepara una mezcla pequeña de epoxi estándar y aplícala con brocha de cerdas firmes insistiendo en las testas, nudos y grietas.",
+        "A los 15-20 minutos, pasa la pistola de calor rápidamente para explotar las burbujas que hayan brotado. Si quieres verter la colada principal sin lijar entre capas, hazlo cuando el sello esté pegajoso al tacto pero no manche el dedo (entre 5 y 8 horas después, ventana química). Si han pasado más de 24 horas, lija suavemente con grano P220 y limpia el polvo con alcohol isopropílico antes de verter."
+      ]
+    },
+    {
+      "id": "como-sellar-papel-cartulina-y-fotografias",
+      "heading": "Cómo sellar papel, láminas y fotografías sin arruinar la tinta",
+      "level": 2,
+      "paragraphs": [
+        "Si sumerges un papel impreso o una fotografía directamente en resina epoxi, el polímero penetrará entre las fibras de celulosa igual que lo hace el aceite en una servilleta: el papel se volverá semitransparente, los colores perderán contraste y aparecerán manchas oscuras irreversibles en los bordes.",
+        "Para proteger papel y cartulina, aplica dos capas finas y cruzadas de cola blanca acrílica tipo Mod Podge o barniz acrílico al agua mate/brillo con brocha de espuma, dejando secar por completo entre manos. En fotografías de inyección de tinta, es más seguro usar un spray sellador acrílico libre de disolventes agresivos aplicado en 3 pasadas muy ligeras desde 25 cm, o bien plastificar en frío el reverso y los cantos."
+      ]
+    },
+    {
+      "id": "como-sellar-hormigon-y-piedra-porosa",
+      "heading": "Sellado de hormigón, cemento y piedra antes de un recubrimiento epoxi",
+      "level": 2,
+      "paragraphs": [
+        "El hormigón y el microcemento presentan una red de poros abiertos que actúan como una esponja. Además, en suelos o encimeras de obra puede existir humedad residual ascendente que provoca ampollas y despegues si no se imprime adecuadamente.",
+        "Asegúrate primero de que el hormigón haya fraguado al menos 28 días y tenga menos del 4 % de humedad. Aspira el polvo mineral a fondo y aplica una primera capa de imprimación epoxi penetrante (o resina epoxi fluida sin pigmento) con rodillo de pelo corto. Una vez curada esta imprimación bloqueadora, ya puedes verter la capa autonivelante pigmentada con efecto mármol o cristal."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-sellado",
+      "heading": "Selladores incompatibles que provocan rechazo o despegue",
+      "level": 2,
+      "paragraphs": [
+        "No todos los barnices o tapaporos de carpintería son compatibles con la resina epoxi. Nunca selles madera con ceras de abeja, aceites de tung, aceite de linaza ni tapaporos con silicona: la resina epoxi patinará sobre ellos formando cráteres (ojos de pez) y se despegará en láminas al primer golpe.",
+        "Si prefieres un sellador de secado ultrarrápido en lugar de epoxi, la única alternativa tradicional fiable bajo resina es la goma laca descerada (shellac) disuelta en alcohol etílico, que seca en 30 minutos y ofrece un anclaje excelente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar barniz de poliuretano al agua para sellar madera antes de la resina?",
+      "answer": "Sí, siempre que sea 100 % al agua sin ceras ni siliconas añadidas, lo dejes curar al menos 24-48 horas y lijes suavemente con grano P240 antes de verter la resina para garantizar anclaje mecánico. Aun así, sellar con la propia resina epoxi ofrece mejor unión química."
+    },
+    {
+      "question": "¿Qué pasa si sello papel con cinta adhesiva transparente?",
+      "answer": "Funciona en piezas planas pequeñas como pegatinas o recortes, siempre que presiones bien para no dejar bolsas de aire y recortes dejando 1 mm de margen sellado. En láminas grandes o texturizadas es mucho más limpio usar dos manos de sellador acrílico transparente."
+    },
+    {
+      "question": "¿Cuánto tiempo tengo para verter la segunda capa sobre el seal coat sin lijar?",
+      "answer": "Depende de la temperatura y la marca, pero la ventana química suele situarse entre las 5 y las 10 horas tras aplicar el sellado, cuando la superficie está firme pero ligeramente pegajosa al tocar con el guante. Pasadas 24 horas es obligatorio lijar suavemente."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-resina-epoxi-poliester-poliuretano",
+    "resina-epoxi-madera-estabilizacion-sellado",
+    "como-hacer-mesa-rio-madera-resina-epoxi-paso-a-paso",
+    "resin-pro-liquidissima-analisis"
+  ]
+}

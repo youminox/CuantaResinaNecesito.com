@@ -1,0 +1,247 @@
+{
+  "id": 183,
+  "slug": "bascula-0-01g-vs-0-1g-vs-1g-resina-epoxi",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Báscula de 0.01 g vs 0.1 g vs 1 g para Resina Epoxi",
+  "metaDescription": "Cálculo matemático del margen de error porcentual según el tamaño del lote para comprar exactamente la precisión que necesita tu taller.",
+  "primaryKeyword": "bascula 0.01g vs 0.1g vs 1g resina",
+  "secondaryKeywords": [
+    "bascula 0.01g vs 0.1g vs 1g resina amazon",
+    "bascula 0.01g vs 0.1g vs 1g resina opiniones",
+    "Bonvoisin 0.01g ficha tecnica",
+    "precio bascula 0.01g vs 0.1g vs 1g resina"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Bonvoisin 0.01g, Smart Weigh 0.1g, Ozeri Pronto 1g en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Bonvoisin 0.01g",
+    "Smart Weigh 0.1g",
+    "Ozeri Pronto 1g"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Desviación máxima tolerada por epoxi: ±1 % a ±2 %",
+    "maxPourThickness": "Lotes < 30 g exigen 0.01 g; lotes > 500 g permiten 1 g",
+    "cureTime": "Error en báscula = resina pegajosa que nunca cura",
+    "recommendedFor": "Joyería fina (0.01 g), artesanía general (0.1 g), mesas río (1 g)",
+    "safetyAlert": "Pesar un lote de 10 g en una báscula de 1 g introduce hasta un 20 % de error estequiométrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1948,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resolución de tu báscula debe elegirse según el peso de catalizador más pequeño que vayas a dosificar: para joyería y lotes de 5 a 30 g necesitas precisión de 0.01 g; para posavasos, bandejas y lotes de 50 a 500 g basta con 0.1 g; y las básculas de cocina de 1 g solo son seguras en coladas grandes superiores a 500–1,000 g.",
+  "comparisonTable": {
+    "caption": "Error porcentual real según la resolución de la báscula y el tamaño de la mezcla",
+    "headers": [
+      "Parámetro / Modelo",
+      "Bonvoisin 0.01 g (Laboratorio)",
+      "Smart Weigh 0.1 g (Bolsillo/Taller)",
+      "Ozeri Pronto 1 g (Cocina)",
+      "Margen de error típico"
+    ],
+    "rows": [
+      [
+        "Resolución mínima",
+        "0.01 g",
+        "0.1 g",
+        "1 g",
+        "±1 a ±2 dígitos en pantalla"
+      ],
+      [
+        "Capacidad máxima",
+        "600 g – 3,000 g (según versión)",
+        "500 g – 2,000 g",
+        "5,000 g (5 kg)",
+        "No superar el 80 % continuo"
+      ],
+      [
+        "Error en lote de 10 g (ej. 6.25 g A + 3.75 g B)",
+        "±0.3 % (seguro)",
+        "±3.2 % (riesgo leve)",
+        "±26 % (fallo seguro)",
+        "Límite seguro epoxi: ±2 %"
+      ],
+      [
+        "Error en lote de 100 g (ej. 62.5 g A + 37.5 g B)",
+        "±0.03 % (excelente)",
+        "±0.3 % (seguro)",
+        "±3.2 % (riesgo en borde)",
+        "0.1 g es ideal aquí"
+      ],
+      [
+        "Error en lote de 2,000 g (mesa río)",
+        "No admite peso (sobrecarga)",
+        "Suele saturar a 2 kg",
+        "±0.15 % (muy seguro)",
+        "1 g es perfecto aquí"
+      ],
+      [
+        "Tiempo de estabilización",
+        "1.5 – 2.5 s (sensor alta sensibilidad)",
+        "1 s",
+        "0.5 – 1 s",
+        "Verter despacio al final"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin 0.01g (Serie 600g / 2000g)",
+      "badge": "Máxima Precisión Joyería",
+      "bestFor": "Joyería botánica, pendientes, biseles, dados y micro-lotes de 5 a 150 gramos",
+      "mixRatio": "Ideal para ratios exigentes 100:30, 100:45 y 2:1 en peso pequeño",
+      "maxPour": "Capacidad hasta 600 g o 2,000 g según variante elegida",
+      "cureTime": "Cero errores estequiométricos en lotes pequeños",
+      "priceRange": "42–68 € / $40–$65",
+      "keySpecs": [
+        "Plato de pesaje en acero inoxidable extraíble y fácil de limpiar",
+        "Sensor de galga extensiométrica de grado laboratorio con respuesta rápida",
+        "Nivel de burbuja integrado y patas roscadas regulables"
+      ],
+      "pros": [
+        "Permite dosificar 2.40 g de endurecedor con precisión real sin redondeos peligrosos",
+        "Estabilidad excelente al añadir gotas con pipeta sin quedarse congelada",
+        "Alimentación por corriente alterna o batería según modelo, evitando apagados repentinos"
+      ],
+      "cons": [
+        "Sensible a corrientes de aire y ventiladores de taller; requiere superficie firme",
+        "Su precio multiplica por tres el de una báscula de bolsillo básica"
+      ],
+      "analysis": "Cuando fabricas un par de pendientes o rellenas un colgante, el peso total de resina rara vez supera los 12 gramos. En una resina con proporción 100:40, eso implica pesar unos 8.5 g de componente A y apenas 3.4 g de componente B. Una báscula doméstica de 1 g redondea 3.4 g a 3 g o 4 g, introduciendo un error de hasta el 18 % que deja la pieza blanda para siempre. La Bonvoisin de 0.01 g elimina ese problema de raíz: su célula de carga detecta incrementos reales de dos centésimas de gramo incluso cuando añades el catalizador gota a gota con una pipeta Pasteur. Además, su plato de acero inoxidable resiste limpiezas suaves con alcohol isopropílico y ofrece espacio suficiente para apoyar vasos mezcladores medianos sin tapar la pantalla LCD retroiluminada.",
+      "queryES": "Bonvoisin bascula precision 0.01g",
+      "queryUS": "Bonvoisin Lab Scale 0.01g"
+    },
+    {
+      "name": "Smart Weigh 0.1g (GEM / Digital Pocket)",
+      "badge": "Mejor Todoterreno",
+      "bestFor": "Posavasos, bandejas pequeñas, llaveros y lotes habituales de 40 a 400 gramos",
+      "mixRatio": "Exactitud sobrada para lotes medios con ratios 1:1, 100:50 o 100:60",
+      "maxPour": "500 g a 2,000 g según modelo",
+      "cureTime": "Lectura instantánea con función tara directa",
+      "priceRange": "15–24 € / $14–$22",
+      "keySpecs": [
+        "Resolución de 0.1 g con pantalla retroiluminada de alto contraste",
+        "Tamaño compacto con tapa protectora abatible",
+        "Función PCS y cambio rápido entre gramos y onzas"
+      ],
+      "pros": [
+        "Relación precio-prestaciones insuperable para el 80 % de proyectos artesanales",
+        "Fácil de proteger envolviéndola en film transparente o bolsa zip durante el vertido"
+      ],
+      "cons": [
+        "En modelos de bolsillo el plato es pequeño y un vaso ancho puede tapar los números",
+        "Se apaga automáticamente tras 60–120 segundos si no detecta variación de peso"
+      ],
+      "analysis": "La Smart Weigh de 0.1 g ocupa el punto dulce para la mayoría de talleres domésticos. A partir de un lote total de 50 gramos, un desvío de una décima de gramo representa menos del 0.5 % de error sobre el componente B, una cifra completamente dentro de la tolerancia química de cualquier epoxi comercial. Su ventaja frente a las básculas de laboratorio de 0.01 g radica en que no se vuelve loca con las vibraciones de la mesa ni con el flujo de aire del extractor, ofreciendo una lectura estable casi al instante. Para evitar que un vaso de 500 ml tape el display, coloca un pequeño elevador ligero (como un bote vacío) sobre el plato antes de pulsar el botón de tara.",
+      "queryES": "Smart Weigh bascula digital 0.1g",
+      "queryUS": "Smart Weigh Digital Scale 0.1g"
+    },
+    {
+      "name": "Ozeri Pronto 1g (5 kg)",
+      "badge": "Para Grandes Coladas",
+      "bestFor": "Mesas río, encimeras, suelos de porcelanato líquido y lotes de 500 g a 4.5 kg",
+      "mixRatio": "Apta para resinas de alto espesor 2:1, 3:1 o 100:40 en cubos grandes",
+      "maxPour": "Hasta 5,000 g (5 kg)",
+      "cureTime": "Lectura rápida sin bloqueo por peso elevado",
+      "priceRange": "14–22 € / $12–$18",
+      "keySpecs": [
+        "Plataforma amplia capaz de sostener cubos mezcladores de 3 a 5 litros",
+        "Capacidad máxima de 5 kg con resolución de 1 gramo",
+        "Botones grandes sellados y pantalla visible bajo cubo ancho"
+      ],
+      "pros": [
+        "Permite pesar en una sola tanda coladas completas de mesas río sin dividir el lote",
+        "Muy económica, robusta y resistente en entornos de carpintería"
+      ],
+      "cons": [
+        "Inutilizable para lotes menores de 100 g debido al salto de 1 en 1 gramo",
+        "Muchas básculas de 1 g tienen 'zona muerta' inicial y no registran los primeros 2–3 gramos añadidos"
+      ],
+      "analysis": "Intentar pesar 1,800 gramos de resina epoxi en una báscula de joyería de 500 g es imposible, pero usar una báscula de cocina de 1 g para hacer un llavero de 15 gramos es receta garantizada para que la pieza quede pegajosa. La Ozeri Pronto de 5 kg brilla exclusivamente en el terreno de la carpintería epoxi y los vertidos grandes. Cuando mezclas 2,000 g de resina de alto espesor en relación 100:45 (1,379 g de A + 621 g de B), un gramo de desviación equivale a un 0.16 %, un margen despreciable. Su plataforma ancha y plana soporta cubos de pintura de 5 litros con estabilidad, aunque conviene protegerla con una lámina de silicona o film plástico para que los goteos no bloqueen los botones físicos.",
+      "queryES": "Ozeri Pronto bascula 5kg 1g",
+      "queryUS": "Ozeri Pronto Digital Kitchen Scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matematicas-del-margen-de-error",
+      "heading": "La matemática detrás de la proporción: por qué ±2 % es tu límite real",
+      "level": 2,
+      "paragraphs": [
+        "La reacción entre la resina epoxi (parte A) y el endurecedor amínico (parte B) es estequiométrica: cada molécula de epóxido necesita un grupo amina disponible para formar una red tridimensional rígida. La mayoría de fabricantes certifican que su fórmula tolera una desviación máxima del ±2 % respecto a la relación indicada en la ficha técnica.",
+        "El error peligroso no se mide sobre el peso total de la mezcla, sino sobre el peso del componente minoritario (normalmente el endurecedor). Si preparas 15 g de resina con ratio 2:1 (10 g de A + 5 g de B) en una báscula de 1 g que además tiene una tolerancia interna de ±1 g, podrías acabar echando 4 g o 6 g de endurecedor: eso supone un error del 20 %, diez veces superior al límite químico."
+      ],
+      "bullets": [
+        "Regla práctica del 1 %: divide el peso más pequeño que vas a medir entre 100; la resolución de tu báscula debe ser igual o inferior a ese número.",
+        "Ejemplo: si tu mínimo de endurecedor son 3 g, 3 / 100 = 0.03 g -> necesitas báscula de 0.01 g.",
+        "Ejemplo: si tu mínimo de endurecedor son 30 g, 30 / 100 = 0.3 g -> una báscula de 0.1 g es totalmente segura."
+      ]
+    },
+    {
+      "id": "trampa-de-la-zona-muerta",
+      "heading": "El problema oculto de las básculas de 1 g: la zona muerta inicial",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las básculas económicas de cocina con resolución de 1 g incorporan un filtro de software llamado 'auto-zero tracking'. Este algoritmo ignora variaciones lentas de 1 a 3 gramos para que la pantalla no oscile cuando hay una corriente de aire.",
+        "En resina epoxi, este filtro es letal para lotes pequeños: si taras el vaso y viertes un hilo fino de catalizador, es posible que los primeros 2 gramos ni siquiera muevan el cero de la pantalla, o que la lectura salte de golpe de 0 g a 4 g cuando ya te has pasado. Las básculas de 0.1 g y 0.01 g reducen drásticamente ese umbral muerto."
+      ]
+    },
+    {
+      "id": "como-proteger-y-calibrar-tu-bascula",
+      "heading": "Cómo proteger la báscula de derrames y evitar el apagado automático",
+      "level": 2,
+      "paragraphs": [
+        "La resina curada sobre las teclas o bajo el plato inutiliza cualquier báscula en una sola tarde. La solución más limpia consiste en envolver toda la báscula en papel film transparente de cocina o meterla dentro de una bolsa tipo zip antes de empezar, teniendo cuidado de que el plástico no quede tenso tirando de los bordes del plato de pesaje.",
+        "Además, las básculas a pilas suelen apagarse automáticamente a los 60 o 120 segundos de inactividad. Si estás pesando parte A y te distraes abriendo el bote de parte B, la pantalla puede apagarse y perderás la referencia exacta de cuánto llevas en el vaso. Anota siempre el peso parcial de A antes de añadir B o elige modelos con alimentación por cable sin autoapagado."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si tu báscula de 0.01 g tarda en reaccionar al echar las últimas gotas de endurecedor, apoya un dedo suavemente junto al vaso o da un toque mínimo al plato para 'despertar' la lectura real en pantalla."
+      }
+    },
+    {
+      "id": "veredicto-que-bascula-comprar",
+      "heading": "Veredicto final: cuál elegir según tu tipo de proyecto",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única báscula perfecta para todo, porque precisión extrema (0.01 g) y gran capacidad (5 kg) son físicamente opuestas en sensores económicos. Si haces joyería, llaveros o piezas pequeñas, compra una 0.01 g como la Bonvoisin. Si trabajas posavasos, bandejas y decoración mediana, una 0.1 g como la Smart Weigh te dará versatilidad total por menos de 20 €.",
+        "Y si tu taller combina joyería con mesas río, la inversión más inteligente no es buscar una báscula híbrida cara, sino tener dos: una de 0.1 g (o 0.01 g) para detalles y una robusta de 5 kg y 1 g para las coladas grandes de alto espesor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en la ficha técnica antes de comprar tu báscula",
+    "paragraphs": [
+      "Fíjate siempre en tres datos que los fabricantes suelen esconder: capacidad máxima real frente a resolución, tipo de alimentación y tamaño del plato. Muchas básculas baratas anuncian '0.01 g' en el título pero su capacidad máxima es de apenas 200 g; en cuanto pones un vaso mezclador grueso y 150 g de resina, saltará el aviso de sobrecarga ('O_Ld'). Busca un mínimo de 500–600 g en básculas de 0.01 g y al menos 1,000–2,000 g en básculas de 0.1 g.",
+      "Por último, comprueba si incluye pesa de calibración (habitualmente 100 g o 500 g en clase M1/F1) o si permite calibración manual. Con el tiempo y los golpes de taller, todas las células de carga se desvían ligeramente; poder recalibrarla en 10 segundos garantiza que tu proporción 100:60 siga siendo exacta año tras año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo medir la resina epoxi por volumen con vasos graduados en lugar de báscula?",
+      "answer": "Solo si la ficha técnica indica explícitamente proporción 1:1 en volumen, y aun así es menos fiable porque la resina y el endurecedor tienen densidades distintas y parte del líquido denso se queda pegado en las paredes del vaso medidor. Pesar en gramos con báscula digital es siempre mucho más exacto."
+    },
+    {
+      "question": "¿Por qué mi báscula marca gramos distintos si muevo el vaso a una esquina del plato?",
+      "answer": "Es un fallo de excentricidad habitual en sensores económicos cuando la superficie de apoyo no está perfectamente nivelada o la célula de carga es de baja calidad. Centra siempre el vaso mezclador en el medio exacto del plato y apoya la báscula sobre una mesa firme y horizontal."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar una báscula de 0.01 g o 0.1 g?",
+      "answer": "Conviene verificarla cada dos o tres meses usando una pesa patrón de calibración o una moneda nueva de peso conocido (por ejemplo, una moneda de 1 euro pesa exactamente 7.50 g y una de 2 euros 8.50 g). Si detectas una desviación superior a 0.05 g, ejecuta el modo de calibración."
+    }
+  ],
+  "relatedSlugs": [
+    "como-calibrar-bascula-digital-precision-taller",
+    "mejores-basculas-precision-resina-epoxi",
+    "resiners-mezclador-electrico-doble-resina-analisis",
+    "basculas-precision-0-01g-joyeria-resina"
+  ]
+}

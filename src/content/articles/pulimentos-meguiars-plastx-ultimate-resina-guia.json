@@ -1,0 +1,263 @@
+{
+  "id": 185,
+  "slug": "pulimentos-meguiars-plastx-ultimate-resina-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Pulimentos Meguiar's para Resina: PlastX vs Ultimate",
+  "metaDescription": "Cuál de los pulimentos Meguiar's en Amazon da mejor brillo cristal en joyería, posavasos y tableros sin dejar velo aceitoso.",
+  "primaryKeyword": "meguiars pulimento resina epoxi",
+  "secondaryKeywords": [
+    "meguiars pulimento resina epoxi amazon",
+    "meguiars pulimento resina epoxi opiniones",
+    "Meguiar's PlastX ficha tecnica",
+    "precio meguiars pulimento resina epoxi"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Meguiar's PlastX, Meguiar's Ultimate Compound, Meguiar's Ultimate Polish en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Meguiar's PlastX",
+    "Meguiar's Ultimate Compound",
+    "Meguiar's Ultimate Polish"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Abrasivos micro-diminutivos (SMAT/MDAT) en emulsión",
+    "maxPourThickness": "Requiere lijado previo al agua hasta grano 2000–3000",
+    "cureTime": "Aplicar solo tras 7 días de curado total de la resina",
+    "recommendedFor": "Joyería (PlastX), mesas río y tableros (Ultimate Compound + Polish)",
+    "safetyAlert": "Usar pulidora a menos de 1,500–2,000 RPM para no quemar ni reblandecer el epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 1922,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para joyería y piezas pequeñas lijadas hasta grano 3000, Meguiar's PlastX es el pulimento más rápido y práctico en un solo paso. En cambio, para mesas río, bandejas y superficies grandes con marcas de lija 1500–2000, la combinación de Meguiar's Ultimate Compound (corte) seguido de Meguiar's Ultimate Polish (abrillantado) logra un espejo profundo sin velos grasos.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Meguiar's aplicada al pulido de resina epoxi",
+    "headers": [
+      "Producto Meguiar's",
+      "Nivel de corte (1–10)",
+      "Nivel de brillo (1–10)",
+      "Grano mínimo previo",
+      "Mejor uso en resina",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Meguiar's PlastX",
+        "4 / 10 (MDAT)",
+        "9 / 10",
+        "2500 – 3000 al agua",
+        "Joyería, llaveros, posavasos a mano o Dremel",
+        "12–16 € / $10–$14"
+      ],
+      [
+        "Meguiar's Ultimate Compound",
+        "8 / 10 (SMAT)",
+        "7 / 10",
+        "1500 – 2000 al agua",
+        "Primer paso en mesas río y bandejas con pulidora",
+        "15–22 € / $12–$18"
+      ],
+      [
+        "Meguiar's Ultimate Polish",
+        "2 / 10",
+        "10 / 10",
+        "Tras Ultimate Compound o 3000",
+        "Segundo paso espejo para eliminar hologramas",
+        "15–22 € / $12–$18"
+      ],
+      [
+        "Meguiar's M105 Ultra-Cut",
+        "9.5 / 10 (SMAT)",
+        "7 / 10",
+        "1200 – 1500",
+        "Corrección rápida en taller profesional con lana/espuma",
+        "28–38 € / $26–$35"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Meguiar's PlastX Clear Plastic Cleaner & Polish",
+      "badge": "Rey en Joyería",
+      "bestFor": "Colgantes, dados, posavasos, piezas pequeñas y restauración de arañazos finos a mano",
+      "mixRatio": "Micro-abrasivos decrecientes (MDAT) + polímeros protectores",
+      "maxPour": "Bote ergonómico de 296 ml (10 oz)",
+      "cureTime": "Trabajo rápido de 1–2 minutos por pieza",
+      "priceRange": "12–16 € / $10–$14",
+      "keySpecs": [
+        "Formulado específicamente para plásticos rígidos, acrílicos y resinas transparentes",
+        "Abrasivos microscópicos que se fragmentan al frotar pasando de corte suave a brillo",
+        "No contiene disolventes agresivos que ataquen el epoxi recién curado"
+      ],
+      "pros": [
+        "Funciona de maravilla simplemente con un paño de microfibra o borla de algodón en Dremel",
+        "Un bote de 296 ml rinde para cientos de piezas de joyería",
+        "Deja una superficie limpia y resbaladiza sin residuo aceitoso pesado"
+      ],
+      "cons": [
+        "Insuficiente para borrar marcas profundas de lija grano 800 o 1000",
+        "En mesas grandes de comedor se queda corto en capacidad de corte rápido"
+      ],
+      "analysis": "Meguiar's PlastX nació para restaurar faros de policarbonato y cúpulas acrílicas, dos materiales cuya dureza superficial es muy parecida a la de una resina epoxi bien curada (Shore D 80–85). Su tecnología de abrasivos micro-diminutivos (MDAT) resulta ideal para artesanos que trabajan sin pulidora rotativa grande: al principio de la fricción el gel limpia la neblina dejada por la lija al agua de grano 2500 o 3000, y conforme trabajas el producto durante 45 segundos, las partículas se rompen en granos aún más finos dejando un brillo cristalino en un solo paso. Aplicado con una almohadilla de espuma suave o un cabezal de fieltro a bajas revoluciones en minitorno, devuelve la transparencia óptica a cantos de posavasos y caras de dados poliédricos.",
+      "queryES": "Meguiars PlastX pulimento plastico",
+      "queryUS": "Meguiars PlastX Clear Plastic Cleaner Polish"
+    },
+    {
+      "name": "Meguiar's Ultimate Compound",
+      "badge": "Corte Mesas Río",
+      "bestFor": "Primer paso de desbaste químico-abrasivo en mesas río, encimeras y bandejas grandes",
+      "mixRatio": "Micro-abrasivos superfinos no decrecientes (SMAT)",
+      "maxPour": "Botella de 450 ml (15.2 oz)",
+      "cureTime": "3–4 pasadas cruzadas con pulidora orbital o rotativa",
+      "priceRange": "15–22 € / $12–$18",
+      "keySpecs": [
+        "Tecnología SMAT derivada de la línea profesional M105 con corte constante",
+        "Elimina velos de lijado P1500–P2000 sin necesidad de llegar a grano 5000",
+        "Seguro para barnices, gelcoats y resinas epoxi termoestables"
+      ],
+      "pros": [
+        "Ahorra horas de lijado manual al saltar directamente del grano 2000 al pulido",
+        "Corte uniforme sin generar remolinos profundos si se usa con pad de espuma media"
+      ],
+      "cons": [
+        "Sobre resinas muy oscuras o negras puede dejar un ligero velo o micro-hologramas que requieren remate con Ultimate Polish",
+        "Exige limpiar bien el polvo y residuo con alcohol isopropílico diluido antes de evaluar el brillo"
+      ],
+      "analysis": "Cuando pules un tablero de dos metros de nogal y epoxi azul oscuro, llegar hasta lija de grano 5000 es agotador. Meguiar's Ultimate Compound permite detener la progresión de lijado al agua en grano 1500 o 2000 y recuperar la transparencia mediante pulidora orbital (DA) con disco de espuma naranja o microfibra. Su ventaja frente a los pulimentos antiguos es que las partículas SMAT mantienen su tamaño de corte constante hasta que retiras el producto con la microfibra, lo que te permite controlar exactamente cuándo detenerte. Eso sí, en resinas negras o azul cobalto profundas conviene no darlo por terminado aquí y rematar con un paso fino para conseguir profundidad de espejo.",
+      "queryES": "Meguiars Ultimate Compound pulimento",
+      "queryUS": "Meguiars Ultimate Compound"
+    },
+    {
+      "name": "Meguiar's Ultimate Polish",
+      "badge": "Brillo Espejo Final",
+      "bestFor": "Segundo paso tras Ultimate Compound para eliminar hologramas y lograr efecto cristal líquido",
+      "mixRatio": "Emulsión abrillantadora rica en aceites acondicionadores y abrasivo ultrafino",
+      "maxPour": "Botella de 473 ml (16 oz)",
+      "cureTime": "Pasada rápida con esponja negra/blanda de acabado",
+      "priceRange": "15–22 € / $12–$18",
+      "keySpecs": [
+        "Corte mínimo diseñado exclusivamente para refinar micro-marcas de compuestos previos",
+        "Maximiza la profundidad cromática en resinas pigmentadas oscuras",
+        "Lubricación prolongada que evita el sobrecalentamiento de la pieza"
+      ],
+      "pros": [
+        "Elimina por completo la neblina residual y los hologramas circulares bajo luz directa",
+        "Muy fácil de retirar con bayeta de microfibra limpia sin atascarse"
+      ],
+      "cons": [
+        "No sirve como producto único tras el lijado; si no hay corte previo, no quita rayas de lija",
+        "Sus aceites pueden ocultar temporalmente un fallo de lijado si no desengrasas para inspeccionar"
+      ],
+      "analysis": "Meguiar's Ultimate Polish es el complemento natural de Ultimate Compound cuando buscas un acabado de escaparate. Mientras el Compound arranca la textura mate del grano 2000, el Polish afina la superficie a escala submicrónica usando una almohadilla de espuma negra muy blanda. Es especialmente valioso en piezas con pigmento negro humo, verde esmeralda o azul océano, donde cualquier micro-holograma del primer pulido salta a la vista al incidir la luz de una ventana. Tras retirarlo, limpia la superficie con una solución de agua destilada y 15 % de alcohol isopropílico para verificar que el brillo es real y permanente.",
+      "queryES": "Meguiars Ultimate Polish abrillantador",
+      "queryUS": "Meguiars Ultimate Polish"
+    },
+    {
+      "name": "Meguiar's M105 Ultra-Cut Compound",
+      "badge": "Uso Intensivo Taller",
+      "bestFor": "Carpinteros y talleres que pulen tableros grandes semanalmente y buscan máxima velocidad",
+      "mixRatio": "Abrasivo SMAT de alto rendimiento profesional",
+      "maxPour": "Formato 237 ml (8 oz) o 946 ml (32 oz)",
+      "cureTime": "Trabajo muy rápido en ventanas de 40 x 40 cm",
+      "priceRange": "28–38 € / $26–$35",
+      "keySpecs": [
+        "Capacidad de corte superior capaz de atacar marcas desde grano P1200",
+        "Compatible con boina de lana en rotativa o espuma de corte en orbital",
+        "Sin ceras ni siliconas ocultadoras de defectos"
+      ],
+      "pros": [
+        "Recorta a la mitad el tiempo de pulido en mesas de comedor grandes",
+        "No contiene siliconas, ideal si después planeas aplicar algún recubrimiento cerámico"
+      ],
+      "cons": [
+        "Seca más rápido que Ultimate Compound y genera algo más de polvo si se trabaja en exceso",
+        "Precio por mililitro más elevado que la gama doméstica Ultimate"
+      ],
+      "analysis": "En la gama profesional Mirror Glaze de Meguiar's, el M105 es el estándar de referencia cuando el tiempo de máquina cuenta. A diferencia de Ultimate Compound (que está suavizado para ser más tolerante en manos de aficionados), el M105 muerde el epoxi con mucha mayor rapidez, permitiendo borrar marcas de lija 1200–1500 sin calentar tanto la superficie gracias a sesiones más cortas. Requiere trabajar en paños pequeños de 40 x 40 cm y humedecer ligeramente el pad con un spray de agua destilada si el ambiente del taller es muy seco para alargar el tiempo de trabajo.",
+      "queryES": "Meguiars M105 Ultra Cut Compound",
+      "queryUS": "Meguiars M105 Mirror Glaze Ultra Cut"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-plastx-vs-ultimate",
+      "heading": "PlastX frente a la gama Ultimate: química y abrasivos distintos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tres botes llevan el sello Meguiar's, no están pensados para el mismo punto del proceso. PlastX emplea abrasivos que se deshacen progresivamente (MDAT), lo que lo hace muy seguro para trabajar a mano sobre piezas pequeñas o con un minitorno sin miedo a comer demasiado material en un borde.",
+        "Por su parte, Ultimate Compound y M105 utilizan micro-abrasivos no decrecientes (SMAT) diseñados para trabajar con máquinas pulidoras de mayor diámetro. En una mesa de resina epoxi de 1.5 metros, intentar pulir a mano con PlastX sería interminable y dejaría brillos irregulares; ahí Ultimate Compound aporta el mordiente mecánico necesario."
+      ],
+      "bullets": [
+        "Para joyería, dados y llaveros: Lija al agua hasta 3000 + PlastX a mano o con borla de algodón.",
+        "Para posavasos y bandejas: Lija al agua hasta 2000 + Ultimate Compound con taladro/pulidora pequeña + Ultimate Polish.",
+        "Para mesas río grandes: Lija hasta 2000 + Ultimate Compound (o M105) con pulidora orbital + Ultimate Polish."
+      ]
+    },
+    {
+      "id": "error-del-velo-aceitoso-y-curado",
+      "heading": "Por qué aparece el velo aceitoso y cuándo es seguro pulir",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios culpan al pulimento de dejar una película turbia o grasienta sobre la resina cuando el problema real es haber pulido demasiado pronto. Aunque una resina epoxi esté dura al tacto a las 24 horas, su dureza Shore D definitiva tarda entre 5 y 7 días en alcanzarse (y hasta 14 días en resinas de colada profunda).",
+        "Si aplicas Ultimate Compound o PlastX sobre un epoxi todavía ligeramente elástico, el calor de la fricción ablanda la capa superficial y mezcla los aceites portadores del pulimento con el polímero, creando un velo opaco imposible de retirar con un trapo. Espera siempre una semana completa antes de pulir."
+      ],
+      "callout": {
+        "label": "Prueba de la Uña",
+        "text": "Presiona firmemente la uña en una zona no visible de la parte trasera de la pieza. Si queda la mínima marca o hendidura tras soltar, la resina aún está blanda para el pulido."
+      }
+    },
+    {
+      "id": "herramientas-y-almohadillas-adecuadas",
+      "heading": "Almohadillas, velocidades y control de temperatura en el epoxi",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi es un pésimo conductor térmico: a diferencia de la chapa de un coche, no disipa el calor de la pulidora. Si usas una pulidora rotativa por encima de 2,000 RPM o presionas con fuerza en un mismo punto, superarás los 60 °C en segundos, deformando la superficie en forma de piel de naranja.",
+        "Trabaja siempre con movimientos constantes en cruz, sin apretar la máquina contra la pieza (el peso de la pulidora basta), entre 1,000 y 1,500 RPM o velocidad 3–4 en orbital de doble acción. Usa esponja naranja o amarilla firme para Ultimate Compound y esponja negra suave para Ultimate Polish."
+      ]
+    },
+    {
+      "id": "limpieza-post-pulido-y-sellado",
+      "heading": "Limpieza final sin rayar y protección del brillo obtenido",
+      "level": 2,
+      "paragraphs": [
+        "El momento más delicado ocurre al retirar los restos de pasta con el paño. Usa bayetas de microfibra de pelo largo sin costuras (edgeless) perfectamente limpias y libres de polvo de lijado; una sola mota de sílice atrapada en el trapo volverá a rayar todo el trabajo.",
+        "Para comprobar que no quedan marcas ocultas por los aceites de Ultimate Polish, pulveriza ligeramente un limpiador IPA (agua destilada con 15 % de alcohol isopropílico) y pasa una microfibra seca. Si deseas proteger el brillo frente a tazas calientes y microrayones en posavasos o mesas, puedes sellar al final con una cera de carnauba pura o recubrimiento cerámico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu kit Meguiar's según el tamaño de tus piezas",
+    "paragraphs": [
+      "Si estás empezando en joyería, llaveros o piezas pequeñas de molde, no compres tres botellas grandes: un único bote de Meguiar's PlastX de 296 ml junto con un juego de lijas al agua de grano 800 a 3000 resolverá el 95 % de tus necesidades durante más de un año por unos 15 €.",
+      "Si fabricas bandejas, relojes de pared o mesas río de madera y epoxi, la compra más inteligente es el dúo Meguiar's Ultimate Compound + Ultimate Polish acompañado de un juego de esponjas de 125 mm o 75 mm (naranja para corte y negra para acabado). Con ese combo cubres desde el desbaste de las marcas de lija 2000 hasta el efecto espejo final."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar Meguiar's PlastX directamente sobre una pieza recién desmoldada sin lijar?",
+      "answer": "Sí, si el molde era de silicona brillante pero la pieza perdió algo de lustre o tiene marcas superficiales leves. En cambio, si el molde era mate o has tenido que lijar rebabas, PlastX no tiene poder de corte suficiente para quitar rayas gruesas y deberás lijar primero al agua hasta grano 2500–3000."
+    },
+    {
+      "question": "¿Sirve Meguiar's Ultimate Compound para quitar rayones de una mesa de resina ya usada?",
+      "answer": "Sí, siempre que sean rayones superficiales que no enganchan la uña. Limpia bien la mesa, aplica Ultimate Compound con un pad de espuma firme y remata con Ultimate Polish. Si el arañazo es profundo, lija localmente al agua con grano 1500 y 2500 antes de pulir."
+    },
+    {
+      "question": "¿El pulimento Meguiar's es apto para contacto con alimentos en tablas de cortar?",
+      "answer": "No. Los pulimentos automotrices como PlastX, Ultimate Compound y Ultimate Polish contienen hidrocarburos destilados, abrasivos minerales y polímeros no certificados para contacto alimentario. En tablas de embutidos o bandejas donde se apoye comida directa, usa aceites minerales aptos para alimentación y evita pulimentos químicos."
+    }
+  ],
+  "relatedSlugs": [
+    "progresion-granos-lija-resina-epoxi-120-a-5000",
+    "como-quitar-rayones-y-marcas-en-resina-epoxi-curada",
+    "capa-final-flood-coat-vs-lijado-y-pulido-resina",
+    "makita-bo5041-lijadora-resina-epoxi-analisis"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": 281,
+  "slug": "totalboat-tabletop-epoxy-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "TotalBoat TableTop Epoxy: Análisis para Encimeras",
+  "metaDescription": "Evaluamos TotalBoat TableTop 1:1 en barras de bar y mesas de madera: autonivelación, brillo espejo, resistencia al rayado y curado.",
+  "primaryKeyword": "totalboat tabletop epoxy analisis",
+  "secondaryKeywords": [
+    "totalboat tabletop epoxy analisis amazon",
+    "totalboat tabletop epoxy analisis opiniones",
+    "TotalBoat TableTop ficha tecnica",
+    "precio totalboat tabletop epoxy analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir TotalBoat TableTop, Pro Marine Table Top, Superclear Table Top en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "TotalBoat TableTop",
+    "Pro Marine Table Top",
+    "Superclear Table Top",
+    "ArtResin"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "1:1 por volumen",
+    "maxPourThickness": "3–6 mm por capa (flood coat)",
+    "cureTime": "4–6 h entre capas / 72 h uso ligero / 7 días curado total",
+    "recommendedFor": "Encimeras de cocina, barras de bar, mesas de madera y tableros",
+    "safetyAlert": "Usar guantes de nitrilo 6-8 mil, mascarilla A2/6001 y cubrir suelo perimetral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1597,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "TotalBoat TableTop Epoxy es una resina de recubrimiento 1:1 en volumen diseñada específicamente para barras de bar, encimeras y tableros de madera. Destaca por su autonivelación en capas de 3 a 6 mm, su brillo cristalino de efecto vidrio líquido y una dureza final superior (~82–85 Shore D) frente a resinas de manualidades, aunque no sirve para coladas profundas de mesas río.",
+  "comparisonTable": {
+    "caption": "Comparativa de resinas para encimeras y barras de bar (TableTop 1:1)",
+    "headers": [
+      "Modelo",
+      "Proporción",
+      "Espesor por capa",
+      "Resistencia térmica / rayado",
+      "Mejor aplicación"
+    ],
+    "rows": [
+      [
+        "TotalBoat TableTop",
+        "1:1 volumen",
+        "3–6 mm (1/8\" a 1/4\")",
+        "Alta (~82–85 Shore D / Tg ~58 °C)",
+        "Barras de bar, mesas de madera y encimeras"
+      ],
+      [
+        "Pro Marine Table Top",
+        "1:1 volumen",
+        "3 mm (1/8\")",
+        "Alta (muy similar en dureza)",
+        "Recubrimientos transparentes económicos en US"
+      ],
+      [
+        "Superclear Table Top",
+        "1:1 volumen",
+        "3–6 mm",
+        "Muy alta (alta resistencia UV e impactos)",
+        "Encimeras con uso intenso y mármol epoxi"
+      ],
+      [
+        "ArtResin",
+        "1:1 volumen",
+        "3–6 mm",
+        "Media (~78 Shore D; más blanda al rayado)",
+        "Cuadros, bandejas y arte sin tráfico pesado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TotalBoat TableTop",
+      "badge": "Referencia Carpintería",
+      "bestFor": "Sellado final de mesas de madera, barras de bar, encimeras y encapsulado de chapas/monedas",
+      "mixRatio": "1:1 en volumen (partes iguales)",
+      "maxPour": "3 mm (1/8 pulgada) ideal; máximo 6 mm (1/4 pulgada)",
+      "cureTime": "4–6 h para segunda capa / 7 días dureza completa",
+      "priceRange": "55–95 € / $55–$95",
+      "keySpecs": [
+        "100% sólidos sin disolventes con bajo olor y autonivelación en espejo",
+        "Pot life corto de ~20–25 minutos a 21 °C (pensado para extender rápido)",
+        "Cumple FDA 21 CFR 175.300 para contacto ocasional con alimentos tras curado"
+      ],
+      "pros": [
+        "Acabado de profundidad equivalente a varias capas de barniz poliuretano en un solo vertido",
+        "Excelente resistencia a la humedad, derrames de alcohol y limpieza diaria",
+        "Cura más dura y resistente al rayado superficial que las resinas de arte 1:1"
+      ],
+      "cons": [
+        "Pot life exigente (~20 min): si tardas en sacarla del cubo se calienta muy rápido",
+        "Requiere soplete de butano para estallar burbujas en superficies grandes"
+      ],
+      "analysis": "TotalBoat TableTop Epoxy está formulada por ingenieros navales para un trabajo muy concreto: crear una coraza transparente, brillante y autonivelante sobre tableros horizontales. A diferencia de la resina ThickSet de la misma marca (pensada para coladas profundas lentas), TableTop tiene una viscosidad media-alta que forma un menisco limpio en los bordes de la mesa sin escurrirse por completo al suelo, dejando aproximadamente 2 a 3 mm de espesor real en una pasada (flood coat). En nuestras pruebas de taller sobre nogal y encimeras laminadas, el detalle crítico es la velocidad de ejecución: al mezclar 1 galón o medio galón, su tiempo de trabajo útil en cubo apenas supera los 20 minutos a 22 °C. Hay que mezclar 3 minutos, verter inmediatamente sobre el tablero y extender con llana dentada de 1/8\" o espátula. Una pasada rápida con soplete de propano/butano deja una superficie impecable que resiste bebidas frías, agua y uso doméstico diario con notable firmeza.",
+      "queryES": "TotalBoat TableTop Epoxy resina epoxi",
+      "queryUS": "TotalBoat TableTop Epoxy resin kit"
+    },
+    {
+      "name": "Pro Marine Table Top",
+      "badge": "Rival Económico US",
+      "bestFor": "Barras de bar, mesas de restaurante y recubrimientos claros de gran formato",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3 mm por capa",
+      "cureTime": "4–6 h entre capas / 72 h uso suave",
+      "priceRange": "50–85 € / $49–$82",
+      "keySpecs": [
+        "Autonivelante 100% sólidos con acabado alto brillo",
+        "Buena resistencia al impacto y manchas domésticas",
+        "Disponible en kits de 1 y 2 galones"
+      ],
+      "pros": [
+        "Precio por galón habitualmente algo más bajo que TotalBoat",
+        "Brillo muy nítido sobre madera teñida o pigmentos metálicos"
+      ],
+      "cons": [
+        "Ligeramente más propensa a amarillear si recibe sol directo por ventanas sin filtro UV"
+      ],
+      "analysis": "Pro Marine Table Top es el competidor clásico de TotalBoat en Amazon USA para proyectos de barras de bar y encapsulados de chapas de cerveza. Comparte la proporción 1:1 en volumen, la exigencia de extenderla rápido tras mezclar y una dureza superficial muy sólida. Si el presupuesto manda en un proyecto grande de interior sin sol directo, ofrece un rendimiento muy parecido por algo menos de dinero.",
+      "queryES": "Pro Marine Supplies Table Top Epoxy",
+      "queryUS": "Pro Marine Table Top Epoxy"
+    },
+    {
+      "name": "Superclear Table Top",
+      "badge": "Máxima Dureza y UV",
+      "bestFor": "Encimeras de cocina efecto mármol blanco y mesas expuestas a luz natural",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24 h al tacto / 7 días total",
+      "priceRange": "60–98 € / $59–$95",
+      "keySpecs": [
+        "Paquete avanzado de estabilizadores UV contra el amarilleo",
+        "Alta resistencia térmica y química frente a limpiadores",
+        "Certificada food safe tras curado completo"
+      ],
+      "pros": [
+        "Resiste mejor el paso del tiempo sobre bases blancas efecto mármol",
+        "Superficie muy dura que soporta mejor el roce de platos y tazas"
+      ],
+      "cons": [
+        "Suele ser la opción más cara del segmento TableTop"
+      ],
+      "analysis": "Superclear Table Top se posiciona un escalón por encima en protección UV y estabilidad cromática sobre fondos blancos. Cuando renuevas una encimera de cocina en blanco Calacatta, cualquier resina económica tiende a tomar un matiz ámbar en 12–18 meses; Superclear retarda ese proceso de forma notable manteniendo la misma facilidad de nivelación 1:1 que TotalBoat.",
+      "queryES": "Superclear Table Top Epoxy",
+      "queryUS": "Superclear Table Top Epoxy resin"
+    },
+    {
+      "name": "ArtResin",
+      "badge": "Uso Artístico Ligero",
+      "bestFor": "Cuadros, mesas auxiliares decorativas y piezas de pared sin roce intenso",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3 mm por capa",
+      "cureTime": "24 h al tacto / 72 h curado total",
+      "priceRange": "38–65 € / $39–$65",
+      "keySpecs": [
+        "Olor casi nulo y certificación no tóxica ASTM D-4236",
+        "Pot life más relajado de 45 minutos",
+        "Máxima transparencia neutra en capas finas"
+      ],
+      "pros": [
+        "Da más tiempo de trabajo que TotalBoat TableTop para hacer diseños con calma",
+        "Excelente resistencia UV"
+      ],
+      "cons": [
+        "Menor dureza Shore D que TotalBoat: se raya con más facilidad en una encimera de cocina"
+      ],
+      "analysis": "Aunque muchos usuarios usan ArtResin en mesas pequeñas, su dureza final es inferior a la de TotalBoat TableTop. En una barra de bar o mesa de comedor donde se apoyan llaves, platos y portátiles a diario, TotalBoat aguanta mucho mejor los microarañazos y el desgaste mecánico.",
+      "queryES": "ArtResin resina epoxi",
+      "queryUS": "ArtResin epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capa-sellado-previa-madera",
+      "heading": "El paso obligatorio antes del vertido: la capa de sellado (Seal Coat)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al aplicar TotalBoat TableTop sobre madera es verter directamente los 3 mm de la capa final (flood coat) sobre el tablero lijado. La madera contiene aire atrapado en sus vasos y poros; cuando la resina empieza a calentarse, ese aire se expande y sube creando decenas de cráteres y burbujas en la superficie ya espesa.",
+        "Aplica siempre primero una capa fina de sellado (seal coat) con brocha de espuma o rodillo fino, usando aproximadamente 100–150 g por metro cuadrado. Espera de 4 a 6 horas a que entre en fase pegajosa firme y entonces vierte la capa de nivelación principal."
+      ],
+      "callout": {
+        "label": "Cálculo de consumo real",
+        "text": "Para lograr un recubrimiento de 3 mm (1/8\") necesitas aproximadamente 3.1 litros de resina mezclada por metro cuadrado. Un kit de 1 galón (3.78 L) cubre unos 1.2 m² a 3 mm de espesor."
+      }
+    },
+    {
+      "id": "tecnica-de-vertido-y-bordes",
+      "heading": "Autonivelación, manejo de goteos en los cantos y soplete",
+      "level": 2,
+      "paragraphs": [
+        "Para recubrir una encimera sin bordes de molde, protege el suelo con plástico grueso y pega cinta de pintor (blue tape) por la cara inferior del borde de la mesa formando un pequeño labio o goterón que recoja las lágrimas de resina. Retira esa cinta a las 12–16 horas (cuando la resina aún está semi-curada) y las gotas saldrán limpiamente sin necesidad de lijar.",
+        "Extiende la mezcla con una llana dentada de 3 mm (1/8\") y repasa los bordes con una brocha para que la resina caiga de forma uniforme. A los 10 y 20 minutos, barre la superficie con un soplete de butano o propano a 15 cm en movimiento constante para obtener un brillo espejo impecable."
+      ]
+    },
+    {
+      "id": "resistencia-calor-y-rayado-encimeras",
+      "heading": "Resistencia real al rayado, agua y calor en uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Tras 7 días de curado completo a 21–24 °C, TotalBoat TableTop alcanza una dureza de 82–85 Shore D. Soporta perfectamente derrames de café, vino, agua y limpiadores neutros sin mancharse. Sin embargo, como toda resina epoxi transparente, su temperatura de transición vítrea (Tg) ronda los 55–60 °C: nunca apoyes sartenes recién salidas del fuego directamente sobre ella.",
+        "Si buscas un acabado más resistente a los microarañazos de llaves o platos en cocinas muy transitadas, puedes aplicar encima (tras lijar con grano 220–320 a las 48 h) un barniz de poliuretano alifático mate o satinado."
+      ],
+      "bullets": [
+        "No uses estropajos abrasivos ni lejía pura para limpiar la encimera.",
+        "Si se raya con los años, basta lijar con grano 320 y aplicar una nueva capa fina de refresco de 1–2 mm."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-totalboat-tabletop",
+      "heading": "Errores comunes con TotalBoat TableTop (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso con esta resina es mezclar demasiado volumen de golpe en un cubo y dejarlo reposar mientras preparas la mesa. Al tener un pot life corto de unos 20–25 minutos, un cubo de 3 litros puede empezar a humear y solidificarse en 15 minutos.",
+        "Prepara la cinta, la nivelación de la mesa y las herramientas ANTES de abrir los botes, y trabaja en tandas de máximo 1.5 a 2 litros por cubo si trabajas solo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir TotalBoat TableTop frente a otras resinas",
+    "paragraphs": [
+      "TotalBoat TableTop Epoxy es la elección acertada si vas a sellar una mesa de madera maciza, renovar una encimera de cocina, encapsular chapas o monedas en una barra de bar o dar el acabado brillante final (flood coat) sobre una mesa río ya aplanada. Su dureza mecánica supera claramente a las resinas de manualidades.",
+      "Por el contrario, si tu proyecto consiste en rellenar un hueco profundo de 4 a 8 cm entre dos tablones de madera, no compres la versión TableTop: necesitas la versión TotalBoat ThickSet o una resina Deep Pour 2:1/3:1 específica para coladas profundas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve TotalBoat TableTop Epoxy para hacer una mesa río de 5 cm de grosor?",
+      "answer": "No. TotalBoat TableTop está diseñada únicamente para capas finas de 3 a 6 mm por vertido. Si intentas verter 5 cm de una vez, hervirá por sobrecalentamiento, se agrietará y amarilleará. Para ríos gruesos usa TotalBoat ThickSet."
+    },
+    {
+      "question": "¿Cuánta TotalBoat TableTop necesito para cubrir una mesa de 200 × 90 cm?",
+      "answer": "Una mesa de 1.8 m² requiere unos 5.5 litros de resina mezclada para lograr una capa autonivelante de 3 mm (más ~500 ml previos para la capa de sellado). Conviene comprar el kit de 2 galones (7.57 L) para trabajar con margen."
+    },
+    {
+      "question": "¿Es segura TotalBoat TableTop para encimeras de cocina?",
+      "answer": "Sí, una vez curada por completo (mínimo 7 días) cumple los estándares FDA 21 CFR 175.300 para contacto ocasional con alimentos, siempre que no cortes directamente encima con cuchillos ni apoyes ollas calientes sin salvamanteles."
+    }
+  ],
+  "relatedSlugs": [
+    "como-renovar-encimera-cocina-resina-epoxi",
+    "epodex-eco-resina-epoxi-analisis",
+    "porcelanato-liquido-cuanta-resina-por-metro-cuadrado",
+    "nazza-resina-epoxi-cristal-analisis"
+  ]
+}

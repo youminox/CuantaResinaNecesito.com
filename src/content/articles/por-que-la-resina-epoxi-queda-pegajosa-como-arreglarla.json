@@ -1,0 +1,208 @@
+{
+  "id": 70,
+  "slug": "por-que-la-resina-epoxi-queda-pegajosa-como-arreglarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Por Qué la Resina Epoxi Queda Pegajosa y Cómo Arreglarla",
+  "metaDescription": "Diagnóstico de las 5 causas reales del curado blando o chicloso y el protocolo paso a paso para rescatar tu pieza.",
+  "primaryKeyword": "resina epoxi pegajosa como arreglar",
+  "secondaryKeywords": [
+    "resina epoxi pegajosa como arreglar guia",
+    "resina epoxi pegajosa como arreglar paso a paso",
+    "resina epoxi pegajosa como arreglar trucos",
+    "errores resina epoxi pegajosa como arreglar"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina epoxi pegajosa como arreglar\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Bonvoisin 5000g"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Respetar relación exacta en peso o volumen según fabricante",
+    "maxPourThickness": "Verificar espesor mínimo y máximo de cada fórmula",
+    "cureTime": "24–48 h a 21–25 °C antes de diagnosticar fallo definitivo",
+    "recommendedFor": "Rescate de posavasos, bandejas, mesas río y joyería mal catalizada",
+    "safetyAlert": "No lijar ni manipular resina sin curar sin guantes de nitrilo y mascarilla A2/6055"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resina epoxi queda pegajosa por cinco motivos concretos: proporción A:B incorrecta, batido incompleto en paredes y fondo, temperatura ambiente menor a 18 °C, exceso de pigmento líquido o humedad alta (amine blush). Si la pieza está dura pero pegajosa solo en la superficie, puedes rescatarla raspando lo húmedo, limpiando con alcohol isopropílico, lijando al grano 220 y aplicando una nueva capa fina bien medida.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según los síntomas de tu pieza pegajosa",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "¿Se arregla con calor?",
+      "Solución definitiva"
+    ],
+    "rows": [
+      [
+        "Toda la pieza blanda o gomosa tras 72 h",
+        "Proporción A:B errónea o falta de batido",
+        "No (endurece un poco pero sigue blanda)",
+        "Raspar material blando, limpiar y encapsular"
+      ],
+      [
+        "Centro duro pero bordes o superficie pegajosos",
+        "Resina mal rascada de las paredes del vaso",
+        "No",
+        "Limpiar con acetona/alcohol, lijar 220 y dar flood coat"
+      ],
+      [
+        "Capa cerosa o aceitosa blanquecina arriba",
+        "Humedad > 70 % o frío (Amine Blush)",
+        "Parcialmente si es reciente",
+        "Lavar con agua tibia y jabón, lijar y sellar"
+      ],
+      [
+        "Firme al tacto pero marca uña a las 24 h",
+        "Taller frío (< 19 °C) o resina Deep Pour",
+        "Sí (subir a 25–30 °C 24 h)",
+        "Esperar 48–72 h en habitación cálida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin Báscula Digital de Precisión 5000g / 0,1g",
+      "badge": "Prevención Definitiva",
+      "bestFor": "Evitar fallos de proporción 100:60 o 2:1 incluso en coladas pequeñas",
+      "mixRatio": "Lectura en gramos (0,1 g)",
+      "maxPour": "5 kg máximo",
+      "cureTime": "N/A",
+      "priceRange": "32–45 € / $34–$48",
+      "keySpecs": [
+        "Precisión de décima de gramo estable",
+        "Evita errores visuales de vasos graduados",
+        "Permite dosificar la nueva capa de rescate sin fallos"
+      ],
+      "pros": [
+        "Elimina el 90 % de los errores de mezcla blanda",
+        "Fácil de tarar entre Parte A y Parte B"
+      ],
+      "cons": [
+        "Requiere protegerse de gotas de resina con film transparente"
+      ],
+      "analysis": "La causa número uno de una pieza pegajosa irreversible es medir 'a ojo' o confundir volumen con peso en resinas como 100:60. Usar una balanza de 0,1 gramos de resolución como la Bonvoisin asegura que la capa de rescate tenga la estequiometría exacta para endurecer por completo.",
+      "queryES": "bonvoisin bascula 5000g 0.1g",
+      "queryUS": "bonvoisin lab scale 5000g 0.1g"
+    },
+    {
+      "name": "Resin Pro Transparente (Para Capa de Rescate / Flood Coat)",
+      "badge": "Rescate Fiable",
+      "bestFor": "Aplicar una capa final fina de sellado tras limpiar y lijar la pieza fallida",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2 cm (2–3 mm en sellado)",
+      "cureTime": "24 h desmolde",
+      "priceRange": "24–34 € / $29–$39",
+      "keySpecs": [
+        "Alta dureza Shore D (80–82 D) ideal para sellar superficies",
+        "Buena adherencia sobre epoxi lijado y desengrasado",
+        "Curado limpio con baja sensibilidad a la humedad"
+      ],
+      "pros": [
+        "Devuelve el brillo vítreo tras lijar una zona pegajosa",
+        "Fácil de controlar en capas de 2 mm"
+      ],
+      "cons": [
+        "No cura la resina líquida que quede debajo si no se limpia antes"
+      ],
+      "analysis": "Una vez retirada la película pegajosa y lijada la base firme con grano 220, una capa de 2 mm de Resin Pro Transparente sella la pieza dejando un acabado cristalino impecable.",
+      "queryES": "resin pro transparente resina epoxi",
+      "queryUS": "resin pro transparent epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-error-proporcion-peso-vs-volumen",
+      "heading": "1. Confundir proporción en peso con proporción en volumen",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi (Parte A) es más densa que el endurecedor (Parte B): 100 ml de resina pesan alrededor de 112–115 g, mientras que 100 ml de catalizador pesan unos 95–98 g. Si una marca indica '1:1 en volumen' y tú pesas 100 g de A y 100 g de B, estás alterando la fórmula química.",
+        "De igual modo, si una resina es '100:60 en peso' y la mides por volumen, sobrará catalizador sin reaccionar que migrará a la superficie en forma de película grasa y pegajosa."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Lee siempre la etiqueta trasera antes de abrir el bote: nunca asumas que una resina es 1:1 ni mezcles recetas de marcas distintas."
+      }
+    },
+    {
+      "id": "causa-2-batido-incompleto-y-tecnica-doble-vaso",
+      "heading": "2. Mezclado insuficiente o restos sin batir en las paredes del vaso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando remueves solo 60 segundos o no rascas las esquinas del fondo del vaso, queda una fina capa de Parte A o Parte B adherida al plástico. Al verter la mezcla en el molde y rebañar el vaso con la espátula, ese último chorro sin catalizar cae justo encima de la pieza, creando manchas pegajosas imposibles de secar.",
+        "La solución definitiva es batir lentamente durante 3 minutos completos y aplicar el método del doble vaso: vuelca la mezcla a un segundo recipiente limpio, sin rebañar las paredes del primero, y remueve 1 minuto adicional."
+      ]
+    },
+    {
+      "id": "causa-3-frio-y-humedad-amine-blush",
+      "heading": "3. Frío invernal y exceso de humedad ambiental (Amine Blush)",
+      "level": 2,
+      "paragraphs": [
+        "Por debajo de 18 °C la viscosidad aumenta y la reacción química se ralentiza tanto que el endurecedor reacciona antes con la humedad y el CO2 del aire que con la propia resina. El resultado es un velo ceroso, opaco y ligeramente pegajoso llamado amine blush.",
+        "Si hace menos de 48 horas que vertiste y solo hace frío, lleva la pieza a una habitación a 24–26 °C (nunca a 60 °C de golpe) y dale otras 24 horas para ver si completa el curado."
+      ]
+    },
+    {
+      "id": "causa-4-exceso-de-tintes-liquidos-o-agua",
+      "heading": "4. Exceso de tintes líquidos, tintas al alcohol o flores húmedas",
+      "level": 2,
+      "paragraphs": [
+        "Añadir más de un 5 % de pigmento líquido, pintura acrílica con base agua o flores que aún conservan humedad interna rompe el equilibrio químico de la mezcla. El agua y los disolventes quedan atrapados impidiendo que las cadenas epoxi se cierren."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-rescatar-tu-pieza",
+      "heading": "5. Protocolo paso a paso para arreglar una pieza pegajosa",
+      "level": 2,
+      "paragraphs": [
+        "Nunca viertas resina nueva directamente encima de una superficie líquida o chiclosa esperando que 'la seque': la capa inferior seguirá sin curar y la superior puede despegarse o agrietarse.",
+        "Sigue este orden estricto para salvar el trabajo:"
+      ],
+      "bullets": [
+        "Paso 1 (Ponte guantes de nitrilo y mascarilla): retira con una rasqueta de plástico todo el material blando o líquido que ceda al raspar.",
+        "Paso 2: limpia vigorosamente la zona firme restante con papel absorbente y alcohol isopropílico o acetona pura hasta que no quede ningún tacto aceitoso.",
+        "Paso 3: deja secar 30 minutos y lija toda la superficie con grano 180 o 220 para abrir poro.",
+        "Paso 4: vuelve a limpiar el polvo con alcohol, espera 15 minutos y vierte una capa fina de rescate (2–3 mm) perfectamente pesada y batida con doble vaso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena rescatar y cuándo descartar",
+    "paragraphs": [
+      "Si el fallo afecta únicamente a la superficie superior (por ejemplo los últimos 1–2 mm) y el cuerpo inferior está duro como una piedra, el rescate con alcohol, lijado al 220 y flood coat funciona el 95 % de las veces dejando la pieza como nueva.",
+      "En cambio, si toda la pieza está blanda como goma de mascar por dentro tras 72 horas a 22 °C, no intentes endurecerla con calor ni la uses cerca de comida: deséchala de forma segura en un contenedor cerrado y revisa la calibración de tu báscula antes de la siguiente colada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si pongo la pieza pegajosa al sol o bajo una lámpara UV se endurecerá?",
+      "answer": "No si es resina epoxi de dos componentes (A+B). La luz UV solo cura resinas UV monocomponente; el sol puede calentar un poco la epoxi y acelerar un curado detenido por frío, pero también la amarilleará rápido y jamás arreglará una proporción mal medida."
+    },
+    {
+      "question": "¿Puedo usar lija directamente sobre la parte pegajosa?",
+      "answer": "No intentes lijar resina blanda porque embozarás el papel de lija en dos segundos y generarás polvo pegajoso tóxico. Primero raspa lo blando y limpia con alcohol isopropílico o acetona hasta llegar a la base dura; solo entonces lija."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de dar por perdida una colada lenta?",
+      "answer": "En resinas estándar de 24 h, espera 48 horas a 22 °C antes de intervenir. En resinas Deep Pour para mesas río (formuladas para curar en 72 h), espera al menos 5 días completos antes de diagnosticar un fallo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-resinas-epoxi-transparentes",
+    "mejores-resinas-epoxi-mesas-rio-alto-espesor",
+    "resin-pro-transparente-analisis",
+    "epodex-pro-plus-resina-epoxi-analisis"
+  ]
+}

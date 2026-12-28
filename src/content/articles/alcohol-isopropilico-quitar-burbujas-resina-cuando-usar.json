@@ -1,0 +1,205 @@
+{
+  "id": 42,
+  "slug": "alcohol-isopropilico-quitar-burbujas-resina-cuando-usar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Alcohol Isopropílico para Burbujas en Resina: Cuándo Usarlo",
+  "metaDescription": "Cómo rompe la tensión superficial el spray de alcohol al 99%, por qué nunca combinarlo con soplete encendido y riesgo de velos.",
+  "primaryKeyword": "alcohol isopropilico burbujas resina",
+  "secondaryKeywords": [
+    "alcohol isopropilico burbujas resina guia",
+    "alcohol isopropilico burbujas resina paso a paso",
+    "alcohol isopropilico burbujas resina trucos",
+    "errores alcohol isopropilico burbujas resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"alcohol isopropilico burbujas resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Wagner Furno 300"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Pureza obligatoria: Alcohol Isopropílico 99% (IPA)",
+    "maxPourThickness": "1–2 pulverizaciones en niebla fina a 30 cm",
+    "cureTime": "Evaporación en 15–30 s antes de curar",
+    "recommendedFor": "Superficies amplias planas (bandejas, cuadros, mesas)",
+    "safetyAlert": "ALTAMENTE INFLAMABLE: Nunca usar soplete ni pistola de calor tras rociar alcohol"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El alcohol isopropílico (IPA) al 99% en spray de niebla fina sirve para romper al instante la tensión superficial de las burbujas que flotan en la cara superior de resinas epoxi amplias y planas. Sin embargo, debes aplicarlo con moderación (una o dos pulverizaciones a 30 cm), nunca usar alcohol sanitario del 70% con agua y jamás encender un soplete o pistola de calor cerca después de rociar.",
+  "comparisonTable": {
+    "caption": "Alcohol isopropílico 99% vs pistola de calor para eliminar burbujas superficiales",
+    "headers": [
+      "Criterio técnico",
+      "Alcohol Isopropílico 99% (Spray)",
+      "Pistola de Calor (Wagner Furno 300)"
+    ],
+    "rows": [
+      [
+        "Mecanismo de acción",
+        "Rompe la tensión superficial en frío",
+        "Reduce viscosidad y expande el aire con calor"
+      ],
+      [
+        "Efecto sobre pigmentos/tintas",
+        "Puede abrir celdas y mover pigmentos",
+        "Mantiene mejor el diseño sin diluir"
+      ],
+      [
+        "Riesgo de velo o piel blanda",
+        "Sí, si se aplica en exceso o es IPA al 70%",
+        "No, si se mantiene distancia de 15–20 cm"
+      ],
+      [
+        "Riesgo con moldes de silicona",
+        "Seguro para la silicona (no la quema)",
+        "Seguro a 15–20 cm; peligroso con soplete"
+      ],
+      [
+        "Uso en resina UV",
+        "NO recomendado antes de curar",
+        "No necesario (mejor reposo previo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wagner Furno 300",
+      "badge": "Alternativa Segura Sin Disolventes",
+      "bestFor": "Quitar burbujas sin alterar la química superficial ni mover pigmentos",
+      "mixRatio": "Aire caliente 400 / 575 °C",
+      "maxPour": "Barrido a 15–20 cm",
+      "cureTime": "Instantáneo sin residuos",
+      "priceRange": "28–38 € / $25–$35",
+      "keySpecs": [
+        "No introduce humedad ni solventes sobre la resina líquida",
+        "Evita velos mates en acabados transparentes de espejo",
+        "Dos velocidades para piezas pequeñas o tableros"
+      ],
+      "pros": [
+        "Cero riesgo de ablandar la capa superior de la resina",
+        "Permite trabajar cerca de bordes sin crear efecto 'células' indeseado",
+        "Sin riesgo de inflamación cuando no hay alcohol en la mesa"
+      ],
+      "cons": [
+        "Requiere enchufe eléctrico",
+        "Si acercas demasiado la boquilla puede ondular la superficie"
+      ],
+      "analysis": "Aunque el spray de alcohol al 99% resulta comodísimo en cuadros y bandejas grandes, en acabados transparentes tipo cristal o en climas húmedos puede dejar microvelos opacos. Por eso muchos talleres combinan el IPA solo para limpieza y confían el desburbujeado superficial a una pistola de calor sin llama como la Wagner Furno 300.",
+      "queryES": "wagner furno 300 pistola calor",
+      "queryUS": "wagner furno 300 heat gun"
+    },
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Compatible con Spray Ligero IPA 99%",
+      "bestFor": "Capas de recubrimiento (flood coat) y bandejas donde se busca autonivelado",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "22–32 € / $24–$35",
+      "keySpecs": [
+        "Baja viscosidad que facilita el escape natural de burbujas",
+        "Buena respuesta a niebla ligera de IPA al 99%",
+        "Acabado vítreo de alta transparencia"
+      ],
+      "pros": [
+        "Apenas requiere pulverización si se atempera antes de mezclar",
+        "Autonivela con rapidez sobre madera o lienzos",
+        "Cura duro sin sensación gomosa cuando se respetan los tiempos"
+      ],
+      "cons": [
+        "Sensible a exceso de alcohol o humedad ambiental > 65%",
+        "No apta para coladas de 5 cm en un solo paso"
+      ],
+      "analysis": "Con una resina fluida de calidad como Resin Pro Transparente, el alcohol isopropílico al 99% apenas hace falta como toque final en superficies anchas. Al tener baja viscosidad, la mayoría de burbujas alcanzan la superficie por sí solas en los primeros 10 minutos.",
+      "queryES": "resin pro resina epoxi transparente",
+      "queryUS": "clear epoxy resin tabletop coating"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actua-alcohol-en-epoxi",
+      "heading": "Cómo funciona el alcohol isopropílico sobre las burbujas de resina",
+      "level": 2,
+      "paragraphs": [
+        "Una burbuja atrapada justo bajo la superficie de la resina se mantiene cerrada por la tensión superficial del líquido. Al pulverizar una micro-niebla de alcohol isopropílico al 99%, el disolvente reduce bruscamente esa tensión en el punto de contacto y la membrana de resina se rompe, liberando el aire al instante.",
+        "Después, el alcohol puro se evapora en cuestión de segundos sin dejar agua en la mezcla, siempre que la dosis haya sido mínima."
+      ]
+    },
+    {
+      "id": "por-que-99-y-no-70",
+      "heading": "Por qué debe ser IPA al 99% y nunca alcohol de farmacia del 70% o 96%",
+      "level": 2,
+      "paragraphs": [
+        "El alcohol sanitario común contiene entre un 4% y un 30% de agua purificada y, en ocasiones, aditivos perfumados o cloruro de benzalconio. El agua es el enemigo número uno de la resina epoxi sin curar: reacciona con el endurecedor formando una película blanquecina y lechosa conocida como 'amine blush' o velo húmedo.",
+        "Utiliza exclusivamente alcohol isopropílico técnico con pureza mínima del 99% (o 99.9%) en un pulverizador de niebla ultrafina (tipo atomizador de peluquería o perfume)."
+      ]
+    },
+    {
+      "id": "peligro-combinar-alcohol-y-soplete",
+      "heading": "Peligro real: nunca combines alcohol isopropílico con soplete o calor",
+      "level": 2,
+      "paragraphs": [
+        "El alcohol isopropílico es altamente inflamable y sus vapores pesados quedan flotando unos centímetros por encima de la mesa de trabajo incluso cuando crees que ya se ha evaporado. Si pasas un soplete de gas o una pistola de calor muy caliente después de rociar alcohol, puedes provocar una llamarada instantánea sobre toda la bandeja o mesa.",
+        "Elige un método u otro para cada colada. Si usaste pistola de calor y queda una burbuja rebelde, espera al menos 15 minutos con ventilación antes de acercar cualquier spray, o viceversa: nunca enciendas llama tras rociar IPA."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "La llama de alcohol isopropílico es azul pálido y casi invisible bajo luz intensa. Nunca tengas el pulverizador abierto junto a sopletes o velas en el taller."
+      }
+    },
+    {
+      "id": "cuando-no-usar-alcohol",
+      "heading": "Cuándo NO debes usar alcohol isopropílico en resina",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sea rápido, el spray de alcohol tiene contraindicaciones claras en varios trabajos:",
+        "En resina UV antes de curar puede diluir los fotoiniciadores y dejar la superficie mate o pegajosa; en efecto océano o celdas con blanco, el alcohol abre agujeros no deseados en la tinta; y en días con humedad superior al 65%, la evaporación fría del alcohol condensa humedad del aire sobre la resina creando zonas opacas."
+      ],
+      "bullets": [
+        "No usar sobre resina UV líquida antes de meterla en la lámpara.",
+        "No usar en exceso sobre coladas transparentes tipo cristal (riesgo de ondas y velos).",
+        "No usar en cuartos húmedos sin deshumidificador."
+      ]
+    },
+    {
+      "id": "aplicacion-correcta-niebla-fina",
+      "heading": "Cómo aplicarlo correctamente sin arruinar el brillo espejo",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el atomizador de niebla fina a unos 30–35 cm por encima de la pieza, nunca apuntando en chorro directo. Realiza una o dos pulsaciones rápidas al aire por encima del molde para que las microgotas caigan por gravedad sobre la superficie.",
+        "Espera 10 segundos y observa: si quedan burbujas internas profundas, el alcohol no las alcanzará porque solo actúa en el primer milímetro superior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El alcohol isopropílico quita las burbujas que están en el fondo del molde?",
+      "answer": "No. El spray de alcohol solo rompe la tensión superficial en la cara expuesta al aire. Las burbujas atrapadas en el fondo o en esquinas profundas deben subirse primero con un palillo de silicona o reducirse atemperando la resina antes de verter."
+    },
+    {
+      "question": "¿Puedo usar alcohol isopropílico al 99% para limpiar herramientas con resina fresca?",
+      "answer": "Sí, es uno de los mejores usos seguros del IPA junto con las toallitas de taller: disuelve la resina epoxi y UV sin curar de espátulas, básculas y cabinas UV sin dañar tanto la silicona como la acetona pura."
+    },
+    {
+      "question": "¿Qué hago si eché demasiado alcohol y la superficie quedó opaca o pegajosa?",
+      "answer": "Si la capa superior curó con aspecto gomoso o velo blanco por exceso de alcohol, deja curar 48 horas, lija suavemente toda la superficie con grano 320–400 hasta eliminar el velo, limpia el polvo y aplica una nueva capa fina de sellado (flood coat)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-camaras-eliminar-burbujas-resina",
+    "mejores-pistolas-calor-resina-epoxi",
+    "resiners-airless-pro-eliminador-burbujas-analisis",
+    "mejores-camaras-vacio-bomba-desgasificar-resina"
+  ]
+}

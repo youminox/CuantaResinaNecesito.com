@@ -1,0 +1,199 @@
+{
+  "id": 282,
+  "slug": "resistencia-calor-resina-epoxi-temperatura-tg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cuánto Calor Aguanta la Resina Epoxi (Temperatura Tg)",
+  "metaDescription": "Explicación de la temperatura de transición vítrea (50–85 °C), marcas blancas por tazas hirviendo y por qué no sirve para hornos.",
+  "primaryKeyword": "cuanto calor aguanta la resina epoxi",
+  "secondaryKeywords": [
+    "cuanto calor aguanta la resina epoxi guia",
+    "cuanto calor aguanta la resina epoxi paso a paso",
+    "cuanto calor aguanta la resina epoxi trucos",
+    "errores cuanto calor aguanta la resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuanto calor aguanta la resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Heat Pro",
+    "TotalBoat TableTop"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina estándar: Tg 50–60 °C | Alta temp: Tg 80–120 °C",
+    "maxPourThickness": "Post-curado térmico eleva la Tg entre +10 °C y +15 °C",
+    "cureTime": "Esperar 7–14 días antes de apoyar objetos tibios/calientes",
+    "recommendedFor": "Posavasos, encimeras de cocina, bandejas de té y mesas de comedor",
+    "safetyAlert": "Nunca usar resina epoxi dentro de hornos, microondas, freidoras de aire ni como cenicero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una resina epoxi estándar de manualidades o recubrimiento soporta entre 50 °C y 60 °C de calor continuo antes de ablandarse; ese umbral se conoce como temperatura de transición vítrea (Tg). Las resinas formuladas para alta temperatura (como Heat Pro) alcanzan entre 80 °C y 120 °C tras un curado completo o post-curado térmico, resistiendo tazas hirviendo sin marcarse, pero ninguna resina epoxi sirve para hornos o sartenes directas.",
+  "comparisonTable": {
+    "caption": "Temperatura de transición vítrea (Tg) según el tipo de resina epoxi",
+    "headers": [
+      "Tipo de resina epoxi",
+      "Tg típica (curado ambiente)",
+      "Qué aguanta sin marcarse",
+      "Qué la deforma o blanquea"
+    ],
+    "rows": [
+      [
+        "Resina 1:1 estándar (joyería/arte)",
+        "45–55 °C",
+        "Platos templados, manos, sol indirecto",
+        "Tazas de café recién hecho (80–90 °C), coche al sol en verano"
+      ],
+      [
+        "Resina TableTop / Encimeras",
+        "55–65 °C",
+        "Derrames puntuales calientes, agua del grifo",
+        "Ollas o sartenes calientes sin salvamanteles"
+      ],
+      [
+        "Epoxi Alta Temperatura (Heat Pro)",
+        "80–120 °C (con post-curado)",
+        "Tazas de té/café hirviendo en posavasos",
+        "Brasas de cigarrillo, sartenes a 200 °C, horno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Heat Pro",
+      "badge": "Alta Temperatura (Hasta 120 °C)",
+      "bestFor": "Posavasos para tazas hirviendo, encimeras cerca de fogones y piezas técnicas",
+      "mixRatio": "Según formato del fabricante (verificar etiqueta)",
+      "maxPour": "Capas finas y medias (1–2 cm)",
+      "cureTime": "24–48 h inicial / post-curado recomendado para máxima Tg",
+      "priceRange": "28–48 € / $32–$52",
+      "keySpecs": [
+        "Formulada con mayor densidad de reticulación para elevar la Tg",
+        "Resiste tazas calientes de hasta 95–120 °C sin dejar anillos blancos",
+        "Acabado transparente brillante apto para pigmentación con mica"
+      ],
+      "pros": [
+        "Evita que los posavasos se ablanden o se queden pegados a la base de la taza caliente",
+        "Excelente estabilidad dimensional en climas cálidos"
+      ],
+      "cons": [
+        "Alcanza su máxima resistencia térmica solo si se respetan los 7–10 días de curado o un post-curado suave"
+      ],
+      "analysis": "Cuando fabricas posavasos para vender, el mayor problema de las resinas económicas es que la base de una taza de café recién hecho (a unos 85 °C) supera su Tg de 50 °C, ablandando la superficie y dejando un anillo hundido permanente. Resin Pro Heat Pro está formulada específicamente para elevar esa barrera térmica, manteniendo la rigidez frente al calor doméstico cotidiano.",
+      "queryES": "Resin Pro Heat Pro resistente al calor",
+      "queryUS": "Resin Pro Heat Pro high temperature epoxy"
+    },
+    {
+      "name": "TotalBoat TableTop",
+      "badge": "Equilibrio Encimeras",
+      "bestFor": "Mesas de comedor y barras de bar donde se apoya vajilla templada",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "7 días para alcanzar su Tg nominal completa",
+      "priceRange": "55–95 € / $55–$95",
+      "keySpecs": [
+        "Dureza 82–85 Shore D con buena estabilidad térmica hasta ~58–60 °C",
+        "Autonivelación de alto brillo en tableros amplios",
+        "Certificada para contacto ocasional con alimentos tras curado"
+      ],
+      "pros": [
+        "Soporta platos calientes de uso normal y limpieza con agua caliente del grifo",
+        "Fácil aplicación en una sola capa autonivelante"
+      ],
+      "cons": [
+        "Sigue requiriendo salvamanteles para ollas, fuentes de horno o cafeteras italianas"
+      ],
+      "analysis": "TotalBoat TableTop ofrece una resistencia térmica superior a las resinas blandas de manualidades, suficiente para el día a día de una mesa de comedor. Aun así, conocer su límite físico alrededor de los 60 °C evita el error de apoyar una sartén recién salida del fuego.",
+      "queryES": "TotalBoat TableTop Epoxy",
+      "queryUS": "TotalBoat TableTop Epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-temperatura-tg",
+      "heading": "Qué es la temperatura de transición vítrea (Tg) y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del acero o el vidrio, la resina epoxi curada no se funde de golpe en un líquido a una temperatura fija: es un polímero termoestable. Cuando supera cierto umbral térmico llamado temperatura de transición vítrea (Tg), sus cadenas moleculares ganan movilidad y el material pasa de un estado rígido y vítreo a un estado gomoso y blando.",
+        "Lo interesante —y traicionero— de la Tg es que al enfriarse la pieza recupera su rigidez, pero conserva cualquier deformación o huella que haya sufrido mientras estaba caliente. Por ejemplo, un posavasos blando bajo una taza pesada quedará marcado con un anillo hundido para siempre."
+      ]
+    },
+    {
+      "id": "marcas-blancas-y-anillos-calor",
+      "heading": "Por qué salen marcas blancas con tazas hirviendo (y cómo arreglarlas)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando apoyas una taza a 85 °C sobre una resina estándar con Tg de 52 °C, ocurren dos fenómenos: la superficie se microdeforma por el peso y, si hay humedad condensada en la base de la taza, el vapor penetra ligeramente en la red polimérica relajada creando un velo blanquecino o empañado.",
+        "Si el daño es superficial, a veces se atenúa pasando aire tibio con pistola de calor a 20 cm durante unos segundos o lijando en húmedo con grano 1500–3000 y puliendo. Si la resina se hundió por completo, la única solución es lijar con grano 220 y verter una capa fina nueva."
+      ],
+      "callout": {
+        "label": "Posavasos en coche al sol",
+        "text": "El interior de un coche cerrado al sol en verano supera fácilmente los 65–70 °C. Si cuelgas llaveros o adornos de resina 1:1 estándar en el retrovisor, se doblarán o perderán su forma plana en una sola tarde."
+      }
+    },
+    {
+      "id": "como-aumentar-resistencia-termica",
+      "heading": "Cómo aumentar la resistencia al calor de tus piezas (Post-curado)",
+      "level": 2,
+      "paragraphs": [
+        "La resistencia térmica de una resina no es fija desde el día uno: depende directamente del grado de reticulación química alcanzado. Una pieza desmoldada a las 24 horas tiene una Tg mucho más baja (apenas 35–40 °C) que esa misma pieza tras 10 días de reposo.",
+        "Puedes exprimir entre 10 °C y 15 °C extra de resistencia térmica haciendo un post-curado controlado: una vez que la pieza lleve 48 horas sólida a temperatura ambiente, introdúcela en una caja térmica o estufa a 45–55 °C durante 4 a 6 horas (apoyada siempre sobre una superficie totalmente plana) y déjala enfriar lentamente dentro."
+      ],
+      "bullets": [
+        "No uses tintas al alcohol ni fragancias en exceso en posavasos: los disolventes actúan como plastificantes y reducen la Tg entre 5 °C y 10 °C.",
+        "Asegura una proporción de mezcla exacta al gramo; el exceso de endurecedor deja la matriz blanda al calor."
+      ]
+    },
+    {
+      "id": "por-que-no-sirve-para-hornos-ni-ceniceros",
+      "heading": "Por qué la resina epoxi NO sirve para hornos, freidoras ni ceniceros",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las resinas epoxi técnicas de alta temperatura empiezan a carbonizarse, amarillear y liberar humos irritantes por encima de los 150–180 °C. Nunca utilices resina epoxi para reparar bandejas de horno, recubrir el interior de microondas o fabricar ceniceros sin un inserto metálico o de vidrio.",
+        "Si apagas un cigarrillo (cuya brasa supera los 400–600 °C) directamente sobre resina epoxi, quemará el polímero dejando una marca negra permanente y desprendiendo gases tóxicos."
+      ]
+    },
+    {
+      "id": "alternativas-para-encimeras-y-posavasos",
+      "heading": "Alternativas si necesitas máxima protección térmica en cocina",
+      "level": 2,
+      "paragraphs": [
+        "Si diseñas encimeras de cocina con porcelanato líquido o barras de café, combina una resina base de buena dureza con un topcoat de poliuretano alifático de alta resistencia química y térmica, y educa al usuario final para que use salvamanteles de corcho o silicona bajo sartenes y cafeteras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué resina elegir según el nivel de calor que soportará tu pieza",
+    "paragraphs": [
+      "Para joyería, cuadros y decoración interior sin contacto térmico, cualquier resina 1:1 estándar de calidad funciona sin problemas. Si fabricas posavasos, bandejas de desayuno o piezas expuestas a tazas de té y café, da el salto a una resina formulada para alta temperatura (Tg > 80 °C) como Resin Pro Heat Pro y respeta al menos 7 a 10 días de curado antes de estrenarlas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una taza de café hirviendo sobre un posavasos de resina epoxi?",
+      "answer": "Solo si está fabricado con una resina de alta resistencia térmica (Tg superior a 80–90 °C) y completamente curado durante al menos 7–10 días. En resinas 1:1 normales de manualidades, una taza muy caliente puede ablandar la superficie y dejar un anillo marcado."
+    },
+    {
+      "question": "¿Qué temperatura máxima aguanta una encimera de cocina de resina epoxi?",
+      "answer": "La mayoría de resinas para encimeras soportan entre 55 °C y 65 °C de forma continua y salpicaduras breves algo más calientes, pero nunca debes apoyar directamente ollas, sartenes ni bandejas recién salidas del horno."
+    },
+    {
+      "question": "¿El sol directo puede derretir la resina epoxi?",
+      "answer": "No la derrite en líquido, pero si la pieza alcanza más de 50–60 °C al sol directo (por ejemplo dentro de un coche en verano), superará su temperatura de transición vítrea, se volverá flexible y se doblará por su propio peso."
+    }
+  ],
+  "relatedSlugs": [
+    "nazza-resina-epoxi-cristal-analisis",
+    "nazza-resina-epoxi-alto-espesor-analisis",
+    "como-aplicar-resina-epoxi-sobre-baldosas-azulejos",
+    "dipoxy-2k-700-analisis"
+  ]
+}

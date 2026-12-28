@@ -1,0 +1,204 @@
+{
+  "id": 144,
+  "slug": "cuando-desmoldar-resina-epoxi-sin-deformar-pieza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cuándo Desmoldar la Resina Epoxi sin Dejar Huellas",
+  "metaDescription": "Diferencia entre desmolde temprano en bandejas moldeables (12–16 h) y desmolde rígido completo (24–72 h) según espesor.",
+  "primaryKeyword": "cuando desmoldar resina epoxi",
+  "secondaryKeywords": [
+    "cuando desmoldar resina epoxi guia",
+    "cuando desmoldar resina epoxi paso a paso",
+    "cuando desmoldar resina epoxi trucos",
+    "errores cuando desmoldar resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuando desmoldar resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Let's Resin Fast Cure"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Según ficha (1:1 / 2:1 / Deep Pour)",
+    "maxPourThickness": "A menor espesor, mayor tiempo de curado",
+    "cureTime": "12–16 h moldeable / 24–72 h rígido",
+    "recommendedFor": "Posavasos, bandejas curvas, joyería y bloques profundos",
+    "safetyAlert": "Usar guantes de nitrilo si se manipula en fase temprana semi-curada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En resinas epoxi estándar (1:1 o 2:1) a 22 °C, debes esperar 24 horas para desmoldar piezas rígidas planas sin dejar huellas dactilares ni combar los bordes, y hasta 48–72 horas en piezas finas de joyería o resinas lentas Deep Pour. Solo se recomienda un desmolde temprano (12–16 h) cuando quieres dar forma curva a una bandeja flexible sobre un cuenco.",
+  "comparisonTable": {
+    "caption": "Tiempos orientativos de desmolde seguro a 22 °C según tipo de resina y espesor",
+    "headers": [
+      "Tipo de resina",
+      "Espesor de la pieza",
+      "Desmolde moldeable (con cuidado)",
+      "Desmolde rígido sin huellas",
+      "Curado mecánico total (lijado)"
+    ],
+    "rows": [
+      [
+        "Fast Cure (Curado Rápido)",
+        "4 – 10 mm",
+        "3 – 4 horas",
+        "6 – 8 horas",
+        "24 – 48 horas"
+      ],
+      [
+        "Estándar 1:1 o 2:1 (Artística)",
+        "5 – 15 mm (posavasos/bandejas)",
+        "12 – 16 horas",
+        "24 horas",
+        "72 horas – 7 días"
+      ],
+      [
+        "Estándar 1:1 o 2:1 (Muy fina)",
+        "1 – 3 mm (marcapáginas/joyería)",
+        "No recomendable",
+        "36 – 48 horas",
+        "7 días"
+      ],
+      [
+        "Deep Pour (Colada Profunda)",
+        "25 – 60 mm (bloques/mesas)",
+        "No aplica",
+        "48 – 72 horas",
+        "7 – 14 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente Clásica (100:60)",
+      "badge": "Estándar Versátil",
+      "bestFor": "Bandejas moldeables, posavasos y piezas decorativas de espesor medio",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 1,5 cm por capa",
+      "cureTime": "24 h desmolde rígido / 14 h fase moldeable",
+      "priceRange": "22–36 € / $24–$38",
+      "keySpecs": [
+        "Ventana de desmolde predecible entre 20 y 24 °C",
+        "Alta dureza Shore D (>80) tras curado completo",
+        "Excelente brillo espejo al salir de silicona platino"
+      ],
+      "pros": [
+        "Permite calcular con precisión el punto flexible a las 14 horas para curvar bandejas",
+        "No se raya con facilidad si esperas las 24 horas completas"
+      ],
+      "cons": [
+        "En invierno por debajo de 18 °C puede necesitar 36 horas para salir rígida"
+      ],
+      "analysis": "Conocer la curva de endurecimiento de tu resina evita arruinar piezas por impaciencia. Resin Pro Transparente ofrece una transición muy gradual entre el estado gel pegajoso y la rigidez vítrea, lo que facilita tanto el desmolde plano a las 24 horas como el moldeado manual de bordes ondulados alrededor de las 14 horas en taller templado.",
+      "queryES": "resin pro resina epoxi transparente 100 60",
+      "queryUS": "epoxy resin clear casting 24 hour cure"
+    },
+    {
+      "name": "Let's Resin Fast Cure (Curado Rápido 4–8 Horas)",
+      "badge": "Desmolde Exprés",
+      "bestFor": "Quien necesita desmoldar el mismo día sin deformaciones ni esperas de 24 h",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "Capas de hasta 1 cm",
+      "cureTime": "Desmolde rígido en 4–8 horas",
+      "priceRange": "26–38 € / $25–$36",
+      "keySpecs": [
+        "Fórmula acelerada para producción rápida de moldes pequeños",
+        "Alcanza dureza manipulada en menos de media jornada",
+        "Baja viscosidad inicial"
+      ],
+      "pros": [
+        "Ahorra un día entero por ciclo en moldes de silicona únicos",
+        "Reduce el tiempo en que puede caer polvo ambiental sobre la pieza"
+      ],
+      "cons": [
+        "Tiempo de trabajo muy corto (15–20 min); no apta para proyectos lentos ni coladas gruesas"
+      ],
+      "analysis": "Si tu problema es la ansiedad por desmoldar antes de tiempo y terminas dejando huellas en tus posavasos, cambiar a una fórmula Fast Cure como la de Let's Resin resuelve el problema de raíz. Al completar la reticulación principal en 4 a 8 horas, puedes sacar la pieza rígida esa misma tarde sin riesgo de combarla.",
+      "queryES": "lets resin fast cure resina epoxi rapida",
+      "queryUS": "lets resin fast cure epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-espesor-cambia-tiempo-curado",
+      "heading": "La paradoja del espesor: por qué lo fino tarda más en endurecer",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes piensan que un marcapáginas de 2 mm secará antes que un pisapapeles de 20 mm, pero con la resina epoxi ocurre exactamente lo contrario. El curado es una reacción exotérmica que se autoalimenta con su propio calor: cuanto mayor es la masa concentrada en el molde, más calor retiene y más rápido polimeriza.",
+        "En una pieza muy fina (1 a 3 mm), todo el calor de la reacción se disipa al aire y hacia el molde en cuestión de minutos. Por eso, aunque hayas vertido el sobrante en un vasito que ya está duro como una piedra a las 12 horas, la pieza fina del molde puede seguir blanda como la goma hasta pasadas 36 o 48 horas."
+      ],
+      "bullets": [
+        "Prueba del vaso sobrante: nunca te fíes del resto grueso del vaso para decidir si el molde fino está listo.",
+        "Temperatura ambiente: cada 5 °C que baja el taller por debajo de 20 °C puede duplicar el tiempo de desmolde.",
+        "Colorantes líquidos: un exceso de tintes al alcohol o acrílicos blandos retrasa el endurecimiento final."
+      ]
+    },
+    {
+      "id": "prueba-tacto-antes-de-desmoldar",
+      "heading": "Cómo hacer la prueba de la uña sin estropear la cara vista",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar de las paredes del molde de silicona, comprueba siempre la dureza en la cara trasera (la que queda arriba abierta al aire) o en un borde oculto, nunca en el centro brillante. Ponte un guante de nitrilo limpio y presiona suavemente con la yema o el lateral de la uña en un rincón.",
+        "Si la uña deja una marca permanente o notas tacto pegajoso, cierra y espera al menos 6 a 12 horas más. La pieza está lista para desmoldar en plano cuando la superficie suena seca al darle un toque suave y no cede bajo presión moderada."
+      ],
+      "callout": {
+        "label": "Rescate de Pieza Doblada",
+        "text": "Si desmoldaste antes de tiempo y la bandeja o marcapáginas se combó al sacarlo, colócalo sobre una superficie totalmente plana (cristal o melamina), aplícale aire tibio suave con secador durante 20 segundos y ponle un libro plano encima hasta que enfríe."
+      }
+    },
+    {
+      "id": "desmolde-temprano-bandejas-curvas",
+      "heading": "Desmolde temprano intencionado (12–16 h) para dar forma a bandejas",
+      "level": 2,
+      "paragraphs": [
+        "Existe una única excepción técnica en la que conviene desmoldar antes del endurecimiento total: cuando fabricas bandejas con bordes elevados, cuencos o portavelas orgánicos a partir de un molde plano. A las 12–16 horas (en resinas estándar a 22 °C), la pieza ya no mancha ni se pega al dedo, pero conserva flexibilidad termoplástica.",
+        "En ese punto exacto puedes sacarla con guantes, apoyarla sobre un bol invertido o moldear las ondas de los bordes con las manos y dejarla curar otras 24 horas en esa postura hasta que quede rígida para siempre."
+      ]
+    },
+    {
+      "id": "errores-que-dejan-huellas-permanentes",
+      "heading": "Errores habituales que arruinan la pieza al desmoldar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es desmoldar a las 16 horas con las manos desnudas y apoyar la pieza sobre un mantel de tela o papel de cocina mientras termina de secar. El peso propio de la resina semiblanda grabará la textura del mantel en toda la base, además de dejar huellas dactilares imborrables en los cantos.",
+        "Si desmoldas una pieza ligeramente flexible, apóyala siempre sobre un tapete liso de silicona o lámina antiadherente en un estante nivelado, y no la sometas a lijado ni pulido hasta que haya cumplido entre 3 y 7 días de curado químico completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo organizar tus tiempos de desmolde según tu ritmo de taller",
+    "paragraphs": [
+      "Si trabajas en un taller frío en invierno (15–18 °C), una resina estándar de 24 horas puede tardar 40 horas en alcanzar dureza suficiente para salir del molde sin deformarse. En lugar de forzar el desmolde, usa una esterilla térmica bajo el molde o pasa a una fórmula Fast Cure para piezas pequeñas.",
+      "Para piezas que van a recibir peso o calor (posavasos para tazas calientes o bandejas con asas atornilladas), respeta siempre los 7 días de curado completo antes de estrenarlas, aunque hayan salido del molde perfectamente rígidas a las 24 horas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter el molde de silicona en la nevera o congelador para desmoldar más rápido?",
+      "answer": "No para acelerar el curado químico: el frío extremo detiene la reacción de polimerización. Solo se utiliza el enfriamiento breve (15–20 minutos) sobre piezas ya completamente curadas que se hayan quedado ligeramente atascadas, para que la resina se contraiga un poco y salga mejor."
+    },
+    {
+      "question": "¿Qué hago si desmoldé demasiado pronto y la pieza tiene huellas de dedos?",
+      "answer": "Espera 48 horas a que endurezca por completo. Después lija suavemente la zona marcada con lija al agua de grano 600, 1000 y 2000 hasta borrar la huella, y aplica una capa fina de recubrimiento (doming) o pule con pasta abrasiva."
+    },
+    {
+      "question": "¿Por qué después de 48 horas mi pieza sigue blanda como la silicona?",
+      "answer": "Si han pasado 48 horas a más de 20 °C y sigue blanda, el problema no es falta de tiempo sino un fallo de mezcla: proporción A:B incorrecta, batido insuficiente en las paredes del vaso o exceso de pigmento líquido que inhibió el curado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-moldes-silicona-resina-epoxi",
+    "moldes-silicona-profundos-encapsular-flores",
+    "smooth-on-mold-star-15-silicona-moldes-analisis",
+    "mejores-siliconas-liquidas-hacer-moldes-resina"
+  ]
+}

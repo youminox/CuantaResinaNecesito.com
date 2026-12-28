@@ -1,0 +1,227 @@
+{
+  "id": 46,
+  "slug": "por-que-se-pega-la-resina-al-molde-silicona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Por Qué Se Pega la Resina al Molde de Silicona (Fusión)",
+  "metaDescription": "La causa #1 que destruye moldes nuevos: quemar la superficie con soplete o sobrecalentamiento exotérmico que funde el silicio.",
+  "primaryKeyword": "resina pegada al molde de silicona",
+  "secondaryKeywords": [
+    "resina pegada al molde de silicona guia",
+    "resina pegada al molde de silicona paso a paso",
+    "resina pegada al molde de silicona trucos",
+    "errores resina pegada al molde de silicona"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina pegada al molde de silicona\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Smooth-On Ease Release 200",
+    "Wagner Furno 300"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Temperatura límite de silicona platino: 200–220 °C",
+    "maxPourThickness": "Respetar grosor máximo del fabricante (1 a 5 cm)",
+    "cureTime": "Desmoldar solo tras curado completo (24–72 h)",
+    "recommendedFor": "Moldes de silicona platino para joyería, posavasos y mesas",
+    "safetyAlert": "No usar soplete de llama directa sobre silicona; usar pistola de calor a >15 cm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1736,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resina epoxi se pega a un molde de silicona principalmente por fusión térmica: al acercar demasiado un soplete de butano o sufrir un pico exotérmico por verter más espesor del permitido, la silicona supera los 220 °C y se suelda químicamente al epoxi. También ocurre por mezcla mal pesada que deja resina blanda o por envejecimiento del molde.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el tipo de adherencia entre resina y molde",
+    "headers": [
+      "Síntoma al intentar desmoldar",
+      "Causa raíz más probable",
+      "¿Se puede salvar el molde?",
+      "Prevención técnica en taller"
+    ],
+    "rows": [
+      [
+        "La silicona se arranca en trozos pegados a la pieza",
+        "Fusión térmica por soplete de llama o pico exotérmico >200 °C",
+        "No, la zona fundida queda rasgada de forma irreversible",
+        "Usar pistola de calor eléctrica en pasadas rápidas o cámara de vacío"
+      ],
+      [
+        "Resina pegajosa o gomosa adherida a las paredes",
+        "Error en proporción A:B o mezcla incompleta en los bordes del vaso",
+        "Sí, retirando restos con cinta y limpiando con agua tibia y jabón",
+        "Pesar con báscula gramera (0,1 g) y aplicar técnica de doble vaso"
+      ],
+      [
+        "Bordes difíciles de despegar en molde antiguo y opaco",
+        "Pérdida de aceites siliconados y microabrasión tras 20+ coladas",
+        "Parcialmente usando desmoldante en aerosol",
+        "Aplicar Ease Release 200 antes de colar y lubricar con agua jabonosa al sacar"
+      ],
+      [
+        "Adherencia en moldes con geometría compleja o aristas vivas",
+        "Tensión mecánica en socavados o desmolde prematuro antes de 24 h",
+        "Sí, si se libera primero el perímetro con aire o agua tibia",
+        "Esperar dureza Shore D >75 antes de forzar la silicona"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On Ease Release 200",
+      "badge": "Desmoldante Profesional",
+      "bestFor": "Proteger moldes de silicona en coladas profundas o con geometrías complejas",
+      "mixRatio": "Aplicación directa en aerosol (capa fina y uniforme)",
+      "maxPour": "Compatible con epoxi, poliuretano y poliéster",
+      "cureTime": "Secado al aire en 5 minutos antes de verter la resina",
+      "priceRange": "22–28 € / $20–$26",
+      "keySpecs": [
+        "Spray desmoldante libre de siliconas reactivas agresivas",
+        "Evita la microadherencia en moldes con más de 15 usos",
+        "No altera el brillo espejo si se aplica a 25 cm de distancia"
+      ],
+      "pros": [
+        "Alarga la vida útil del molde de silicona reduciendo el desgarro al desmoldar",
+        "Permite sacar piezas con aristas finas o letras pequeñas sin arrancar silicona"
+      ],
+      "cons": [
+        "Si se aplica en exceso a poca distancia puede dejar ligeras marcas de rocío en la cara vista",
+        "Requiere ventilación adecuada durante la pulverización"
+      ],
+      "analysis": "Ease Release 200 es el estándar de taller cuando trabajas con moldes de silicona caros, moldes profundos para encapsulados florales o piezas que ya superan la quincena de coladas. Su película seca crea una barrera microscópica que impide que los radicales libres del epoxi en reacción se anclen en los microporos de la silicona fatigada. Aplicado en dos pasadas cruzadas a 25 cm y dejando evaporar el solvente cinco minutos, reduce drásticamente la fuerza necesaria para despegar paredes verticales.",
+      "queryES": "Smooth On Ease Release 200 desmoldante silicona",
+      "queryUS": "Smooth On Ease Release 200 mold release spray"
+    },
+    {
+      "name": "Wagner Furno 300",
+      "badge": "Alternativa Segura al Soplete",
+      "bestFor": "Eliminar burbujas superficiales sin quemar ni fundir moldes de silicona",
+      "mixRatio": "2 niveles de temperatura (400 °C y 575 °C)",
+      "maxPour": "Uso superficial en pasadas rápidas a 15–20 cm",
+      "cureTime": "Desgasificación superficial inmediata en 10–15 segundos",
+      "priceRange": "28–36 € / $28–$35",
+      "keySpecs": [
+        "Flujo de aire caliente sin llama abierta (cero riesgo de ignición del molde)",
+        "Control estable de temperatura en dos etapas",
+        "Soporte trasero integrado para apoyar en vertical sobre la mesa"
+      ],
+      "pros": [
+        "Elimina el 95 % de las quemaduras accidentales en bordes de moldes de silicona",
+        "Sirve tanto para romper burbujas como para mover pigmentos en posavasos"
+      ],
+      "cons": [
+        "El caudal de aire puede desplazar pigmentos ligeros si se acerca demasiado",
+        "Menos eficaz que una cámara de vacío para burbujas atrapadas en el fondo"
+      ],
+      "analysis": "Sustituir el soplete de cocina o de fontanero por una pistola de calor como la Wagner Furno 300 es la medida más rentable para dejar de arruinar moldes. Un soplete de butano supera los 1.200 °C en la punta de la llama y carboniza la silicona en menos de un segundo. La Furno 300 trabaja con aire convectivo mucho más fácil de dosificar: manteniendo la boquilla a 15 cm en movimiento constante en modo bajo (400 °C), reduce la viscosidad superficial del epoxi para que las burbujas rompan sin recalentar las paredes del molde.",
+      "queryES": "Wagner Furno 300 pistola de calor",
+      "queryUS": "Wagner Furno 300 heat gun"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fusion-termica-soplete-silicona",
+      "heading": "1. Fusión térmica por soplete: el error que destruye moldes nuevos",
+      "level": 2,
+      "paragraphs": [
+        "La silicona de platino utilizada en la mayoría de moldes para resina resiste de forma continua entre 200 °C y 220 °C. Cuando acercas la llama azul de un soplete de cocina (que oscila entre 1.100 °C y 1.400 °C) al borde del molde para reventar burbujas, la superficie de la silicona se degrada instantáneamente, pierde su energía superficial antiadherente y se funde con los monómeros epóxicos líquidos.",
+        "Al enfriar y curar la resina, ambos materiales quedan soldados a nivel molecular. Cuando intentas desmoldar, no se despega la pieza: se arranca un trozo de silicona del propio molde, dejando un cráter blanco y rugoso imposible de reparar."
+      ],
+      "bullets": [
+        "Sustituye el soplete por pistola de calor eléctrica en modo suave a 15–20 cm de distancia.",
+        "Para piezas muy pequeñas o joyería, usa alcohol isopropílico en spray fino (bruma a 30 cm, nunca charco) para romper tensión superficial sin calor.",
+        "Si necesitas cero burbujas internas en moldes profundos, desgasifica el vaso en cámara de vacío antes de verter."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Si ves que la silicona del borde cambia a un tono blanquecino o desprende olor acre al pasar calor, ya se ha quemado: no vuelvas a pasar la fuente térmica por esa zona."
+      }
+    },
+    {
+      "id": "pico-exotermico-sobrecalentamiento",
+      "heading": "2. Sobrecalentamiento exotérmico al verter demasiado grosor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no uses soplete, la propia reacción química entre la resina (A) y el endurecedor (B) es exotérmica: libera calor. Si viertes 3 cm de una resina rápida diseñada para capas máximas de 1 cm (como muchas resinas 1:1 de recubrimiento), la masa acumulada no disipa el calor a tiempo.",
+        "El núcleo de la colada puede dispararse por encima de los 160–200 °C en pocos minutos, hirviendo la mezcla, amarilleando la pieza y soldando literalmente la resina a las paredes del molde. Además, el choque térmico contrae la silicona y acelera su fatiga prematura."
+      ],
+      "bullets": [
+        "Verifica siempre el grosor máximo por capa en la ficha técnica (1:1 de arte suele ser 0,5–1,5 cm; colada profunda 2:1 o 100:40 llega a 5–10 cm).",
+        "En moldes grandes, coloca el molde sobre una superficie conductora (bandeja metálica o mármol) y nunca sobre madera o espuma aislante que retienen el calor.",
+        "Trabaja en un taller a 20–23 °C; por encima de 28 °C la velocidad exotérmica se duplica."
+      ]
+    },
+    {
+      "id": "mezcla-incorrecta-resina-blanda",
+      "heading": "3. Mezcla mal pesada o incompleta que deja zonas pegajosas",
+      "level": 2,
+      "paragraphs": [
+        "Otra causa frecuente de adherencia ocurre cuando parte de la resina no polimeriza por completo. Si pesaste a ojo, confundiste proporción en volumen con proporción en peso, o no rascaste bien las paredes y el fondo del vaso, quedarán vetas de componente A sin reaccionar.",
+        "Esa resina sin curar actúa como un adhesivo viscoso dentro del molde. Al intentar sacarla, mancha la silicona y se queda adherida en las esquinas. Si fuerzas la extracción antes de tiempo, puedes deformar o rasgar el molde."
+      ],
+      "bullets": [
+        "Usa siempre báscula gramera con resolución de 0,1 g y aplica la técnica de doble vaso (mezclar 3 minutos, trasvasar a un segundo vaso limpio y remover 1 minuto más).",
+        "Espera al menos 24 horas en resinas rápidas y 48–72 horas en resinas de colada profunda antes de desmoldar."
+      ]
+    },
+    {
+      "id": "envejecimiento-y-socavados",
+      "heading": "4. Fatiga de la silicona y moldes con geometrías complejas",
+      "level": 2,
+      "paragraphs": [
+        "Con el uso repetido, los solventes suaves y el propio calor de curado van agotando los aceites internos de la silicona. La superficie pasa de brillante a mate y microscópicamente porosa, aumentando la fricción mecánica en cada colada.",
+        "En moldes nuevos pero con muchos recovecos (letras, geodas con dientes pronunciados, figuras 3D), la resina se enclava mecánicamente si tiras de ella en seco."
+      ],
+      "bullets": [
+        "Aplica una capa ligera de desmoldante Smooth-On Ease Release 200 antes de colar en moldes viejos o con detalles finos.",
+        "Para desmoldar una pieza atascada sin romper el molde, sumérgelo en agua tibia (35–40 °C) con unas gotas de lavavajillas líquido y ve separando los bordes poco a poco para que entre agua jabonosa entre la silicona y el epoxi."
+      ]
+    },
+    {
+      "id": "como-salvar-molde-con-resina-pegada",
+      "heading": "5. ¿Se puede rescatar un molde con resina pegada?",
+      "level": 2,
+      "paragraphs": [
+        "Depende del origen del fallo. Si la resina quedó pegada por falta de curado, mete el molde en el congelador durante 30 minutos: el frío vuelve quebradiza la resina semicurada y contrae ligeramente ambos materiales en distinta proporción, facilitando el despegue. Luego lava con agua tibia y jabón neutro.",
+        "En cambio, si hubo fusión térmica por soplete o pico exotérmico y la silicona se desgarró, el daño es permanente. Lijar la silicona no devuelve el brillo espejo, así que conviene reservar ese molde únicamente para pruebas de color o piezas que luego vayas a recubrir con una capa final brillante (doming)."
+      ],
+      "bullets": [
+        "Nunca uses cuchillas metálicas, espátulas afiladas ni acetona para rascar restos pegados.",
+        "Retira las escamas sueltas usando cinta de embalar transparente de buena adherencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en el taller para evitar que se pegue la resina",
+    "paragraphs": [
+      "Prevenir la fusión de un molde cuesta mucho menos que reponer juegos completos de silicona de platino. La combinación básica de seguridad consiste en sustituir cualquier llama abierta por una pistola de calor eléctrica de dos temperaturas y tener a mano un spray desmoldante específico como Ease Release 200 para moldes con más de 15 coladas o geometrías cerradas.",
+      "Complementa ambos con una báscula digital de 0,1 g para asegurar la estequiometría exacta de la mezcla y un termómetro infrarrojo si realizas mesas río o bloques gruesos, de modo que detectes a tiempo si el molde supera los 65–70 °C durante el curado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la vaselina o el aceite de cocina como desmoldante para resina epoxi?",
+      "answer": "No es recomendable. La vaselina y los aceites vegetales dejan una película grasa irregular que arruina el acabado espejo, genera hoyos u ojos de pez en la superficie de la resina y atrae polvo. Usa siempre un desmoldante formulado para resinas termoestables como Ease Release 200 o agua jabonosa únicamente en el momento de desmoldar."
+    },
+    {
+      "question": "¿Por qué se me pegó la resina al molde si no usé soplete?",
+      "answer": "Si no usaste llama, las dos causas habituales son haber superado el grosor máximo recomendado (provocando un pico exotérmico que recalentó la silicona por dentro) o haber mezclado mal la proporción A:B, dejando zonas pegajosas. Revisa también si el molde ya superó los 25–30 usos y ha perdido su brillo interno."
+    },
+    {
+      "question": "¿Puedo usar acetona o alcohol para despegar resina pegada en silicona?",
+      "answer": "No uses acetona ni disolventes fuertes porque resecan, hinchan y agrietan la silicona irreversiblemente. Para despegar una pieza difícil, utiliza agua tibia con jabón neutro para lubricar el perímetro o congela el molde 20–30 minutos si la resina quedó blanda por un error de mezcla."
+    }
+  ],
+  "relatedSlugs": [
+    "como-limpiar-y-cuidar-moldes-silicona-resina",
+    "cuantos-usos-dura-un-molde-de-silicona-en-resina",
+    "mejores-moldes-silicona-resina-epoxi",
+    "moldes-silicona-profundos-encapsular-flores"
+  ]
+}

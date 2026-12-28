@@ -1,0 +1,205 @@
+{
+  "id": 190,
+  "slug": "como-reparar-burbujas-atrapadas-en-resina-ya-curada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Cómo Reparar Burbujas en una Pieza de Resina Ya Curada",
+  "metaDescription": "Técnica del micro-taladrado limpio, rellenado con resina cristalina o UV y re-pulido invisible para salvar piezas terminadas.",
+  "primaryKeyword": "reparar burbujas resina ya curada",
+  "secondaryKeywords": [
+    "reparar burbujas resina ya curada guia",
+    "reparar burbujas resina ya curada paso a paso",
+    "reparar burbujas resina ya curada trucos",
+    "errores reparar burbujas resina ya curada"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"reparar burbujas resina ya curada\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Dremel Stylo+",
+    "Let's Resin UV"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina epoxi fluida o Resina UV transparente para micro-relleno",
+    "maxPourThickness": "Reparación puntual de cráteres y cavidades de 0.5 a 8 mm",
+    "cureTime": "2 min (UV) o 24 h (epoxi) antes de lijar al agua y pulir",
+    "recommendedFor": "Salvar mesas río, dados, pirámides, posavasos y colgantes ya desmoldados",
+    "safetyAlert": "Usar gafas de seguridad y mascarilla P3/P100 al taladrar o fresar resina curada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1441,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí es posible salvar una pieza de resina ya curada con burbujas atrapadas. Si la burbuja está abierta en la superficie o a menos de 3 mm de profundidad, ábrela con una broca fina o fresa cónica, limpia el polvo blanco con alcohol isopropílico, rellena la cavidad desde el fondo con una aguja o palillo usando la misma resina (o resina UV), cura y lija al agua de grano 800 a 3000 antes de pulir.",
+  "comparisonTable": {
+    "caption": "Método de reparación recomendado según la ubicación de la burbuja",
+    "headers": [
+      "Tipo de defecto",
+      "Herramienta de apertura",
+      "Material de relleno",
+      "Acabado final",
+      "Visibilidad tras reparar"
+    ],
+    "rows": [
+      [
+        "Cráter superficial / ojo de pez",
+        "Lija 400 o bisturí para limpiar bordes",
+        "Misma resina epoxi o capa domo",
+        "Flood coat o pulido",
+        "Invisibilidad 99 %"
+      ],
+      [
+        "Burbuja en esquina o arista",
+        "Lima fina o fresa diamante 1 mm",
+        "Resina UV transparente (capas finas)",
+        "Lija 800–3000 + PlastX",
+        "Invisibilidad 95–98 %"
+      ],
+      [
+        "Burbuja interna a 1–3 mm de superficie",
+        "Broca de 1–1.5 mm + avellanado suave",
+        "Misma resina epoxi con jeringuilla",
+        "Lija al agua + pulimento",
+        "Apenas perceptible según ángulo"
+      ],
+      [
+        "Burbuja grande a > 1 cm de profundidad",
+        "Fresa de carburo en taladro",
+        "Epoxi fluida en 2 tiempos",
+        "Capa final niveladora",
+        "Puede verse ligera refracción si cambia la resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dremel Stylo+ (Herramienta Rotativa de Precisión)",
+      "badge": "Precisión Quirúrgica",
+      "bestFor": "Abrir burbujas internas con brocas finas de 0.8–1.5 mm y fresas de diamante sin romper la pieza",
+      "mixRatio": "Velocidad variable 5,000 a 22,000 RPM con agarre tipo lápiz",
+      "maxPour": "Compatible con vástagos de 0.8 a 3.2 mm",
+      "cureTime": "Trabajo limpio a bajas revoluciones para no fundir el epoxi",
+      "priceRange": "55–75 € / $50–$68",
+      "keySpecs": [
+        "Diseño ergonómico ultrafino que se sujeta como un bolígrafo",
+        "Control de velocidad desde 5,000 RPM para evitar derretir la resina al fresar",
+        "Incluye juego de accesorios para grabado, fresado y pulido puntual"
+      ],
+      "pros": [
+        "Control milimétrico sobre piezas pequeñas como dados, colgantes y esquinas de posavasos",
+        "Muy ligera y silenciosa comparada con un taladro convencional"
+      ],
+      "cons": [
+        "No tiene par suficiente para desbastar grandes áreas de una mesa río",
+        "Las fresas de diamante finas requieren trabajar despacio sin forzar"
+      ],
+      "analysis": "Intentar abrir una burbuja de 2 milímetros en un dado de rol o un colgante botánico usando un taladro inalámbrico grande suele acabar en grietas o deslizamientos que rayan toda la cara buena. La Dremel Stylo+ ofrece un agarre tipo estilográfica que permite apoyar la muñeca sobre la mesa y entrar justo en el centro de la burbuja con una broca de 1 mm o una fresa de bola diamantada. Su baja velocidad inicial evita que el calor de la broca funda el plástico alrededor del orificio, dejando paredes limpias listas para recibir el relleno.",
+      "queryES": "Dremel Stylo+ minitorno precision",
+      "queryUS": "Dremel Stylo+ Versatile Craft Tool"
+    },
+    {
+      "name": "Let's Resin Resina UV Transparente",
+      "badge": "Relleno Rápido",
+      "bestFor": "Reparar cráteres superficiales y esquinas rotas en minutos sin tener que mezclar epoxi 2K",
+      "mixRatio": "Monocomponente lista para usar con boquilla dosificadora fina",
+      "maxPour": "Rellenos de 1 a 2 mm por aplicación",
+      "cureTime": "60–120 segundos bajo lámpara UV 365–405 nm",
+      "priceRange": "14–22 € / $13–$20",
+      "keySpecs": [
+        "Alta transparencia óptica y baja contracción tras el curado",
+        "Boquilla de precisión ideal para depositar una gota dentro de un micro-agujero",
+        "Sin necesidad de pesar gramos ni esperar 24 horas para lijar"
+      ],
+      "pros": [
+        "Permite reparar una arista defectuosa y pulirla en menos de 10 minutos",
+        "Se integra muy bien sobre epoxi transparente lijado"
+      ],
+      "cons": [
+        "En rellenos profundos de más de 4 mm en piezas cristalinas se nota un ligero cambio de índice de refracción respecto al epoxi 2K",
+        "Requiere lámpara UV de al menos 36W para quedar completamente seca y pulible"
+      ],
+      "analysis": "Cuando estás a punto de entregar un pedido de llaveros o posavasos y descubres una pequeña burbuja abierta en un borde, mezclar 5 gramos de resina epoxi y esperar 24 horas retrasa todo el taller. Tener a mano un bote de resina UV cristalina de calidad como Let's Resin permite rellenar el hueco al instante, curar 90 segundos bajo lámpara y pasar directamente al lijado al agua con grano 1000–3000 y pulimento.",
+      "queryES": "Lets Resin resina UV transparente",
+      "queryUS": "Lets Resin UV Resin Crystal Clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-epoxi-vs-uv-al-reparar",
+      "heading": "El secreto de la invisibilidad: índice de refracción y elección de resina",
+      "level": 2,
+      "paragraphs": [
+        "Para que una reparación desaparezca por completo a la vista, la luz debe atravesar la pieza original y el parche sin desviarse. Cada fórmula química tiene un índice de refracción ligeramente distinto. Si rellenas un agujero profundo en medio de una mesa río transparente hecha con Epodex usando resina UV acrílica, la luz reflejará un contorno fantasma parecido a una lente.",
+        "Por ello, aplica esta regla sencilla: para defectos en bordes, esquinas o cavidades muy superficiales (< 2 mm), la resina UV es rápida e imperceptible; para burbujas internas profundas en el centro de una pieza transparente, usa exactamente la misma resina epoxi 2K con la que colaste la pieza original."
+      ]
+    },
+    {
+      "id": "paso-1-abrir-y-limpiar-la-cavidad",
+      "heading": "Paso 1: Cómo abrir la burbuja en forma de cono sin dejar polvo blanco",
+      "level": 2,
+      "paragraphs": [
+        "Si la burbuja está cerrada bajo la superficie, taladra verticalmente justo encima con una broca fina (1–1.5 mm) hasta perforar la cámara de aire. A continuación, cambia a una fresa cónica o de bola pequeña y ensancha ligeramente la boca superior en forma de V (avellanado). Un agujero cilíndrico estrecho tiende a atrapar una nueva burbuja en el fondo; un cono abierto permite que el aire escape.",
+        "El paso más crítico es la limpieza: cualquier rastro de polvo blanco de lijado que quede pegado a las paredes internas creará un halo opaco permanente al echar la nueva resina. Sopla con aire seco o pera de goma, limpia el interior del hueco con un bastoncillo o pincel empapado en alcohol isopropílico al 99 % y deja evaporar 10 minutos."
+      ],
+      "callout": {
+        "label": "Evita el Halo Blanco",
+        "text": "Si al limpiar el agujero con alcohol isopropílico la cavidad se vuelve momentáneamente transparente y casi invisible mientras está mojada, es señal de que el relleno con resina también quedará limpio."
+      }
+    },
+    {
+      "id": "paso-2-relleno-desde-el-fondo",
+      "heading": "Paso 2: Rellenar desde el fondo y eliminar el menisco",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes caer una gota grande sobre la boca del agujero esperando que baje sola: la tensión superficial atrapará aire en el fondo. Introduce primero un palillo de dientes o la aguja roma de una jeringuilla mojada en resina hasta tocar el fondo de la cavidad, mojando las paredes internas.",
+        "Ve depositando resina poco a poco hasta superar ligeramente el nivel de la superficie (formando una pequeña lenteja o menisco positivo). Ese exceso compensa la mínima contracción al curar y te permitirá lijar a ras sin dejar un hoyo hundido."
+      ],
+      "bullets": [
+        "Pasa brevemente un palillo limpio por el fondo del hueco para asegurar que no quedó aire atrapado.",
+        "Si reparas con resina epoxi, coloca un trozo de cinta de embalar tensa o deja curar al aire si vas a lijar después."
+      ]
+    },
+    {
+      "id": "paso-3-lijado-al-agua-y-pulido-invisible",
+      "heading": "Paso 3: Lijado al ras y pulido para borrar la cicatriz",
+      "level": 2,
+      "paragraphs": [
+        "Una vez curado el relleno (2 minutos en UV o 48 horas en epoxi), rebaja el abultamiento sobrante usando un taco rígido pequeño envuelto en lija al agua de grano 800 o 1000. El taco rígido es esencial para lijar solo la joroba del parche hasta igualar el plano sin excavar la zona sana alrededor.",
+        "Cuando el parche quede completamente liso al tacto, continúa lijando al agua en húmedo una zona ligeramente más amplia con granos 1500, 2000 y 3000. Remata aplicando una gota de pulimento para plásticos (como Meguiar's PlastX) con paño de microfibra hasta recuperar el brillo espejo original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de rescate para tener siempre en el taller",
+    "paragraphs": [
+      "Tener un pequeño set de reparación evita tirar piezas que llevan horas de trabajo y flores caras encapsuladas. Necesitas únicamente un juego de brocas manuales (pin vise) o minitorno tipo Dremel Stylo+, fresas diamantadas de bola de 1 a 2 mm, jeringuillas sin aguja afilada (punta roma calibre 18G), alcohol isopropílico y pliegos de lija al agua de 800 a 3000.",
+      "Si reparas piezas pigmentadas opacas o con micas nacaradas, recuerda guardar una pizca de referencia de los pigmentos usados para teñir la gota de relleno del mismo tono exacto antes de aplicarla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo arreglar una pieza llena de cientos de microburbujas tipo champán?",
+      "answer": "No mediante taladrado individual, porque perforar cientos de puntos destruiría la pieza. Si toda la pieza quedó opaca por microburbujas en superficie, a veces se puede lijar esa capa superior y verter un flood coat transparente; si están en todo el volumen interno, lamentablemente no es reparable de forma invisible."
+    },
+    {
+      "question": "¿Por qué se ve un círculo blanco alrededor del agujero que rellené?",
+      "answer": "Ese círculo blanco aparece por tres motivos: quedó polvo de taladrado sin limpiar dentro del hueco, usaste acetona agresiva que atacó las paredes del epoxi, o no avellanaste los bordes dejando una pared vertical que refleja la luz. Vuelve a fresar suavemente abriendo en V, limpia con alcohol isopropílico y rellena con la misma resina."
+    },
+    {
+      "question": "¿Se puede usar pegamento cianoacrilato (Super Glue) para tapar burbujas en resina?",
+      "answer": "No es recomendable en piezas transparentes. El cianoacrilato suele cristalizar con un halo blanquecino (efecto blooming) al evaporarse, amarillea muy rápido y tiene una dureza y refracción distintas que se notan al pulir. Usa siempre resina epoxi o resina UV."
+    }
+  ],
+  "relatedSlugs": [
+    "como-acelerar-secado-resina-epoxi-sin-danar-pieza",
+    "vevor-camara-vacio-3-galones-bomba-analisis",
+    "distancia-y-temperatura-pistola-calor-en-resina",
+    "bacoeng-camara-vacio-vidrio-templado-analisis"
+  ]
+}

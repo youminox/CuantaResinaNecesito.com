@@ -1,0 +1,241 @@
+{
+  "id": 198,
+  "slug": "mejores-maderas-para-mesas-rio-humedad-ideal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Qué Maderas Usar en Mesas Río y Humedad Máxima (8–12%)",
+  "metaDescription": "Nogal, olivo, parota y roble frente a maderas resinosas o húmedas que despegan el epoxi y agrietan la mesa meses después.",
+  "primaryKeyword": "mejores maderas para mesas rio humedad",
+  "secondaryKeywords": [
+    "mejores maderas para mesas rio humedad guia",
+    "mejores maderas para mesas rio humedad paso a paso",
+    "mejores maderas para mesas rio humedad trucos",
+    "errores mejores maderas para mesas rio humedad"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"mejores maderas para mesas rio humedad\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro EpoxyWood",
+    "Epodex PRO+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Humedad ideal de madera: 8% a 12%",
+    "maxPourThickness": "Colada profunda 5–10 cm",
+    "cureTime": "Sellado previo 12–24 h antes del río",
+    "recommendedFor": "Tablones de nogal, olivo, parota, fresno y roble",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores maderas para mesas río son las frondosas duras secadas en horno entre un 8% y un 12% de humedad interna, destacando el nogal americano o europeo, el olivo, la parota (huanacaxtle), el roble y el fresno. Superar el 12–14% de humedad provoca contracción posterior del tablón, delaminación en el borde del río y microburbujas continuas durante el curado.",
+  "comparisonTable": {
+    "caption": "Comportamiento de las principales maderas frente al epoxi de colada profunda",
+    "headers": [
+      "Especie de madera",
+      "Densidad media",
+      "Humedad recomendada",
+      "Sellado previo necesario",
+      "Apta para mesa río"
+    ],
+    "rows": [
+      [
+        "Nogal (americano / europeo)",
+        "600–650 kg/m³",
+        "8% – 10%",
+        "2 manos finas en cantos",
+        "Excelente (referencia del sector)"
+      ],
+      [
+        "Olivo mediterráneo",
+        "850–950 kg/m³",
+        "8% – 11%",
+        "Obligatorio por aceites naturales",
+        "Excelente si está bien desengrasado"
+      ],
+      [
+        "Parota / Huanacaxtle",
+        "500–580 kg/m³",
+        "8% – 12%",
+        "2–3 manos por porosidad alta",
+        "Muy buena (cantos vivos llamativos)"
+      ],
+      [
+        "Roble europeo / blanco",
+        "700–750 kg/m³",
+        "8% – 11%",
+        "Sellado firme por taninos y poros",
+        "Buena (cuidar reacción con taninos)"
+      ],
+      [
+        "Fresno / Castaño",
+        "650–700 kg/m³",
+        "8% – 11%",
+        "2 manos en veta abierta",
+        "Muy buena y estable"
+      ],
+      [
+        "Pino / Abeto sin curar",
+        "450–520 kg/m³",
+        "< 10% (difícil sin resina)",
+        "Alto riesgo por bolsas de trementina",
+        "No recomendada en tablones gruesos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro EpoxyWood Alta Colada",
+      "badge": "Especial Mesas Río",
+      "bestFor": "Coladas profundas de hasta 5–7 cm entre tablones de madera maciza",
+      "mixRatio": "100:40 en peso",
+      "maxPour": "Hasta 5–7 cm por capa",
+      "cureTime": "48–72 h desmolde / 7 días total",
+      "priceRange": "55–95 € / $60–$105",
+      "keySpecs": [
+        "Baja reactividad térmica para evitar hervido",
+        "Excelente penetración en poros de madera sellada",
+        "Acabado cristalino con filtros UV integrados"
+      ],
+      "pros": [
+        "Fórmula lenta que da tiempo a que escape el aire residual de la veta",
+        "Muy baja contracción durante el curado, reduciendo tensiones sobre la madera",
+        "Compatible con pigmentos metálicos y tintes translúcidos sin enturbiar"
+      ],
+      "cons": [
+        "Exige mantener el taller entre 20 °C y 24 °C durante varios días",
+        "No sirve para capas finas de recubrimiento rápido (tarda demasiado en gelificar)"
+      ],
+      "analysis": "Resin Pro EpoxyWood está formulada específicamente para el contacto prolongado con tablones de madera maciza en espesores de colada media y profunda. Su principal virtud en carpintería epoxi es la curva exotérmica controlada: al no alcanzar picos bruscos de temperatura durante las primeras horas, evita que la humedad residual microscópica de la madera se expanda en forma de vapor y genere columnas de burbujas pegadas al canto vivo. Además, su baja viscosidad permite utilizarla primero en una mezcla pequeña como imprimación selladora con brocha y, al día siguiente, realizar el vertido principal del río con total compatibilidad química entre capas.",
+      "queryES": "resin pro epoxywood resina epoxi madera",
+      "queryUS": "deep pour epoxy resin wood river table"
+    },
+    {
+      "name": "Epodex PRO+ Colada Profunda",
+      "badge": "Gran Espesor en Una Capa",
+      "bestFor": "Ríos profundos de 5 a 10 cm en tablones gruesos de nogal u olivo",
+      "mixRatio": "2:1 en peso",
+      "maxPour": "Hasta 10 cm (según volumen y temperatura)",
+      "cureTime": "48–96 h desmolde",
+      "priceRange": "60–110 € / $65–$120",
+      "keySpecs": [
+        "Proporción sencilla 2:1 en peso",
+        "Muy baja viscosidad para autodesgasificado",
+        "Alta resistencia al amarilleamiento"
+      ],
+      "pros": [
+        "Permite rellenar ríos profundos en una sola colada evitando líneas de unión entre capas",
+        "Excelente transparencia óptica cuando se trabaja sin pigmentos",
+        "Buena adherencia mecánica sobre maderas duras previamente selladas"
+      ],
+      "cons": [
+        "Tiempo de curado largo: requiere paciencia antes de cepillar o fresar",
+        "Sensible a corrientes frías por debajo de 18 °C (puede tardar más de 5 días)"
+      ],
+      "analysis": "Epodex PRO+ destaca cuando trabajas con rodajas o tablones de gran grosor (entre 5 y 8 centímetros) y quieres evitar el trabajo extra de lijar entre múltiples capas. Su fluidez facilita que las burbujas generadas junto a la corteza natural del nogal o el olivo suban sin dificultad durante las primeras 6 horas tras el vertido. Para aprovecharla al máximo, es imprescindible sellar previamente los cantos vivos con una resina de curado más rápido o con una capa fina de la propia PRO+ aplicada 24 horas antes, bloqueando así cualquier poro abierto antes de llenar el molde.",
+      "queryES": "epodex pro plus resina epoxi colada profunda",
+      "queryUS": "deep pour casting epoxy resin 2 1 river table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-humedad-8-12",
+      "heading": "Por qué la regla del 8% al 12% de humedad decide la vida de tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "La madera es un material higroscópico que absorbe y libera humedad según el ambiente donde se encuentre. Si construyes una mesa río con un tablón recién talado o secado al aire durante pocos meses (con un 18% o 25% de humedad interna), esa madera seguirá perdiendo agua durante los meses posteriores dentro de tu casa o salón.",
+        "Al perder humedad, las fibras se contraen transversalmente, pero la resina epoxi curada es rígida y no encoge al mismo ritmo. El resultado inevitable tras el primer invierno con calefacción es una grieta abierta en la unión entre madera y resina, el arqueamiento del tablero entero o incluso la fractura del propio bloque de epoxi por tensión interna."
+      ],
+      "bullets": [
+        "Para interiores climatizados, el punto óptimo absoluto se sitúa entre el 8% y el 10%.",
+        "El límite máximo tolerable antes de encapsular o verter un río es el 12%; por encima de 14% es obligatorio esperar o secar en horno."
+      ],
+      "callout": {
+        "label": "Medición Obligatoria",
+        "text": "Nunca te fíes de la palabra 'madera seca' del aserradero. Mide el centro del tablón con un higrómetro de pinchazos (no solo superficial) tras aclimatar la madera al menos 15 días en tu taller."
+      }
+    },
+    {
+      "id": "mejores-especies-recomendadas",
+      "heading": "Las 5 mejores especies de madera para trabajar con resina epoxi",
+      "level": 2,
+      "paragraphs": [
+        "El nogal (tanto americano como europeo) encabeza cualquier ranking profesional por su estabilidad dimensional, su contraste cálido frente al epoxi negro o azul y su veta agradecida al lijado. El olivo ocupa el segundo puesto en Europa gracias a sus formas tortuosas y cantos vivos espectaculares, aunque exige limpiar muy bien la superficie con acetona o alcohol antes de sellar debido a sus aceites naturales.",
+        "En Latinoamérica y México, la parota (huanacaxtle) es la reina indiscutible por ofrecer tablones anchos de una pieza a precios competitivos y un secado predecible. Completan la lista el roble y el fresno: ambos son duros y resistentes a los arañazos, pero requieren un sellado minucioso de sus vasos abiertos para evitar burbujas interminables."
+      ],
+      "bullets": [
+        "Nogal: baja tendencia a agrietar, excelente adherencia y acabado satinado natural.",
+        "Olivo: gran valor estético, pero necesita desengrasado previo con disolvente.",
+        "Parota: ligera para su tamaño, ideal para mesas de comedor de más de 2 metros."
+      ]
+    },
+    {
+      "id": "maderas-a-evitar-resinosas",
+      "heading": "Maderas problemáticas: por qué evitar coníferas frescas o maderas muy grasas",
+      "level": 2,
+      "paragraphs": [
+        "El pino sin secar en horno, el abeto con nudos activos o algunas maderas tropicales extremadamente aceitosas (como el ipe o el teca sin tratar) suelen dar problemas serios de adherencia. En las coníferas, la trementina natural acumulada en los nudos puede interferir en la polimerización del epoxi o exudar semanas después bajo el sol.",
+        "Si decides usar pino reciclado o madera blanda por presupuesto, asegúrate de que esté secada en cámara por debajo del 10%, elimina cualquier resto de resina natural cristalizada en los nudos con un formón y aplica al menos dos capas selladoras de epoxi antes de la colada principal."
+      ],
+      "bullets": [
+        "Evita tablones con corteza suelta: la corteza retiene humedad y se desprende del cambium, soltando la resina.",
+        "Retira toda la corteza blanda con cepillo de alambre y deja únicamente la albura firme."
+      ]
+    },
+    {
+      "id": "como-sellar-cantos-vivos",
+      "heading": "Cómo sellar los cantos vivos antes del vertido para cero burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una madera perfectamente seca al 9% contiene millones de canales microscópicos llenos de aire. Cuando viertes el río de resina y la masa empieza a calentarse por la reacción exotérmica, ese aire atrapado en la madera se dilata y escapa hacia el epoxi líquido justo cuando empieza a espesar, dejando cordones de burbujas atrapadas en los bordes.",
+        "Para evitarlo, prepara una pequeña cantidad de resina de recubrimiento (o de la misma colada) y píntala con brocha sobre todo el canto vivo, las grietas y el fondo del canal. Deja curar entre 12 y 24 horas hasta que esté pegajosa al tacto (punto mordiente) o totalmente dura y lijada suave con grano 220 antes de hacer el vertido principal."
+      ],
+      "bullets": [
+        "Aplica una primera mano muy fina para saturar el poro y una segunda a las 6–8 horas para nivelar.",
+        "Si el sellado curó por completo (> 24 h), lija suavemente con grano 220–320 y limpia el polvo antes de verter el río."
+      ]
+    },
+    {
+      "id": "aclimatacion-y-almacenamiento",
+      "heading": "Aclimatación previa del tablón en el taller antes de cepillar",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es comprar un tablón seco en un almacén húmedo y cepillarlo al día siguiente en un taller con calefacción. El cambio brusco de humedad relativa hace que las caras exteriores se sequen más rápido que el núcleo, provocando alabeos (tejas) incluso antes de abrir la garrafa de resina.",
+        "Apila los tablones sobre rastreles separados para que circule el aire por ambas caras durante al menos dos semanas en la misma estancia donde vas a realizar la colada. Mide la humedad al llegar y vuelve a medirla justo antes de regruesar: cuando la lectura se estabilice por debajo del 11%, tendrás garantía de éxito."
+      ],
+      "bullets": [
+        "Usa rastreles del mismo grosor cada 40 cm para mantener la planitud.",
+        "Controla la humedad ambiente del taller entre el 40% y el 55% con un termohigrómetro."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo hacer una mesa río si la madera marca 15% de humedad?",
+      "answer": "No es recomendable. Con un 15% de humedad interna, la madera seguirá contrayéndose en los próximos meses dentro de casa, lo que casi siempre acaba abriendo grietas en la unión entre el epoxi y el canto vivo o curvando el tablero. Espera a que baje al 8–12% antes de sellar y verter."
+    },
+    {
+      "question": "¿Qué medidor de humedad necesito para comprobar mis tablones?",
+      "answer": "Necesitas un higrómetro de madera con electrodos de aguja (pinchos), ya que los modelos ópticos sin pinchazos solo leen los primeros milímetros superficiales. Clava las agujas en un corte transversal o en la cara inferior no visible para conocer la humedad real del núcleo."
+    },
+    {
+      "question": "¿Es obligatorio quitar la corteza de la madera antes de echar la resina?",
+      "answer": "Sí, en el 95% de los casos. La corteza natural es esponjosa, retiene humedad y acaba despegándose de la madera con los cambios de estación, dejando la resina adherida únicamente a la corteza suelta. Es mucho más seguro retirarla con formón y cepillo de alambre hasta dejar la madera sólida vista."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-resina-epoxi-poliester-poliuretano",
+    "resina-epoxi-madera-estabilizacion-sellado",
+    "como-hacer-mesa-rio-madera-resina-epoxi-paso-a-paso",
+    "resin-pro-liquidissima-analisis"
+  ]
+}

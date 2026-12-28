@@ -1,0 +1,214 @@
+{
+  "id": 62,
+  "slug": "como-usar-camara-de-vacio-resina-sin-que-rebose",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Cómo Desgasificar Resina en Cámara de Vacío sin Reboses",
+  "metaDescription": "Regla del vaso 3× más grande, apertura controlada de válvula cuando sube la espuma y tiempo límite antes del gel.",
+  "primaryKeyword": "como usar camara vacio resina",
+  "secondaryKeywords": [
+    "como usar camara vacio resina guia",
+    "como usar camara vacio resina paso a paso",
+    "como usar camara vacio resina trucos",
+    "errores como usar camara vacio resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como usar camara vacio resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Vevor Cámara Vacío 3 Gal",
+    "Resiners Airless Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Vaso de mezcla mínimo 3× el volumen de resina",
+    "maxPourThickness": "Vacío objetivo: -29 inHg (-0,98 bar)",
+    "cureTime": "Ciclo máximo recomendado: 3 a 5 minutos tras el mezclado",
+    "recommendedFor": "Resinas de viscosidad media-alta (> 600 mPa·s) y moldes complejos",
+    "safetyAlert": "Nunca superar el límite de tiempo de gel ni usar cámaras con tapa agrietada; usar gafas y nitrilo 6-8 mil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1496,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una cámara de vacío con resina sin que rebose, utiliza un vaso mezclador al menos 3 veces más alto que el nivel de resina líquida, sube el vacío de forma gradual y, en cuanto la espuma alcance el borde, abre ligeramente la válvula de entrada de aire durante 2 segundos para romper la tensión superficial antes de volver a cerrar.",
+  "comparisonTable": {
+    "caption": "Parámetros críticos de desgasificación en cámara de vacío según el tipo de resina",
+    "headers": [
+      "Tipo de resina",
+      "Viscosidad aprox.",
+      "Tamaño mínimo del vaso",
+      "Tiempo total en cámara",
+      "Riesgo de rebose"
+    ],
+    "rows": [
+      [
+        "Epoxi de colada fluida",
+        "300–500 mPa·s",
+        "2,5× volumen de resina",
+        "2–3 minutos",
+        "Bajo-medio"
+      ],
+      [
+        "Epoxi estándar / Joyería",
+        "600–900 mPa·s",
+        "3× volumen de resina",
+        "3–4 minutos",
+        "Medio-alto"
+      ],
+      [
+        "Epoxi recubrimiento / Alta visc.",
+        "1.200–1.800 mPa·s",
+        "4× volumen de resina",
+        "3–5 minutos (en 2 pulsos)",
+        "Muy alto"
+      ],
+      [
+        "Resina de poliuretano rápida",
+        "150–300 mPa·s",
+        "No recomendada en vacío lento",
+        "< 45 segundos (gel muy rápido)",
+        "Riesgo de curado dentro del vaso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vevor Cámara de Vacío 3 Galones con Bomba",
+      "badge": "Estándar de Taller",
+      "bestFor": "Desgasificar lotes medianos y grandes de resina epoxi y silicona para moldes",
+      "mixRatio": "Capacidad ~11 litros / Vacío -29 inHg",
+      "maxPour": "Bomba 3,5 a 4 CFM",
+      "cureTime": "Ciclos de 3–5 min",
+      "priceRange": "115–155 € / $110–$145",
+      "keySpecs": [
+        "Olla de acero inoxidable con tapa de acrílico transparente grueso",
+        "Manómetro relleno de glicerina y doble válvula de bola",
+        "Tapete de silicona inferior para evitar que el vaso resbale"
+      ],
+      "pros": [
+        "Permite vigilar con claridad la subida de la espuma a través de la tapa",
+        "Capacidad suficiente para introducir vasos altos de 1 o 2 litros sin tocar la tapa"
+      ],
+      "cons": [
+        "La bomba de aceite requiere revisar el nivel y cambiar el aceite tras varios usos",
+        "Emite algo de neblina de aceite si no se coloca en espacio ventilado"
+      ],
+      "analysis": "La cámara de vacío Vevor de 3 galones (unos 11 litros) ofrece el tamaño óptimo para no sufrir accidentes por rebose. Muchas cámaras económicas de 1 galón son demasiado bajas para alojar un vaso alto con margen 3×, lo que acaba manchando la válvula y el interior de la bomba. Su tapa de acrílico transparente permite controlar en tiempo real cuándo la columna de burbujas alcanza el límite seguro para dar un golpe rápido de válvula.",
+      "queryES": "Vevor camara de vacio 3 galones con bomba",
+      "queryUS": "Vevor 3 gallon vacuum chamber with pump"
+    },
+    {
+      "name": "Resiners Airless Pro (Eliminador Compacto)",
+      "badge": "Compacta Sin Aceite",
+      "bestFor": "Lotes pequeños de joyería, manualidades en casa y vasos de hasta 500 ml",
+      "mixRatio": "Bomba seca integrada (-95 kPa)",
+      "maxPour": "Lotes de 50 a 250 ml",
+      "cureTime": "Ciclo automático de 5 a 9 min",
+      "priceRange": "95–130 € / $99–$135",
+      "keySpecs": [
+        "Sin mantenimiento de aceite ni mangueras externas",
+        "Cuerpo transparente cilíndrico de 360° para ver la espuma",
+        "Temporizador automático y liberación controlada de aire"
+      ],
+      "pros": [
+        "Ocupa muy poco espacio en mesa y resulta mucho más silenciosa",
+        "Ideal para vasos de 100–200 ml de resina de joyería"
+      ],
+      "cons": [
+        "No alcanza la velocidad de evacuación de una bomba industrial de 4 CFM para resinas muy densas",
+        "Su capacidad interna no admite moldes grandes ni cubos de 2 litros"
+      ],
+      "analysis": "Si trabajas en un estudio pequeño haciendo joyería, llaveros o posavasos y no quieres lidiar con bombas de aceite pesadas, Resiners Airless Pro resuelve el problema en un formato de sobremesa. Alcanza alrededor de -95 kPa en unos dos minutos, dando tiempo a que la espuma suba de forma progresiva. Aun así, respeta siempre llenar el vaso máximo hasta un tercio de su altura.",
+      "queryES": "Resiners Airless Pro eliminador burbujas",
+      "queryUS": "Resiners Airless Pro bubble remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-vaso-3x",
+      "heading": "La regla del vaso 3×: el secreto físico para no manchar la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Al reducir la presión atmosférica dentro de la cámara hasta cerca de -29 inHg (-0,98 bar), el volumen de cada microburbuja atrapada en la resina se multiplica rápidamente según la ley de Boyle. En resinas de viscosidad media o alta, la columna líquida puede triplicar su altura en cuestión de 30 segundos formando una espuma densa.",
+        "Por eso la regla número uno es no llenar nunca el vaso más allá de un tercio (33 %) de su capacidad. Si vas a desgasificar 200 ml de resina mezclada, utiliza un vaso alto de al menos 600 ml u 800 ml. Además, coloca siempre un plato de silicona o cartón desechable bajo el vaso dentro de la cámara por si un pico de espuma llegara a derramarse."
+      ]
+    },
+    {
+      "id": "tecnica-del-golpe-de-valvula",
+      "heading": "Cómo controlar la subida con la válvula de alivio (burp)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un vaso grande, las resinas espesas forman una corona de espuma que amenaza con desbordarse antes de colapsar. En ese instante no apagues la bomba ni entres en pánico: el método correcto consiste en 'hacer eructar' la cámara.",
+        "Mantén una mano en la válvula de entrada de aire (vent valve). Cuando la espuma suba hasta 2 centímetros del borde del vaso, abre esa válvula apenas un cuarto de vuelta durante 1 o 2 segundos y vuélvela a cerrar. La entrada súbita de aire rompe las paredes de las burbujas superficiales y hace que la espuma baje de golpe al fondo del vaso. Repite este gesto una o dos veces hasta que la espuma colapse y la resina quede tranquila con burbujas pequeñas estallando suavemente."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Nunca abras la válvula de golpe al 100 % mientras la resina está arriba: el chorro de aire entrando a presión puede salpicar resina líquida por toda la tapa y obstruir el manómetro."
+      }
+    },
+    {
+      "id": "tiempo-limite-antes-del-gel",
+      "heading": "Tiempo límite en cámara y riesgo de ebullición exotérmica",
+      "level": 2,
+      "paragraphs": [
+        "Un error peligroso es dejar la resina en vacío durante 15 o 20 minutos buscando una perfección innecesaria. Primero, el vacío no debe superar el 20 % del tiempo de trabajo (pot life) de tu resina; en la mayoría de epoxis de colada estándar, entre 3 y 5 minutos totales son suficientes para extraer el 99 % del aire.",
+        "Segundo, si la resina empieza a calentarse en el vaso (exotermia) mientras está bajo vacío, el punto de ebullición de los componentes volátiles baja drásticamente y la resina comenzará a hervir sin parar, arruinando la mezcla y pudiendo curar de golpe dentro de la cámara."
+      ],
+      "bullets": [
+        "Realiza la desgasificación en el vaso inmediatamente después de mezclar y trasvasar, nunca cuando la resina lleve 25 minutos en el vaso.",
+        "Si ves burbujas constantes que nunca disminuyen tras 5 minutos, probablemente la resina se está calentando o hirviendo por vacío excesivo."
+      ]
+    },
+    {
+      "id": "desgasificar-antes-o-despues-de-verter",
+      "heading": "¿Conviene meter el molde entero en la cámara de vacío?",
+      "level": 2,
+      "paragraphs": [
+        "En general, es mucho más seguro desgasificar la resina en el vaso antes de verterla en hilo fino sobre el molde, y luego pasar una pistola de calor rápida por la superficie. Si introduces un molde de silicona lleno hasta el borde en la cámara de vacío, la resina subirá por encima de las paredes del molde y se derramará por toda la base.",
+        "Solo se recomienda meter el molde dentro de la cámara cuando es un molde muy alto con espacio libre superior o cuando encapsulas madera porosa o piezas mecánicas que expulsan aire de su interior; en ese caso, construye un reborde provisional de cinta o silicona alrededor del molde para contener la subida."
+      ]
+    },
+    {
+      "id": "seguridad-mantenimiento-bomba",
+      "heading": "Seguridad con tapas acrílicas y mantenimiento de la bomba",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza gafas de seguridad siempre que operes una cámara de vacío y revisa la tapa de acrílico antes de cada uso: si ves microfisuras o la has limpiado con acetona o alcohol fuerte (que agrietan el metacrilato), sustitúyela de inmediato. Usa siempre guantes de nitrilo de 6-8 mil para manipular vasos pegajosos.",
+        "Por último, al terminar el ciclo, cierra primero la válvula que conecta con la bomba antes de apagar el motor; así evitarás que el vacío residual de la olla succione aceite de la bomba hacia el interior de la cámara."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cámara de vacío elegir según tu volumen de trabajo",
+    "paragraphs": [
+      "Si sueles mezclar lotes de más de 300 ml, encapsulas madera o también haces moldes de silicona caseros, invierte en una cámara de acero inoxidable de 3 galones con bomba de 3,5 a 4 CFM (como la Vevor de 3 Gal). Te dará altura suficiente para usar vasos altos con margen 3× y potencia para alcanzar -29 inHg en menos de un minuto.",
+      "Por el contrario, si tu taller está en una habitación pequeña y solo trabajas joyería o posavasos en vasos de 100 a 250 ml, una unidad compacta sin aceite como Resiners Airless Pro evita ruidos, olores de aceite y mangueras, manteniendo una limpieza mucho más cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la resina sigue sacando burbujas después de 6 minutos en vacío?",
+      "answer": "Si las burbujas no cesan tras 5 o 6 minutos, la resina está entrando en ebullición por calor exotérmico o por un vacío demasiado intenso para algún aditivo volátil. Libera la presión lentamente y vierte de inmediato antes de que gelifique."
+    },
+    {
+      "question": "¿Puedo usar una cámara de vacío con madera y resina a la vez?",
+      "answer": "Sí, pero la madera libera muchísimo aire de sus poros durante varios minutos. Usa un recipiente muy alto o sella primero la madera con una capa fina a brocha curada antes de sumergirla en el baño de resina bajo vacío."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cámara de vacío y olla a presión (pressure pot)?",
+      "answer": "La cámara de vacío extrae el aire de la resina líquida antes de verterla (y puede rebosar). La olla a presión comprime las burbujas microscópicas hasta hacerlas invisibles mientras la pieza cura dentro del molde a 3–4 bares de presión."
+    }
+  ],
+  "relatedSlugs": [
+    "resiners-airless-pro-eliminador-burbujas-analisis",
+    "mejores-camaras-vacio-bomba-desgasificar-resina",
+    "mejores-ollas-presion-pressure-pot-resina",
+    "como-eliminar-burbujas-resina-epoxi-sin-maquinas"
+  ]
+}

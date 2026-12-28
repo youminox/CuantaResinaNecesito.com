@@ -1,0 +1,212 @@
+{
+  "id": 278,
+  "slug": "tiempo-trabajo-pot-life-gel-curado-total-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Pot Life, Tiempo de Gel y Curado Total (7–21 Días)",
+  "metaDescription": "Por qué desmoldar a las 24 horas no significa que tu pieza esté curada al 100% para apilar, enviar o apoyar objetos pesados.",
+  "primaryKeyword": "tiempo de curado total resina epoxi",
+  "secondaryKeywords": [
+    "tiempo de curado total resina epoxi guia",
+    "tiempo de curado total resina epoxi paso a paso",
+    "tiempo de curado total resina epoxi trucos",
+    "errores tiempo de curado total resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tiempo de curado total resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Epodex PRO+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Pot life: 25–45 min (1:1) | 90–180 min (deep pour)",
+    "maxPourThickness": "La masa del lote acelera el pot life por exotermia",
+    "cureTime": "Desmolde 24–48 h | Curado químico total: 7 a 21 días",
+    "recommendedFor": "Envíos comerciales, apilado de posavasos, mesas río y encimeras",
+    "safetyAlert": "No manipular sin guantes hasta completar el curado inicial firme"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Desmoldar una pieza de resina epoxi a las 24 horas solo indica que ha alcanzado suficiente rigidez para no deformarse al tacto (aprox. 60–70% de reticulación), no que esté lista para uso intenso. El curado químico total —donde alcanza su máxima dureza Shore D, resistencia térmica y seguridad de contacto— tarda entre 7 días en resinas 1:1 estándar y hasta 14–21 días en resinas de colada profunda.",
+  "comparisonTable": {
+    "caption": "Fases de curado de la resina epoxi a 21 °C (valores orientativos)",
+    "headers": [
+      "Fase química",
+      "Resina 1:1 / Recubrimiento",
+      "Resina Deep Pour (2:1 / 3:1)",
+      "Qué puedes y qué NO debes hacer"
+    ],
+    "rows": [
+      [
+        "1. Pot Life (Vida útil)",
+        "25–45 minutos",
+        "90–180 minutos",
+        "Mezclar, teñir, verter y quitar burbujas con calor"
+      ],
+      [
+        "2. Tiempo de Gel (Tack)",
+        "1.5–4 horas",
+        "6–14 horas",
+        "Dejar de tocar; ideal para verter segunda capa con enlace químico"
+      ],
+      [
+        "3. Desmolde / Seco al tacto",
+        "16–24 horas",
+        "48–72 horas",
+        "Desmoldar sobre superficie plana; NO apilar ni apoyar peso"
+      ],
+      [
+        "4. Lijado y pulido seguro",
+        "48–72 horas",
+        "5–7 días",
+        "Lijar en húmedo y biselar sin que la resina empaste la lija"
+      ],
+      [
+        "5. Curado Total (100%)",
+        "7–10 días",
+        "14–21 días",
+        "Apta para envíos en caja, apilado, limpieza y uso diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Curado Rápido 1:1",
+      "bestFor": "Joyas, posavasos, llaveros y recubrimientos donde se busca desmolde en 24 h",
+      "mixRatio": "100:60 o 1:1 según formato (verificar etiqueta)",
+      "maxPour": "1–2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días curado completo",
+      "priceRange": "22–38 € / $25–$42",
+      "keySpecs": [
+        "Pot life cómodo de 35–40 minutos a 20 °C",
+        "Alcanza ~80 Shore D tras completar la semana de curado",
+        "Baja tendencia a doblarse si se desmolda tras las 24 h completas"
+      ],
+      "pros": [
+        "Ciclo de producción ágil para piezas pequeñas de tienda online",
+        "Buena dureza inicial para recortar rebabas a las 14–16 h"
+      ],
+      "cons": [
+        "No debe apilarse ni empaquetarse en plástico de burbujas antes del día 5–7"
+      ],
+      "analysis": "Resin Pro Transparente ejemplifica el comportamiento clásico de una resina de capa fina y mediana: permite desmoldar con seguridad a las 24 horas a temperatura ambiente estable, pero sus cadenas poliméricas siguen enlazándose durante la semana siguiente. Respetar los 7 días antes de enviar pedidos evita que las piezas se marquen con el embalaje.",
+      "queryES": "Resin Pro resina epoxi transparente",
+      "queryUS": "Resin Pro clear epoxy resin"
+    },
+    {
+      "name": "Epodex PRO+",
+      "badge": "Colada Profunda Lenta",
+      "bestFor": "Mesas río de 5 a 10 cm que requieren baja exotermia y curado lento controlado",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "5–10 cm en una sola colada",
+      "cureTime": "72 h desmolde / 14–21 días curado total",
+      "priceRange": "35–65 € / $39–$72",
+      "keySpecs": [
+        "Endurecedor lento diseñado para evitar fisuras térmicas en bloques gruesos",
+        "Pot life superior a 2 horas para trabajar vetas con calma",
+        "Desaireación natural excelente gracias a su baja viscosidad"
+      ],
+      "pros": [
+        "Evita el sobrecalentamiento destructivo en ríos de madera gruesos",
+        "Acabado cristalino libre de ondas internas por estrés térmico"
+      ],
+      "cons": [
+        "Exige paciencia: intentar fresar o lijar antes del día 7 emboza las fresas"
+      ],
+      "analysis": "En sistemas de colada profunda como Epodex PRO+, la cinética química se ralentiza deliberadamente para que el calor de reacción se disipe sin hervir la resina. Por esa misma razón, aunque a los 3 días parezca dura como una piedra por fuera, el núcleo tarda entre 14 y 21 días en alcanzar su máxima densidad de reticulación.",
+      "queryES": "Epodex PRO plus resina epoxi colada profunda",
+      "queryUS": "Epodex PRO plus deep pour epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-pot-life-y-tiempo-gel",
+      "heading": "Pot life vs Tiempo de gel: por qué la mezcla se calienta en el vaso",
+      "level": 2,
+      "paragraphs": [
+        "El pot life (tiempo de trabajo en vaso) mide cuántos minutos tienes desde que mezclas A y B hasta que la resina empieza a espesar y pierde fluidez para autonivelarse. Es un dato dependiente de la masa: una ficha técnica suele medirlo sobre 100 gramos a 20–23 °C.",
+        "Si mezclas 1 kilogramo en un vaso alto y estrecho, el calor de la reacción exotérmica no puede escapar y retroalimenta la velocidad química. Un pot life nominal de 40 minutos puede reducirse a apenas 12 minutos antes de entrar en tiempo de gel (estado pegajoso y gelatinoso donde ya no debes verter ni pasar calor)."
+      ],
+      "callout": {
+        "label": "Señal de alarma en el vaso",
+        "text": "Si notas que el vaso empieza a quemar al tacto y la resina parece miel caliente o empieza a echar humo, aléjalo a una zona ventilada sobre un cubo metálico o suelo exterior: está entrando en reacción exotérmica descontrolada."
+      }
+    },
+    {
+      "id": "por-que-no-enviar-ni-apilar-a-las-24h",
+      "heading": "El error de enviar, apilar o apoyar tazas a las 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos artesanos desmoldan posavasos o bandejas a las 24 horas, los envuelven en plástico de burbujas y los envían al cliente. Al cabo de tres días dentro de una caja cerrada (que puede alcanzar 35 °C en un camión de reparto), la resina aún inmadura se reblandece ligeramente y el plástico de burbujas deja su textura grabada de forma permanente sobre el brillo espejo.",
+        "Del mismo modo, si apoyas una taza caliente o un objeto metálico pesado sobre una mesa recién curada de 48 horas, dejará una marca circular hundida porque la temperatura de transición vítrea (Tg) todavía no ha subido hasta su valor final."
+      ]
+    },
+    {
+      "id": "como-saber-si-esta-curada-al-100",
+      "heading": "Pruebas prácticas para comprobar el curado real en taller",
+      "level": 2,
+      "paragraphs": [
+        "La prueba más sencilla es la de la uña en un borde oculto o en el resto del vaso mezclador: si al presionar con firmeza la uña del pulgar queda una ligera hendidura temporal o permanente, la pieza sigue en fase de maduración y no debe lijarse ni apilarse.",
+        "También puedes medir la dureza con un durómetro Shore D económico: una resina curada al 100% suele marcar entre 78 y 85 Shore D. En los primeros 2 días, aunque parezca sólida, suele rondar los 55–68 puntos."
+      ],
+      "bullets": [
+        "Resinas 1:1 de joyería y arte: espera mínimo 5–7 días antes de empaquetar o usar con tazas.",
+        "Mesas río de colada profunda: espera 7 días antes de pasar por fresadora CNC o cepilladora, y 21 días antes de someterla a uso doméstico intenso."
+      ]
+    },
+    {
+      "id": "factores-que-alargan-el-curado",
+      "heading": "Temperatura y pigmentos: qué frena el curado total",
+      "level": 2,
+      "paragraphs": [
+        "La regla de Arrhenius en química indica que cada 10 °C que baja la temperatura del taller, la velocidad de reacción de la resina se reduce aproximadamente a la mitad. Si en tu taller hay 15 °C en lugar de 22 °C, una resina de 7 días de curado total puede necesitar 14 días para alcanzar exactamente la misma dureza.",
+        "Además, los aditivos líquidos como tintas al alcohol o fragancias plastifican ligeramente la red epóxica y añaden entre 2 y 4 días extra al tiempo necesario para que la pieza pierda toda flexibilidad residual."
+      ]
+    },
+    {
+      "id": "post-curado-termico-opcional",
+      "heading": "Cómo acelerar el curado final de forma segura (post-curado)",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas entregar un encargo urgente, puedes realizar un post-curado térmico controlado una vez que la pieza ya haya superado las primeras 24–48 horas de endurecimiento inicial a temperatura ambiente. Colocando la pieza en una caja térmica o estufa a 40–45 °C durante 6 a 8 horas, completas el enlace de los grupos reactivos restantes y elevas la dureza final equivalente a 7–10 días de reposo.",
+        "Nunca apliques calor de post-curado sobre piezas aún blandas o dentro de moldes flexibles sin soporte plano, ya que podrían arquearse por la dilatación térmica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Planifica tu calendario de taller con márgenes reales",
+    "paragraphs": [
+      "Si vendes piezas por encargo, comunica siempre un plazo de entrega que incluya los días reales de curado químico tras el desmolde. Desmoldar a las 24 h te permite liberar el molde para producir otra unidad, pero reserva una estantería plana y libre de polvo donde tus piezas maduren entre 5 y 7 días antes de empaquetarlas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda en curar la resina epoxi para poder ponerle cosas encima?",
+      "answer": "Aunque puedes desmoldar y mover la pieza a las 24–48 horas, debes esperar al menos 7 días en resinas estándar (y 14 a 21 días en coladas profundas) antes de apoyar objetos pesados, apilar posavasos o colocar tazas calientes."
+    },
+    {
+      "question": "¿Por qué mi resina se dobla como goma al desmoldar a las 24 horas?",
+      "answer": "En piezas muy finas (menos de 3 mm) o en talleres fríos por debajo de 19 °C, a las 24 horas la reticulación sigue incompleta. Apóyala sobre un cristal o superficie plana a 22 °C durante 48 horas más para ver si endurece; si tras 5 días sigue gomosa, hubo un error en la proporción de mezcla."
+    },
+    {
+      "question": "¿Cuánto tiempo tengo para verter una segunda capa sin lijar?",
+      "answer": "Lo ideal es verter la siguiente capa cuando la primera está en fase de gel firme (pegajosa al tacto pero sin manchar el dedo, usualmente entre 4 y 8 horas en resinas 1:1). Si han pasado más de 24 horas, conviene lijar suavemente con grano 220 para asegurar adherencia."
+    }
+  ],
+  "relatedSlugs": [
+    "resina-epoxi-alimentaria-tablas-corte-bandejas",
+    "por-que-amarillea-la-resina-epoxi-filtros-uv-hals",
+    "resina-epoxi-porcelanato-liquido-suelos",
+    "como-trabajar-resina-epoxi-en-invierno-frio"
+  ]
+}

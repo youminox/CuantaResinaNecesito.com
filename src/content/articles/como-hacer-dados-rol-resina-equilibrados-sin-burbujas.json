@@ -1,0 +1,222 @@
+{
+  "id": 242,
+  "slug": "como-hacer-dados-rol-resina-equilibrados-sin-burbujas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Hacer Dados de Rol en Resina Perfectos y Equilibrados",
+  "metaDescription": "Moldes tipo *cap mold*, uso de olla de presión a 40 PSI y lijado en papel Zona para aristas afiladas sin desequilibrar caras.",
+  "primaryKeyword": "hacer dados rol resina sin burbujas",
+  "secondaryKeywords": [
+    "hacer dados rol resina sin burbujas guia",
+    "hacer dados rol resina sin burbujas paso a paso",
+    "hacer dados rol resina sin burbujas trucos",
+    "errores hacer dados rol resina sin burbujas"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"hacer dados rol resina sin burbujas\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "California Air Tools 255C",
+    "Resin Pro Liquidissima"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina epoxi baja viscosidad (< 400 mPa·s), mezcla exacta por peso",
+    "maxPourThickness": "Colada única de 18–25 mm en molde tipo cap mold",
+    "cureTime": "24 h bajo presión a 40 PSI / 72 h curado antes de lijar",
+    "recommendedFor": "Sets de 7 dados poliédricos (D4, D6, D8, D10, D12, D20) con aristas afiladas",
+    "safetyAlert": "Usar olla de presión homologada con válvula de seguridad y mascarilla al lijar y entintar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1632,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fabricar dados de rol en resina epoxi totalmente transparentes, sin microburbujas ni caras hundidas, necesitas cuatro elementos clave: un molde de silicona tipo cap mold con tapa ajustada, una resina de baja viscosidad, una olla de presión regulada a 35–45 PSI durante 24 horas y un lijado progresivo sobre vidrio plano con papel Zona para no redondear aristas ni desequilibrar el peso.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para fabricar dados poliédricos en resina epoxi",
+    "headers": [
+      "Parámetro",
+      "Molde Cap Mold + Olla de Presión",
+      "Molde Cap Mold sin Olla",
+      "Molde Sprue (bebedero) sin Olla"
+    ],
+    "rows": [
+      [
+        "Microburbujas internas",
+        "0% (comprimidas a tamaño invisible)",
+        "Moderadas en esquinas y números",
+        "Altas si la resina es espesa"
+      ],
+      [
+        "Equilibrio de caras",
+        "Muy alto si se lija sobre vidrio",
+        "Medio-alto",
+        "Riesgo de vacío en el bebedero"
+      ],
+      [
+        "Limpieza de rebabas",
+        "Fina en una sola cara superior",
+        "Fina en la cara superior",
+        "Corte de bebedero + lijado intenso"
+      ],
+      [
+        "Inversión inicial",
+        "Media-alta (olla + compresor)",
+        "Baja",
+        "Baja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "California Air Tools 255C",
+      "badge": "Estándar en talleres de dados",
+      "bestFor": "Curar moldes de dados y piezas pequeñas a 40 PSI sin burbujas",
+      "mixRatio": "Presión de trabajo recomendada: 35–45 PSI",
+      "maxPour": "Capacidad interior de 2,5 galones (aprox. 9,5 litros)",
+      "cureTime": "Mantiene presión estable durante 24–48 horas de curado",
+      "priceRange": "180–240 € / $160–$210",
+      "keySpecs": [
+        "Cámara de acero pintado diseñada específicamente para fundición de resina",
+        "Incluye manómetro, regulador de presión y válvula de alivio de seguridad",
+        "Tapa con juntas de goma y cuatro cierres roscados de ajuste uniforme"
+      ],
+      "pros": [
+        "Elimina el 100% de las microburbujas visibles en dados cristalinos e inclusiones",
+        "Tamaño compacto fácil de ubicar bajo una mesa de taller",
+        "No requiere modificaciones peligrosas como las ollas de pintura reconvertidas"
+      ],
+      "cons": [
+        "Necesita un compresor de aire externo silencioso para presurizarla",
+        "El diámetro interior limita su uso a moldes medianos o apilados en bandeja"
+      ],
+      "analysis": "En la fabricación artesanal de dados de rol, ninguna pistola de calor ni cámara de vacío previa logra igualar el acabado de una olla de presión. La California Air Tools 255C funciona aplicando presión positiva (entre 35 y 45 PSI) mientras la resina polimeriza. Bajo esa presión, cualquier burbuja microscópica atrapada dentro de los números grabados o alrededor de flores secas se comprime hasta volverse imperceptible al ojo humano. Su depósito de 2,5 galones permite introducir cómodamente dos o tres moldes de set completo de 7 dados apilados sobre bases rígidas de metacrilato. Además, al venir lista de fábrica con regulador y válvula de seguridad calibrada, ahorras el riesgo de fugas en la tapa que suelen sufrir las ollas de pintura adaptadas.",
+      "queryES": "California Air Tools 255C olla presion resina",
+      "queryUS": "California Air Tools 255C pressure pot resin"
+    },
+    {
+      "name": "Resin Pro Liquidissima",
+      "badge": "Baja viscosidad recomendada",
+      "bestFor": "Rellenar números pequeños y moldes estrechos de dados D4 y D20",
+      "mixRatio": "100:50 en peso (2:1)",
+      "maxPour": "Hasta 2 cm por colada",
+      "cureTime": "24 h desmolde / 72 h dureza óptima para lijado",
+      "priceRange": "24–34 € / $26–$36",
+      "keySpecs": [
+        "Viscosidad muy fluida ideal para detalles de 1 mm en números",
+        "Alta dureza Shore D superior a 80 tras curado completo",
+        "Transparencia óptica elevada y buena resistencia al pulido"
+      ],
+      "pros": [
+        "Fluye con facilidad entre los relieves invertidos de los números del molde",
+        "Alcanza una dureza rígida que permite lijar sin embozar las hojas Zona",
+        "Tiempo de trabajo amplio de 40–45 minutos para verter varios colores"
+      ],
+      "cons": [
+        "Si la mezcla se realiza en ambiente frío (< 18 °C), tarda más en alcanzar dureza de pulido",
+        "Al ser muy fluida, los polvos de mica pesados decantan antes si no esperas unos minutos"
+      ],
+      "analysis": "Para que un dado tenga aristas limpias y números nítidos sin huecos en la punta de las pirámides del D4, la resina debe fluir casi como agua. Resin Pro Liquidissima destaca precisamente por su baja viscosidad y su proporción 100:50 en peso, fácil de medir con una báscula de 0,01 g. En moldes de dados de rol, una resina demasiado espesa deja aire atrapado en la base de los dígitos '4', '8' o '20'; con Liquidissima, la mezcla entra por gravedad y se desgasifica con rapidez. Tras 72 horas de curado, su alta dureza superficial permite trabajar con papeles abrasivos Zona desde el grano verde hasta el blanco sin que el plástico se caliente en exceso ni se raye con facilidad.",
+      "queryES": "Resin Pro Liquidissima resina epoxi transparente",
+      "queryUS": "Resin Pro Liquidissima clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-moldes-cap-mold-dados",
+      "heading": "Por qué los moldes tipo cap mold superan a los moldes con tapa suelta",
+      "level": 2,
+      "paragraphs": [
+        "Los moldes económicos de Amazon con tapa plana sin encaje ni peso suelen generar caras superiores cóncavas o rebabas gruesas de 1 mm que arruinan la simetría del dado. Un cap mold (molde con tapa machihembrada o llaves de registro) encaja exactamente sobre la cavidad principal, dejando escapar el exceso de resina por una junta mínima y manteniendo todas las caras paralelas.",
+        "Antes de verter, recuerda que los dados contienen poca resina (apenas 35–45 gramos por set completo de 7 piezas). Pesa ambos componentes en una báscula de precisión de 0,01 g, porque un error de 1 gramo en un lote de 40 gramos altera la proporción lo suficiente como para dejar dados gomosos."
+      ],
+      "bullets": [
+        "Rellena cada cavidad hasta formar un ligero menisco abombado por encima del borde.",
+        "Aplica una gota de resina sobre la cara inferior de la tapa en el número superior antes de cerrar.",
+        "Presiona la tapa despacio de un lado hacia el otro para expulsar el aire sobrante."
+      ]
+    },
+    {
+      "id": "ciclo-olla-presion-40-psi-sin-deformar-molde",
+      "heading": "Cómo usar la olla de presión a 40 PSI sin deformar los moldes",
+      "level": 2,
+      "paragraphs": [
+        "Existe una regla de oro en la fabricación de dados: la presión de curado de la resina nunca debe superar la presión a la que se curó el molde de silicona original. Si tu molde de silicona se fabricó a 50 PSI y metes los dados a 60 PSI, la silicona colapsará ligeramente y las caras saldrán deformadas o con bultos.",
+        "Lo más seguro para moldes comerciales o caseros curados a presión estándar es trabajar entre 35 y 40 PSI. Coloca un peso ligero y plano (como una pieza de cerámica o metacrilato de 150 gramos) sobre la tapa del cap mold para evitar que flote o se levante por la contracción inicial."
+      ],
+      "bullets": [
+        "Presuriza la olla despacio durante 30–60 segundos para no desplazar la tapa del molde.",
+        "Mantén los dados dentro al menos 18–24 horas hasta superar la fase de gelificación."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si haces dados con inclusiones de flores secas o figuras impresas en 3D, sella primero el objeto con resina UV o déjalo sumergido unos minutos antes de cerrar la tapa; si queda aire atrapado dentro de una flor hueca, la presión puede aplastarla hacia dentro."
+      }
+    },
+    {
+      "id": "equilibrio-real-dados-artesanales",
+      "heading": "Qué desequilibra realmente un dado de resina y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes temen que la purpurina o una pequeña flor sequen el dado desequilibrado. En la práctica, la densidad de la mica o del pan de oro es tan cercana a la de la resina (1,1–1,2 g/cm³) que su efecto en el reparto de masas es estadísticamente despreciable para partidas de rol.",
+        "Lo que sí desequilibra un dado de verdad son tres factores: burbujas grandes escondidas cerca de una cara, inclusiones metálicas pesadas (como tuercas, balines o cuarzo denso) descentradas, y un lijado desigual que aplana más una cara que su opuesta."
+      ],
+      "bullets": [
+        "Evita incrustar piezas metálicas o piedras minerales pesadas si buscas tiradas aleatorias justas.",
+        "Comprueba la flotabilidad de tu set en agua muy salada (salmuera saturada) si quieres verificar que no hay sesgo hacia una cara."
+      ]
+    },
+    {
+      "id": "lijado-papel-zona-sobre-vidrio-plano",
+      "heading": "Lijado en húmedo con papel Zona sobre vidrio para aristas afiladas",
+      "level": 2,
+      "paragraphs": [
+        "Lijar dados a mano sobre una mesa de madera o con esponjas flexibles redondea las esquinas y destruye el aspecto afilado (sharp edge). Para mantener la geometría exacta, pega las hojas de pulido Zona (6 granos codificados por color, desde 30 micras hasta 1 micra) sobre un cristal templado o un espejo totalmente plano.",
+        "Trabaja siempre en húmedo con una gota de agua y jabón neutro, dibujando pequeños ochos con presión mínima y contando el mismo número de pasadas en la cara lijada. En la mayoría de cap molds solo tendrás que lijar la cara superior (la del número más alto o más bajo) y sus aristas adyacentes."
+      ],
+      "bullets": [
+        "Empieza por el grano verde (30 µm) únicamente en las caras con rebaba visible.",
+        "Si pasas directamente al grano gris (15 µm) en caras ya lisas, conservarás mejor el filo original.",
+        "Termina en el papel blanco (1 µm) o con pasta de pulir plástica sobre paño de microfibra."
+      ]
+    },
+    {
+      "id": "entintado-numeros-pintura-acrilica",
+      "heading": "Entintado de números con pintura acrílica sin manchar el pulido",
+      "level": 2,
+      "paragraphs": [
+        "El paso final es rellenar los huecos grabados con pintura acrílica fluida de buena pigmentación. Aplica la pintura con un pincel fino o una aguja roma dentro de cada número sin miedo a salirte ligeramente al borde, espera 30 segundos a que pierda el brillo húmedo y limpia el exceso arrastrando un trozo de papel de cocina tensado sobre el dedo.",
+        "Si limpias con papel blando arrugado, la fibra entrará dentro del número y vaciará la pintura. Para tonos metálicos muy cubrientes, dos capas finas de acrílico funcionan mejor que una capa gruesa que tiende a agrietarse al secar."
+      ],
+      "bullets": [
+        "Limpia cualquier resto seco de acrílico con un bastoncillo ligeramente humedecido en alcohol isopropílico, sin tocar el interior del número."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo hacer dados de resina sin burbujas sin comprar olla de presión?",
+      "answer": "Puedes reducir las burbujas calentando ligeramente los envases de resina al baño María antes de mezclar, usando una resina muy fluida y aplicando pistola de calor breve tras verter. Sin embargo, eliminar el 100% de las microburbujas en esquinas de números sin olla de presión es muy difícil en tiradas transparentes."
+    },
+    {
+      "question": "¿Cuánto tarda un dado de resina en estar listo para lijar?",
+      "answer": "Aunque muchos fabricantes indican desmolde a las 24 horas, a esa hora la resina suele estar aún ligeramente tierna y se emboza en la lija. Espera al menos 72 horas (o 5–7 días en invierno) para que alcance su dureza Shore D máxima antes de pasar por el papel Zona."
+    },
+    {
+      "question": "¿Qué pintura es mejor para pintar los números de los dados de resina?",
+      "answer": "Las pinturas acrílicas de modelismo (tipo Vallejo o Citadel) ofrecen la mejor densidad y adherencia en capas finas. Para números blancos sobre dados oscuros o dorados sobre transparente, elige pinturas con alta carga de pigmento para evitar dar tres pasadas."
+    }
+  ],
+  "relatedSlugs": [
+    "lets-resin-silicone-mold-making-kit-analisis",
+    "moldes-silicona-opacos-vs-translucidos-resina-uv",
+    "smooth-on-ease-release-200-desmoldante-analisis",
+    "como-hacer-moldes-dos-partes-piezas-3d-resina"
+  ]
+}

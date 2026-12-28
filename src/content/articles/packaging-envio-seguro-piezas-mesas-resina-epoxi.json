@@ -1,0 +1,204 @@
+{
+  "id": 234,
+  "slug": "packaging-envio-seguro-piezas-mesas-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cómo Embalar y Enviar Piezas de Resina sin Rayones",
+  "metaDescription": "Por qué el plástico de burbujas directo deja marcas en resina recién curada y qué capas protectoras usar en envíos nacionales.",
+  "primaryKeyword": "embalaje envio piezas resina epoxi",
+  "secondaryKeywords": [
+    "embalaje envio piezas resina epoxi guia",
+    "embalaje envio piezas resina epoxi paso a paso",
+    "embalaje envio piezas resina epoxi trucos",
+    "errores embalaje envio piezas resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"embalaje envio piezas resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Papel Pergamino / Espuma EPE",
+    "Resin Pro Heat Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Curado previo obligatorio: 7–14 días antes de embalar",
+    "maxPourThickness": "Protección por capas: papel glassine/pergamino + EPE + cartón doble",
+    "cureTime": "Mínimo 7 días (14 días en verano para mesas)",
+    "recommendedFor": "Envíos nacionales e internacionales de mesas, bandejas y posavasos",
+    "safetyAlert": "Evitar contacto directo de PVC o plástico de burbujas sobre epoxi tibia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1309,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El plástico de burbujas en contacto directo con una pieza de resina epoxi recién curada deja huellas circulares permanentes por presión y calor dentro de la caja de envío. Para embalar piezas y mesas sin rayones ni marcas, debes esperar al menos 7 días de curado completo, envolver primero en papel pergamino o espuma EPE suave sin textura y usar el plástico de burbujas solo en la capa exterior de amortiguación.",
+  "comparisonTable": {
+    "caption": "Materiales de primer contacto sobre resina epoxi y riesgo de marcas en tránsito",
+    "headers": [
+      "Material en contacto directo",
+      "Riesgo de huella / marca",
+      "Protección anti-rayón",
+      "Recomendación en taller"
+    ],
+    "rows": [
+      [
+        "Plástico de burbujas directo",
+        "Muy alto (efecto piel de naranja)",
+        "Media (atrapa polvo y roza)",
+        "Prohibido en capa interna"
+      ],
+      [
+        "Papel pergamino / glassine",
+        "Cero (superficie neutra lisa)",
+        "Alta frente a micro-arañazos",
+        "Ideal como primera capa en joyas y bandejas"
+      ],
+      [
+        "Espuma de polietileno (EPE 2 mm)",
+        "Muy bajo (si ya curó 7+ días)",
+        "Excelente en cantos y tableros",
+        "Estándar profesional para mesas río"
+      ],
+      [
+        "Cartón corrugado directo",
+        "Alto (marca líneas de canal)",
+        "Baja (el cartón abrasiona el brillo)",
+        "Solo como caja exterior, nunca tocando resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Papel Pergamino / Espuma EPE",
+      "badge": "Barrera Anti-Huellas",
+      "bestFor": "Primera capa de protección sobre brillo espejo en bandejas y mesas",
+      "mixRatio": "Rollo espuma EPE 2 mm + papel pergamino",
+      "maxPour": "Apto para cualquier tamaño de pieza",
+      "cureTime": "Uso tras curado completo (7+ días)",
+      "priceRange": "15–26 € / $16–$28",
+      "keySpecs": [
+        "Superficie no abrasiva libre de plastificantes agresivos",
+        "Espuma EPE ligera que absorbe vibraciones del transporte",
+        "No se adhiere a la resina si la furgoneta alcanza 40 °C"
+      ],
+      "pros": [
+        "Evita por completo el patrón de círculos del plástico de burbujas",
+        "Protege esquinas afiladas y cantos pulidos frente a rozaduras",
+        "Muy económico por metro cuadrado para envíos recurrentes"
+      ],
+      "cons": [
+        "Por sí solo no amortigua golpes fuertes sin cartón doble o esquineras"
+      ],
+      "analysis": "Combinar papel pergamino (o film glassine) como piel inicial con espuma de polietileno EPE de 2 mm es el protocolo que usan los talleres de carpintería epoxi para evitar devoluciones por marcas de embalaje. Al ser materiales lisos y térmicamente estables, no transfieren textura ni se reblandecen contra la resina si la caja pasa el fin de semana en un camión de reparto al sol.",
+      "queryES": "rollo espuma EPE embalaje proteccion muebles",
+      "queryUS": "EPE foam wrap roll furniture packing"
+    },
+    {
+      "name": "Resin Pro Heat Pro",
+      "badge": "Mayor Dureza Envío",
+      "bestFor": "Piezas que deben viajar en verano con alta dureza Shore D 85",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "1,5 cm por capa",
+      "cureTime": "24 h tacto / 7 días curado total",
+      "priceRange": "32–48 € / $35–$52",
+      "keySpecs": [
+        "HDT superior a 100 °C (no se ablanda en furgonetas)",
+        "Dureza superficial alta resistente a micro-rayaduras",
+        "Menor susceptibilidad a marcas por presión"
+      ],
+      "pros": [
+        "Soporta temperaturas de almacén logístico en verano sin volverse gomosa",
+        "Reduce drásticamente el riesgo de impresión de embalajes",
+        "Acabado rígido ideal para posavasos y bandejas de venta online"
+      ],
+      "cons": [
+        "Sigue necesitando respetar los días de curado antes de encajar"
+      ],
+      "analysis": "Muchas marcas de embalaje no son culpa de la caja, sino de usar resinas blandas de baja temperatura de transición vítrea en envíos de verano. Resin Pro Heat Pro aporta una dureza Shore D 85 y un punto de reblandecimiento elevado que resiste el calor acumulado en furgonetas de mensajería sin perder su brillo espejo.",
+      "queryES": "Resin Pro Heat Pro resina epoxi resistente calor",
+      "queryUS": "Resin Pro Heat Pro heat resistant epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-plastico-de-burbujas-marca-la-resina",
+      "heading": "Por qué el plástico de burbujas arruina la resina recién curada",
+      "level": 2,
+      "paragraphs": [
+        "Enviar una bandeja o mesa a las 48 horas de desmoldarla envuelta directamente en plástico de burbujas es una receta segura para recibir una reclamación. Aunque la pieza parezca dura al tacto, la red epoxi tarda entre 7 y 14 días en alcanzar su reticulación máxima.",
+        "Cuando la caja se cierra y se apilan otros paquetes encima en el camión de reparto, el peso concentrado sobre los círculos de aire más el calor ambiental del transporte (que fácilmente supera los 40 °C en verano) imprime el dibujo de las burbujas sobre el brillo espejo de la resina. Esa marca es imposible de quitar con un trapo y obliga a lijar y pulir toda la pieza."
+      ],
+      "bullets": [
+        "Nunca envíes piezas de resina estándar antes de cumplir 7 días desde el vertido.",
+        "El film estirable de PVC también puede reaccionar con resinas inmaduras dejando velos opacos.",
+        "En meses cálidos, espera 10 a 14 días o realiza un post-curado previo en taller."
+      ]
+    },
+    {
+      "id": "protocolo-4-capas-envio-seguro",
+      "heading": "Protocolo de 4 capas para embalar piezas pequeñas, bandejas y cuadros",
+      "level": 2,
+      "paragraphs": [
+        "Un embalaje profesional separa claramente la capa de contacto de la capa de amortiguación contra impactos. En piezas de bisutería, posavasos o bandejas decorativas, sigue siempre este orden de dentro hacia fuera para garantizar cero rayones.",
+        "Primero, limpia la pieza con microfibra seca y envuélvela en papel pergamino, papel seda libre de ácido o bolsita de organza/papel glassine. Segundo, rodea ese paquete con espuma EPE de 2 mm o cartulina lisa. Tercero, añade ahora sí dos vueltas de plástico de burbujas grueso para absorber golpes. Cuarto, introduce en caja de cartón rígido rellenando los huecos con papel kraft arrugado para que no baile ni un milímetro."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si envías juegos de 4 o 6 posavasos apilados, intercala siempre un disco de papel pergamino o fieltro fino entre cada posavasos. Si rozan resina contra resina durante el viaje, llegarán con círculos mateados."
+      }
+    },
+    {
+      "id": "como-embalar-mesas-rio-y-tableros-grandes",
+      "heading": "Embalaje reforzado para mesas río y tableros pesados",
+      "level": 2,
+      "paragraphs": [
+        "En tableros de madera y epoxi de 15 a 60 kg, el peligro principal no es solo el rayón superficial, sino el impacto en las esquinas y la torsión en tránsito. Envuelve todo el tablero con espuma EPE de 3 a 5 mm fijada con cinta de embalaje sin que la cinta toque jamás la resina.",
+        "Coloca cantoneras rígidas de cartón prensado o espuma de alta densidad en las cuatro esquinas y a lo largo de los cantos largos. Para envíos por agencia de paletería o paquetería pesada, construye un sándwich exterior con dos planchas de cartón doble canal o tablero fino de DM de 3 mm en las caras principales para evitar que la horquilla de una transpaleta o un objeto punzante perfore la caja."
+      ]
+    },
+    {
+      "id": "cuidado-con-herrajes-y-patas-metalicas",
+      "heading": "Cómo enviar patas metálicas, tiradores y accesorios junto a la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Un descuido clásico al enviar mesas auxiliares o bandejas con asas metálicas es meter la bolsa de tornillos o las patas de acero en la misma caja sin una separación física rígida. Con los baches de la carretera, un tornillo suelto perfora el plástico de burbujas y araña la cara vista de la resina.",
+        "Desmonta siempre los tiradores o patas cuando sea posible, envuélvelos en cartón corrugado grueso aparte y pégalos con cinta a una pared lateral interna de la caja o envíalos en un segundo bulto independiente."
+      ]
+    },
+    {
+      "id": "prueba-de-agitacion-y-seguro-transporte",
+      "heading": "La prueba de la sacudida y documentación antes de cerrar la caja",
+      "level": 2,
+      "paragraphs": [
+        "Antes de precintar definitivamente el paquete, haz fotografías nítidas de la pieza terminada y de cada capa del embalaje interior. Si la agencia de transporte daña la caja, esas fotos son tu única prueba para reclamar el seguro de mercancía.",
+        "Cierra la caja provisionalmente y agítala con suavidad: si oyes o notas el más mínimo desplazamiento interno, abre y añade más relleno compactado en los laterales. Una pieza de resina bien inmovilizada dentro de una caja con 4 cm de margen amortiguador por cada lado soporta sin problemas la manipulación estándar de paquetería."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuántos días debo esperar después de desmoldar para enviar una pieza de resina?",
+      "answer": "Lo recomendable es esperar un mínimo de 7 días desde el vertido final (y hasta 10–14 días en mesas gruesas o en verano) para asegurar que la resina ha alcanzado su dureza definitiva y no se marcará con la presión del embalaje."
+    },
+    {
+      "question": "¿Qué pongo directamente encima de la resina si no tengo papel pergamino?",
+      "answer": "Puedes usar espuma de polietileno (EPE) fina y lisa, papel de horno siliconado limpio o tela de microfibra nueva sin pelusa. Evita papel de periódico (transfiere tinta), toallas rugosas o plástico de burbujas directo."
+    },
+    {
+      "question": "¿Cómo quito las marcas de plástico de burbujas si ya se quedaron grabadas?",
+      "answer": "Si la marca es leve, un pulido con pasta abrasiva fina y boina de espuma puede restaurar el brillo. Si el dibujo es profundo, habrá que lijar al agua progresivamente (granos 800, 1200, 2000, 3000) y pulir o aplicar una capa fina de recubrimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-precision-resina-epoxi",
+    "resiners-mezclador-electrico-doble-resina-analisis",
+    "basculas-precision-0-01g-joyeria-resina",
+    "mejores-mezcladores-electricos-resina-sin-burbujas"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 49,
+  "slug": "tecnica-ocean-art-olas-mar-celdas-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Técnica Ocean Art (Olas y Celdas de Mar) con Resina Epoxi",
+  "metaDescription": "Cómo conseguir el efecto espuma marina y celdas perfectas usando pasta de pigmento blanco opaco, resina viscosa y pistola de calor.",
+  "primaryKeyword": "tecnica ocean art olas mar resina",
+  "secondaryKeywords": [
+    "tecnica ocean art olas mar resina guia",
+    "tecnica ocean art olas mar resina paso a paso",
+    "tecnica ocean art olas mar resina trucos",
+    "errores tecnica ocean art olas mar resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tecnica ocean art olas mar resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin4Decor Wave Paste",
+    "Wagner Furno 500"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina epoxi 1:1 de viscosidad media-alta (>2.000 mPa·s)",
+    "maxPourThickness": "Capa delgada sobre madera/lienzo: 2 a 4 mm",
+    "cureTime": "Esperar 35–45 min antes de soplar las olas (punto miel)",
+    "recommendedFor": "Tablas de servir, cuadros marinos, relojes y mesas con efecto playa",
+    "safetyAlert": "Usar mascarilla con filtros A2/6055 y guantes nitrilo al aplicar calor sobre epoxi"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr celdas y espuma realista en Ocean Art con resina epoxi necesitas tres factores: una resina de viscosidad media-alta (tipo 1:1 de recubrimiento), una pasta blanca opaca rica en dióxido de titanio (nunca tinta líquida ni exceso de pigmento) y aplicar aire caliente en ángulo rasante cuando la mezcla haya espesado ligeramente tras 30–40 minutos.",
+  "comparisonTable": {
+    "caption": "Por qué fallan las celdas en Ocean Art y cómo ajustarlo en taller",
+    "headers": [
+      "Problema en la ola",
+      "Causa física / química",
+      "Solución inmediata",
+      "Parámetro óptimo"
+    ],
+    "rows": [
+      [
+        "La espuma blanca se hunde y desaparece en el azul",
+        "Resina demasiado líquida (colada profunda) o soplado recién mezclada",
+        "Esperar a que la resina alcance textura de miel fluida antes de soplar",
+        "Viscosidad >2.000 mPa·s y espera de 30–45 min"
+      ],
+      [
+        "Se forma una mancha blanca sólida sin celdas ni encaje",
+        "Pigmento blanco translúcido, acrílico con agua o exceso de pasta (>8 %)",
+        "Usar pasta específica de titanio dosificada al 3–5 % en peso",
+        "Línea fina de 3–5 mm de ancho antes de calentar"
+      ],
+      [
+        "Las celdas salen bien al principio pero se cierran solas",
+        "Resina aún muy fluida que vuelve a autonivelarse tras retirar el calor",
+        "Soplar más tarde en el tiempo abierto o bajar 2 °C la sala",
+        "Curado parcial en vaso 25 min antes de verter"
+      ],
+      [
+        "Olas quemadas o textura de piel de naranja",
+        "Pistola de calor demasiado cerca o parada en un punto fijo",
+        "Mantener boquilla a 12–15 cm en movimiento continuo a 45°",
+        "Aire caliente en ángulo rasante, nunca perpendicular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin4Decor Wave Paste",
+      "badge": "Especial Celdas Ocean Art",
+      "bestFor": "Crear encaje marino (lacing) y espuma blanca definida sin hundirse",
+      "mixRatio": "Dosificación del 3 % al 5 % respecto al peso de resina blanca",
+      "maxPour": "Ideal para capas de 2 a 5 mm sobre madera sellada",
+      "cureTime": "Compatible con tiempos abiertos de 30–50 min",
+      "priceRange": "14–20 € / $15–$22",
+      "keySpecs": [
+        "Pasta concentrada de dióxido de titanio sin aceites de silicona añadidos",
+        "Densidad equilibrada para flotar sobre el gradiente azul",
+        "No inhibe el curado ni deja superficie grasa"
+      ],
+      "pros": [
+        "Forma celdas nítidas y ramificadas con mucha facilidad al recibir aire caliente",
+        "Un bote pequeño rinde para decenas de tablas y cuadros"
+      ],
+      "cons": [
+        "Si se mezcla por encima del 7–8 % puede dejar el blanco ligeramente gomoso",
+        "No sustituye a una resina espesa si usas epoxi demasiado fluido"
+      ],
+      "analysis": "El secreto de las celdas marinas reside en la diferencia de densidad y tensión superficial entre el pigmento blanco y el resto de la resina coloreada. Resin4Decor Wave Paste está formulada específicamente con carga de titanio de alta opacidad y una base compatible con epoxi que evita usar aceite de silicona (el cual deja cráteres grasientos que impiden aplicar una segunda capa). Aplicando un cordón fino sobre el borde del azul turquesa y barriendo con aire caliente, la pasta se rompe en redes celulares orgánicas de aspecto profesional.",
+      "queryES": "Resin4Decor pasta blanca olas ocean art",
+      "queryUS": "Resin4Decor white pigment paste ocean art"
+    },
+    {
+      "name": "Wagner Furno 500",
+      "badge": "Pistola de Calor Digital",
+      "bestFor": "Empujar olas de resina con control preciso de caudal y temperatura",
+      "mixRatio": "12 niveles de temperatura (60 °C a 600 °C) y 2 velocidades de aire",
+      "maxPour": "Boquilla concentradora opcional para definir crestas de ola",
+      "cureTime": "Modo frío integrado para enfriar la boquilla tras usar",
+      "priceRange": "45–58 € / $45–$55",
+      "keySpecs": [
+        "Pantalla LED para fijar temperatura exacta (300–380 °C ideal para olas)",
+        "Caudal de aire regulable para empujar la espuma sin salpicar",
+        "Ergonomía equilibrada para trabajar a ras de tablero"
+      ],
+      "pros": [
+        "Permite repetir exactamente la misma temperatura en cada proyecto",
+        "Evita quemar la resina gracias al control digital progresivo"
+      ],
+      "cons": [
+        "Más voluminosa que un secador pequeño en piezas de bisutería",
+        "Requiere cable de corriente cercano a la mesa de trabajo"
+      ],
+      "analysis": "Para empujar el cordón blanco y abrir celdas no basta con calentar: necesitas presión de aire dirigida. Un soplete de gas calienta mucho pero apenas tiene caudal de aire para arrastrar la espuma; un secador de pelo tiene demasiado aire frío que enfría y endurece la resina. La Wagner Furno 500 permite fijar unos 320–360 °C con flujo de aire constante, logrando deslizar la pasta blanca sobre el azul en ángulo de 30°–45° sin quemar el epoxi ni dejar marcas de sobrecalentamiento.",
+      "queryES": "Wagner Furno 500 pistola de calor",
+      "queryUS": "Wagner Furno 500 heat gun"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-las-celdas-marinas",
+      "heading": "1. La física real detrás de las celdas y el encaje marino",
+      "level": 2,
+      "paragraphs": [
+        "Las celdas en Ocean Art no aparecen por magia: se producen por un efecto de convección térmica y diferencia de densidad (inestabilidad de Rayleigh-Taylor). Cuando aplicas aire caliente sobre una línea de pasta blanca densa que descansa encima de una capa de resina azul menos densa, la temperatura reduce bruscamente la viscosidad superficial.",
+        "La resina inferior más caliente asciende en pequeños puntos a través de la película blanca, abriendo ventanas circulares y ovaladas que forman el característico encaje de espuma. Si la resina es demasiado líquida, esas ventanas se vuelven a cerrar; si es demasiado espesa, el aire no logra romper la pasta."
+      ],
+      "bullets": [
+        "Elige siempre una resina epoxi de viscosidad media-alta (2.000–4.000 mPa·s), nunca una resina de colada profunda líquida.",
+        "No añadas aceite de silicona a tu resina de mar: aunque crea celdas, deja residuos grasos que arruinan futuras capas protectoras."
+      ]
+    },
+    {
+      "id": "preparacion-madera-y-gradiente",
+      "heading": "2. Preparación de la tabla y capas base de color",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas sobre madera (tablas de queso, tablas de cortar o paneles MDF), sella primero la superficie con una capa muy fina de resina transparente aplicada con brocha o espátula 12–24 horas antes. La madera sin sellar libera microburbujas de aire al recibir el calor de la pistola.",
+        "Para el fondo marino, mezcla tres tonos (azul prusia o marino profundo, turquesa medio y resina transparente junto a la orilla). Viértelos en franjas paralelas y fúndelos suavemente con los dedos enguantados o una espátula dentada antes de colocar el blanco."
+      ],
+      "bullets": [
+        "Usa micas o tintas translúcidas para los azules de profundidad, de modo que se vea la veta de la madera o el fondo blanco en la zona de poca agua.",
+        "Deja una franja de resina transparente entre el turquesa y la madera desnuda: la espuma blanca se desliza mucho mejor sobre resina húmeda que sobre madera seca."
+      ]
+    },
+    {
+      "id": "punto-miel-y-dosificacion-blanco",
+      "heading": "3. El momento exacto para verter el blanco y empujar con calor",
+      "level": 2,
+      "paragraphs": [
+        "Este es el paso donde falla el 80 % de los principiantes. Si viertes y soplas la pasta blanca nada más terminar de mezclar la resina (minuto 5), las celdas se abrirán y se volverán a disolver en un charco grisáceo a los diez minutos.",
+        "Mezcla la resina para el blanco al mismo tiempo que los azules, pero déjala reposar en el vaso hasta que pasen unos 25–35 minutos (dependiendo de la temperatura del taller) y adquiera consistencia de miel tibia. Vierte entonces un cordón fino de 3–5 mm justo donde quieres que rompa la ola."
+      ],
+      "bullets": [
+        "Dosifica la pasta blanca (como Resin4Decor) al 3–5 % del peso de la resina en ese vaso.",
+        "Coloca una línea de resina transparente justo delante de la línea blanca para que actúe como pista de deslizamiento."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si quieres un efecto de doble o triple ola con profundidad, espera a que la primera ola esté al tacto (4–6 horas) antes de verter la segunda ola ligeramente más atrás."
+      }
+    },
+    {
+      "id": "tecnica-pistola-calor-angulo",
+      "heading": "4. Ángulo, distancia y movimiento de la pistola de calor",
+      "level": 2,
+      "paragraphs": [
+        "Sujeta la pistola de calor a unos 12–15 cm de la superficie e inclínala en un ángulo rasante de 30° a 45° apuntando hacia donde quieres que avance la espuma. Nunca apuntes verticalmente hacia abajo, o solo abrirás un cráter circular.",
+        "Desplaza la boquilla con un barrido lateral constante empujando el cordón blanco sobre la franja transparente. En cuanto veas que la pasta avanza 3–5 cm y empiezan a brotar las celdas, retira el calor de esa zona: las celdas seguirán abriéndose durante otros 20 segundos por inercia térmica."
+      ],
+      "bullets": [
+        "No sobrecalientes el mismo punto más de 3 segundos seguidos para no amarillear ni quemar el epoxi.",
+        "Usa un palillo fino solo para corregir puntas aisladas sin destruir la naturalidad de la espuma."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-tablas-servir",
+      "heading": "5. Acabado seguro y errores en tablas de servir",
+      "level": 2,
+      "paragraphs": [
+        "En tablas de servir o posavasos, recuerda que la resina epoxi curada no debe usarse como superficie de corte directo con cuchillos, porque el filo raya el polímero y puede desprender micropartículas. Reserva la zona de resina para la parte decorativa del mango o el tercio superior de la tabla.",
+        "Protege el resto de la madera con aceite mineral apto para contacto alimentario o cera de abeja una vez que la resina haya curado por completo tras 7 días."
+      ],
+      "bullets": [
+        "Cubre los cantos inferiores de la tabla con cinta de pintor antes de verter para retirar los goteos curados con calor al día siguiente.",
+        "Verifica que la mesa esté perfectamente nivelada con nivel de burbuja; un desnivel de 2° hace que toda la ola resbale hacia un lado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprar para empezar con Ocean Art sin frustraciones",
+    "paragraphs": [
+      "No compres diez pigmentos distintos al principio: invierte en una buena resina 1:1 espesa de recubrimiento, un pigmento azul marino/turquesa y una pasta blanca específica de titanio como Resin4Decor Wave Paste. La calidad del blanco opaco define el 70 % del resultado visual.",
+      "Acompáñalo de una pistola de calor con control de temperatura (como la Wagner Furno 500) en lugar de un soplete, ya que el flujo de aire controlado es indispensable para estirar la espuma con suavidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pintura acrílica blanca para hacer las olas de resina?",
+      "answer": "No es recomendable. La pintura acrílica contiene agua, lo que provoca turbidez, burbujas blancas atrapadas y debilita el curado del epoxi. Si pones más de unas gotas puede quedar gomosa. Usa siempre pasta de pigmento blanco formulada específicamente para resina epoxi."
+    },
+    {
+      "question": "¿Por qué mis celdas de mar desaparecen después de 15 minutos?",
+      "answer": "Porque soplaste la ola cuando la resina todavía estaba demasiado líquida y caliente. Al tener baja viscosidad, la resina sigue autonivelándose y cierra los huecos abiertos por el aire. Espera 30–40 minutos tras mezclar antes de verter el blanco y pasar la pistola de calor."
+    },
+    {
+      "question": "¿Hace falta aplicar una capa transparente encima después de hacer las olas?",
+      "answer": "No es obligatorio si usaste una buena resina 1:1 y no quedaron cráteres ni motas de polvo. Sin embargo, si hiciste varias capas de olas superpuestas con desniveles, una capa final fina de resina transparente (top coat) unifica el brillo y protege el relieve."
+    }
+  ],
+  "relatedSlugs": [
+    "pastas-pigmento-opacas-olas-mar-resina",
+    "tecnica-petri-dish-art-tintas-alcohol-resina",
+    "tecnica-geode-art-cuadros-bandejas-cuarzo-resina",
+    "mejores-pigmentos-polvos-mica-resina-epoxi"
+  ]
+}

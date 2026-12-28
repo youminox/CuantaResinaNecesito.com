@@ -1,0 +1,209 @@
+{
+  "id": 84,
+  "slug": "que-es-flash-cure-reaccion-exotermica-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Qué es el Flash Cure o Reacción Exotérmica en Resina Epoxi",
+  "metaDescription": "Por qué se calienta, humea y agrieta la resina al verter demasiado espesor en un vaso o molde, y cómo evitar el choque térmico.",
+  "primaryKeyword": "flash cure reaccion exotermica resina epoxi",
+  "secondaryKeywords": [
+    "flash cure reaccion exotermica resina epoxi guia",
+    "flash cure reaccion exotermica resina epoxi paso a paso",
+    "flash cure reaccion exotermica resina epoxi trucos",
+    "errores flash cure reaccion exotermica resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"flash cure reaccion exotermica resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Epodex PRO+",
+    "Nazza Alto Espesor"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Respetar espesor máximo por capa del fabricante",
+    "maxPourThickness": "1–2 cm en resinas rápidas / 5–10 cm en colada profunda",
+    "cureTime": "Un flash cure acelera el gelado de horas a menos de 10 minutos",
+    "recommendedFor": "Mesas río, bloques florales, encapsulados profundos y climas cálidos",
+    "safetyAlert": "Un vaso en reacción exotérmica supera 120–160 °C y libera vapores tóxicos; evacuar al exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El flash cure (curado relámpago) es un descontrol de la reacción exotérmica natural de la resina epoxi: al mezclar demasiado volumen en un vaso estrecho o verter una resina rápida a mayor espesor del permitido, el calor generado no logra disiparse, retroalimenta la velocidad de reacción y lleva la mezcla a hervir, humear, amarillear y agrietarse en minutos.",
+  "comparisonTable": {
+    "caption": "Diferencia entre reacción exotérmica normal y flash cure descontrolado",
+    "headers": [
+      "Parámetro en taller",
+      "Curado normal controlado",
+      "Flash cure (sobrecalentamiento)"
+    ],
+    "rows": [
+      [
+        "Temperatura en el núcleo",
+        "35 °C – 55 °C (tibia al tacto)",
+        "110 °C – 180 °C (derrite vasos plásticos)"
+      ],
+      [
+        "Aspecto visual",
+        "Transparente, liso, sin grietas",
+        "Hervor de burbujas, ondas internas, tono ámbar y fisuras"
+      ],
+      [
+        "Tiempo hasta endurecer",
+        "6 a 48 horas según formulación",
+        "5 a 20 minutos tras mezclar"
+      ],
+      [
+        "Olor y emisión",
+        "Olor leve a amina, controlable con ventilación",
+        "Humo denso blanco/gris muy irritante"
+      ],
+      [
+        "Efecto sobre molde de silicona",
+        "Sin daño térmico",
+        "Quema o fusiona la silicona con la resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epodex PRO+",
+      "badge": "Colada profunda lenta",
+      "bestFor": "Mesas río y bloques de hasta 5–10 cm sin riesgo de flash cure",
+      "mixRatio": "2:1 en peso (100:50)",
+      "maxPour": "5 cm en interior a 20 °C (hasta 10 cm en ambiente fresco)",
+      "cureTime": "48–72 horas de curado lento de baja exotermia",
+      "priceRange": "55–85 € / $60–$90",
+      "keySpecs": [
+        "Formulación de reactividad lenta para disipar calor",
+        "Muy baja viscosidad para autodesgasificación",
+        "Estabilizadores UV integrados contra amarilleo"
+      ],
+      "pros": [
+        "Permite preparar lotes de varios kilos sin que hierva en el cubo",
+        "Acabado cristalino libre de estrías térmicas"
+      ],
+      "cons": [
+        "Exige esperar 2–3 días para desmoldar"
+      ],
+      "analysis": "Epodex PRO+ está diseñada específicamente para evitar el choque exotérmico en volúmenes grandes. Su endurecedor de reacción retardada extiende la ventana de trabajo por encima de los 90 minutos y mantiene el pico térmico bajo control incluso en coladas continuas de 5 cm de espesor.",
+      "queryES": "Epodex PRO+ resina epoxi alto espesor",
+      "queryUS": "Epodex PRO+ deep pour epoxy resin"
+    },
+    {
+      "name": "Nazza Alto Espesor",
+      "badge": "Estabilidad en coladas gruesas",
+      "bestFor": "Encapsulados profundos y madera-resina en climas templados",
+      "mixRatio": "100:40 en peso (según formato vigente)",
+      "maxPour": "Hasta 5–8 cm por colada según masa total",
+      "cureTime": "48 horas desmolde / 7 días curado total",
+      "priceRange": "42–68 € / $45–$72",
+      "keySpecs": [
+        "Curado progresivo de baja tensión interna",
+        "Excelente transparencia óptica en bloque",
+        "Baja retracción lineal al enfriar"
+      ],
+      "pros": [
+        "Minimiza fisuras y contracción alrededor de maderas o flores",
+        "Gran tiempo abierto para corregir burbujas con calma"
+      ],
+      "cons": [
+        "Sensible a talleres por debajo de 16 °C (ralentiza demasiado)"
+      ],
+      "analysis": "La resina Nazza Alto Espesor resuelve el problema clásico de usar resinas 1:1 de recubrimiento en moldes profundos. Su cinética química pausada impide que el centro del bloque alcance temperaturas críticas, protegiendo tanto el molde de silicona como las inclusiones delicadas.",
+      "queryES": "Nazza resina epoxi alto espesor transparente",
+      "queryUS": "deep pour crystal clear epoxy resin 2:1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-del-descontrol-termico",
+      "heading": "Por qué se dispara la temperatura: la relación masa-superficie",
+      "level": 2,
+      "paragraphs": [
+        "Toda reacción entre resina epoxi y endurecedor libera energía en forma de calor (reacción exotérmica). Cuando extiendes 200 g de resina en una bandeja amplia de 3 mm de espesor, la superficie en contacto con el aire es enorme y ese calor se disipa sin problemas.",
+        "Pero si dejas esos mismos 200 g dentro de un vaso mezclador estrecho y alto durante 10 minutos, el calor queda atrapado en el núcleo. A mayor temperatura, las moléculas chocan más rápido y generan aún más calor de forma exponencial: en química esto se conoce como embalamiento térmico o flash cure."
+      ]
+    },
+    {
+      "id": "factores-que-provocan-flash-cure",
+      "heading": "Las 5 causas principales de un flash cure en taller",
+      "level": 2,
+      "paragraphs": [
+        "El flash cure casi nunca ocurre por un defecto de fábrica de la resina, sino por superar la capacidad de disipación térmica del sistema elegido en ese momento.",
+        "Controlar estas cinco variables elimina prácticamente al 100 % el riesgo de perder un proyecto o estropear un molde:"
+      ],
+      "bullets": [
+        "Usar resina de capa fina (1:1 o 2:1 rápida, máx. 1–2 cm) para rellenar un molde profundo de 5 cm.",
+        "Dejar grandes cantidades de resina mezclada esperando en el cubo antes de verter.",
+        "Trabajar en un taller por encima de 27–30 °C sin refrigeración previa de los botes.",
+        "Aplicar pistola de calor o soplete en exceso sobre una colada recién vertida que ya está caliente.",
+        "Verter sobre madera húmeda o moldes cerrados muy gruesos que actúan como aislante térmico."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-vaso-empieza-a-hervir",
+      "heading": "Protocolo de emergencia si un vaso entra en flash cure",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que el vaso mezclador se vuelve muy caliente en la mano, empieza a emitir un olor picante y ves burbujas subiendo rápido desde el fondo como si hirviera, detén el vertido al instante. Nunca viertas resina en pleno flash cure sobre un molde caro o una mesa de madera porque arruinarás la pieza.",
+        "Con los guantes puestos, lleva el vaso inmediatamente a un lugar ventilado al aire libre, apóyalo sobre una superficie no inflamable (hormigón, baldosa o bandeja metálica) y aléjate mientras termina de solidificar y enfriar. Si ya estaba dentro de un molde pequeño y puedes sumergir la base del molde en un baño de agua fría (sin que entre agua dentro de la resina), lograrás frenar parte del pico térmico."
+      ],
+      "callout": {
+        "label": "Seguridad crítica",
+        "text": "Un cubo de 1 kg de resina rápida en flash cure puede superar los 160 °C, derretir el plástico del recipiente, liberar humos tóxicos densos e incluso provocar quemaduras graves por contacto o ignición de papel cercano."
+      }
+    },
+    {
+      "id": "como-prevenir-reaccion-exotermica-en-verano",
+      "heading": "Cómo prevenir el flash cure en verano y en coladas grandes",
+      "level": 2,
+      "paragraphs": [
+        "En meses calurosos, mantener el taller entre 20 °C y 23 °C marca la diferencia. Si tienes que preparar 1 kg de resina rápida para un recubrimiento amplio, divídelo en dos tandas de 500 g o viértelo enseguida tras los 3 minutos de mezcla para reducir el espesor en el cubo.",
+        "Para bloques gruesos, mesas río o encapsulados florales, la única solución fiable es cambiar a una resina formulada para alto espesor (deep pour) de curado lento (48–72 h) y verter en capas sucesivas respetando la altura máxima de la ficha técnica."
+      ]
+    },
+    {
+      "id": "diferencia-entre-flash-cure-y-ondas-amine-blush",
+      "heading": "Secuelas visibles: ondas internas, contracción y grietas",
+      "level": 2,
+      "paragraphs": [
+        "A veces un flash cure no llega a humear, pero sí supera los 80–90 °C dentro del molde. Al enfriarse de golpe, el polímero sufre una contracción térmica brusca que provoca tres defectos clásicos: separación entre la resina y la pared de madera, grietas internas en forma de estrella y líneas onduladas de refracción óptica (aspecto de agua movida congelada) que arruinan la transparencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la resina adecuada según el espesor de tu molde",
+    "paragraphs": [
+      "Antes de comprar, revisa siempre la etiqueta de espesor máximo por colada, no solo la relación de mezcla. Las resinas 1:1 de manualidades y joyería suelen limitar la colada a 10–15 mm por capa; intentar llenar con ellas un cubo de 5 cm casi garantiza un sobrecalentamiento.",
+      "Para cualquier pieza que supere los 2 cm de profundidad, elige resinas lentas de alto espesor como Epodex PRO+ o Nazza Alto Espesor, que sacrifican velocidad de desmolde a cambio de una reacción térmica suave y estable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede salvar una pieza que sufrió flash cure y quedó con grietas o burbujas?",
+      "answer": "Si las burbujas y grietas están en el interior del bloque sólido, no tienen reparación química. Solo si el daño es superficial en una mesa río se puede fresar la zona afectada hasta eliminar las fisuras y rellenar con resina nueva de colada lenta."
+    },
+    {
+      "question": "¿Por qué mi molde de silicona se quedó pegado o roto tras calentarse la resina?",
+      "answer": "Porque por encima de 120–140 °C la resina epoxi ataca térmicamente la superficie de la silicona platino y se fusiona mecánicamente con ella, arrancando trozos del molde al intentar desmoldar."
+    },
+    {
+      "question": "¿Meter el molde en la nevera evita el flash cure?",
+      "answer": "Enfriar el molde o trabajar en una habitación a 18–20 °C ayuda a disipar el calor, pero no debes meter resina líquida sin curar en una nevera doméstica con alimentos por emisión de vapores de aminas."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-la-resina-epoxi-queda-pegajosa-como-arreglarla",
+    "mejores-resinas-epoxi-transparentes",
+    "mejores-resinas-epoxi-mesas-rio-alto-espesor",
+    "resin-pro-transparente-analisis"
+  ]
+}

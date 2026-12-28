@@ -1,0 +1,215 @@
+{
+  "id": 37,
+  "slug": "como-calcular-precio-de-venta-artesanias-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cómo Calcular el Precio de Venta de Artesanías de Resina",
+  "metaDescription": "Fórmula completa de escandallo artesanal: costo de resina al gramo, pigmentos, desgaste de moldes, mano de obra y márgenes rentables.",
+  "primaryKeyword": "como calcular precio venta resina epoxi",
+  "secondaryKeywords": [
+    "como calcular precio venta resina epoxi guia",
+    "como calcular precio venta resina epoxi paso a paso",
+    "como calcular precio venta resina epoxi trucos",
+    "errores como calcular precio venta resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como calcular precio venta resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Bonvoisin 5000g",
+    "Resin Pro Transparente"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Escandallo por gramo pesado en báscula",
+    "maxPourThickness": "Incluye 10–12% de merma en vaso y mezcla",
+    "cureTime": "Contabiliza horas reales de acabado y lijado",
+    "recommendedFor": "Llaveros, posavasos, bandejas, joyería y encargos",
+    "safetyAlert": "No olvides imputar guantes, vasos y filtros EPI dentro del costo fijo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1292,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el precio de venta rentable de cualquier artesanía de resina epoxi, suma el costo exacto de materiales por gramo (incluyendo un 10% de merma), la amortización del molde, el valor de tu mano de obra por minuto activo y los gastos indirectos de taller. Sobre ese costo total aplica un margen comercial mínimo del 100% (multiplicar por 2 o 2.5) más las comisiones de la plataforma donde vendas.",
+  "comparisonTable": {
+    "caption": "Ejemplo práctico de escandallo para un juego de 4 posavasos de resina (320 g totales)",
+    "headers": [
+      "Partida de costo",
+      "Cálculo aplicado",
+      "Costo estimado (€ / $)"
+    ],
+    "rows": [
+      [
+        "Resina epoxi + endurecedor (320 g + 10% merma)",
+        "352 g × 0.024 €/g",
+        "8.45"
+      ],
+      [
+        "Pigmentos mica, pan de oro y alcohol IPA",
+        "Consumo proporcional lote",
+        "1.30"
+      ],
+      [
+        "Consumibles (guantes, 2 vasos, palitos, lija)",
+        "Prorrateo por tanda",
+        "1.45"
+      ],
+      [
+        "Amortización de molde (20 usos / 16 €)",
+        "16 € ÷ 20 coladas",
+        "0.80"
+      ],
+      [
+        "Mano de obra activa (35 min a 18 €/h)",
+        "Mezcla, bordes, lijado y empaque",
+        "10.50"
+      ],
+      [
+        "Costo total de producción",
+        "Suma directa",
+        "22.50"
+      ],
+      [
+        "Precio venta recomendado (PVP con margen ×2 + 15% comisión)",
+        "(22.50 × 2) ÷ 0.85",
+        "52.94 (52–55 €/$)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin 5000g",
+      "badge": "Control de Costos al Gramo",
+      "bestFor": "Pesar resinas, endurecedores y piezas terminadas con precisión de 0.1 g",
+      "mixRatio": "Resolución 0.1 g hasta 5 kg",
+      "maxPour": "Plato de acero inoxidable lavable",
+      "cureTime": "Lectura instantánea con función tara",
+      "priceRange": "24–34 € / $26–$36",
+      "keySpecs": [
+        "Precisión 0.1 g ideal para no desperdiciar resina cara",
+        "Alimentación dual por cable USB o pilas",
+        "Función de conteo de piezas y cambio rápido g/oz"
+      ],
+      "pros": [
+        "Evita mezclas mal proporcionadas que obligan a tirar piezas enteras",
+        "Permite pesar cada pieza desmoldada para saber su costo exacto",
+        "Superficie amplia donde caben vasos grandes de mezcla"
+      ],
+      "cons": [
+        "Conviene proteger el visor LCD con film plástico frente a goteos",
+        "Más grande que una báscula de bolsillo para joyería diminuta"
+      ],
+      "analysis": "No puedes fijar precios rentables si calculas la resina a ojo. La báscula Bonvoisin de 5000 g con resolución de 0.1 g te permite dosificar exactamente los gramos necesarios según el volumen de tu molde y pesar la pieza final ya lijada para conocer el gasto real de material. Reducir la merma por exceso de mezcla del 25% al 8% suele pagar la báscula en apenas tres o cuatro encargos medianos.",
+      "queryES": "bonvoisin bascula precision 5000g 0.1g",
+      "queryUS": "bonvoisin lab scale 5000g 0.1g"
+    },
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Referencia de Costo Estable",
+      "bestFor": "Artesanías seriadas con acabado cristal y cálculo predecible",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "22–32 € / $24–$35 (formato 1–1.6 kg)",
+      "keySpecs": [
+        "Relación peso 100:60 clara para calcular costos por gramo",
+        "Baja viscosidad que reduce desperdicio pegado al vaso",
+        "Disponibilidad en garrafas de 1.6 kg, 4 kg y 8 kg"
+      ],
+      "pros": [
+        "Al comprar formatos de 4 kg o 8 kg el costo por gramo baja hasta un 35%",
+        "Pocas piezas defectuosas por burbujas en coladas finas",
+        "Ficha técnica fiable para estandarizar tiempos de taller"
+      ],
+      "cons": [
+        "No apta para coladas profundas de más de 2 cm de golpe",
+        "Sensible a humedad alta si no se cierra bien el bote"
+      ],
+      "analysis": "Cuando pasas de hacer regalos a vender de forma regular, el formato de compra de la resina determina tu margen neto. Resin Pro Transparente permite calcular fácilmente el costo por gramo en proporción 100:60 y escalar desde kits de 1 kg hasta envases de taller que reducen drásticamente el costo unitario de llaveros, bandejas y posavasos.",
+      "queryES": "resin pro resina epoxi transparente 1.6 kg",
+      "queryUS": "clear epoxy resin casting 1 gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-base-precio-venta",
+      "heading": "La fórmula real de precio de venta (sin perder dinero)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al empezar a vender artesanías de resina epoxi es multiplicar el precio del bote de resina por tres y olvidar todo lo demás. Si haces eso, en cuanto pagas envíos, comisiones de Etsy o Mercado Libre, desgaste de moldes de silicona y horas de lijado, terminas trabajando gratis.",
+        "Una fórmula profesional divide el precio en tres bloques claros: Costo Directo de Materiales (CDM), Mano de Obra Activa (MO) y Gastos Generales + Margen de Beneficio."
+      ],
+      "bullets": [
+        "Precio Base = (Materiales con 10% merma + Amortización molde + Mano de obra) × Factor de margen (2.0 a 2.5).",
+        "Precio Final Plataforma = Precio Base ÷ (1 − % comisiones de pasarela/marketplace).",
+        "Nunca igualar precios de producción industrial asiática: vende personalización, acabado espejo y durabilidad."
+      ]
+    },
+    {
+      "id": "costo-real-resina-y-merma",
+      "heading": "Cómo calcular el costo de la resina al gramo y la merma",
+      "level": 2,
+      "paragraphs": [
+        "Divide el precio total que pagaste por tu kit (Parte A + Parte B con envío incluido) entre los gramos totales del kit. Por ejemplo, un kit de 1,600 g que cuesta 38 € tiene un costo real de 0.0237 € por gramo. Si compras garrafas de 8 kg a 128 €, el costo baja a 0.016 € por gramo.",
+        "A ese peso neto de la pieza curada debes sumarle obligatoriamente un 10% de merma técnica: es la resina que inevitablemente queda adherida a las paredes del primer vaso, del segundo vaso de trasvase y de la espátula."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si vendes piezas pequeñas de menos de 20 gramos como llaveros o pendientes, la merma proporcional en el vaso puede subir al 15–20% salvo que mezcles lotes de 6 a 10 unidades a la vez."
+      }
+    },
+    {
+      "id": "amortizacion-moldes-y-consumibles",
+      "heading": "Amortización de moldes de silicona y consumibles invisibles",
+      "level": 2,
+      "paragraphs": [
+        "Un molde de silicona brillante no dura para siempre: tras 15 a 30 coladas empieza a perder el acabado espejo por el calor exotérmico y el roce de las rebabas. Si un molde de bandeja cuesta 18 € y rinde 20 piezas antes de volverse opaco, cada pieza debe cargar 0.90 € de desgaste.",
+        "Lo mismo ocurre con los consumibles de seguridad y acabado: cada tanda consume al menos un par de guantes de nitrilo de 6 mil, vasos graduados, papel absorbente, alcohol isopropílico, discos de lija al agua y pasta de pulido."
+      ]
+    },
+    {
+      "id": "valorar-mano-de-obra-en-resina",
+      "heading": "Cómo contar tus horas de trabajo sin cobrar el tiempo de curado",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es querer cobrar al cliente las 24 horas que la pieza pasa curando en la estantería. El mercado no paga tiempo pasivo, pero sí debe pagar cada minuto de trabajo activo que dedicas al taller.",
+        "Cronometra una tanda completa: preparación de flores o madera, pesaje y mezcla lenta, eliminación de burbujas, desmolde, recorte de bordes con cuchilla o fresa, lijado húmedo, doming final, fotografía y empaquetado. Multiplica esos minutos reales por tu tarifa horaria objetivo."
+      ]
+    },
+    {
+      "id": "margen-mayorista-y-comisiones",
+      "heading": "Diferencia entre precio minorista (PVP) y precio mayorista",
+      "level": 2,
+      "paragraphs": [
+        "Si planeas vender tus piezas en tiendas físicas locales o boutiques de regalos, te pedirán entre un 40% y un 50% de descuento sobre el PVP. Si tu precio de venta solo tenía un 30% de margen sobre costos, vender al por mayor te hará perder dinero.",
+        "Por eso conviene fijar el precio minorista multiplicando tu costo total (materiales + mano de obra) al menos por 2.2 o 2.5. De ese modo, si vendes directo en redes sociales obtienes un beneficio sano para reinvertir en mejores moldes y equipos, y si surge un pedido de tienda puedes ofrecer un descuento mayorista sin trabajar a pérdidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no sirve la regla simple de multiplicar el costo del material por 3?",
+      "answer": "En joyería diminuta de 5 gramos, multiplicar el material por 3 da un precio ridículo de menos de 2 €, ignorando los 30 minutos de lijado, engaste y empaque. La regla de multiplicar por 3 solo funciona si primero sumas materiales, consumibles, molde y mano de obra."
+    },
+    {
+      "question": "¿Qué porcentaje debo añadir por comisiones de Etsy, Shopify o PayPal?",
+      "answer": "Según la plataforma, las comisiones combinadas de publicación, venta y pasarela de pago oscilan entre el 10% y el 18% del precio final incluido el envío. No sumes el 15% al costo; divide tu precio objetivo entre 0.85 para no comerte tu margen."
+    },
+    {
+      "question": "¿Cómo abarato el costo de producción sin bajar la calidad de la resina?",
+      "answer": "La vía más rápida es pasar de kits de 1 kg a garrafas de 4 kg u 8 kg en tus resinas base, trabajar por tandas múltiples para diluir la merma del vaso y proteger tus moldes con spray desmoldante o alcohol suave solo cuando corresponda para alargar su vida útil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mezcladores-electricos-resina-sin-burbujas",
+    "como-calcular-costo-de-produccion-pieza-resina-epoxi",
+    "cuanto-cobrar-por-una-mesa-rio-de-resina-y-madera",
+    "mejores-basculas-precision-resina-epoxi"
+  ]
+}

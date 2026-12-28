@@ -1,0 +1,212 @@
+{
+  "id": 90,
+  "slug": "se-puede-tenir-resina-epoxi-con-pintura-acrilica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Se Puede Teñir Resina Epoxi con Acrílico o Colorantes Caseros",
+  "metaDescription": "Riesgos reales del agua en acrílicos y tintes alimentarios, dosis límite extrema y por qué las pastas epoxi dan resultados superiores.",
+  "primaryKeyword": "tenir resina epoxi con acrilico",
+  "secondaryKeywords": [
+    "tenir resina epoxi con acrilico guia",
+    "tenir resina epoxi con acrilico paso a paso",
+    "tenir resina epoxi con acrilico trucos",
+    "errores tenir resina epoxi con acrilico"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tenir resina epoxi con acrilico\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "ArtResin ResinTint",
+    "Let's Resin Mica Powder"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Pintura acrílica: máximo extremo 1 %–2 % en peso (solo emergencia)",
+    "maxPourThickness": "No usar acrílico en coladas gruesas ni resina UV",
+    "cureTime": "El agua del acrílico retrasa el curado y genera turbidez blanca",
+    "recommendedFor": "Alternativas seguras: pastas epoxi, tintes sin agua y micas minerales",
+    "safetyAlert": "Evitar mezclar agua o colorantes alimentarios líquidos con endurecedores de amina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Técnicamente puedes teñir resina epoxi con una cantidad mínima de pintura acrílica (nunca más del 1 % al 2 % en peso), pero no es recomendable para piezas de calidad ni joyería. Las pinturas acrílicas y colorantes alimentarios tienen base acuosa: el agua reacciona con el endurecedor formando grumos lechosos, microburbujas y zonas blandas si intentas lograr un color opaco intenso.",
+  "comparisonTable": {
+    "caption": "Comportamiento real de colorantes caseros frente a pigmentos específicos para resina",
+    "headers": [
+      "Colorante probado",
+      "Base química",
+      "Dosis máxima tolerada",
+      "Resultado habitual en taller"
+    ],
+    "rows": [
+      [
+        "Pintura acrílica escolar o fluida",
+        "Emulsión acrílica + agua",
+        "1 % – 2 % en peso",
+        "Grumos, velos blancos y textura gomosa si te pasas"
+      ],
+      [
+        "Colorante alimentario líquido",
+        "Agua + glicerina",
+        "< 0,5 % (no recomendado)",
+        "Se separa en gotitas, no tiñe uniforme y decolora en semanas"
+      ],
+      [
+        "Témpera o acuarela líquida",
+        "Agua + aglutinante vegetal",
+        "0 % (incompatible)",
+        "Inhibición severa del curado y manchas opacas"
+      ],
+      [
+        "Sombra de ojos / polvo mineral seco",
+        "Mica + talco (sin aceites)",
+        "2 % – 5 % en peso",
+        "Aceptable en emergencia si no lleva aceites prensados"
+      ],
+      [
+        "Tinte epoxi o polvo de mica (ResinTint)",
+        "Base resinosa / mineral 100 % seca",
+        "Hasta 5 % – 6 % en peso",
+        "Curado duro Shore D > 80, brillo espejo y color estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ArtResin ResinTint",
+      "badge": "Alternativa líquida profesional",
+      "bestFor": "Sustituir acrílicos y tintes caseros con saturación limpia y sin agua",
+      "mixRatio": "Hasta 6 % en peso sobre A+B",
+      "maxPour": "Apto para recubrimientos y moldes",
+      "cureTime": "Sin retraso de polimerización",
+      "priceRange": "28–38 € / $25–$35",
+      "keySpecs": [
+        "Cero contenido de agua ni alcoholes volátiles",
+        "Compatible químicamente con cualquier sistema epoxi 1:1 o 2:1",
+        "Permite desde efecto vitral hasta opaco"
+      ],
+      "pros": [
+        "Elimina el riesgo de turbidez lechosa y piezas blandas",
+        "Rinde decenas de piezas con un solo frasco"
+      ],
+      "cons": [
+        "Inversión inicial mayor que un bote de acrílico escolar"
+      ],
+      "analysis": "ArtResin ResinTint soluciona el motivo por el que muchos aficionados recurren a la pintura acrílica: lograr colores opacos intensos de forma rápida. Al formularse sobre resina compatible sin agua, mantiene intacta la dureza y el brillo cristalino del epoxi.",
+      "queryES": "ArtResin ResinTint pigmento resina epoxi",
+      "queryUS": "ArtResin ResinTint epoxy pigment"
+    },
+    {
+      "name": "Let's Resin Mica Powder",
+      "badge": "Económico y 100 % seco",
+      "bestFor": "Conseguir decenas de colores perlados y sólidos sin alterar la química",
+      "mixRatio": "1 % – 5 % en peso",
+      "maxPour": "Compatible con epoxi y resina UV",
+      "cureTime": "Inerte; cero impacto en tiempos de curado",
+      "priceRange": "15–22 € / $14–$20",
+      "keySpecs": [
+        "Sets de 24 a 36 colores minerales ultrafinos",
+        "Totalmente libre de humedad y disolventes",
+        "Se dispersa rápido sin formar grumos gomosos"
+      ],
+      "pros": [
+        "Coste por pieza inferior a 0,10 € en joyería y posavasos",
+        "No caduca ni se seca en el bote como los acrílicos"
+      ],
+      "cons": [
+        "Siempre deja un ligero matiz nacarado (no es color plano mate)"
+      ],
+      "analysis": "Si buscas una opción económica para no usar pintura acrílica, los sets de mica mineral Let's Resin ofrecen decenas de tonos por menos de lo que cuesta un buen estuche de acrílicos. Al ser polvo seco inerte, nunca introduce humedad en la mezcla.",
+      "queryES": "Lets Resin polvo mica colores resina",
+      "queryUS": "Lets Resin mica powder set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-del-acrilico-arruina-el-epoxi",
+      "heading": "El problema químico oculto en la pintura acrílica: el agua",
+      "level": 2,
+      "paragraphs": [
+        "Las pinturas acrílicas contienen entre un 40 % y un 60 % de agua junto con polímeros acrílicos emulsionados. El agua y los endurecedores de amina de la resina epoxi tienen una relación conflictiva: la humedad reacciona formando carbonatos y microbolsas que enturbian la transparencia con un velo blanquecino.",
+        "Además, como esa agua no puede evaporarse dentro de un molde cerrado, queda atrapada entre las cadenas de epoxi e impide la reticulación completa. Por eso una pieza teñida con demasiado acrílico suele quedar gomosa, con textura de goma de borrar y tacto aceitoso."
+      ]
+    },
+    {
+      "id": "cuando-funciona-y-dosis-limite-extrema",
+      "heading": "Cuándo se puede usar acrílico en emergencia y dosis máxima segura",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas resolver una prueba rápida de taller y solo tienes pintura acrílica a mano, utiliza acrílico espeso de bellas artes en tubo (tiene menos agua que el acrílico líquido escolar) y respeta un límite estricto del 1 % al 2 % respecto al peso total de la mezcla A+B.",
+        "Mezcla primero la resina y el endurecedor durante 3 minutos completos, y añade la gota de acrílico al final batiendo con paciencia hasta que no queden hilillos. Ten presente que con un 1 % obtendrás un tono pastel o semitraslúcido; intentar lograr negro o blanco sólido con acrílico casi siempre supera el umbral seguro."
+      ],
+      "bullets": [
+        "Prohibido usar pintura acrílica en resina UV: la opacidad bloquea la luz de la lámpara y el agua impide que polimerice por completo.",
+        "Prohibido usar acrílico en coladas profundas de mesas río: el calor exotérmico evapora el agua y crea cavernas de vapor internas."
+      ]
+    },
+    {
+      "id": "colorantes-alimentarios-oleos-y-sombras",
+      "heading": "Otros colorantes caseros: alimentarios, óleos, tizas y sombras de ojos",
+      "level": 2,
+      "paragraphs": [
+        "Los colorantes alimentarios líquidos para repostería son todavía peores que el acrílico porque llevan mucha agua, glicerina y colorantes orgánicos que se oxidan con el calor del curado (un azul alimentario suele virar a verde grisáceo o marrón en pocas semanas).",
+        "En cambio, las tizas pastel secas ralladas a polvo fino, los pigmentos minerales secos y las sombras de ojos en polvo suelto (sin aceites añadidos) funcionan sorprendentemente bien porque no aportan agua. Aun así, su poder cubriente es inferior al de una mica específica."
+      ],
+      "callout": {
+        "label": "Alternativa de uso seguro con acrílico",
+        "text": "La mejor forma de combinar acrílico y resina epoxi sin riesgos químicos es pintar con acrílico sobre la pieza de resina ya curada y seca (o sobre el fondo de madera), dejar secar la pintura 24 horas completas y sellar encima con una capa transparente de epoxi."
+      }
+    },
+    {
+      "id": "por-que-las-pastas-epoxi-son-superiores",
+      "heading": "Por qué las pastas epoxi y micas superan a cualquier sustituto casero",
+      "level": 2,
+      "paragraphs": [
+        "Un bote pequeño de pasta pigmentada epoxi o un set de micas cuesta muy poco si calculas el rendimiento por gramo: con apenas 2 g de pasta tiñes 100 g de resina de un blanco opaco perfecto para olas marinas, manteniendo intacta la dureza final y la resistencia al rayado.",
+        "Además, los pigmentos formulados para epoxi incluyen dispersantes compatibles que evitan la formación de grumos, resisten mejor la radiación ultravioleta sin decolorar y permiten dosificar por peso con total repetibilidad."
+      ]
+    },
+    {
+      "id": "como-corregir-pieza-blanda-por-acrilico",
+      "heading": "Qué hacer si ya teñiste con acrílico y la resina quedó blanda",
+      "level": 2,
+      "paragraphs": [
+        "Si tras 72 horas la pieza sigue flexible o marca la uña por exceso de pintura acrílica, no hay forma de curarla por dentro. Si es una pieza decorativa sobre madera, tendrás que raspar la capa blanda y limpiar con alcohol; si es un molde pequeño, deséchalo y repite con pigmento específico para epoxi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprar para empezar a teñir resina sin gastar de más",
+    "paragraphs": [
+      "En lugar de arriesgar litros de resina cara intentando ahorrar con acrílicos escolares, empieza con un set económico de polvos de mica como Let's Resin Mica Powder para tonos nacarados y un par de frascos de tinte líquido sin agua (blanco y negro, o primarios como ArtResin ResinTint) para colores sólidos y translúcidos.",
+      "Con esa base cubrirás el 90 % de proyectos de joyería, posavasos, bandejas y mesas río sin perder ni una sola colada por humedad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar pintura acrílica para hacer el efecto olas de mar en resina?",
+      "answer": "No funciona bien. El efecto olas (lacing o celdas) requiere una pasta pigmentada blanca muy densa y pesada en base epoxi para que la pistola de calor la abra en red sobre la resina transparente. El acrílico blanco se hunde en grumos o queda lechoso sin formar celdas."
+    },
+    {
+      "question": "¿Y la pintura al óleo funciona mejor que la acrílica en resina?",
+      "answer": "El óleo no contiene agua, pero sí aceites secantes (linaza) que en dosis superiores al 2 % también ablandan la resina y retrasan mucho el curado. Es preferible usar pastas pigmentadas epoxi o tintes líquidos específicos."
+    },
+    {
+      "question": "¿Cuánto dura el color de un tinte alimentario dentro de la resina?",
+      "answer": "Muy poco: los colorantes alimentarios no tienen estabilidad UV y reaccionan con las aminas alcalinas del endurecedor, por lo que suelen perder el tono o virar a amarillento en cuestión de días o pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pigmentos-polvos-mica-resina-epoxi",
+    "tintas-alcohol-jacquard-pinata-resina-analisis",
+    "mejores-tintas-alcohol-resina-efecto-petri",
+    "pastas-pigmento-opacas-olas-mar-resina"
+  ]
+}

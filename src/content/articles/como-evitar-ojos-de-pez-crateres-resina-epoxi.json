@@ -1,0 +1,201 @@
+{
+  "id": 292,
+  "slug": "como-evitar-ojos-de-pez-crateres-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Evitar Ojos de Pez (Fisheyes) y Cráteres en Resina",
+  "metaDescription": "Qué contaminantes (silicona, cera, huellas de grasa) repelen la resina líquida y cómo reparar una superficie con hoyuelos.",
+  "primaryKeyword": "ojos de pez crateres resina epoxi",
+  "secondaryKeywords": [
+    "ojos de pez crateres resina epoxi guia",
+    "ojos de pez crateres resina epoxi paso a paso",
+    "ojos de pez crateres resina epoxi trucos",
+    "errores ojos de pez crateres resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"ojos de pez crateres resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "ArtResin Non-Toxic",
+    "Resin Pro Transparente"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "1:1 volumen o 100:60 peso según resina",
+    "maxPourThickness": "1–3 mm en capas de recubrimiento (flood coat)",
+    "cureTime": "24h lijado / 7 días curado total",
+    "recommendedFor": "Cuadros, mesas, encimeras y recubrimientos espejo",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 al trabajar con alcohol, acetona y resina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1346,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los ojos de pez (fisheyes) o cráteres en resina epoxi ocurren cuando un contaminante de baja tensión superficial —como silicona, cera, grasa de dedos o aceite— repele la resina líquida dejando un hueco circular sin cubrir. Para evitarlos, desengrasa con alcohol isopropílico al 99 %, lija con P220, nunca apliques aceites en el taller y vierte suficiente espesor (mínimo 1,5 mm).",
+  "comparisonTable": {
+    "caption": "Causas principales de los ojos de pez en epoxi y solución técnica inmediata",
+    "headers": [
+      "Contaminante o causa",
+      "Cómo llega a la pieza",
+      "Prevención exacta",
+      "Reparación si ya curó"
+    ],
+    "rows": [
+      [
+        "Aceite de silicona / sprays",
+        "Pintura fluida (pouring), moldes viejos o sprays lubricantes",
+        "Lavar con jabón desengrasante + alcohol isopropílico 99 %",
+        "Lijar P180–P220 toda la superficie y reverter"
+      ],
+      [
+        "Grasa de manos o dedos",
+        "Tocar la pieza lijada sin guantes antes de verter",
+        "Manipular siempre con guantes de nitrilo limpios",
+        "Desengrasar con IPA, lijar el cráter y aplicar capa nueva"
+      ],
+      [
+        "Ceras o aceites en madera",
+        "Restos de cera de abeja, aceite de teca o pulimentos",
+        "Cepillar/lijar a madera virgen y limpiar con acetona",
+        "Retirar capa afectada hasta madera sana y sellar"
+      ],
+      [
+        "Capa demasiado fina (< 1 mm)",
+        "Estirar en exceso la resina con espátula",
+        "Aplicar al menos 1,1 kg/m² (1 mm) o 2 mm en flood coat",
+        "Lijar suavemente y verter una capa con volumen suficiente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ArtResin Non-Toxic",
+      "badge": "Top Coat Nivelante",
+      "bestFor": "Capas espejo sobre cuadros, fotografías y tableros sin cráteres",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24h tacto / 72h curado",
+      "priceRange": "34–52 € / $30–$48",
+      "keySpecs": [
+        "Viscosidad media-alta que resiste mejor la retracción por tensión superficial",
+        "Fórmula sin COV ni disolventes volátiles",
+        "Estabilizadores HALS contra amarilleamiento"
+      ],
+      "pros": [
+        "Su cuerpo ligeramente más denso cubre pequeñas irregularidades sin abrirse",
+        "Acabado muy brillante ideal para reparar o dar una segunda capa final"
+      ],
+      "cons": [
+        "Precio por litro elevado para piezas de gran superficie"
+      ],
+      "analysis": "ArtResin Non-Toxic tiene una viscosidad algo superior a las resinas de colada fluida, lo que en capas de recubrimiento (flood coat) supone una gran ventaja frente a los ojos de pez: al tener mayor espesor natural de película (alrededor de 2 a 3 mm al autonivelarse), le cuesta mucho más abrirse alrededor de motas microscópicas que una resina extremadamente líquida. Combinada con una limpieza rigurosa con alcohol isopropílico antes de verter, es una de las opciones más fiables para recuperar un cuadro o una mesa que sufrió cráteres con otra resina.",
+      "queryES": "ArtResin resina epoxi transparente",
+      "queryUS": "ArtResin epoxy resin clear"
+    },
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Versátil para Reparación",
+      "bestFor": "Capas selladoras previas y segundas capas de nivelación en taller",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "1,5 cm por capa",
+      "cureTime": "24h desmolde / 7 días total",
+      "priceRange": "22–34 € / $25–$36",
+      "keySpecs": [
+        "Buena humectación sobre capas epoxi previamente lijadas",
+        "Proporción 100:60 estable en mezclas pequeñas de retoque",
+        "Acabado vítreo compatible con pulimento"
+      ],
+      "pros": [
+        "Económica para aplicar una capa fina de anclaje tras lijar cráteres",
+        "Curado predecible en 24 horas a 22 °C"
+      ],
+      "cons": [
+        "Sensible a restos de silicona en cuadros de acrylic pouring si no se lavan antes"
+      ],
+      "analysis": "Resin Pro Transparente permite hacer capas de reparación económicas cuando un proyecto ya curado ha sufrido cráteres o retracciones en los bordes. Tras lijar la pieza entera con grano P220 para eliminar los relieves de los cráteres y limpiar a fondo con alcohol isopropílico, una capa uniforme de 1,5 mm de Resin Pro Transparente recupera el brillo espejo sin necesidad de desechar el trabajo.",
+      "queryES": "Resin Pro Transparente resina epoxi",
+      "queryUS": "Resin Pro Transparent epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-los-ojos-de-pez-y-por-que-ocurren",
+      "heading": "Qué son exactamente los ojos de pez (fisheyes) en la resina epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Un ojo de pez es un defecto superficial en forma de cráter redondo, a menudo con un borde elevado y un punto central completamente descubierto o con una película finísima. No es una burbuja de aire que explotó: es un fenómeno de tensión superficial en el que la resina líquida huye de una zona contaminada.",
+        "Cuando sobre la superficie hay una partícula microscópica de aceite, silicona o cera, su tensión superficial es mucho más baja que la de la resina epoxi. La resina intenta «agarrarse» a sí misma y se retrae hacia afuera formando un anillo, dejando el punto contaminado expuesto."
+      ],
+      "bullets": [
+        "Los aerosoles de silicona usados en el mismo taller pueden viajar por el aire y contaminar mesas a varios metros.",
+        "Las pinturas acrílicas con aceite de silicona (pouring) dejan residuos grasos en la superficie al secar.",
+        "Tocar la pieza lijada con las manos desnudas transfiere grasa natural suficiente para abrir cráteres."
+      ],
+      "callout": {
+        "label": "Alerta de Taller",
+        "text": "Si haces acrylic pouring con gotas de silicona, limpia el cuadro curado con harina de maíz o agua tibia y jabón lavavajillas antes de llevarlo a la mesa de resinado."
+      }
+    },
+    {
+      "id": "como-detectar-y-actuar-antes-de-que-cure",
+      "heading": "Cómo actuar en los primeros 30 minutos si ves abrirse un cráter",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de verter la resina y a los 10 minutos observas que en ciertos puntos la mezcla se abre dejando ver el fondo, no intentes rellenarlo echando más resina encima sin más: la gota nueva volverá a deslizarse hacia los lados mientras el contaminante siga abajo.",
+        "Lo más eficaz mientras la resina está aún líquida es esperar entre 45 y 60 minutos hasta que empiece a espesar ligeramente (estado gel temprano) y entonces arrastrar con un palito o espátula limpia resina de los alrededores hacia el centro del cráter. Al ser más viscosa, perderá fluidez para volver a retraerse. Si el problema afecta a toda la pieza, es mejor dejar curar 24 horas y reparar por lijado."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-antes-de-verter",
+      "heading": "Protocolo de limpieza previa para prevenir cráteres al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "La prevención exige disciplina de limpieza antes de abrir los botes de epoxi. Si trabajas sobre madera barnizada, una capa anterior de resina o un lienzo acrílico, lija siempre de forma uniforme con grano P220 o P240 para crear micro-rugosidad mecánica que ayude a la resina a anclarse.",
+        "Después del lijado, aspira el polvo y pasa un paño de microfibra limpio humedecido en alcohol isopropílico (IPA) al 99 %. Evita el alcohol sanitario perfumado o con glicerina porque deja película grasa. Deja evaporar 15 minutos y manipula el tablero exclusivamente con guantes de nitrilo."
+      ]
+    },
+    {
+      "id": "espesor-minimo-y-temperatura-ambiente",
+      "heading": "El papel del espesor mínimo y la temperatura en la retracción",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces aparecen hoyuelos o zonas descubiertas sin que exista silicona, simplemente porque se ha estirado demasiado poca resina sobre una superficie grande. Por debajo de 0,8–1 mm de espesor, la propia tensión superficial de la resina tiende a recogerla en islas, sobre todo en los bordes y esquinas.",
+        "Asegura siempre un mínimo de 1,5 mm en capas de acabado (aproximadamente 1,6 kg por metro cuadrado) y mantén la resina atemperada a 21–23 °C para que fluya de forma homogénea sin formar cordones."
+      ]
+    },
+    {
+      "id": "como-reparar-una-pieza-curada-con-crateres",
+      "heading": "Cómo reparar paso a paso una pieza ya curada llena de ojos de pez",
+      "level": 2,
+      "paragraphs": [
+        "No tires la pieza: los ojos de pez son 100 % reparables. Deja que la capa defectuosa cure por completo al menos 24–36 horas hasta que esté dura al lijado. A continuación, lija toda la superficie con lijadora orbital y grano P180 o P220 hasta eliminar por completo el brillo y rebajar los bordes elevados alrededor de cada cráter.",
+        "Limpia el polvo generado, lava la superficie con agua y jabón desengrasante si sospechas de silicona, aclara, seca y remata con alcohol isopropílico al 99 %. Una vez seca, vierte una nueva capa generosa de resina (mínimo 1,5 mm) y volverás a tener un acabado espejo impecable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me salen ojos de pez justo en los bordes de la mesa o del cuadro?",
+      "answer": "En los bordes la resina escurre por gravedad y la película se vuelve demasiado fina (< 0,5 mm), rompiéndose por tensión superficial. Además, es la zona que más tocamos con las manos sin guantes. Sella y lija los cantos, limpia con alcohol isopropílico y vierte cantidad suficiente."
+    },
+    {
+      "question": "¿Sirve echar un aditivo antisilicona en la resina epoxi?",
+      "answer": "Solo en casos muy concretos de barnices industriales, y en dosis mínimas, porque un exceso de aditivo antisilicona puede provocar precisamente el efecto contrario o impedir que futuras capas agarren encima. Es mucho más seguro limpiar y desengrasar bien el soporte."
+    },
+    {
+      "question": "¿Puedo rellenar un solo cráter con resina UV sin lijar toda la mesa?",
+      "answer": "Puedes rellenar un cráter aislado limpiando el hueco con alcohol isopropílico, aplicando una gota de resina UV, curando con lámpara y puliendo después, pero suele notarse un ligero cambio de brillo en ese punto. Para un resultado invisible, es mejor lijar P220 y dar una capa fina completa."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-rinde-un-kilo-de-resina-epoxi-ejemplos",
+    "mejores-resinas-epodex-eco-pro-pro-plus",
+    "como-sellar-madera-hormigon-papel-antes-de-resina",
+    "mejores-resinas-nazza-modelos-guia"
+  ]
+}

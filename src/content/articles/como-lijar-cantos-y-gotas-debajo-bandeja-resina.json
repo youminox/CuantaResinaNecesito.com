@@ -1,0 +1,204 @@
+{
+  "id": 138,
+  "slug": "como-lijar-cantos-y-gotas-debajo-bandeja-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Cómo Quitar Goteos de Resina en el Reverso de Bandejas",
+  "metaDescription": "Truco preventivo de la cinta de carrocero/polipropileno antes del vertido y cómo despegar lágrimas secas con calor suave.",
+  "primaryKeyword": "quitar gotas resina debajo bandeja",
+  "secondaryKeywords": [
+    "quitar gotas resina debajo bandeja guia",
+    "quitar gotas resina debajo bandeja paso a paso",
+    "quitar gotas resina debajo bandeja trucos",
+    "errores quitar gotas resina debajo bandeja"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"quitar gotas resina debajo bandeja\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Tuck Tape Polipropileno",
+    "Makita BO5041"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Post-procesado sobre resina curada",
+    "maxPourThickness": "Gotas de 1 a 5 mm en bordes",
+    "cureTime": "Intervenir tras 24–48 h de curado",
+    "recommendedFor": "Bandejas de madera, cuadros y tablas de servir",
+    "safetyAlert": "Usar mascarilla FFP2/P3 y gafas al lijar resina curada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más rápida de quitar gotas de resina curada en el reverso de una bandeja es prevenirlas sellando el perímetro inferior con cinta de polipropileno o carrocero antes de verter y retirarla cuando la resina esté en fase gel (4–8 horas). Si ya endurecieron del todo, aplícales calor suave con decapador a 70–80 °C y rebánalas al ras con un formón afilado antes de lijar.",
+  "comparisonTable": {
+    "caption": "Métodos para eliminar lágrimas y goteos en el reverso según estado de curado",
+    "headers": [
+      "Estado de la resina",
+      "Método recomendado",
+      "Herramienta principal",
+      "Tiempo invertido",
+      "Riesgo de dañar el soporte"
+    ],
+    "rows": [
+      [
+        "Previo al vertido (preventivo)",
+        "Encintado perimetral inferior",
+        "Cinta polipropileno / carrocero",
+        "3 min",
+        "Nulo"
+      ],
+      [
+        "Fase gel / gomosa (5–8 h)",
+        "Despegado directo de cinta",
+        "Manos con guantes nitrilo",
+        "2 min",
+        "Muy bajo"
+      ],
+      [
+        "Curado parcial (16–24 h)",
+        "Corte limpio con cuchilla",
+        "Cúter ancho o formón",
+        "5–10 min",
+        "Bajo si se apoya plano"
+      ],
+      [
+        "Curado total (>72 h)",
+        "Calor suave + raspado + lijado",
+        "Pistola calor + Makita BO5041",
+        "20–40 min",
+        "Medio (cuidado con chapa fina)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tuck Tape Cinta de Polipropileno (Sellado Antigoteo)",
+      "badge": "Prevención Definitiva",
+      "bestFor": "Proteger la cara trasera de bandejas y lienzos antes de dar un flood coat",
+      "mixRatio": "Aplicación directa en bordes",
+      "maxPour": "Contiene cualquier escurrimiento",
+      "cureTime": "Retirar en fase gel o tras curado",
+      "priceRange": "14–22 € / $10–$16",
+      "keySpecs": [
+        "Superficie antiadherente al epoxi",
+        "Adhesivo firme que evita filtraciones capilares",
+        "No deja residuos pegajosos al despegar"
+      ],
+      "pros": [
+        "Las gotas caen sobre la cinta y salen intactas al tirar de ella",
+        "Evita tener que lijar el reverso durante media hora"
+      ],
+      "cons": [
+        "Si se deja curar más de 72 horas puede costar un poco más romper el puente de resina en el canto"
+      ],
+      "analysis": "Colocar una tira continua de cinta de polipropileno alrededor del borde inferior de la bandeja es el hábito que más tiempo ahorra en carpintería epoxi. A diferencia de la cinta de papel económica, que a veces se empapa y deja pasar resina líquida por capilaridad, el polipropileno sella el canto vivo y permite que la lágrima solidifique sobre la cinta sin tocar la madera.",
+      "queryES": "tuck tape cinta polipropileno resina epoxi",
+      "queryUS": "tuck tape sheathing tape epoxy drip edge"
+    },
+    {
+      "name": "Makita BO5041 Lijadora Roto-Orbital 125 mm (300W)",
+      "badge": "Acabado Rápido",
+      "bestFor": "Nivelar cantos rebajados y alisar el reverso tras retirar gotas duras",
+      "mixRatio": "Velocidad variable 4,000–12,000 rpm",
+      "maxPour": "Discos velcro 125 mm grano 80–400",
+      "cureTime": "Trabajo en seco con aspiración",
+      "priceRange": "125–155 € / $115–$145",
+      "keySpecs": [
+        "Motor de 300 W con empuñadura delantera ergonómica",
+        "Órbita de 2,8 mm ideal para madera y epoxi",
+        "Conexión directa a aspirador de taller"
+      ],
+      "pros": [
+        "Elimina marcas de formón y deja el reverso plano en minutos",
+        "Excelente control para no comer de más en chapas de madera"
+      ],
+      "cons": [
+        "Lijar gotas gruesas directamente sin rebajarlas antes emboza rápidamente el disco"
+      ],
+      "analysis": "Cuando las gotas ya llevan días curadas, intentar comerlas únicamente con lija gasta tres o cuatro discos por bandeja debido a la fricción que derrite ligeramente el polímero. La Makita BO5041 brilla justo en el paso posterior: tras cortar la protuberancia con calor suave y cuchilla, un disco de grano 120 seguido de 240 deja el reverso perfectamente liso y listo para aceitar o barnizar.",
+      "queryES": "makita bo5041 lijadora orbital 125mm",
+      "queryUS": "makita bo5041 random orbit sander"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnica-preventiva-cinta-antigoteo",
+      "heading": "El truco preventivo de la cinta antes de verter",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas una capa de acabado abierta (flood coat) sobre una bandeja, cuadro o tabla de servir, la resina autonivela y rebosa por los cuatro lados formando gotas colgantes en la arista inferior. Si esas gotas endurecen directamente sobre la madera barnizada o el MDF del cuadro, retirarlas sin arrancar astillas se vuelve muy tedioso.",
+        "Antes de preparar la mezcla, da la vuelta a la bandeja y pega cinta de polipropileno (o cinta de carrocero de buena calidad en dos capas) justo al ras del borde inferior, presionando firmemente con los dedos o una espátula plástica para eliminar bolsas de aire en la arista."
+      ],
+      "bullets": [
+        "Asegura que la cinta quede exactamente alineada con el canto externo, sin sobresalir hacia arriba.",
+        "Pasadas entre 5 y 8 horas desde el vertido (cuando la resina ya no gotea pero sigue algo blanda al tacto de la uña), retira la cinta tirando hacia abajo y afuera en un ángulo de 45 grados.",
+        "Todas las lágrimas acumuladas saldrán pegadas a la cinta en una sola tira limpia."
+      ]
+    },
+    {
+      "id": "despegar-gotas-secas-con-calor",
+      "heading": "Cómo despegar gotas ya curadas con calor suave y formón",
+      "level": 2,
+      "paragraphs": [
+        "Si olvidaste poner cinta o dejaste pasar varios días y las gotas están duras como el cristal, nunca empieces lijando directamente con grano grueso. La resina concentrada en una gota genera mucho calor por fricción contra la lija, se vuelve gomosa y emboza el abrasivo al instante, además de poder rayar la madera de alrededor.",
+        "En su lugar, utiliza una pistola de calor o secador potente aplicando aire tibio en pasadas cortas a unos 15 cm hasta que la gota alcance unos 70 °C. A esa temperatura la resina epoxi supera su punto de transición vítrea superficial y se ablanda lo suficiente como para rebanarla con suavidad."
+      ],
+      "callout": {
+        "label": "Precaución Térmica",
+        "text": "Calienta solo la gota durante 10–15 segundos. Si aplicas calor excesivo (>120 °C) quemarás el acabado de la cara superior o deformarás la madera por choque térmico."
+      }
+    },
+    {
+      "id": "corte-al-ras-sin-danar-madera",
+      "heading": "Técnica de corte al ras con formón o rasqueta",
+      "level": 2,
+      "paragraphs": [
+        "Con la lágrima ligeramente tibia, apoya el bisel plano de un formón bien afilado (de 20 o 25 mm) o una cuchilla de rasqueta metálica completamente paralela a la cara trasera de la bandeja. Empuja con golpes cortos y controlados, manteniendo siempre la hoja plana para no clavar la punta en la madera.",
+        "En tableros de madera maciza también puedes apoyar la base de un cepillo manual pequeño o usar una cuchilla tipo rasca-vidrios nueva con ángulo muy tendido. El objetivo es dejar el reverso prácticamente nivelado en cuestión de minutos antes de sacar la lijadora."
+      ]
+    },
+    {
+      "id": "lijado-final-cantos-y-reverso",
+      "heading": "Lijado final de cantos y sellado del reverso",
+      "level": 2,
+      "paragraphs": [
+        "Una vez eliminados los bultos principales, remata los cantos y el reverso con lija de grano 120 seguida de 240 sobre taco de goma (para los bordes rectos) o con lijadora roto-orbital conectada a aspirador. Mantén siempre la máquina plana sobre el tablero sin inclinarla en las aristas para no redondear en exceso la unión con la cara brillante superior.",
+        "Recuerda que el polvo de resina epoxi curada es altamente irritante para las vías respiratorias y los ojos. Trabaja siempre con mascarilla de partículas FFP2/P3 y gafas de seguridad, y limpia la pieza con un paño húmedo antes de aplicar el aceite o barniz trasero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener a mano para rematar bordes sin esfuerzo",
+    "paragraphs": [
+      "El mejor ahorro de tiempo en acabados epoxi no está en comprar herramientas caras para corregir errores, sino en sistematizar el encintado previo. Un rollo de cinta de polipropileno cuesta menos que dos paquetes de discos de lija y te ahorra el 90% del trabajo posterior.",
+      "Para piezas ya curadas donde la cinta falló, contar con un formón ancho bien afilado, una pistola de calor con control de temperatura y una lijadora roto-orbital con buena extracción de polvo convierte un problema frustrante en una tarea de quince minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué hago si la gota de resina se quedó pegada encima de la cinta de carrocero y no sale?",
+      "answer": "Si la resina curó por completo sobre cinta de papel, pasa brevemente una pistola de calor por el reverso de la cinta para reblandecer el adhesivo y la propia gota. Tira con firmeza y, si queda papel adherido a la resina, humedécelo con agua tibia o alcohol antes de rasparlo."
+    },
+    {
+      "question": "¿Puedo usar una Dremel para quitar las gotas de debajo de una bandeja?",
+      "answer": "Sirve para gotas puntuales en bordes curvos o patas talladas, usando una fresa cilíndrica o tambor de lija a bajas revoluciones. Sin embargo, en superficies planas grandes una Dremel tiende a dejar surcos irregulares, por lo que es mejor usar formón plano y lijadora orbital."
+    },
+    {
+      "question": "¿En qué momento exacto se debe quitar la cinta antigoteo tras verter?",
+      "answer": "El punto óptimo es entre las 5 y las 8 horas en resinas estándar de mesa (1:1 o 2:1), cuando la resina ya no fluye ni gotea al inclinarla ligeramente pero aún cede un poco al presionar con la uña. Si esperas 24 horas completas, el borde inferior estará rígido y costará más romperlo limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "como-acabar-mesas-madera-resina-aceite-cera-barniz",
+    "dremel-3000-4000-lijar-pulir-resina-analisis",
+    "mejores-lijadoras-roto-orbitales-resina-epoxi",
+    "compuesto-pulido-3m-perfect-it-resina-analisis"
+  ]
+}

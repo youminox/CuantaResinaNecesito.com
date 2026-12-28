@@ -1,0 +1,207 @@
+{
+  "id": 212,
+  "slug": "como-hacer-anillos-de-resina-y-madera-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Cómo Hacer Anillos de Madera y Resina Epoxi en Casa",
+  "metaDescription": "Técnica de madera fracturada (*secret wood*), moldeado cilíndrico, tallado con Dremel y pulido interior hipoalergénico.",
+  "primaryKeyword": "anillos de madera y resina paso a paso",
+  "secondaryKeywords": [
+    "anillos de madera y resina paso a paso guia",
+    "anillos de madera y resina paso a paso paso a paso",
+    "anillos de madera y resina paso a paso trucos",
+    "errores anillos de madera y resina paso a paso"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"anillos de madera y resina paso a paso\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro iCrystal",
+    "Dremel 3000"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:60 o 2:1 en peso (según resina cristalina)",
+    "maxPourThickness": "1,5 a 3 cm en molde cilíndrico",
+    "cureTime": "24–48h antes de taladrar y tornear",
+    "recommendedFor": "Anillos Secret Wood, joyería de madera fracturada y bisutería fina",
+    "safetyAlert": "Usar nitrilo 6-8 mil, gafas y filtro A2/P3 al lijar resina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer anillos de madera y resina epoxi en casa sin torno industrial, parte de una madera dura fracturada (como nogal, olivo o raíz de brezo), encapsúlala en un molde cilíndrico o cuadrado con resina cristalina de baja viscosidad y deja curar 48 horas. Luego perfora el diámetro del dedo con broca de corona, desbasta el exterior con Dremel y lija hasta grano 3000 antes de pulir.",
+  "comparisonTable": {
+    "caption": "Progresión de herramientas y abrasivos para fabricar un anillo de madera y resina",
+    "headers": [
+      "Fase del proceso",
+      "Herramienta recomendada",
+      "Grano / Parámetro",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Fractura de la madera",
+        "Tornillo de banco y alicates",
+        "Madera seca < 10 % humedad",
+        "Crear astillas irregulares con relieve natural"
+      ],
+      [
+        "Encapsulado",
+        "Vaso medidor + resina epoxi 2:1",
+        "24–48 h de curado a 22 °C",
+        "Unión sólida sin burbujas en las grietas"
+      ],
+      [
+        "Taladrado interior",
+        "Taladro + sierra de corona",
+        "17–21 mm según talla",
+        "Abrir el aro interior centrado"
+      ],
+      [
+        "Desbaste exterior",
+        "Dremel con banda de lijado",
+        "Grano 80 → 180",
+        "Dar forma cilíndrica y grosor de 2,5–3 mm"
+      ],
+      [
+        "Lijado al agua y pulido",
+        "Lijas de carburo de silicio + pasta",
+        "400 → 800 → 1500 → 3000",
+        "Transparencia óptica y tacto suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Resina Recomendada para Joyería",
+      "bestFor": "Encapsulados pequeños de madera, flores y pigmentos con alta dureza superficial",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2–3 cm en moldes pequeños",
+      "cureTime": "24 horas desmolde / 48 horas para lijado",
+      "priceRange": "18–28 € / $22–$32",
+      "keySpecs": [
+        "Transparencia cristalina con filtro anti-amarilleo",
+        "Baja viscosidad que penetra en astillas finas",
+        "Dureza Shore D > 80 al completar curado"
+      ],
+      "pros": [
+        "Apenas retiene microburbujas en piezas pequeñas si se precalienta ligeramente el vaso",
+        "Alcanza gran dureza para resistir el lijado rotativo sin fundirse"
+      ],
+      "cons": [
+        "Exige esperar 48 horas completas antes de someterla a fricción con Dremel"
+      ],
+      "analysis": "Resin Pro iCrystal destaca en anillos tipo Secret Wood porque fluye con facilidad entre las fibras rotas de la madera sin necesitar cámara de vacío obligatoria. Su dureza final permite desbastar con lija y pulir a espejo sin que la resina quede gomosa al calentarse ligeramente.",
+      "queryES": "Resin Pro iCrystal resina epoxi transparente joyeria",
+      "queryUS": "Resin Pro iCrystal clear epoxy resin jewelry"
+    },
+    {
+      "name": "Dremel 3000 Kit Multiherramienta",
+      "badge": "Herramienta Clave sin Torno",
+      "bestFor": "Dar forma al perfil exterior, redondear cantos interiores y pulir con fieltro",
+      "mixRatio": "No aplica (herramienta rotativa)",
+      "maxPour": "Velocidad regulable 10.000–33.000 rpm",
+      "cureTime": "Uso continuo en intervalos cortos para no calentar el epoxi",
+      "priceRange": "65–85 € / $70–$95",
+      "keySpecs": [
+        "Motor de 130 W con control variable de velocidad",
+        "Compatible con tambores de lija, fresas y discos de fieltro",
+        "Portabrocas fácil de cambiar con boquillas estándar"
+      ],
+      "pros": [
+        "Permite tallar anillos precisos en casa sin necesidad de comprar un torno de madera",
+        "Excelente control para suavizar el borde interior (comfort fit)"
+      ],
+      "cons": [
+        "A máximas revoluciones puede quemar la resina si no se trabaja con pasadas suaves"
+      ],
+      "analysis": "La Dremel 3000 sustituye con solvencia al torno en tiradas artesanales. Usándola a velocidad media (12.000–15.000 rpm) con tambores de lija de grano 120 y 240, redondeas el bloque en pocos minutos y luego pules el interior con un rodillo de fieltro y pasta de pulir.",
+      "queryES": "Dremel 3000 multiherramienta kit",
+      "queryUS": "Dremel 3000 rotary tool kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seleccion-y-fractura-de-la-madera",
+      "heading": "1. Selección de la madera y técnica de fractura natural",
+      "level": 2,
+      "paragraphs": [
+        "El secreto visual de los anillos de madera y resina (conocidos como Secret Wood) está en la textura irregular de la rotura. No cortes la madera con sierra en la zona que quedará visible: sujeta un listón seco de 2 × 2 cm en un tornillo de banco y pártelo doblándolo con unos alicates o golpeándolo en seco. Las maderas densas como nogal americano, olivo, ébano, palo rosa o raíces estabilizadas producen picos y valles dramáticos que parecen cordilleras al encapsularse.",
+        "Antes de verter la resina, elimina el polvillo suelto con un cepillo de cerdas duras o aire comprimido. Si la madera es muy porosa, aplica una fina capa de sellado con resina mezclada o cianocrilato muy fluido sobre la zona fracturada para evitar que libere aire atrapado durante el curado."
+      ],
+      "bullets": [
+        "Humedad de la madera: siempre por debajo del 10 % para evitar velos blanquecinos.",
+        "Evita maderas blandas como pino sin estabilizar: absorben demasiada humedad al lavarse las manos."
+      ]
+    },
+    {
+      "id": "moldeado-y-vertido-sin-burbujas",
+      "heading": "2. Moldeado cilíndrico o en bloque y colada sin burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Puedes fabricar tu propio molde de bajo coste cortando un tubo de polipropileno (como el cuerpo de una jeringuilla grande de 25–30 mm de diámetro) o usando un molde cuadrado de silicona de 25 × 25 mm. Sella la base del tubo con cinta de embalaje transparente bien tensa o silicona caliente por el exterior para que no haya fugas.",
+        "Coloca la madera fracturada en el fondo con los picos apuntando hacia arriba. Prepara unos 15–20 gramos de resina epoxi cristalina, mézclala despacio durante 3 minutos, deja reposar 5 minutos para que suba la espuma y viértela pegada a la pared del molde. Añade una pizca de pigmento azul turquesa o polvo mica perlado en una proporción inferior al 1 % para mantener la translucidez."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si no tienes cámara de vacío ni olla de presión, introduce el molde recién vertido en una caja cerrada junto a un vaso de agua templada durante los primeros 15 minutos, o pasa suavemente un palillo por los picos de madera para liberar cualquier burbuja anclada."
+      }
+    },
+    {
+      "id": "taladrado-y-tallado-con-dremel",
+      "heading": "3. Taladrado del diámetro del dedo y tallado exterior",
+      "level": 2,
+      "paragraphs": [
+        "Tras esperar al menos 48 horas a 22 °C para que el epoxi alcance su dureza mecánica, desmolda el bloque. Marca el centro exacto de la sección transversal y perfora el orificio del dedo usando una broca de corona (sierra de campana) o broca Forstner de la medida exacta (por ejemplo, 18 mm para una talla 17 española / talla 8 US). Hazlo a bajas revoluciones y refrigera con unas gotas de agua para no fundir la resina.",
+        "Una vez abierto el hueco, monta el anillo en un mandril cónico para anillos o en un cilindro envuelto en cinta de carrocero. Con la Dremel a velocidad media, rebaja el sobrante exterior hasta dejar una pared uniforme de unos 2,5 a 3 mm de espesor y redondea ligeramente los bordes interiores (perfil comfort fit) para que resulte cómodo al ponerlo."
+      ]
+    },
+    {
+      "id": "lijado-progresivo-y-sellado-hipoalergenico",
+      "heading": "4. Lijado progresivo al agua y acabado hipoalergenico",
+      "level": 2,
+      "paragraphs": [
+        "El salto de una pieza opaca a una joya cristalina depende por completo del lijado. Trabaja siempre en húmedo con papel de lija de carburo de silicio siguiendo la escala 400, 600, 800, 1200, 2000 y 3000. No pases al siguiente grano hasta que hayan desaparecido por completo las rayas del grano anterior.",
+        "Al terminar el grano 3000, pule toda la superficie con un disco de algodón o fieltro y pasta de pulir plástica o automotriz sin siliconas. Para proteger la madera expuesta en el aro interior frente al sudor y al lavado de manos, aplica dos capas muy finas de cianocrilato líquido (acabado CA) o barniz acrílico hipoalergénico sobre la zona de madera, dejando secar por completo antes de usar el anillo."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-anillo",
+      "heading": "5. Errores frecuentes que debilitan o agrietan el anillo",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso para la durabilidad del anillo es dejar la pared demasiado fina (menos de 1,8 mm) justo en la zona donde termina la madera y empieza la resina. Esa línea de unión soporta tensión cada vez que coges peso o golpeas la mano contra una mesa; mantener un espesor mínimo de 2,5 mm garantiza resistencia estructural.",
+        "También es muy común lijar la resina antes de que complete su curado químico. Si la pieza aún está ligeramente flexible a las 24 horas, el calor de la Dremel fundirá la superficie creando marcas blancas imposibles de pulir. Ten paciencia y verifica clavando suavemente la uña en un sobrante del vaso: si deja marca, espera otro día."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede mojar un anillo de madera y resina epoxi al lavarse las manos?",
+      "answer": "Sí puede soportar salpicaduras ocasionales si la madera ha sido bien sellada con resina o varias capas finas de cianocrilato curado. Sin embargo, no conviene ducharse con él ni sumergirlo en agua caliente con jabón, ya que la madera natural puede hincharse ligeramente y despegarse de la resina con el tiempo."
+    },
+    {
+      "question": "¿Es mejor usar resina epoxi o resina UV para hacer anillos?",
+      "answer": "La resina epoxi bicomponente de curado lento es muy superior para el cuerpo del anillo porque ofrece mayor resistencia a impactos, no amarillea tan rápido y cura de forma homogénea en bloques de 2 cm. La resina UV solo resulta útil para reparaciones puntuales o para dar una capa fina de brillo exterior."
+    },
+    {
+      "question": "¿Cómo sé qué talla de broca usar para mi dedo?",
+      "answer": "Mide el diámetro interior de un anillo que ya te quede cómodo usando un calibre o pie de rey. Lo habitual oscila entre 16 mm y 21 mm. Usa una broca ligeramente más estrecha (0,5 mm menos) y ajusta la medida final lijando suavemente el interior a mano."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-biseles-fornituras-acero-inoxidable-joyeria-resina",
+    "como-hacer-doming-abovedado-resina-uv-epoxi",
+    "lets-resin-uv-resin-hard-type-analisis",
+    "como-usar-biseles-abiertos-cinta-uv-sin-fugas"
+  ]
+}

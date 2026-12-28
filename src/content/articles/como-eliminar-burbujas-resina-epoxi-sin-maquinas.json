@@ -1,0 +1,222 @@
+{
+  "id": 40,
+  "slug": "como-eliminar-burbujas-resina-epoxi-sin-maquinas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Cómo Eliminar Burbujas en Resina Epoxi (7 Técnicas Reales)",
+  "metaDescription": "Desde atemperar la Parte A y mezclar lentamente hasta la técnica de doble vaso, reposo previo y calor superficial controlado.",
+  "primaryKeyword": "como eliminar burbujas resina epoxi",
+  "secondaryKeywords": [
+    "como eliminar burbujas resina epoxi guia",
+    "como eliminar burbujas resina epoxi paso a paso",
+    "como eliminar burbujas resina epoxi trucos",
+    "errores como eliminar burbujas resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como eliminar burbujas resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Wagner Furno 300",
+    "Resiners Airless Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Válido para ratios 1:1, 2:1 y 100:60",
+    "maxPourThickness": "Sellar madera/flores antes de colada",
+    "cureTime": "Reposo previo 3–5 min tras mezclar",
+    "recommendedFor": "Joyería, bandejas, posavasos, cuadros y encapsulados",
+    "safetyAlert": "Nunca acerques soplete de llama a moldes de silicona ni tras usar alcohol IPA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1239,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar burbujas en resina epoxi sin cámara de vacío ni olla de presión, atempera primero los botes cerrados en baño maría a 35 °C, mezcla despacio con espátula de silicona durante 3 minutos sin batir, realiza el trasvase de doble vaso, deja reposar la mezcla 5 minutos antes de verter en hilo fino por una esquina y aplica aire caliente controlado sobre la superficie.",
+  "comparisonTable": {
+    "caption": "Las 7 técnicas sin cámara de vacío ordenadas por etapa del proceso",
+    "headers": [
+      "Técnica",
+      "Momento de aplicación",
+      "Qué problema resuelve",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "1. Baño maría tibio (35 °C)",
+        "Antes de dosificar",
+        "Reduce viscosidad a la mitad",
+        "Secar bien el bote para que no caiga agua"
+      ],
+      [
+        "2. Mezcla lenta + espátula silicona",
+        "Durante el mezclado",
+        "Evita inyectar aire como un palito poroso",
+        "No levantar la espátula del fondo"
+      ],
+      [
+        "3. Técnica de doble vaso",
+        "Al terminar los 3 min",
+        "Garantiza mezcla homogénea sin raspado sucio",
+        "Usar segundo vaso limpio y seco"
+      ],
+      [
+        "4. Reposo en vaso (3–5 min)",
+        "Antes de verter",
+        "Deja subir microburbujas a la superficie",
+        "Vigilar tiempo de trabajo (pot life)"
+      ],
+      [
+        "5. Sellado previo de porosos",
+        "24 h antes del encapsulado",
+        "Impide que madera o papel suelten aire",
+        "Cubrir cantos y base por completo"
+      ],
+      [
+        "6. Vertido en hilo fino lateral",
+        "Al llenar el molde",
+        "Rompe burbujas al estirar la lámina",
+        "No verter de golpe sobre flores"
+      ],
+      [
+        "7. Pistola de calor / alcohol 99%",
+        "10–15 min tras verter",
+        "Explota burbujas superficiales",
+        "Jamás combinar calor y alcohol a la vez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wagner Furno 300",
+      "badge": "Pistola de Calor Segura para Moldes",
+      "bestFor": "Explotar burbujas superficiales sin quemar la silicona ni el epoxi",
+      "mixRatio": "2 niveles de temperatura (400 °C / 575 °C)",
+      "maxPour": "Flujo suave sin llama abierta",
+      "cureTime": "Pasadas rápidas a 15–20 cm",
+      "priceRange": "28–38 € / $25–$35",
+      "keySpecs": [
+        "Doble ajuste térmico con flujo de aire estable",
+        "Diseño ergonómico equilibrado que se apoya vertical",
+        "Sin llama viva: mucho más segura en talleres con silicona"
+      ],
+      "pros": [
+        "Calienta la película superficial para reventar burbujas sin carbonizar la resina",
+        "No funde ni suelda los moldes de silicona como ocurre con un soplete de gas",
+        "Sirve también para desmoldar piezas grandes o templar botes fríos"
+      ],
+      "cons": [
+        "El chorro de aire puede mover pigmentos fluidos si se acerca demasiado",
+        "Requiere cable de corriente cerca de la mesa"
+      ],
+      "analysis": "La pistola de calor Wagner Furno 300 sustituye con enorme ventaja al soplete de cocina cuando trabajas con moldes de silicona o piezas de bisutería. El soplete supera los 1,200 °C y suelda literalmente la resina al molde dejándolo opaco; en cambio, el aire caliente de la Furno 300 mantenido a 15–20 cm en pasadas rápidas reduce la tensión superficial de la resina y libera las burbujas en segundos sin dañar el molde.",
+      "queryES": "wagner furno 300 pistola aire caliente",
+      "queryUS": "wagner furno 300 heat gun"
+    },
+    {
+      "name": "Resiners Airless Pro",
+      "badge": "Alternativa Compacta si Pasas a Producción",
+      "bestFor": "Quienes buscan eliminar el 99% de microburbujas en lotes diarios",
+      "mixRatio": "Cámara de vacío de escritorio (-95 kPa)",
+      "maxPour": "Vasos de hasta 500 ml",
+      "cureTime": "Ciclo automático de 5–9 min",
+      "priceRange": "125–160 € / $130–$165",
+      "keySpecs": [
+        "Desgasificación silenciosa sin bomba externa aceitosa",
+        "Cámara transparente para vigilar la subida de espuma",
+        "Ideal si trabajas con resinas espesas o pigmentos densos"
+      ],
+      "pros": [
+        "Elimina microburbujas tipo niebla que el calor superficial no alcanza",
+        "Ocupa muy poco espacio en un escritorio doméstico",
+        "Fácil de usar con un solo botón"
+      ],
+      "cons": [
+        "Limitada a vasos medianos (no sirve para cubos de 5 litros)",
+        "Inversión mayor que las técnicas manuales"
+      ],
+      "analysis": "Aunque las 7 técnicas manuales eliminan prácticamente todas las burbujas en resinas de baja viscosidad, cuando trabajas con resinas muy espesas de cúpula o moldes profundos con muchas esquinas, el equipo Resiners Airless Pro permite desgasificar el vaso en 5 minutos antes de verter sin lidiar con bombas de vacío industriales.",
+      "queryES": "resiners airless pro eliminador burbujas",
+      "queryUS": "resiners airless pro bubble remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-burbujas",
+      "heading": "Por qué se forman burbujas en la resina epoxi (aire atrapado vs gas)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las burbujas tienen el mismo origen. El 70% proviene de aire mecánico que introducimos al agitar rápido con un palito de madera poroso, mientras que el 30% restante aparece después del vertido cuando la madera, el papel o las flores secas liberan aire al calentarse la resina.",
+        "Entender esta diferencia es clave: el aire mecánico se evita atemperando y mezclando bien, pero el gas que sale de un objeto poroso solo se detiene sellando ese objeto antes de encapsularlo."
+      ]
+    },
+    {
+      "id": "atemperar-y-mezclar-sin-aire",
+      "heading": "Técnicas 1 a 4: Atemperar, mezclar lento, doble vaso y reposo",
+      "level": 2,
+      "paragraphs": [
+        "En invierno o habitaciones por debajo de 20 °C, la Parte A de la resina se vuelve espesa como la miel fría y atrapa miles de microburbujas imposibles de subir. Sumerge ambos botes bien cerrados en un recipiente con agua tibia a 35–40 °C durante 10 minutos; al bajar la viscosidad, las burbujas escapan con mucha mayor facilidad.",
+        "Usa una espátula de silicona o plástico liso (nunca madera sin sellar, que suelta humedad y aire), raspa fondo y paredes sin sacar la pala del líquido y trasvasa al segundo vaso. Deja reposar la mezcla 4 minutos para que la espuma fina suba antes de verter."
+      ],
+      "callout": {
+        "label": "Cuidado con el Calor",
+        "text": "No calientes la resina ya mezclada en baño maría durante mucho tiempo o acelerarás el curado exotérmico y podría endurecerse dentro del vaso en pocos minutos."
+      }
+    },
+    {
+      "id": "sellado-previo-materiales-porosos",
+      "heading": "Técnica 5: Sellar madera, papel y flores antes de encapsular",
+      "level": 2,
+      "paragraphs": [
+        "Si viertes resina transparente sobre un trozo de madera seca o una fotografía sin sellar, durante las primeras dos horas verás brotar rosarios constantes de burbujas desde los poros internos del material.",
+        "Aplica una capa fina de resina con pincel sobre la madera o sella el papel con mod podge / laminado transparente 24 horas antes. En flores secas, sumérgelas primero en un poco de resina fluida para mojar todos los pétalos antes de colocarlas en el molde."
+      ]
+    },
+    {
+      "id": "vertido-hilo-fino-y-calor-superficial",
+      "heading": "Técnicas 6 y 7: Vertido en hilo fino y pasada térmica segura",
+      "level": 2,
+      "paragraphs": [
+        "Vierte siempre desde unos 15 cm de altura en un hilo fino y constante hacia una esquina del molde, dejando que la resina avance empujando el aire por delante. Al estirar el chorro fino, muchas burbujas explotan por sí solas.",
+        "Espera 10 a 15 minutos a que las últimas microburbujas suban a la superficie y pasa la pistola de calor en movimientos rápidos de barrido a 15–20 cm de distancia. Repite otra pasada suave a los 20 minutos si es necesario."
+      ],
+      "bullets": [
+        "Nunca mantengas la pistola fija en un punto: crearás ondas o piel arrugada.",
+        "En esquinas de moldes pequeños, ayuda a subir las burbujas con un palillo de silicona."
+      ]
+    },
+    {
+      "id": "errores-empeoran-burbujas",
+      "heading": "Errores comunes que multiplican las burbujas en lugar de quitarlas",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave es batir la mezcla como si fuera huevo para terminar rápido; una mezcla de 3 minutos a ritmo lento y constante siempre queda más limpia que 1 minuto de batido rápido.",
+        "También es un fallo clásico aplicar soplete de llama justo después de rociar alcohol isopropílico (riesgo real de incendio) o usar resina de capas finas en coladas gruesas, donde el exceso de calor hace hervir el polímero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué siguen saliendo burbujas después de pasar la pistola de calor?",
+      "answer": "Si aparecen nuevas burbujas media hora después de haber limpiado la superficie, suelen proceder de un material poroso mal sellado (madera, piñas, cartón) o de aire atrapado bajo el relieve de un molde complejo que tarda más en flotar."
+    },
+    {
+      "question": "¿Funciona el palillo de dientes de madera para mezclar?",
+      "answer": "Para reventar una burbuja puntual en una esquina sirve, pero no uses palitos de madera porosa para mezclar grandes cantidades de resina: la madera contiene aire y humedad microscópica que se libera en forma de microburbujas blancas."
+    },
+    {
+      "question": "¿Cuándo merece la pena comprar una cámara de vacío o máquina eliminadora?",
+      "answer": "Si haces piezas de venta profesional con flores complejas, esferas gruesas o resinas de alta viscosidad todos los días, una cámara compacta como la Resiners Airless Pro ahorra mucho tiempo de repaso manual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-calor-resina-epoxi",
+    "resiners-airless-pro-eliminador-burbujas-analisis",
+    "mejores-camaras-vacio-bomba-desgasificar-resina",
+    "mejores-ollas-presion-pressure-pot-resina"
+  ]
+}

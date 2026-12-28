@@ -1,0 +1,204 @@
+{
+  "id": 232,
+  "slug": "como-hacer-ceniceros-de-resina-y-advertencia-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cómo Hacer Ceniceros de Resina: Límites Reales de Calor",
+  "metaDescription": "Por qué apagar un cigarrillo encendido quema cualquier epoxi, cómo añadir inserto metálico y cuidados para clientes.",
+  "primaryKeyword": "ceniceros de resina epoxi calor",
+  "secondaryKeywords": [
+    "ceniceros de resina epoxi calor guia",
+    "ceniceros de resina epoxi calor paso a paso",
+    "ceniceros de resina epoxi calor trucos",
+    "errores ceniceros de resina epoxi calor"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"ceniceros de resina epoxi calor\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Heat Pro",
+    "Meyspring Mica"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Según fórmula resistente al calor (ej. 100:50 o 100:60)",
+    "maxPourThickness": "1–2 cm por capa",
+    "cureTime": "24 h desmolde / 7–14 días curado térmico máximo",
+    "recommendedFor": "Ceniceros decorativos con inserto metálico o bandeja de cristal",
+    "safetyAlert": "La brasa supera los 600 °C: nunca apagar cigarrillos directo sobre epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ninguna resina epoxi soporta el contacto directo de una brasa encendida: mientras las resinas térmicas de alta gama resisten entre 90 °C y 150 °C (HDT), la punta de un cigarrillo supera los 600 °C y quema, amarillea o carboniza la superficie. Para fabricar ceniceros de resina seguros y duraderos, debes usar una resina resistente al calor, respetar 7–14 días de curado total y añadir un inserto metálico o de cristal en la zona de apagado.",
+  "comparisonTable": {
+    "caption": "Resistencia térmica real de la resina epoxi frente a elementos calientes cotidianos",
+    "headers": [
+      "Fuente de calor",
+      "Temperatura real",
+      "Epoxi estándar (HDT ~55 °C)",
+      "Epoxi térmica (HDT ~110 °C)"
+    ],
+    "rows": [
+      [
+        "Taza de café o infusión",
+        "70 – 85 °C",
+        "Se ablanda y deja marca del aro",
+        "Resiste sin deformarse"
+      ],
+      [
+        "Ceniza fría o templada",
+        "35 – 50 °C",
+        "Sin daños visibles",
+        "Sin daños visibles"
+      ],
+      [
+        "Cigarrillo apoyado en ranura",
+        "120 – 200 °C (papel cercano)",
+        "Marca blanda y amarilleo rápido",
+        "Aguanta breves segundos si ya curó 14 días"
+      ],
+      [
+        "Brasa aplastada directamente",
+        "600 – 800 °C",
+        "Quema, humea y deja cráter negro",
+        "También se quema y carboniza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Heat Pro",
+      "badge": "Alta Resistencia Térmica",
+      "bestFor": "Ceniceros, posavasos para tazas calientes y encimeras",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "1,5 cm por capa",
+      "cureTime": "24 h tacto / 7–14 días curado térmico",
+      "priceRange": "32–48 € / $35–$52",
+      "keySpecs": [
+        "Temperatura de deflexión térmica (HDT) superior a 100 °C",
+        "Alta dureza superficial Shore D 85",
+        "Excelente resistencia química a cenizas y alcoholes"
+      ],
+      "pros": [
+        "No se reblandece si se apoya brevemente un cigarrillo en la muesca lateral",
+        "Mantiene el brillo sin marcarse con tazas calientes ni lavado templado",
+        "Acabado muy rígido que resiste mejor el rayado de ceniza arenosa"
+      ],
+      "cons": [
+        "Requiere al menos 7 a 14 días de curado para alcanzar su resistencia térmica máxima"
+      ],
+      "analysis": "Resin Pro Heat Pro es la elección técnica adecuada cuando fabricas piezas funcionales expuestas a temperatura como posavasos o ceniceros. Su matriz epoxi altamente reticulada eleva el punto de reblandecimiento por encima de los 100 °C, evitando que las muescas donde descansa el cigarrillo se deformen o peguen. Aun así, no es ignífuga frente a una brasa aplastada a 700 °C, por lo que conviene combinarla con un platillo metálico central.",
+      "queryES": "Resin Pro Heat Pro resina epoxi resistente calor",
+      "queryUS": "Resin Pro Heat Pro heat resistant epoxy resin"
+    },
+    {
+      "name": "Meyspring Mica",
+      "badge": "Pigmento Estable",
+      "bestFor": "Dar color mineral metálico y opaco sin degradar la matriz",
+      "mixRatio": "1–3 % en peso máximo",
+      "maxPour": "Compatible con cualquier epoxi",
+      "cureTime": "No altera el curado",
+      "priceRange": "18–28 € / $19–$30",
+      "keySpecs": [
+        "Pigmento mineral natural inerte al calor",
+        "Partícula fina (10–60 micras) de alto brillo",
+        "No amarillea ni migra en el curado"
+      ],
+      "pros": [
+        "Resiste temperaturas muy superiores a las tintas orgánicas sin decolorarse",
+        "Disimula mejor el desgaste superficial si se usa en tonos oscuros o metálicos",
+        "No aporta humedad ni disolventes que bajen la dureza de la resina"
+      ],
+      "cons": [
+        "Un exceso superior al 4 % puede restar cohesión mecánica a la pieza"
+      ],
+      "analysis": "Las micas minerales de Meyspring son mucho más estables térmicamente que las tintas al alcohol o los colorantes líquidos orgánicos. En ceniceros decorativos, usar polvos mica en tonos grafito, cobre o esmeralda evita que el pigmento vire de color con el calor moderado y mantiene una carga sólida que no ablanda la resina.",
+      "queryES": "Meyspring pigmentos mica resina epoxi",
+      "queryUS": "Meyspring mica powder epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-verdad-quimica-sobre-ceniceros-epoxi",
+      "heading": "La verdad química: por qué la brasa quema cualquier resina epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha confusión en redes sociales sobre los ceniceros de resina. Ningún polímero epoxi termoestable transparente resiste el contacto directo de una brasa viva: la punta de un cigarrillo encendido alcanza entre 600 °C y 800 °C al aspirar, mientras que las mejores resinas epoxi resistentes al calor del mercado tienen su límite de transición vítrea entre 95 °C y 150 °C.",
+        "Si un cliente apaga un cigarrillo retorciendo la colilla directamente contra el fondo de un cenicero de resina pura, la resina se quemará, emitirá humo acre (vapores de descomposición térmica tóxicos) y dejará una cicatriz negra rugosa imposible de limpiar."
+      ],
+      "bullets": [
+        "La resina epoxi es un plástico termoestable: no se derrite como la cera, pero se carboniza por encima de 200 °C.",
+        "Las tintas al alcohol y purpurinas plásticas añadidas al fondo se queman incluso antes que la propia resina.",
+        "Desmoldar a las 24 horas y usar el cenicero ese mismo día agrava el daño porque la red química aún no está madura."
+      ]
+    },
+    {
+      "id": "soluciones-profesionales-para-fabricarlos",
+      "heading": "Cómo fabricar ceniceros de resina funcionales sin que se quemen",
+      "level": 2,
+      "paragraphs": [
+        "Los artesanos que venden ceniceros de resina sin recibir devoluciones ni quejas aplican dos soluciones de diseño muy sencillas. La primera consiste en incrustar un platillo de acero inoxidable, latón o cristal templado en el centro de la base antes de que la resina termine de curar, o bien pegarlo al fondo con silicona neutra de alta temperatura.",
+        "La segunda opción es diseñar el cenicero con un fondo mineral o de arena de cuarzo fina suelta (estilo cenicero de arena) o especificar claramente en la etiqueta que es un cenicero de apoyo o bandeja vacía-ceniza, destinado a recibir ceniza caída y no a aplastar colillas encendidas contra el plástico."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si incrustas un inserto metálico redondo en el centro del molde, deja que la primera capa de resina transparente entre en fase pegajosa (tacky) a las 5 horas, coloca el metal presionando suave y vierte el resto alrededor para que quede enrasado sin flotar."
+      }
+    },
+    {
+      "id": "como-colar-el-molde-sin-burbujas",
+      "heading": "Cómo colar moldes de cenicero sin burbujas en las muescas",
+      "level": 2,
+      "paragraphs": [
+        "Los moldes de silicona para ceniceros tienen cuatro muescas salientes en el borde superior donde descansan los cigarrillos, y esas cavidades estrechas suelen atrapar aire. Antes de verter toda la resina, usa un palillo de silicona o pincel limpio para mojar primero las cuatro muescas y las esquinas del fondo.",
+        "Vierte después el resto de la mezcla en hilo fino desde un solo punto y deja que se autonivele. Pasa el soplete o pistola de calor brevemente en movimientos rápidos sin detenerte sobre las paredes del molde para no soldar la resina a la silicona."
+      ]
+    },
+    {
+      "id": "tiempo-de-curado-antes-de-entregar",
+      "heading": "Tiempo real de curado antes de usar o entregar a un cliente",
+      "level": 2,
+      "paragraphs": [
+        "Aunque desmoldes el cenicero a las 24 horas y lo notes duro al tacto, la polimerización de la resina epoxi continúa durante días. Entregar un cenicero o posavasos a las 48 horas es un error clásico: la dureza y la resistencia térmica aún están al 70 % de su capacidad.",
+        "Guarda las piezas terminadas en un lugar templado (22–25 °C) durante al menos 7 a 14 días antes de su primer uso con calor moderado. Si deseas acelerar la maduración térmica en taller, puedes realizar un post-curado suave a 45–50 °C durante 4 horas cuando la pieza ya lleve 48 horas fuera del molde."
+      ]
+    },
+    {
+      "id": "advertencia-seguridad-y-etiqueta-cliente",
+      "heading": "Qué advertencia incluir si vendes ceniceros de resina",
+      "level": 2,
+      "paragraphs": [
+        "La transparencia con el comprador evita disputas en plataformas como Etsy o Amazon Handmade. Incluye una pequeña tarjeta de cuidados junto al cenicero explicando que la pieza está hecha de resina epoxi artesanal y no debe usarse para apagar colillas directamente sobre la superficie sin inserto metálico.",
+        "Indica también la forma correcta de limpieza: agua tibia con jabón neutro y paño suave. El uso de estropajos abrasivos, acetona o lavavajillas a 70 °C opacará el brillo espejo en pocos lavados."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede apagar un cigarrillo en un cenicero de resina epoxi?",
+      "answer": "No directamente sobre la resina. Una brasa supera los 600 °C y quemará cualquier resina epoxi, aunque sea resistente al calor. Para apagar cigarrillos sin dañar la pieza debes colocar un inserto metálico o de cristal en el centro."
+    },
+    {
+      "question": "¿Es tóxico el humo si se quema un cenicero de resina?",
+      "answer": "Sí. Cuando la resina epoxi se sobrecalienta por encima de su temperatura de descomposición y humea, libera gases irritantes y compuestos orgánicos volátiles que no deben inhalarse."
+    },
+    {
+      "question": "¿Qué resina es mejor para hacer ceniceros y posavasos?",
+      "answer": "Conviene elegir una resina epoxi de alta resistencia térmica (HDT igual o superior a 90–100 °C) y alta dureza Shore D, dejando curar la pieza de 7 a 14 días antes de exponerla a temperaturas elevadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pigmentos-polvos-mica-resina-epoxi",
+    "tintas-alcohol-jacquard-pinata-resina-analisis",
+    "mejores-tintas-alcohol-resina-efecto-petri",
+    "pastas-pigmento-opacas-olas-mar-resina"
+  ]
+}

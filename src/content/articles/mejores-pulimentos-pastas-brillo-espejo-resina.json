@@ -1,0 +1,257 @@
+{
+  "id": 26,
+  "slug": "mejores-pulimentos-pastas-brillo-espejo-resina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Mejores Pulimentos para Lograr Brillo Espejo en Resina",
+  "metaDescription": "Comparativa de compuestos de corte y abrillantadores compatibles con epoxi curado para devolver la transparencia cristal tras el lijado.",
+  "primaryKeyword": "pulimento brillo espejo resina epoxi",
+  "secondaryKeywords": [
+    "pulimento brillo espejo resina epoxi amazon",
+    "pulimento brillo espejo resina epoxi opiniones",
+    "3M Perfect-It Fast Cut Plus ficha tecnica",
+    "precio pulimento brillo espejo resina epoxi"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir 3M Perfect-It Fast Cut Plus, Meguiar's PlastX, Meguiar's Ultimate Compound en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "3M Perfect-It Fast Cut Plus",
+    "Meguiar's PlastX",
+    "Meguiar's Ultimate Compound",
+    "Farecla G3"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Aplicar tras lijado mínimo hasta grano P2000–P3000",
+    "maxPourThickness": "Compuesto de corte (Paso 1) + Abrillantador fino (Paso 2)",
+    "cureTime": "Resultado inmediato; limpiar residuos con microfibra e IPA diluido",
+    "recommendedFor": "Mesas río, cantos lijados de posavasos, joyería y reparación de rayones",
+    "safetyAlert": "No recalientes el epoxi con la pulidora rotativa (>1.500 RPM) o quemarás el brillo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1559,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para devolver el brillo espejo a una resina epoxi lijada hasta grano 2000–3000, necesitas un compuesto de corte microabrasivo sin ceras pesadas que oculten defectos. En mesas grandes y talleres con pulidora, 3M Perfect-It Fast Cut Plus y Farecla G3 ofrecen el corte más rápido y limpio; para joyería, posavasos a mano y rayones puntuales, Meguiar's PlastX y Ultimate Compound son los más prácticos y económicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de pastas y compuestos pulidores para resina epoxi curada",
+    "headers": [
+      "Producto",
+      "Tipo de abrasivo",
+      "Aplicación ideal",
+      "Nivel de corte",
+      "Acabado sin ceras",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "3M Perfect-It Fast Cut Plus",
+        "Óxido de aluminio microfino",
+        "Pulidora rotativa / DA",
+        "Alto (borra P1500–P3000)",
+        "Sí (base agua/solvente limpio)",
+        "Mesas río y carpintería epoxi profesional"
+      ],
+      [
+        "Meguiar's Ultimate Compound",
+        "Microabrasivo SMAT",
+        "Pulidora DA o a mano",
+        "Medio-Alto",
+        "Sí (sin siliconas de relleno)",
+        "Uso mixto: mesas medianas y bandejas"
+      ],
+      [
+        "Meguiar's PlastX",
+        "Microabrasivo decreciente",
+        "A mano o con Dremel/pad",
+        "Suave-Medio",
+        "Ligero polímero protector",
+        "Joyería, cantos y quitar rayones finos"
+      ],
+      [
+        "Farecla G3 Regular Grade",
+        "Pasta de corte húmedo",
+        "Pulidora con esponja húmeda",
+        "Alto",
+        "Sí (base agua)",
+        "Grandes superficies sin polvo seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "3M Perfect-It Fast Cut Plus (Tapón Verde 50417 / 51815)",
+      "badge": "Referencia Profesional",
+      "bestFor": "Mesas río, encimeras y grandes superficies lijadas con máquina",
+      "mixRatio": "Paso 1 de corte rápido",
+      "maxPour": "Bote de 1 kg (cunde decenas de mesas)",
+      "cureTime": "Limpieza fácil en seco con microfibra",
+      "priceRange": "36–49 € (1 kg) / $38–$54",
+      "keySpecs": [
+        "Elimina marcas de lija P1500–P3000 en pocas pasadas",
+        "Fórmula sin siliconas ni ceras que enmascaren la opacidad",
+        "Excelente rendimiento con boina de espuma verde o lana suave"
+      ],
+      "pros": [
+        "Devuelve la transparencia cristalina mucho más rápido que los pulimentos domésticos",
+        "No deja residuos grasientos si quieres aplicar después un protector cerámico",
+        "Bote de 1 litro muy rentable si haces más de dos mesas o bandejas grandes"
+      ],
+      "cons": [
+        "Requiere pulidora eléctrica para aprovechar todo su potencial",
+        "En epoxi oscuro tras el paso de corte conviene dar un segundo paso abrillantador (tapón amarillo)"
+      ],
+      "analysis": "El compuesto 3M Perfect-It Fast Cut Plus (tapón verde) es el estándar indiscutible entre los fabricantes de mesas río. Diseñado originalmente para lacas duras de automoción, su grano microabrasivo trabaja de maravilla sobre resina epoxi curada a 80–83 Shore D. Mientras otros pulimentos económicos simplemente engrasan la superficie dejando la neblina oculta hasta que lavas la mesa, Fast Cut Plus corta físicamente los picos microscópicos que dejó la lija P2000 o P3000 hasta dejar un plano óptico real. Si trabajas sobre epoxi negro o azul profundo, rematar después con un abrillantador fino (como 3M Ultrafina o Meguiar's Polish) elimina cualquier micro-holograma bajo luz directa.",
+      "queryES": "3m perfect it fast cut plus tapón verde",
+      "queryUS": "3m perfect it rubbing compound 36060"
+    },
+    {
+      "name": "Meguiar's Ultimate Compound (G17216)",
+      "badge": "Mejor Todo-Uso",
+      "bestFor": "Bandejas, mesas pequeñas y usuarios sin pulidora profesional",
+      "mixRatio": "Tecnología Super-Micro Abrasive (SMAT)",
+      "maxPour": "Envase 450 ml",
+      "cureTime": "Se trabaja rápido y limpia sin esfuerzo",
+      "priceRange": "16–23 € / $12–$17",
+      "keySpecs": [
+        "Abrasivos uniformes que cortan de forma constante sin rayar",
+        "Funciona muy bien tanto con pulidora roto-orbital como con aplicador manual",
+        "Seguro sobre barnices, plásticos transparentes y resina curada"
+      ],
+      "pros": [
+        "Precio muy accesible y disponible en cualquier tienda de Amazon",
+        "Mucho más fácil de trabajar a mano o con taladro que el 3M de taller",
+        "Deja un brillo muy alto en un solo paso en colores claros y transparentes"
+      ],
+      "cons": [
+        "En mesas grandes tras lija P1500 necesita más pasadas que Fast Cut Plus",
+        "Si lijas mal (dejando marcas de P800), no tiene fuerza para borrarlas"
+      ],
+      "analysis": "Para el 80% de aficionados que no quieren gastar 45 euros en un bote de kilo de 3M, Meguiar's Ultimate Compound es el equilibrio perfecto. Su tecnología SMAT emplea microabrasivos de tamaño uniforme que permiten pulir tanto con una pulidora orbital doméstica (o un adaptador de esponja en el taladro) como a mano sobre cantos de posavasos y bandejas. Si has hecho bien los deberes con las lijas al agua hasta grano 2500 o 3000, dos sesiones de Ultimate Compound dejan la resina cristalina y libre de veladuras.",
+      "queryES": "meguiars ultimate compound pulimento",
+      "queryUS": "meguiars ultimate compound"
+    },
+    {
+      "name": "Meguiar's PlastX Clear Plastic Cleaner & Polish",
+      "badge": "Ideal Joyería y Pequeñas Piezas",
+      "bestFor": "Pendientes, colgantes, dados de rol, bordes lijados y rayones superficiales",
+      "mixRatio": "Gel líquido para plásticos y acrílicos",
+      "maxPour": "Envase 296 ml",
+      "cureTime": "Aplicación manual rápida con paño o Dremel",
+      "priceRange": "13–19 € / $9–$14",
+      "keySpecs": [
+        "Formulado específicamente para polímeros transparentes (PMMA, policarbonato, epoxi)",
+        "Abrasivo decreciente que empieza cortando y termina abrillantando",
+        "Fácil de aplicar con disco de algodón en herramienta rotativa tipo Dremel"
+      ],
+      "pros": [
+        "El mejor producto para pulir piezas pequeñas a mano o con mini torno Dremel",
+        "Cunde muchísimo en joyería: un bote dura años",
+        "Elimina pequeños arañazos de uso diario en posavasos y cubiertas curadas"
+      ],
+      "cons": [
+        "Demasiado suave para pulir una mesa río entera desde grano 1500",
+        "Contiene ligeros acondicionadores de brillo; si buscas corte puro en mesa grande, elige 3M"
+      ],
+      "analysis": "Cuando terminas de lijar las rebabas o caras planas de un dado de rol o un colgante con papel al agua hasta grano 3000–5000, usar un compuesto agresivo de carrocería suele ser incómodo y sucio. Meguiar's PlastX está formulado justo para polímeros transparentes: su emulsión cremosa se trabaja con un paño de microfibra o una rueda de fieltro en Dremel a bajas revoluciones, pasando de un corte suave a un acabado espejo en segundos sin enturbiar los bordes.",
+      "queryES": "meguiars plastx pulimento plasticos",
+      "queryUS": "meguiars plastx clear plastic cleaner polish"
+    },
+    {
+      "name": "Farecla G3 Regular Grade Pasta Pulidora",
+      "badge": "Clásico en Húmedo",
+      "bestFor": "Talleres que prefieren pulir con esponja humedecida sin generar polvo seco",
+      "mixRatio": "Pasta densa activada con agua",
+      "maxPour": "Tubo 250 g o bote 1 kg",
+      "cureTime": "Trabaja en fresco con pulverizador",
+      "priceRange": "18–34 € / $22–$38",
+      "keySpecs": [
+        "Excelente poder de corte sobre epoxi duro y gelcoat",
+        "No contiene siliconas; totalmente compatible con talleres de barnizado",
+        "Se trabaja húmeda reduciendo el calentamiento superficial de la resina"
+      ],
+      "pros": [
+        "Al añadir un poco de agua pulverizada en la esponja, refrigera la resina al pulir",
+        "Borra marcas de lijado P1500 con gran rapidez",
+        "Disponible en tubo pequeño de 250 g si no quieres comprar un kilo"
+      ],
+      "cons": [
+        "Salpica más gotas blancas alrededor si no controlas la velocidad de la pulidora",
+        "Requiere limpiar bien con agua y microfibra al finalizar"
+      ],
+      "analysis": "Farecla G3 es un clásico británico muy usado en náutica (gelcoat) y composites epoxi. Su ventaja práctica frente a pastas secas es que se trabaja con la boina ligeramente humedecida en agua, lo cual ayuda a disipar el calor de fricción sobre la resina epoxi y evita quemar o ablandar la superficie si usas una pulidora rotativa. Además, el formato en tubo de 250 gramos permite probarlo con poca inversión.",
+      "queryES": "farecla g3 pasta pulidora",
+      "queryUS": "farecla g3 regular grade paste compound"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-con-cera-de-coche",
+      "heading": "Por qué la cera de coche NO pule resina lijada (corte vs relleno)",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al terminar el lijado al agua es aplicar cera líquida o abrillantador de muebles sobre la resina mate. Las ceras no tienen partículas abrasivas: simplemente rellenan los microsurcos temporalmente dando un falso brillo grasiento que desaparece en cuanto limpias la mesa con un trapo.",
+        "Para lograr un brillo espejo permanente necesitas un compuesto de corte (rubbing compound) con microabrasivos minerales que alisen físicamente la superficie de epoxi hasta que la luz refleje sin dispersarse."
+      ],
+      "bullets": [
+        "Paso 1 (Corte): pasta abrasiva (3M Fast Cut Plus, Farecla G3 o Ultimate Compound) con pad de espuma media/dura o lana.",
+        "Paso 2 (Abrillantado opcional en colores oscuros): polish fino con pad blando negro para quitar micro-hologramas.",
+        "Paso 3 (Protección final): cera de carnauba o sellador cerámico solo cuando la resina ya brilla por sí sola."
+      ],
+      "callout": {
+        "label": "Control de Temperatura",
+        "text": "Toca la resina con el dorso de la mano mientras pules con máquina. Si la notas caliente (>45 °C), detente y deja enfriar: el calor excesivo ablanda el epoxi y crea turbidez."
+      }
+    },
+    {
+      "id": "pulir-a-mano-vs-pulidora-rotativa-vs-da",
+      "heading": "Pulir a mano, con Dremel o con pulidora orbital: qué esperar",
+      "level": 2,
+      "paragraphs": [
+        "En piezas pequeñas (dados de rol, joyería, cantos de posavasos), pulir a mano con Meguiar's PlastX sobre un paño de microfibra o usar un disco de algodón en Dremel a velocidad mínima (5.000 RPM máximo) es suficiente y seguro.",
+        "En cambio, intentar pulir una mesa río o una bandeja grande a mano tras lijar con P2000 es agotador y casi siempre deja zonas opacas. Para superficies planas de más de 30 cm necesitas una pulidora roto-orbital de doble acción (DA) —que no quema la resina— o una pulidora rotativa usada a baja velocidad (1.000–1.400 RPM) moviéndola constantemente."
+      ]
+    },
+    {
+      "id": "preparacion-previa-al-pulimento",
+      "heading": "La regla de oro: el pulimento no arregla un mal lijado",
+      "level": 2,
+      "paragraphs": [
+        "Ningún compuesto de corte hace milagros si dejaste rayas profundas de grano 400 u 800 sin borrar. Si al pasar el pulimento sigues viendo marcas circulares o líneas rectas bajo la luz lateral de una linterna, no insistas gastando pasta: vuelve al grano de lija adecuado (P1000–P1500) y completa la progresión hasta P3000 antes de volver a pulir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pulimento y esponja comprar según tu proyecto",
+    "paragraphs": [
+      "Si vas a pulir una mesa río o encimera, elige 3M Perfect-It Fast Cut Plus (o Farecla G3) junto con una boina de espuma de corte medio (verde o naranja) y otra de acabado suave (negra o azul). Si tienes miedo a recalentar la resina, usa una pulidora orbital (DA) en lugar de una rotativa pura.",
+      "Si tu trabajo son posavasos, bandejas pequeñas, restauración de rayones o joyería en moldes, quédate con Meguiar's PlastX para piezas mini o Meguiar's Ultimate Compound para superficies planas, evitando gastar en botes industriales de un kilo que tardarías años en terminar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pasta de dientes o bicarbonato para pulir resina epoxi?",
+      "answer": "Es un mito poco recomendable: la pasta dental contiene sílice irregular demasiado gruesa para un brillo espejo real y deja una veladura mate en piezas transparentes. Un bote de Meguiar's PlastX cuesta poco más de 13 € y ofrece resultados profesionales."
+    },
+    {
+      "question": "¿Por qué la resina queda algo borrosa aunque ya pasé el pulimento?",
+      "answer": "Las dos causas principales son no haber lijado lo suficiente en los granos previos (por ejemplo saltar de 800 a 2000) o usar una pulidora demasiado rápida que recalienta la superficie del epoxi."
+    },
+    {
+      "question": "¿Sirven estos pulimentos para resinas UV de joyería?",
+      "answer": "Sí, pero asegúrate de que la pieza de resina UV esté curada al 100% y sin capa pegajosa de inhibición por oxígeno antes de lijar y aplicar PlastX."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-roto-orbitales-resina-epoxi",
+    "compuesto-pulido-3m-perfect-it-resina-analisis",
+    "mejores-discos-lija-agua-pulir-resina-epoxi",
+    "como-lijar-y-pulir-resina-epoxi-hasta-brillo-espejo"
+  ]
+}

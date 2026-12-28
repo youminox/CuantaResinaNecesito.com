@@ -1,0 +1,216 @@
+{
+  "id": 286,
+  "slug": "como-reparar-grietas-nudos-madera-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Rellenar Grietas y Nudos de Madera con Epoxi Negro",
+  "metaDescription": "Técnica de sellado inferior con cinta, pigmentación con carbón o mica negra y enrasado limpio en vigas y tableros rústicos.",
+  "primaryKeyword": "reparar grietas madera resina epoxi",
+  "secondaryKeywords": [
+    "reparar grietas madera resina epoxi guia",
+    "reparar grietas madera resina epoxi paso a paso",
+    "reparar grietas madera resina epoxi trucos",
+    "errores reparar grietas madera resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"reparar grietas madera resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro EpoxyWood",
+    "Dipoxy 2K-700"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:50 a 100:60 en peso según marca",
+    "maxPourThickness": "1–3 cm por pasada en grietas",
+    "cureTime": "24h lijado / 7 días curado total",
+    "recommendedFor": "Tableros de roble, nogal, olivo y vigas rústicas",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 al mezclar y mascarilla FFP3 al lijar epoxi curado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1608,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rellenar grietas y nudos en madera con epoxi negro sin fugas ni manchas en la veta, limpia el hueco con aire comprimido, sella la cara inferior con cinta de embalaje de polipropileno (Tyvek o cinta Tuck), aplica una capa selladora previa en los bordes si la madera es muy porosa, mezcla epoxi fluido pigmentado al 2-3 % con pasta negra o mica y enrasa con lijado progresivo tras 24-48 horas.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos recomendados según el tipo de fisura o nudo en madera",
+    "headers": [
+      "Tipo de defecto",
+      "Ancho / Profundidad",
+      "Tipo de epoxi ideal",
+      "Pigmentación recomendada",
+      "Tiempo de espera antes de lijar"
+    ],
+    "rows": [
+      [
+        "Microfisura superficial",
+        "< 2 mm / < 5 mm",
+        "Baja viscosidad (300–500 mPa·s)",
+        "Pasta epoxi negra al 2 % (opaca)",
+        "18–24 horas a 22 °C"
+      ],
+      [
+        "Grieta pasante en tablón",
+        "3–15 mm / 2–5 cm",
+        "Colada media o Deep Pour",
+        "Pasta negra o carbón vegetal micronizado",
+        "36–48 horas a 22 °C"
+      ],
+      [
+        "Nudo hueco con corteza",
+        "20–60 mm / 1–4 cm",
+        "Resina de colada lenta (baja exotermia)",
+        "Mica negro perlado o pasta mate al 3 %",
+        "48–72 horas a 22 °C"
+      ],
+      [
+        "Viga estructural decorativa",
+        "10–30 mm / > 4 cm",
+        "Alto espesor en 2 capas si supera 3 cm",
+        "Pigmento negro líquido sin disolventes",
+        "48 horas mínimo antes de cepillar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro EpoxyWood",
+      "badge": "Especialista en Madera",
+      "bestFor": "Relleno de grietas, nudos y estabilización de tableros rústicos",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "2 cm por capa en grietas estrechas",
+      "cureTime": "24h lijado / 7 días total",
+      "priceRange": "28–42 € / $30–$45",
+      "keySpecs": [
+        "Viscosidad media-baja que penetra en fendas sin atrapar aire",
+        "Compatible con pigmentos en pasta y polvo de mica",
+        "Dureza Shore D ~82 tras curado completo"
+      ],
+      "pros": [
+        "Excelente adherencia mecánica y química sobre maderas duras como roble o nogal",
+        "Permite lijado limpio a las 24 horas sin embozar en exceso la lija"
+      ],
+      "cons": [
+        "En grietas anchas de más de 2,5 cm requiere verter en dos pasadas para evitar sobrecalentamiento"
+      ],
+      "analysis": "Resin Pro EpoxyWood está formulada específicamente para carpintería de reparación y relleno de nudos en tableros de madera maciza. Su proporción 100:50 en peso facilita dosificaciones pequeñas con báscula gramera sin desperdiciar material cuando solo necesitas 80 o 150 gramos para una veta abierta. Al mezclarla con pasta pigmentada negra al 2 %, mantiene una fluidez suficiente para descender hasta el fondo de fisuras de 3 mm sin requerir bomba de vacío, siempre que se acompañe de un ligero paso con pistola de calor para romper la tensión superficial.",
+      "queryES": "Resin Pro EpoxyWood resina madera",
+      "queryUS": "Resin Pro EpoxyWood epoxy resin wood"
+    },
+    {
+      "name": "Dipoxy 2K-700",
+      "badge": "Alta Fluidez",
+      "bestFor": "Grietas finas y rellenos rápidos en tableros de poco espesor",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "1–2 cm según volumen",
+      "cureTime": "24h desmolde / 7 días total",
+      "priceRange": "22–34 € / $25–$38",
+      "keySpecs": [
+        "Sistema epoxi 2K cristalino de baja viscosidad",
+        "Buena desgasificación espontánea en coladas finas",
+        "Apto para pigmentación intensa en negro opaco"
+      ],
+      "pros": [
+        "Precio muy contenido por kilo para trabajos frecuentes de carpintería",
+        "Penetra con facilidad en grietas ramificadas antes de gelificar"
+      ],
+      "cons": [
+        "Exotermia rápida si se acumula demasiado volumen en un nudo profundo"
+      ],
+      "analysis": "Dipoxy 2K-700 es una opción económica y muy fluida para carpinteros que necesitan rellenar fisuras estrechas, grietas en estrella y pequeños defectos antes de barnizar o aceitar un tablero. Su viscosidad reducida permite que la mezcla entre por capilaridad en grietas de apenas 1,5 mm, evitando huecos ocultos que luego aparecen al cepillar la pieza. Conviene respetar el límite de 1 a 2 cm por colada y trabajar a 20–22 °C para obtener un acabado negro uniforme, duro y listo para enrasar con lijadora excéntrica.",
+      "queryES": "Dipoxy 2K-700 resina epoxi",
+      "queryUS": "Dipoxy 2K-700 epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-mecanica-y-limpieza-de-la-grieta",
+      "heading": "Preparación mecánica y limpieza de la grieta antes de mezclar",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de una reparación con epoxi negro depende en un 70 % de lo que haces antes de abrir los botes. La madera contiene corteza suelta, serrín fino, restos de aceites naturales y bolsas de aire que impiden el anclaje del polímero. Si viertes resina sobre polvo compactado, el relleno acabará despegándose con los cambios estacionales de humedad de la madera.",
+        "Utiliza un cepillo de púas de latón o una fresa fina de herramienta rotativa para rascar toda la corteza blanda del interior del nudo. Después, aspira con boquilla estrecha y sopla con aire comprimido seco hasta confirmar que no quedan partículas sueltas. Comprueba también que la humedad interna de la madera esté por debajo del 10-12 % con un higrómetro de pinchazos para evitar contracciones futuras."
+      ],
+      "bullets": [
+        "Retira la corteza quebradiza en nudos muertos hasta llegar a madera sana.",
+        "Aspira y sopla con aire comprimido; nunca uses trapos húmedos ni disolventes grasos.",
+        "Si la madera es muy resinosa (pino viejo o teca), limpia el borde con acetona pura y deja evaporar 20 minutos."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Pasa una cuchilla o formón por las aristas superiores de la grieta para eliminar astillas levantadas; así evitarás que el pigmento negro manche fibras rotas alrededor del corte."
+      }
+    },
+    {
+      "id": "sellado-inferior-y-contencion-sin-fugas",
+      "heading": "Sellado inferior con cinta y contención sin fugas",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi líquida encuentra cualquier poro microscópico para escapar por la cara inferior del tablón. La cinta de pintor de papel crepado no sirve: se empapa, se despega con el calor de la reacción y deja escapar toda la colada sobre el banco de trabajo. Necesitas cinta de embalaje de polipropileno grueso, cinta Tuck roja o lámina Tyvek bien bruñida.",
+        "Presiona la cinta con una espátula de plástico rígido o un rodillo de goma sobre la madera cepillada y seca. Si el tablón está en bruto y presenta surcos de sierra, aplica una fina línea de silicona neutra o cola termofusible por el perímetro exterior de la cinta para crear un dique estanco. En grietas que llegan hasta el canto del tablero, coloca un tope de melamina forrado con cinta de embalaje y sujétalo con sargentos."
+      ],
+      "bullets": [
+        "Usa cinta de polipropileno transparente o cinta Tuck; la resina curada no se adhiere a ellas.",
+        "Refuerza las esquinas y cantos con pistola de silicona caliente para frenar fugas rápidas.",
+        "Nivela el tablero con calzos y nivel de burbuja antes de verter para que la resina no rebose por un extremo."
+      ]
+    },
+    {
+      "id": "pigmentacion-negra-carbon-mica-o-pasta",
+      "heading": "Cómo pigmentar el epoxi en negro: pasta, mica o carbón",
+      "level": 2,
+      "paragraphs": [
+        "Para conseguir un negro profundo y sólido en carpintería moderna, la mejor elección técnica es la pasta pigmentada específica para epoxi en proporción del 1,5 % al 3 % sobre el peso total de la mezcla. A diferencia de los tintes líquidos translúcidos, la pasta opaca oculta el fondo irregular del nudo y evita que la madera oscura del interior cree reflejos marrones.",
+        "Si buscas un matiz mineral o satinado al lijar, puedes emplear polvo de mica negro perlado al 2 % o carbón vegetal ultrafino perfectamente seco. Nunca añadas pintura acrílica al agua ni tintes universales con base disolvente, ya que alteran la estequiometría entre resina y endurecedor, dejan el relleno blando (gomoso) y provocan burbujas persistentes durante el curado."
+      ],
+      "bullets": [
+        "Pasta epoxi negra: acabado sólido, uniforme y opaco desde 2 mm de espesor.",
+        "Mica negra: efecto ligeramente metalizado que resalta en nudos anchos.",
+        "Carbón micronizado: aspecto mate mineral, ideal si vas a terminar la madera con aceite duro."
+      ]
+    },
+    {
+      "id": "tecnica-de-vertido-desburbujeo-y-manchado",
+      "heading": "Vertido controlado, desburbujeo y cómo evitar manchas en la veta",
+      "level": 2,
+      "paragraphs": [
+        "En maderas de poro abierto como el fresno, el roble o el castaño, el pigmento negro tiende a migrar por los vasos capilares laterales creando una sombra sucia alrededor de la grieta. Para impedirlo, aplica primero una mano fina de resina transparente sin pigmento con pincel en el interior y en un margen de 5 mm alrededor de la fisura, o bien sella toda la cara del tablero con goma laca descerada antes de pigmentar.",
+        "Una vez sellado el poro, vierte el epoxi negro en un hilo fino y deja un ligero menisco sobresaliendo 1 mm por encima del plano de la madera, porque el epoxi sufre una mínima contracción al curar y además la madera absorbe parte del volumen. Pasa la pistola de calor a 15 cm en barridos rápidos durante los primeros 20 minutos para eliminar burbujas atrapadas en los recovecos."
+      ]
+    },
+    {
+      "id": "enrasado-lijado-y-acabado-final-sin-halos",
+      "heading": "Enrasado limpio, lijado progresivo y acabado sin halos",
+      "level": 2,
+      "paragraphs": [
+        "No intentes lijar el epoxi antes de tiempo: si la uña deja marca, la resina todavía está tierna y embozará los discos abrasivos en segundos. Espera entre 24 y 48 horas según la temperatura del taller. Cuando el exceso sobresalga más de 2 mm, rebájalo primero con un formón bien afilado o un cepillo eléctrico en pasadas suaves antes de pasar a la lijadora excéntrica.",
+        "Comienza el enrasado con grano P80 o P120 solo hasta igualar la superficie de la madera, evitando recalentar la resina por exceso de presión. Después lija todo el tablero de forma homogénea en secuencia P120, P180, P240 y P320, limpiando el polvo entre granos. Si terminas con aceite cera duro o barniz mate al agua, el contraste entre el negro profundo y la veta natural quedará nítido y sin halos blanquecinos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparece un cerco oscuro alrededor de la grieta tras lijar?",
+      "answer": "Ocurre porque el pigmento negro ha penetrado por los poros longitudinales de la madera antes de gelificar. Para evitarlo, sella el interior de la grieta y el perímetro inmediato con una capa fina de epoxi transparente o goma laca transparente y deja que cure parcialmente antes de verter la resina pigmentada."
+    },
+    {
+      "question": "¿Se puede usar bicarbonato o serrín en lugar de epoxi puro para ahorrar?",
+      "answer": "Solo se recomienda mezclar serrín muy fino en reparaciones estructurales ocultas que luego irán teñidas o pintadas. Si buscas un relleno negro decorativo y uniforme en vigas o mesas rústicas, añadir serrín aclara el color y debilita el brillo homogéneo del pigmento."
+    },
+    {
+      "question": "¿Qué hago si la resina se ha hundido dentro de la grieta al día siguiente?",
+      "answer": "Es habitual cuando quedan bolsas de aire profundas que escapan durante la noche o cuando la madera seca absorbe resina. Lija ligeramente la superficie curada con grano P120, limpia el polvo con alcohol isopropílico y aplica una segunda pasada fina de epoxi negro hasta enrasar."
+    }
+  ],
+  "relatedSlugs": [
+    "resin-pro-liquidissima-analisis",
+    "mejores-maderas-para-mesas-rio-humedad-ideal",
+    "resin-pro-epoxytable-colada-profunda-analisis",
+    "como-calcular-resina-mesa-rio-tablones-irregulares"
+  ]
+}

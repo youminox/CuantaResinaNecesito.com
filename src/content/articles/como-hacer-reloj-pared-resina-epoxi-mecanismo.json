@@ -1,0 +1,206 @@
+{
+  "id": 254,
+  "slug": "como-hacer-reloj-pared-resina-epoxi-mecanismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Hacer un Reloj de Pared en Resina Epoxi Paso a Paso",
+  "metaDescription": "Colocación del orificio central, espesor adecuado para la longitud del eje del mecanismo de cuarzo y balance de agujas.",
+  "primaryKeyword": "reloj de pared resina epoxi paso a paso",
+  "secondaryKeywords": [
+    "reloj de pared resina epoxi paso a paso guia",
+    "reloj de pared resina epoxi paso a paso paso a paso",
+    "reloj de pared resina epoxi paso a paso trucos",
+    "errores reloj de pared resina epoxi paso a paso"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"reloj de pared resina epoxi paso a paso\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Meyspring Mica"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina epoxi 1:1 o 100:60 en peso (aprox. 550–800 ml para reloj de 30 cm)",
+    "maxPourThickness": "Espesor crítico: 6 mm a 9 mm según longitud de rosca del mecanismo",
+    "cureTime": "24–48 h desmolde / 72 h antes de montar mecanismo y agujas",
+    "recommendedFor": "Relojes de pared de 25–35 cm con efecto mármol, geoda o madera y resina",
+    "safetyAlert": "Verificar que la pared posterior de la caja de cuarzo quede plana y el molde nivelado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1365,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fabricar un reloj de pared en resina epoxi que dé la hora sin atascos, el punto crítico es hacer coincidir el espesor de tu colada (6 a 9 mm) con la longitud útil de la rosca del mecanismo de cuarzo (normalmente 8–12 mm de rosca para que cierre la tuerca frontal). Además, debes centrar perfectamente el orificio de 8 mm, nivelar el molde a burbuja cero y equilibrar las agujas paralelas para que no rocen entre sí.",
+  "comparisonTable": {
+    "caption": "Relación entre espesor del reloj de resina y longitud del eje de cuarzo",
+    "headers": [
+      "Espesor de la esfera de resina",
+      "Longitud total de eje recomendada",
+      "Longitud de rosca útil",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "5 – 6 mm",
+        "13 – 15 mm (eje corto)",
+        "6 – 8 mm",
+        "Ideal para moldes estándar de 30 cm"
+      ],
+      [
+        "8 – 10 mm",
+        "18 – 20 mm (eje medio)",
+        "10 – 12 mm",
+        "Necesario si añades cristales o capa doming"
+      ],
+      [
+        "12 – 15 mm (madera + resina)",
+        "22 – 28 mm (eje largo)",
+        "14 – 18 mm",
+        "Para tableros gruesos o relojes tipo geoda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Nivelación firme para discos grandes",
+      "bestFor": "Esferas de reloj de 25–35 cm en capas de 6 a 10 mm sin pandeos",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 20 mm",
+      "cureTime": "24–48 h",
+      "priceRange": "24–30 € / $26–$34",
+      "keySpecs": [
+        "Alta rigidez tras curado que evita que el disco de 30 cm se curve colgado",
+        "Viscosidad media ideal para dibujar vetas de mármol u olas sin que se borren",
+        "Acabado cristalino o pigmentable con micas y pastas"
+      ],
+      "pros": [
+        "Mantiene la geometría plana si se desmolda tras 36–48 horas",
+        "Permite fijar números metálicos y cristales decorativos en la misma colada"
+      ],
+      "cons": [
+        "En discos de 30 cm conviene apoyar el molde sobre tablero rígido para que no copie irregularidades"
+      ],
+      "analysis": "Un reloj de pared de 30 centímetros tiene una superficie considerable expuesta a la gravedad una vez colgado. Si usas una resina demasiado flexible o desmoldas antes de tiempo, el disco puede combarse ligeramente y hacer que las agujas rocen con la esfera. Resin Pro Transparente cura con una dureza rígida fiable y ofrece un tiempo abierto de unos 40 minutos para trabajar diseños tipo geoda o mármol antes de que empiece a espesar.",
+      "queryES": "Resin Pro resina epoxi transparente 1.6 kg",
+      "queryUS": "Resin Pro clear epoxy resin"
+    },
+    {
+      "name": "Meyspring Mica",
+      "badge": "Contraste elegante con agujas",
+      "bestFor": "Crear fondos minerales profundos sobre los que destaquen agujas doradas o negras",
+      "mixRatio": "1–2% en peso",
+      "maxPour": "Apto para cualquier espesor",
+      "cureTime": "Sin interferencia",
+      "priceRange": "30–40 € / $30–$38",
+      "keySpecs": [
+        "Partícula fina que dibuja vetas orgánicas y efectos piedra natural",
+        "Tonos Gold, Obsidian y Turquoise con alto contraste visual",
+        "Estabilidad cromática frente a luz interior"
+      ],
+      "pros": [
+        "Aporta acabado de lujo que justifica precios altos de venta",
+        "Fácil de combinar con números romanos o arábigos metálicos"
+      ],
+      "cons": [
+        "Requiere elegir bien el color de las agujas para que se lea la hora a distancia"
+      ],
+      "analysis": "El mayor error de diseño en relojes artesanales es crear un fondo recargado de colores brillantes donde luego es imposible distinguir las manecillas. Los tonos minerales de Meyspring Mica (especialmente Obsidian, Bronze o White Pearl) crean fondos elegantes con movimiento suave donde unas agujas doradas o negras mate resaltan con total claridad desde el otro lado del salón.",
+      "queryES": "Meyspring pigmentos mica resina epoxi",
+      "queryUS": "Meyspring mica powder epoxy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eleccion-espesor-vs-eje-del-mecanismo",
+      "heading": "El error número uno: el espesor de la resina frente al eje del mecanismo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mezclar un solo gramo de resina, mide el mecanismo de cuarzo que vas a instalar. Los relojes estándar tienen un eje central roscado por el que pasa la tuerca hexagonal que sujeta la maquinaria a la esfera. Si tu molde mide 10 mm de altura y compras un mecanismo de eje corto con solo 6 mm de rosca, la tuerca nunca llegará a roscar.",
+        "La solución en taller es sencilla: calcula el grosor final de tu reloj (por ejemplo, 7 mm para un diámetro de 30 cm, suficiente para que sea rígido sin pesar en exceso) y compra mecanismos de eje medio con al menos 10–12 mm de rosca útil, o eje largo si combinas madera maciza con resina."
+      ],
+      "bullets": [
+        "Diámetro 30 cm y 7 mm de espesor requiere aprox. 500 ml de resina (unos 550 g).",
+        "Deja siempre un margen de 3 mm de rosca libre por delante para la arandela y la tuerca."
+      ]
+    },
+    {
+      "id": "centrado-exacto-del-orificio-central",
+      "heading": "Cómo centrar y perforar el orificio de 8 mm sin astillar",
+      "level": 2,
+      "paragraphs": [
+        "Algunos moldes específicos de reloj traen un pivote central de silicona de 8 mm que deja el agujero hecho al desmoldar. Sin embargo, ese pivote suele generar una pequeña rebaba o un menisco hacia arriba. Si prefieres usar un molde redondo liso y taladrar después, marca el centro geométrico exacto midiendo dos diámetros perpendiculares sobre cinta de carrocero.",
+        "Taladra primero con una broca fina de 3 mm a velocidad media-baja y amplía después con broca de 8 mm (el estándar universal de los ejes de cuarzo), colocando un taco de madera mártir debajo para que la salida no astille la cara trasera."
+      ],
+      "bullets": [
+        "No aprietes el taladro al atravesar el último milímetro; deja que la broca corte suave."
+      ]
+    },
+    {
+      "id": "nivelacion-molde-y-colocacion-numeros",
+      "heading": "Nivelación milimétrica del molde y fijación de los números",
+      "level": 2,
+      "paragraphs": [
+        "Si la mesa donde curas el reloj tiene una inclinación de apenas 1 grado, un lado del disco de 30 cm quedará de 5 mm y el opuesto de 9 mm. Eso hace que la tuerca del mecanismo apoye torcida y las agujas queden inclinadas hacia abajo.",
+        "Apoya el molde sobre un tablero rígido de melamina o DM y nivela con un nivel de burbuja en dos ejes (norte-sur y este-oeste) usando cuñas de papel antes de verter. Si vas a pegar números horarios acrílicos o metálicos encima tras desmoldar, imprime una plantilla circular con los 12 grados (cada 30°) en papel y úsala como guía de centrado."
+      ],
+      "bullets": [
+        "Pega los números tras curar usando una gota mínima de resina UV o pegamento epoxi transparente."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si haces un reloj con relieve geoda usando trozos de cristal triturado o cuarzo, mantén toda la zona central (un círculo de 8 cm de radio) completamente plana y libre de piedras altas; de lo contrario, las agujas chocarán con los cristales al girar."
+      }
+    },
+    {
+      "id": "montaje-equilibrado-agujas-y-mecanismo",
+      "heading": "Montaje del mecanismo de cuarzo y balance de las agujas",
+      "level": 2,
+      "paragraphs": [
+        "Al montar las agujas (primero horaria a las 12, luego minutero a las 12 y por último segundero si lo lleva), presiónalas con suavidad perpendicularmente al eje hasta que asienten en su escalón correspondiente. Asegúrate de que queden paralelas entre sí y separadas unos 2 mm de la esfera.",
+        "En relojes grandes de 30–35 cm con agujas largas metálicas, un mecanismo barato sin par suficiente puede atascarse cuando el minutero sube desde las 6 hasta las 12. Elige siempre mecanismos silenciosos de movimiento continuo (sweep) con alto torque."
+      ],
+      "bullets": [
+        "Comprueba girando la rueda trasera que las agujas dan varias vueltas completas sin rozar en ningún punto."
+      ]
+    },
+    {
+      "id": "sistema-colgado-seguro-en-pared",
+      "heading": "Cómo colgar el reloj de resina de forma segura en la pared",
+      "level": 2,
+      "paragraphs": [
+        "Un reloj de 30 cm en resina de 8 mm pesa entre 600 y 750 gramos más la pila AA. La mayoría de mecanismos de cuarzo traen un pequeño gancho metálico integrado que se intercala entre el reloj y la caja trasera, o una ranura en la propia carcasa plástica. Ese enganche aguanta sin problema hasta 1,5 kg si la tuerca frontal está bien apretada."
+      ],
+      "bullets": [
+        "En relojes pesados de más de 1,5 kg (madera + resina gruesa), atornilla una hembrilla o colgador de diente de sierra directamente en la madera trasera en lugar de colgar todo el peso del eje del mecanismo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Qué diámetro de agujero necesita un mecanismo de reloj de pared estándar?",
+      "answer": "El 95% de los mecanismos de cuarzo del mercado tienen un eje roscado de entre 7,6 mm y 8 mm de diámetro. Perforar con una broca de 8 mm ofrece el ajuste perfecto sin holguras."
+    },
+    {
+      "question": "¿Puedo hacer el reloj de resina más fino (3–4 mm) para ahorrar material?",
+      "answer": "En diámetros pequeños (20 cm) puede valer 4 mm, pero en un reloj de pared de 30–35 cm un grosor de 3 mm tiende a alabearse o combarse con el calor de la habitación tras unas semanas colgado. El grosor mínimo recomendable para 30 cm es de 6–7 mm."
+    },
+    {
+      "question": "¿Cómo limpio o cambio la pila sin dañar el brillo de la resina?",
+      "answer": "El mecanismo queda totalmente accesible por la parte trasera sin necesidad de desmontar las agujas frontales. Simplemente descuelga el reloj sujetándolo por el borde, cambia la pila AA y vuelve a colgarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-evitar-que-se-abomben-moldes-profundos-resina",
+    "moldes-letras-numeros-llaveros-marcapaginas-resina",
+    "como-arreglar-molde-silicona-doblado-o-deformado",
+    "mejores-desmoldantes-cintas-sellado-resina"
+  ]
+}

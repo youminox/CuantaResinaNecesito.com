@@ -1,0 +1,201 @@
+{
+  "id": 41,
+  "slug": "como-mezclar-resina-epoxi-sin-meter-aire-doble-vaso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Técnica de Doble Vaso para Mezclar Resina sin Burbujas",
+  "metaDescription": "Por qué el 80% de las manchas pegajosas vienen de raspar mal el vaso y cómo el trasvase a un segundo recipiente garantiza mezcla perfecta.",
+  "primaryKeyword": "tecnica doble vaso mezclar resina",
+  "secondaryKeywords": [
+    "tecnica doble vaso mezclar resina guia",
+    "tecnica doble vaso mezclar resina paso a paso",
+    "tecnica doble vaso mezclar resina trucos",
+    "errores tecnica doble vaso mezclar resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tecnica doble vaso mezclar resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Vasos Silicona Graduados",
+    "Resiners Dual-Head Mixer"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Obligatoria en ratios 1:1, 2:1 y 100:60",
+    "maxPourThickness": "Vaso 1: 3 min mezcla / Vaso 2: 2 min mezcla",
+    "cureTime": "Elimina zonas blandas o pegajosas tras el curado",
+    "recommendedFor": "Toda colada transparente, mesas río, bandejas y joyería",
+    "safetyAlert": "No raspes las paredes del segundo vaso al verter en el molde"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica de doble vaso consiste en mezclar la resina y el endurecedor durante 3 minutos en un primer recipiente, trasvasar el contenido raspando bien a un segundo vaso limpio y seco, y mezclar otros 2 minutos adicionales. Así se eliminan los restos sin catalizar adheridos a las paredes del primer vaso, evitando manchas pegajosas permanentes y minimizando el aire atrapado.",
+  "comparisonTable": {
+    "caption": "Diferencia de resultados entre mezclar en un solo vaso frente al método de doble vaso",
+    "headers": [
+      "Parámetro de calidad",
+      "Mezcla en 1 solo vaso",
+      "Técnica de doble vaso"
+    ],
+    "rows": [
+      [
+        "Riesgo de zonas pegajosas",
+        "Alto (paredes con Parte A o B pura)",
+        "Prácticamente nulo"
+      ],
+      [
+        "Homogeneidad óptica (sin estrías)",
+        "Media (requiere raspar muy bien)",
+        "Muy alta (efecto cristal uniforme)"
+      ],
+      [
+        "Aire introducido",
+        "Variable según ritmo",
+        "Bajo con espátula de silicona y reposo"
+      ],
+      [
+        "Merma adicional",
+        "~5–7%",
+        "~8–10% (recuperable en vasos de silicona)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vasos Silicona Graduados Reutilizables",
+      "badge": "Imprescindibles para Doble Vaso",
+      "bestFor": "Aplicar la técnica de doble vaso sin generar basura plástica en cada colada",
+      "mixRatio": "Set de 100 ml, 250 ml y 500 ml",
+      "maxPour": "Paredes flexibles con pico vertedor",
+      "cureTime": "Se pelan en seco a las 24 h",
+      "priceRange": "12–19 € / $13–$20 (pack completo)",
+      "keySpecs": [
+        "Silicona antiadherente resistente a temperatura exotérmica",
+        "Boquilla fina para verter en hilo sin goteos",
+        "Incluye espátulas de silicona no porosas"
+      ],
+      "pros": [
+        "Permiten usar dos vasos en cada colada sin gastar vasos desechables",
+        "La espátula de silicona no inyecta aire como los palitos de madera",
+        "Fáciles de limpiar pelando la resina curada al día siguiente"
+      ],
+      "cons": [
+        "Con el tiempo las marcas impresas pueden borrarse (pesa siempre en báscula)",
+        "No usar objetos metálicos afilados dentro para no cortar la silicona"
+      ],
+      "analysis": "Muchos aficionados evitan la técnica de doble vaso por no tirar el doble de vasos de plástico a la basura. Un juego de vasos graduados de silicona con espátulas lisas resuelve ese problema de raíz: mezclas en el vaso 1, trasvasas al vaso 2, viertes en el molde y al día siguiente despegas las finas láminas curadas en segundos.",
+      "queryES": "vasos silicona graduados resina epoxi",
+      "queryUS": "silicone measuring cups epoxy resin set"
+    },
+    {
+      "name": "Resiners Dual-Head Mixer",
+      "badge": "Mezcla Constante sin Fatiga",
+      "bestFor": "Lotes repetitivos donde necesitas mezcla lenta y uniforme sin burbujas",
+      "mixRatio": "Control de velocidad baja-media",
+      "maxPour": "Para vasos de 100 a 1,000 ml",
+      "cureTime": "Temporizador integrado de 4 minutos",
+      "priceRange": "38–52 € / $40–$55",
+      "keySpecs": [
+        "Paletas helicoidales diseñadas para no batir aire",
+        "Giro bidireccional de bajas revoluciones",
+        "Carga USB-C inalámbrica"
+      ],
+      "pros": [
+        "Mantiene una velocidad constante imposible de sostener a mano 5 minutos",
+        "Reduce drásticamente la fatiga de muñeca en talleres activos",
+        "Paletas fáciles de limpiar con papel y alcohol o pelado en seco"
+      ],
+      "cons": [
+        "No raspa las paredes del vaso por sí solo: sigue requiriendo trasvase",
+        "Pensado para resinas fluidas y medias, no pastas muy densas"
+      ],
+      "analysis": "El mezclador de doble cabezal Resiners automatiza el giro lento y constante durante los 3 minutos iniciales del primer vaso, reduciendo la entrada de aire frente al mezclado manual apresurado. Combinado con un trasvase rápido al segundo vaso y un minuto final de espátula, garantiza piezas cristalinas y totalmente curadas.",
+      "queryES": "resiners mezclador electrico resina",
+      "queryUS": "resiners epoxy resin mixer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-un-solo-vaso",
+      "heading": "Por qué el 80% de las zonas pegajosas nacen en las paredes del primer vaso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viertes la Parte A y la Parte B en un mismo recipiente sobre la báscula, una película microscópica de resina pura o de endurecedor sin reaccionar queda pegada a las paredes y en el ángulo del fondo.",
+        "Aunque remuevas con cuidado, es casi imposible despegar el 100% de esa película hacia el centro del líquido. Al volcar el vaso directamente sobre el molde, esos últimos gramos mal mezclados caen justo encima de tu pieza creando manchas pegajosas que jamás endurecerán."
+      ]
+    },
+    {
+      "id": "paso-a-paso-doble-vaso",
+      "heading": "Paso a paso exacto de la técnica de doble vaso",
+      "level": 2,
+      "paragraphs": [
+        "Prepara dos vasos limpios y secos antes de abrir los botes. Pesa primero la resina y después el endurecedor en el Vaso 1 siguiendo la proporción exacta en peso del fabricante (o volumen si así lo indica la ficha).",
+        "Mezcla despacio en círculos durante 3 minutos completos, dibujando ochos suaves y raspando fondo y paredes sin levantar la espátula del líquido para no atrapar aire."
+      ],
+      "bullets": [
+        "Minuto 0 a 3 (Vaso 1): mezcla lenta hasta que desaparezcan todas las estrías turbias (efecto agua-aceite).",
+        "Trasvase al Vaso 2: vuelca toda la mezcla en el segundo vaso limpio raspando bien el Vaso 1 con la espátula.",
+        "Minuto 3 a 5 (Vaso 2): mezcla otros 2 minutos suaves para integrar lo que venía de las paredes del primero.",
+        "Vertido final: vuelca en el molde dejando que escurra por gravedad y NO raspes las paredes del Vaso 2."
+      ]
+    },
+    {
+      "id": "como-mover-espatula-sin-aire",
+      "heading": "Cómo mover la espátula sin inyectar burbujas ni estrías",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad y el ángulo de la herramienta importan tanto como el tiempo. Mantén la pala de silicona en contacto con el fondo del vaso y muévela en círculos amplios a una vuelta por segundo, alternando de vez en cuando el sentido de giro.",
+        "Evita los movimientos verticales de batidora y nunca saques la espátula fuera de la resina mientras mezclas; cada vez que la sumerges de nuevo arrastras una bolsa de aire hacia el fondo."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si ves hilos brillantes o turbidez al mirar el vaso a contraluz, la mezcla aún no es homogénea. Sigue removiendo despacio hasta que el líquido quede totalmente cristalino."
+      }
+    },
+    {
+      "id": "que-hacer-con-paredes-segundo-vaso",
+      "heading": "El error de raspar el segundo vaso sobre el molde",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente aplica bien el trasvase al segundo vaso pero, al verter sobre el molde, raspa con ansiedad las paredes del segundo recipiente para no desperdiciar ni una gota. Ese gesto arruina parte del objetivo del método.",
+        "Deja que caiga la resina del centro del segundo vaso y utiliza lo que queda adherido a las paredes para rellenar un molde de prueba pequeño o un llavero secundario, nunca encima de tu pieza principal."
+      ]
+    },
+    {
+      "id": "cuando-anadir-pigmentos",
+      "heading": "En qué vaso se añaden los pigmentos mica o tintas al alcohol",
+      "level": 2,
+      "paragraphs": [
+        "Añade siempre los colorantes, polvos mica o tintas al alcohol en el segundo vaso (o en vasitos individuales tras dividir la mezcla del segundo vaso), nunca antes de completar la reacción base entre A y B.",
+        "Mezclar la resina transparente primero te permite comprobar visualmente que no quedan estrías sin catalizar antes de teñir el lote."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo total debo mezclar usando doble vaso?",
+      "answer": "En resinas epoxi estándar de proporción 1:1 o 100:60, el estándar seguro es 3 minutos en el primer vaso más 2 minutos tras el trasvase al segundo vaso (5 minutos totales). Si usas resina rápida de tiempo de trabajo corto (15 min), reduce a 2 minutos + 1.5 minutos."
+    },
+    {
+      "question": "¿Puedo usar vasos de papel encerado para el doble vaso?",
+      "answer": "No es recomendable usar vasos de papel con recubrimiento de cera, porque el calor exotérmico y la mezcla pueden desprender partículas de cera que enturbian la resina transparente. Usa polipropileno liso (PP) o silicona."
+    },
+    {
+      "question": "¿Qué hago si mezclé solo 1 minuto en un vaso y la pieza quedó pegajosa?",
+      "answer": "Si la superficie sigue pegajosa pasadas 48–72 horas a más de 22 °C, no curará sola. Tendrás que raspar o limpiar toda la resina blanda con alcohol isopropílico o acetona, lijar hasta encontrar base firme y aplicar una capa fina nueva bien mezclada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-presion-pressure-pot-resina",
+    "como-eliminar-burbujas-resina-epoxi-sin-maquinas",
+    "alcohol-isopropilico-quitar-burbujas-resina-cuando-usar",
+    "mejores-maquinas-camaras-eliminar-burbujas-resina"
+  ]
+}

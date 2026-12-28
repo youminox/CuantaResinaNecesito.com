@@ -1,0 +1,198 @@
+{
+  "id": 98,
+  "slug": "que-es-amine-blush-velo-grasoso-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Qué Es el Amine Blush en Resina Epoxi y Cómo Quitarlo",
+  "metaDescription": "Cómo identificar y limpiar la película cerosa superficial producida por frío o humedad antes de verter una segunda capa.",
+  "primaryKeyword": "amine blush velo grasoso resina epoxi",
+  "secondaryKeywords": [
+    "amine blush velo grasoso resina epoxi guia",
+    "amine blush velo grasoso resina epoxi paso a paso",
+    "amine blush velo grasoso resina epoxi trucos",
+    "errores amine blush velo grasoso resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"amine blush velo grasoso resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "ThermoPro TP50",
+    "Resin Pro Transparente"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Fenómeno químico superficial del endurecedor de amina",
+    "maxPourThickness": "Afecta sobre todo a capas finas y superficies abiertas",
+    "cureTime": "Aparece en las primeras 12–24h con frío o >65 % humedad",
+    "recommendedFor": "Prevención en recubrimientos, mesas río y laminados multicapa",
+    "safetyAlert": "Usar guantes al lavar el velo ceroso; contiene sales de amina irritantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El amine blush (velo de amina) es una película cerosa, opaca o ligeramente grasosa que aparece sobre la resina epoxi curada cuando el endurecedor reacciona con la humedad y el CO₂ del aire frío. Para quitarlo antes de aplicar una segunda capa o lijar, lava la superficie con agua tibia y jabón desengrasante usando un estropajo suave, aclara bien y seca por completo antes de lijar.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: cómo distinguir amine blush de una resina mal mezclada",
+    "headers": [
+      "Síntoma",
+      "Amine Blush (Velo de amina)",
+      "Resina mal mezclada / fuera de ratio"
+    ],
+    "rows": [
+      [
+        "Textura al tacto",
+        "Cerosa, aceitosa o ligeramente jabonosa sobre base dura",
+        "Pegajosa, blanda, se hunde la uña o mancha el dedo"
+      ],
+      [
+        "Aspecto visual",
+        "Neblina blanquecina o manchas mate superficiales",
+        "Zonas brillantes pero blandas o con estrías líquidas"
+      ],
+      [
+        "¿Se quita lavando con agua?",
+        "Sí, es soluble en agua tibia y jabón",
+        "No, el agua no elimina la resina sin curar"
+      ],
+      [
+        "Solución correcta",
+        "Lavar con agua jabonosa + secar + lijar",
+        "Raspar lo blando, limpiar con alcohol y re-verter"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP50 Termohigrómetro Digital",
+      "badge": "Control Preventivo Indispensable",
+      "bestFor": "Vigilar temperatura y humedad relativa del taller antes de mezclar",
+      "mixRatio": "Universal",
+      "maxPour": "Rango -50 a 70 °C / 10–99 % HR",
+      "cureTime": "Lectura instantánea cada 10 s",
+      "priceRange": "11–16 € / $10–$14",
+      "keySpecs": [
+        "Precisión ±1 °C y ±2–3 % humedad",
+        "Registro de máximas y mínimas 24h",
+        "Soporte magnético y de mesa"
+      ],
+      "pros": [
+        "Te avisa de caídas nocturnas de temperatura que provocan amine blush",
+        "Muy barato frente al coste de estropear una colada grande"
+      ],
+      "cons": [
+        "No tiene alarma sonora ni conexión WiFi"
+      ],
+      "analysis": "La mayoría de casos de amine blush ocurren porque la temperatura del taller cae durante la noche por debajo de los 16 °C mientras la humedad sube del 70 %. Tener un ThermoPro TP50 con registro de mínimas y máximas junto a la mesa de trabajo te permite comprobar si el espacio cumple las condiciones estables antes de destapar los bidones.",
+      "queryES": "thermopro tp50 termohigrometro",
+      "queryUS": "thermopro tp50 digital hygrometer"
+    },
+    {
+      "name": "Resin Pro Transparente Estabilizada",
+      "badge": "Baja Tendencia a Velo Superficial",
+      "bestFor": "Capas sucesivas en talleres con climas templados",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 3 cm",
+      "cureTime": "24h desmolde",
+      "priceRange": "24–65 € / $26–$70",
+      "keySpecs": [
+        "Aminas modificadas de baja migración",
+        "Alta claridad en capas sucesivas",
+        "Bajo olor en interior"
+      ],
+      "pros": [
+        "Formulaciones modernas mucho menos propensas al blush que los epoxis náuticos antiguos",
+        "Excelente adherencia entre capas si se respetan los tiempos"
+      ],
+      "cons": [
+        "Sigue requiriendo controlar la humedad por encima del 70 %"
+      ],
+      "analysis": "Aunque las resinas náuticas tradicionales generan amine blush con mucha facilidad, las resinas artísticas modernas como Resin Pro emplean endurecedores cicloalifáticos modificados que reducen drásticamente la migración superficial. Aun así, trabajar por debajo de 18 °C con alta humedad puede activarlo en cualquier marca.",
+      "queryES": "resin pro resina epoxi transparente",
+      "queryUS": "resin pro clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-quimico-del-amine-blush",
+      "heading": "Por qué se forma el amine blush en la superficie del epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Durante el curado, las moléculas de resina (epóxido) buscan unirse a las moléculas del endurecedor (amina). Si el ambiente está frío (por debajo de 18 °C), la reacción química se vuelve lenta y parte de las aminas libres migran hacia la superficie expuesta al aire antes de enlazarse.",
+        "Al entrar en contacto con la humedad ambiental y el dióxido de carbono presente en el aire, esas aminas forman carbonatos y carbamatos de amina: una capa cerosa hidrosoluble que flota sobre la pieza curada. Es mucho más frecuente en invierno, en garajes sin calefacción o en días de lluvia intensa."
+      ]
+    },
+    {
+      "id": "por-que-es-peligroso-para-segunda-capa",
+      "heading": "El peligro oculto: por qué arruina las segundas capas y el lijado",
+      "level": 2,
+      "paragraphs": [
+        "El amine blush actúa como un desmoldante invisible. Si viertes una segunda capa de resina (flood coat) o barniz encima sin haberlo lavado antes, la nueva resina no se adherirá químicamente ni mecánicamente, provocando cráteres, ojos de pez o deslaminación completa semanas después.",
+        "Además, si intentas lijar directamente en seco sobre el velo ceroso, la lija simplemente empastará la grasa y la incrustará dentro de los microsurcos de la resina, haciendo todavía más difícil limpiarla después."
+      ],
+      "callout": {
+        "label": "Error Fatal",
+        "text": "Nunca intentes quitar el amine blush pasando solo un trapo con alcohol isopropílico o acetona antes de lavar con agua. Los disolventes no disuelven bien las sales de amina y solo las esparcen en una película más fina por toda la tabla."
+      }
+    },
+    {
+      "id": "como-quitar-amine-blush-paso-a-paso",
+      "heading": "Cómo eliminar el velo grasoso paso a paso antes de volver a verter",
+      "level": 2,
+      "paragraphs": [
+        "Afortunadamente, al ser sales solubles en agua, retirar el amine blush es rápido y económico si sigues el orden correcto. Hazlo siempre antes de tocar una hoja de lija.",
+        "Ponte guantes de nitrilo, prepara un cubo con agua tibia y unas gotas de jabón lavavajillas neutro. Frota toda la superficie con un estropajo verde suave (tipo Scotch-Brite no abrasivo o esponja) haciendo círculos uniformes para disolver la película cerosa."
+      ],
+      "bullets": [
+        "Aclara con abundante agua limpia y trapos húmedos para arrastrar el jabón y las aminas disueltas.",
+        "Seca por completo con papel absorbente limpio sin pelusas.",
+        "Una vez seca, lija toda la superficie con grano 220–320 para crear anclaje mecánico.",
+        "Aspira el polvo y pasa un paño ligeramente humedecido en alcohol antes de la nueva colada."
+      ]
+    },
+    {
+      "id": "como-prevenirlo-en-taller",
+      "heading": "Cómo prevenir el amine blush en invierno o zonas húmedas",
+      "level": 2,
+      "paragraphs": [
+        "La prevención pasa por controlar dos variables sencillas: mantener el taller entre 20 °C y 24 °C constantes durante las primeras 16 horas de curado, y vigilar que la humedad relativa no supere el 55–60 %.",
+        "Si trabajas en un garaje frío, utiliza un calefactor eléctrico termostatizado o construye una pequeña caja aislante de poliestireno alrededor de tu mesa de curado. Si vives en zona costera muy húmeda, un deshumidificador portátil en la estancia evitará por completo la aparición del velo."
+      ]
+    },
+    {
+      "id": "diferencia-con-condensacion-y-ojos-de-pez",
+      "heading": "No lo confundas con humedad atrapada ni ojos de pez",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que el amine blush se siente ceroso sobre una resina que por debajo está dura, la humedad atrapada en la mezcla (por ejemplo al añadir pintura al agua o usar una madera húmeda) vuelve lechosa toda la masa interna de la pieza, algo irreversible.",
+        "Por su parte, los ojos de pez (cráteres circulares que repelen la resina) suelen deberse a contaminación con silicona de moldes, ceras o huellas dactilares grasas sobre la capa anterior."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Si mi pieza ya es definitiva y no voy a echar otra capa, puedo dejar el amine blush?",
+      "answer": "No conviene. Aunque la pieza esté dura por debajo, ese velo opaco afea el brillo espejo y contiene sales de amina irritantes al tacto prolongado. Lávalo con agua tibia y jabón y la pieza recuperará su brillo natural al secar."
+    },
+    {
+      "question": "¿El amine blush significa que la resina caducó o está defectuosa?",
+      "answer": "No necesariamente. Incluso la mejor resina epoxi recién comprada puede generar amine blush si la dejas curar en una habitación a 14 °C y con 75 % de humedad relativa durante la noche."
+    },
+    {
+      "question": "¿Puedo usar agua caliente hirviendo para quitarlo más rápido?",
+      "answer": "No uses agua hirviendo porque el choque térmico puede reblandecer o deformar capas finas de epoxi recién curado. El agua tibia del grifo (35–40 °C) con jabón lavavajillas es suficiente y segura."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencia-mezclar-resina-epoxi-por-peso-vs-volumen",
+    "mejores-resinas-epoxi-principiantes-kits",
+    "por-que-la-resina-epoxi-queda-pegajosa-como-arreglarla",
+    "que-es-flash-cure-reaccion-exotermica-resina-epoxi"
+  ]
+}

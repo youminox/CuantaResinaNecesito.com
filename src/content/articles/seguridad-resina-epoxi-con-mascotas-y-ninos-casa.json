@@ -1,0 +1,210 @@
+{
+  "id": 154,
+  "slug": "seguridad-resina-epoxi-con-mascotas-y-ninos-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cómo Trabajar con Resina Epoxi Si Tienes Mascotas o Niños",
+  "metaDescription": "Aislamiento de la habitación de curado, ventilación de extracción hacia la ventana y riesgos del polvo de lijado en el suelo.",
+  "primaryKeyword": "resina epoxi mascotas ninos seguridad",
+  "secondaryKeywords": [
+    "resina epoxi mascotas ninos seguridad guia",
+    "resina epoxi mascotas ninos seguridad paso a paso",
+    "resina epoxi mascotas ninos seguridad trucos",
+    "errores resina epoxi mascotas ninos seguridad"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina epoxi mascotas ninos seguridad\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Levoit Core 300S",
+    "3M 6200 Media Cara"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "N/A (Protocolo doméstico de seguridad y EPI)",
+    "maxPourThickness": "Curado aislado 24–72 horas según ficha técnica",
+    "cureTime": "Acceso seguro solo tras curado completo y ventilación",
+    "recommendedFor": "Talleres domésticos, pisos y garajes con perros, gatos o niños",
+    "safetyAlert": "Nunca curar resina líquida en dormitorios ni zonas de paso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1516,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Trabajar con resina epoxi en una vivienda con niños o mascotas es seguro únicamente si separas por completo el área de mezclado y curado mediante puerta cerrada y presión negativa (ventilador extrayendo hacia una ventana exterior), mantienes los envases bajo llave en alto y evitas el lijado en seco dentro de casa, ya que el polvo de resina y los vapores de amina se depositan a la altura del suelo donde respiran perros, gatos y niños pequeños.",
+  "comparisonTable": {
+    "caption": "Matriz de riesgo doméstico por fase de trabajo con resina epoxi y medidas obligatorias",
+    "headers": [
+      "Fase del proyecto",
+      "Riesgo principal para niños y mascotas",
+      "Distancia / Aislamiento mínimo",
+      "Medida de control eficaz"
+    ],
+    "rows": [
+      [
+        "Mezclado y vertido (Parte A + B)",
+        "Vapores orgánicos (COVs), salpicaduras y contacto con botes",
+        "Habitación independiente con puerta cerrada",
+        "Extractor hacia ventana + mascarilla A2/6055 para el operario"
+      ],
+      [
+        "Primeras 24 horas de curado",
+        "Emisión continua de vapores y pisadas/pelos sobre resina fresca",
+        "Acceso prohibido 24–48 h",
+        "Cajas herméticas sobre moldes + ventilación continua hacia exterior"
+      ],
+      [
+        "Lijado y pulido de piezas",
+        "Micropartículas de epoxi y madera en alfombras y suelo",
+        "Exterior o cuarto sellado con aspiración HEPA",
+        "Lijado al agua (húmedo) + fregado posterior del suelo"
+      ],
+      [
+        "Almacenamiento de botes y tintas",
+        "Ingestión accidental o dermatitis por goteos en tapones",
+        "Armario cerrado con llave > 1,5 m altura",
+        "Bandeja antiderrames de polipropileno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Levoit Core 300S",
+      "badge": "Filtro HEPA + Carbón Activado",
+      "bestFor": "Apoyo en taller doméstico para capturar polvo fino de lijado y reducir olores residuales tras ventilar",
+      "mixRatio": "CADR 240 m³/h (salas hasta 20–40 m²)",
+      "maxPour": "Filtro 3 etapas (prefiltro, HEPA H13, carbón activado)",
+      "cureTime": "Funcionamiento continuo silencioso",
+      "priceRange": "110–145 € / $115–$149",
+      "keySpecs": [
+        "Filtro True HEPA H13 que retiene el 99,97% de partículas de hasta 0,3 micras",
+        "Capa de carbón activado para compuestos orgánicos volátiles ligeros",
+        "Modo automático con sensor láser PM2.5 y control desde móvil"
+      ],
+      "pros": [
+        "Atrapa el polvo en suspensión de lijado o pigmentos de mica antes de que caiga al suelo",
+        "Muy silencioso en modo noche si queda encendido durante el curado",
+        "Recambios de filtro fáciles de encontrar en Amazon"
+      ],
+      "cons": [
+        "No sustituye jamás a la extracción de aire hacia el exterior ni al respirador con filtros A2",
+        "La capa de carbón de los purificadores domésticos es fina y se satura rápido si se usa sin ventana abierta"
+      ],
+      "analysis": "En un piso o casa familiar, un purificador con filtro HEPA H13 y carbón activado como el Levoit Core 300S cumple una función muy concreta: limpiar el aire de partículas finas en suspensión (polvo de lijado, mica, pelusas) y apoyar la reducción de olores una vez que el extractor principal ya ha expulsado la mayor carga de vapores por la ventana. Es importante ser honestos con sus límites técnicos: ningún purificador doméstico sustituye la ventilación cruzada ni permite trabajar sin mascarilla. Su valor real está en proteger el resto de la vivienda tras terminar la colada o durante el lijado suave.",
+      "queryES": "levoit core 300s purificador aire",
+      "queryUS": "levoit core 300s air purifier hepa"
+    },
+    {
+      "name": "3M 6200 Media Cara",
+      "badge": "Protección Respiratoria Real",
+      "bestFor": "Operarios en talleres caseros que mezclan epoxi, resina UV o lijan piezas curadas",
+      "mixRatio": "Compatible con filtros serie 6000 (A2/6055 o 6001) + P2/P3",
+      "maxPour": "Sellado facial de elastómero termoplástico",
+      "cureTime": "Reemplazar cartuchos cada 40–60 horas de uso o al notar olor",
+      "priceRange": "28–42 € / $25–$38 (con filtros)",
+      "keySpecs": [
+        "Arnés de cuatro puntos con ajuste hermético en nariz y barbilla",
+        "Admite cartuchos de carbón activado para vapores orgánicos de aminas y estireno",
+        "Permite acoplar prefiltros de partículas 5925/5935 para lijado"
+      ],
+      "pros": [
+        "Bloquea de verdad los vapores orgánicos de epoxi y resina UV (cosa que una mascarilla quirúrgica o FFP2 no hace)",
+        "Reutilizable durante años cambiando solo los cartuchos",
+        "Muy ligera y cómoda para sesiones de 1 a 2 horas"
+      ],
+      "cons": [
+        "No sella correctamente si tienes barba cerrada",
+        "Requiere guardar los cartuchos en bolsa zip hermética tras usarlos para que no se agoten solos"
+      ],
+      "analysis": "Aunque este artículo se centra en proteger a niños y mascotas, el primer eslabón para no contaminar la casa es que tú mismo no traslades resina líquida ni vapores en la ropa o manos. La media máscara 3M 6200 combinada con filtros 6055 (A2 en Europa) o 6001 (en EE. UU.) protege tus vías respiratorias mientras viertes, permitiéndote trabajar con la ventana abierta sin inhalar vapores de endurecedores de amina ni fotoiniciadores UV.",
+      "queryES": "3m 6200 mascara filtros 6055",
+      "queryUS": "3m 6200 respirator 6001 cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ninos-y-mascotas-tienen-mayor-riesgo",
+      "heading": "Por qué el suelo y la altura de perros, gatos y niños multiplican el riesgo",
+      "level": 2,
+      "paragraphs": [
+        "Los niños pequeños, los perros y los gatos comparten dos vulnerabilidades frente a la resina epoxi: pesan mucho menos que un adulto (por lo que una misma dosis de exposición tiene mayor impacto relativo) y pasan gran parte del tiempo cerca del suelo, donde se acumulan tanto los vapores más densos que el aire como el polvo de lijado.",
+        "Además, los gatos se acicalan lamiéndose las patas y el pelaje. Si un gato pisa una gota minúscula de resina sin curar caída del borde de la mesa o camina sobre polvo de epoxi recién lijado, ingerirá directamente compuestos químicos irritantes o sensibilizantes."
+      ],
+      "bullets": [
+        "Nunca trabajes en la mesa del comedor, la cocina ni el salón donde la familia come o descansa.",
+        "Los perros y gatos son curiosos con el olor dulce o amoniacal de algunos endurecedores y resinas UV."
+      ]
+    },
+    {
+      "id": "aislamiento-habitacion-ventilacion-presion-negativa",
+      "heading": "Cómo aislar la habitación de curado con extracción hacia la ventana",
+      "level": 2,
+      "paragraphs": [
+        "Abrir una ventana mientras la puerta de la habitación da al pasillo no basta si el viento empuja el aire hacia el interior del piso: estarás repartiendo los vapores orgánicos por los dormitorios. La técnica correcta es crear una ligera presión negativa en el cuarto de trabajo.",
+        "Coloca un ventilador de caja o un extractor portátil mirando hacia fuera justo en el marco de la ventana abierta, cierra la puerta del cuarto y coloca un burlete o toalla húmeda en la rendija inferior. Así el aire limpio entra desde el pasillo hacia el cuarto y los vapores salen directamente a la calle."
+      ],
+      "bullets": [
+        "Cubre las piezas recién vertidas con cajas de plástico invertidas o campanas protectoras para contener olores y evitar que un insecto o pelo caiga dentro.",
+        "No apagues la extracción durante al menos las primeras 12–24 horas, cuando la reacción exotérmica libera más volátiles."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica",
+        "text": "Incluso las resinas etiquetadas como 'Sin VOC' o 'Low Odor' pueden liberar trazas irritantes para gatos y aves domésticas (loros, periquitos, canarios), cuyas vías respiratorias son extremadamente sensibles."
+      }
+    },
+    {
+      "id": "peligro-invisible-polvo-lijado-y-botes",
+      "heading": "El peligro invisible del polvo de lijado y los envases sin llave",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente relaja las precauciones cuando la resina ya está dura. Sin embargo, lijar resina epoxi en seco dentro de casa genera una nube de micropartículas plásticas con oligómeros residuales que se incrustan en sofás, alfombras y juguetes.",
+        "Si no tienes garaje o terraza para lijar, hazlo siempre al agua (lija al agua con pulverizador) para que el residuo quede atrapado en el lodo húmedo sobre un hule desechable, y limpia el suelo con fregona húmeda al terminar, nunca barriendo en seco."
+      ],
+      "bullets": [
+        "Guarda los botes de Parte A, Parte B, tintas al alcohol y alcohol isopropílico en cajas con cierre hermético fuera del alcance de los niños.",
+        "Cámbiate de camiseta o usa un mandil exclusivo de taller antes de coger en brazos a tus hijos o mascotas."
+      ]
+    },
+    {
+      "id": "que-hacer-si-mascota-o-nino-toca-resina",
+      "heading": "Qué hacer si un niño o mascota toca resina líquida por accidente",
+      "level": 2,
+      "paragraphs": [
+        "Si un perro o gato se mancha una pata con resina sin curar, NO uses jamás acetona, disolvente ni alcohol isopropílico sobre su piel o almohadillas, porque penetran la barrera cutánea y son tóxicos si se lamen.",
+        "Inmoviliza con suavidad al animal para que no se lama, recorta el pelo manchado si es posible y lava la zona con abundante agua tibia y jabón lavavajillas suave (tipo Fairy/Dawn) o aceite vegetal de cocina seguido de jabón para emulsionar el epoxi pegajoso. En niños, lava con agua y jabón suave sin disolventes y contacta con el servicio de toxicología si hubiera ingestión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento básico para montar un rincón seguro en casa",
+    "paragraphs": [
+      "Si vives en un piso con familia o animales, prioriza comprar dos elementos antes que más moldes: una caja organizadora grande con tapa hermética (para guardar botes y tapar piezas recién coladas mientras curan) y un ventilador extractor que encaje en tu ventana.",
+      "Añade un tapete de silicona XL con borde alto antiderrames para contener cualquier goteo accidental y reserva un juego de trapos y papel exclusivos que vayan directos a una bolsa cerrada en la basura exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo mantener a los niños y mascotas fuera de la habitación tras verter resina?",
+      "answer": "Al menos durante las primeras 24 horas en resinas rápidas de capa fina y entre 48 y 72 horas en coladas profundas de mesas o bandejas gruesas, manteniendo la ventana abierta con extracción constante hasta que la pieza esté dura al tacto y sin olor."
+    },
+    {
+      "question": "¿La resina epoxi completamente curada es peligrosa si mi gato o hijo la toca?",
+      "answer": "Una vez polimerizada por completo (normalmente tras 7 días de curado total según la ficha técnica del fabricante), la resina epoxi es un plástico inerte y sólido seguro al tacto ocasional, aunque nunca debe morderse ni usarse para platos de comida caliente de mascotas si no tiene certificación alimentaria."
+    },
+    {
+      "question": "¿Es más segura la resina UV que la epoxi bicomponente si tengo mascotas en casa?",
+      "answer": "No necesariamente: aunque la resina UV cura en minutos y emite vapores durante menos tiempo, su olor acrílico de fotoiniciadores es muy intenso y penetrante en el momento del curado. Exige la misma habitación ventilada, puerta cerrada y almacenamiento bajo llave."
+    }
+  ],
+  "relatedSlugs": [
+    "gvs-elipse-a1p3-mascara-compacta-resina-analisis",
+    "resina-epoxi-contacto-alimentos-food-safe-verdad",
+    "gafas-hermeticas-uvex-ultrasonic-3m-resina-analisis",
+    "guia-filtros-cartuchos-3m-resina-epoxi"
+  ]
+}

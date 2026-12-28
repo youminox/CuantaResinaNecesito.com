@@ -1,0 +1,195 @@
+{
+  "id": 102,
+  "slug": "como-construir-encofrado-estanco-mesa-rio-sin-fugas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Cómo Construir un Encofrado de Mesa Río sin Fugas",
+  "metaDescription": "Sellado interior con cinta de polipropileno, cordón de silicona neutra curado 24 h y prueba de estanqueidad previa.",
+  "primaryKeyword": "como hacer encofrado mesa rio resina",
+  "secondaryKeywords": [
+    "como hacer encofrado mesa rio resina guia",
+    "como hacer encofrado mesa rio resina paso a paso",
+    "como hacer encofrado mesa rio resina trucos",
+    "errores como hacer encofrado mesa rio resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como hacer encofrado mesa rio resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Tuck Tape Polipropileno",
+    "Molde HDPE Mesa Río"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Para coladas deep pour de 4–8 cm de altura",
+    "maxPourThickness": "Soporta presión hidrostática de 10 a 40 litros",
+    "cureTime": "Dejar curar la silicona selladora 24h antes de verter",
+    "recommendedFor": "Mesas de comedor, escritorios, barras y tablas de charcutería",
+    "safetyAlert": "Calzar peso muerto sobre las maderas para que no floten en el epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para construir un encofrado de mesa río sin fugas, arma una caja rígida de melamina o HDPE con tornillos cada 15 cm, forra todas las caras internas con cinta de polipropileno (tipo Tuck Tape) sin arrugas y aplica un cordón continuo de silicona neutra o caliente en todas las juntas interiores. Deja curar la silicona 24 horas completas y realiza una prueba de estanqueidad visual antes de verter la resina.",
+  "comparisonTable": {
+    "caption": "Materiales habituales para construir encofrados de mesa río",
+    "headers": [
+      "Material de la caja",
+      "¿Se pega la resina?",
+      "Reutilización",
+      "Coste y preparación"
+    ],
+    "rows": [
+      [
+        "Melamina blanca (16–19 mm)",
+        "Sí, requiere cinta polipropileno + desmoldante",
+        "1–3 usos",
+        "Muy barato; fácil de cortar a medida"
+      ],
+      [
+        "Polietileno de alta densidad (HDPE)",
+        "No, es antiadherente natural",
+        "20+ usos (desmontable)",
+        "Más caro; sigue exigiendo silicona en juntas"
+      ],
+      [
+        "Madera MDF / Contrachapado crudo",
+        "Mucho (absorbe resina por los poros)",
+        "1 uso destructivo",
+        "Exige doble forrado estanco con cinta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tuck Tape Cinta de Polipropileno para Encofrados",
+      "badge": "Estándar Antiadherente",
+      "bestFor": "Forrar tableros de melamina y sellar solapes en mesas río",
+      "mixRatio": "Universal",
+      "maxPour": "Rollo 60 mm x 50 m",
+      "cureTime": "Adhesión instantánea en seco",
+      "priceRange": "14–22 € / $12–$18",
+      "keySpecs": [
+        "Película de polipropileno resistente a la exotermia",
+        "La resina epoxi curada no se adhiere a ella",
+        "Adhesivo acrílico de alta tenacidad"
+      ],
+      "pros": [
+        "Mucho más resistente y fácil de despegar que la cinta de embalaje marrón barata",
+        "No se arruga ni se derrite cuando la colada alcanza 45–50 °C"
+      ],
+      "cons": [
+        "Deja ligera marca de línea donde se solapan dos tiras de cinta (desaparece al fresar)"
+      ],
+      "analysis": "La cinta de embalar doméstica suele arrugarse con el calor de la resina o partirse en trozos imposibles de despegar tras el curado. La cinta de polipropileno específica para construcción (como Tuck Tape) soporta la temperatura de las coladas profundas y se despega limpia en tiras enteras al desmoldar.",
+      "queryES": "cinta polipropileno encofrado resina tuck tape",
+      "queryUS": "tuck tape sheathing tape epoxy mold"
+    },
+    {
+      "name": "Molde HDPE Reutilizable para Mesas y Tablas",
+      "badge": "Solución Profesional Reutilizable",
+      "bestFor": "Talleres que producen varias tablas de charcutería o mesas al mes",
+      "mixRatio": "Universal",
+      "maxPour": "Paredes de 12–19 mm de grosor",
+      "cureTime": "Desmontaje rápido con tornillos",
+      "priceRange": "65–140 € / $60–$130",
+      "keySpecs": [
+        "Polietileno de alta densidad (HDPE) macizo",
+        "Esquinas atornillables desmontables",
+        "No requiere forrar las caras con cinta"
+      ],
+      "pros": [
+        "La resina curada no se pega al HDPE; ahorra 1 hora de preparación por tabla",
+        "Mantiene las paredes perfectamente rectas sin combarse"
+      ],
+      "cons": [
+        "Requiere igualmente aplicar un cordón de silicona en las esquinas atornilladas"
+      ],
+      "analysis": "Si fabricas tablas de servir o mesas de forma recurrente, un encofrado modular de HDPE amortiza su coste en cuatro o cinco proyectos al eliminar el forrado continuo con cinta. Solo necesitas sellar las uniones entre base y paredes con silicona neutra.",
+      "queryES": "molde hdpe mesa rio resina",
+      "queryUS": "hdpe epoxy river table mold"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fuga-la-resina-deep-pour",
+      "heading": "Por qué las resinas de colada profunda encuentran fugas donde el agua no",
+      "level": 2,
+      "paragraphs": [
+        "Las resinas deep pour tienen una viscosidad ultrabaja (250–350 mPa·s) y una tensión superficial menor que la del agua, además de permanecer líquidas durante 24 a 48 horas seguidas. Un poro de medio milímetro en una esquina que apenas gotearía agua vaciará cinco litros de resina sobre el suelo de tu taller durante la noche.",
+        "La presión hidrostática de una colada de 5 cm de altura empuja constantemente hacia fuera las paredes del encofrado. Por eso nunca debes confiar solo en abrazaderas rápidas: las paredes deben ir atornilladas firmemente a la base cada 15 centímetros."
+      ]
+    },
+    {
+      "id": "construccion-y-forrado-sin-arrugas",
+      "heading": "Paso 1: Armado de la caja y forrado con cinta de polipropileno",
+      "level": 2,
+      "paragraphs": [
+        "Corta un tablero base de melamina de 19 mm dejando 1 o 2 cm de margen alrededor del tamaño final de tu mesa (para poder recortar luego los bordes a sierra). Limpia bien el polvo de serrín y forra toda la base y la cara interior de las cuatro paredes laterales con tiras paralelas de cinta de polipropileno, solapándolas unos 5 mm.",
+        "Presiona cada tira con una espátula de plástico para expulsar burbujas de aire bajo la cinta. Atornilla las paredes desde abajo hacia arriba o lateralmente con tornillos de carpintero de 45 mm."
+      ]
+    },
+    {
+      "id": "sellado-con-silicona-24h",
+      "heading": "Paso 2: El cordón de silicona neutra curado 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Con la caja armada y limpia, aplica un cordón generoso y continuo de silicona 100 % neutra (o silicona caliente de alta densidad si tienes prisa, aunque la silicona en cartucho es más fiable en tiradas largas) por todo el ángulo interior de 90 grados donde la base se une con las paredes, y en las cuatro esquinas verticales.",
+        "Alisa el cordón pasando el dedo con un poco de agua jabonosa o una boquilla de silicona para que no queden huecos. Deja curar la silicona al menos 24 horas completas antes de colocar la madera y verter resina; si la silicona sigue fresca por dentro, los vapores acéticos o disolventes pueden inhibir el curado del epoxi en las esquinas."
+      ],
+      "callout": {
+        "label": "Sellado de la Madera",
+        "text": "Antes de fijar los tablones en el encofrado, sella los cantos vivos (live edge) y la cara inferior de la madera con una capa fina de epoxi rápido aplicada a brocha. Así evitas que la madera expulse burbujas de aire interminables durante el vertido principal."
+      }
+    },
+    {
+      "id": "fijacion-tablones-y-prueba-estanqueidad",
+      "heading": "Paso 3: Fijación de la madera para que no flote y prueba previa",
+      "level": 2,
+      "paragraphs": [
+        "La densidad de la resina epoxi líquida ronda 1,10–1,15 g/cm³, superior a la de la mayoría de maderas secas (0,55–0,85 g/cm³). Si simplemente apoyas los tablones de nogal o fresno en el fondo sin sujetarlos, flotarán en cuanto el nivel del río supere la mitad de su altura.",
+        "Sujeta los tablones mediante listones transversales apoyados sobre los bordes superiores del encofrado con sargentos (gatos) o colocando pesas limpias envueltas en plástico sobre la madera. Antes de mezclar la resina, revisa con una linterna potente todo el perímetro inferior buscando cualquier discontinuidad en la silicona y coloca un plástico protector debajo de la mesa por pura precaución."
+      ],
+      "bullets": [
+        "Comprueba la nivelación del encofrado en ambos ejes (X e Y) con un nivel largo de burbuja.",
+        "Ten a mano una pistola de silicona caliente o masilla epoxi rápida por si detectas una gota en las primeras 2 horas."
+      ]
+    },
+    {
+      "id": "desmolde-limpio-sin-romper-mesa",
+      "heading": "Cómo desmoldar la mesa río sin astillar las esquinas",
+      "level": 2,
+      "paragraphs": [
+        "Pasadas las 72 horas de curado inicial de la resina deep pour, retira todos los tornillos perimetrales del encofrado. Introduce cuñas de plástico o madera blanda entre la pared lateral y el bloque de resina, golpeando suavemente con un mazo de goma para ir despegando las paredes una a una.",
+        "Nunca hagas palanca directa con un formón metálico contra la esquina de resina pura, ya que podrías desconchar el borde. Si la base ofrece resistencia, levanta ligeramente una esquina e introduce cuñas progresivas hasta que entre aire por debajo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo hacer la prueba de estanqueidad llenando el encofrado con agua?",
+      "answer": "No es recomendable si ya tienes la madera dentro, porque la madera absorbería humedad y arruinaría la colada. Si quieres probar la caja vacía antes de meter la madera, puedes hacerlo, pero asegúrate de secarla por completo y dejarla reposar 24 horas antes de sellar."
+    },
+    {
+      "question": "¿Qué hago si aparece una fuga de resina en mitad de la noche tras verter?",
+      "answer": "Si detectas un goteo activo por una esquina exterior, limpia el chorro con papel, presiona una bola de masilla epoxi de fraguado rápido (5 minutos) o silicona caliente directamente sobre la grieta exterior y sujétala con cinta americana hasta que endurezca."
+    },
+    {
+      "question": "¿Sirve el spray desmoldante en lugar de la cinta de polipropileno sobre melamina?",
+      "answer": "Sobre melamina brillante nueva ayuda, pero si la melamina tiene microarañazos o bordes cortados de aglomerado poroso, la resina se agarrará igualmente. La cinta de polipropileno o el HDPE son mucho más seguros."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-usos-dura-un-molde-de-silicona-en-resina",
+    "moldes-grandes-hdpe-silicona-mesas-rio",
+    "como-hacer-moldes-silicona-caseros-para-resina",
+    "moldes-bandejas-resina-asas-metalicas"
+  ]
+}

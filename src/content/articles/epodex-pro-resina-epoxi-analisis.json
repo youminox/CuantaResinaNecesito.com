@@ -1,0 +1,262 @@
+{
+  "id": 235,
+  "slug": "epodex-pro-resina-epoxi-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Epodex PRO Cristal: Análisis, Ratios y Opiniones",
+  "metaDescription": "Evaluamos Epodex PRO para capas de hasta 2 cm: protección UV, dureza Shore D, proporción en peso y frente a Epodex ECO.",
+  "primaryKeyword": "epodex pro resina analisis",
+  "secondaryKeywords": [
+    "epodex pro resina analisis amazon",
+    "epodex pro resina analisis opiniones",
+    "Epodex PRO ficha tecnica",
+    "precio epodex pro resina analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Epodex PRO, Epodex ECO, Resin Pro Transparente en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Epodex PRO",
+    "Epodex ECO",
+    "Resin Pro Transparente",
+    "ArtResin"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:50 en peso (2:1 en peso exacto)",
+    "maxPourThickness": "Hasta 2 cm por capa",
+    "cureTime": "24–36 h desmolde / 7 días total",
+    "recommendedFor": "Encapsulados medios, bandejas, mesas por capas y recubrimientos",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001 al mezclar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1639,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Epodex PRO Cristal es una resina epoxi alemana de proporción 100:50 (2:1 en peso) diseñada para coladas de hasta 2 cm por capa con una excelente relación transparencia-precio. Ofrece mejor estabilidad UV y menor exotermia en bloques medianos que Epodex ECO (limitada a 1 cm), posicionándose como una opción muy sólida en Amazon Europa frente a Resin Pro Transparente y ArtResin.",
+  "comparisonTable": {
+    "caption": "Comparativa de Epodex PRO frente a Epodex ECO y sus competidores directos",
+    "headers": [
+      "Modelo",
+      "Proporción de mezcla",
+      "Espesor máx. / capa",
+      "Tiempo de trabajo",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Epodex PRO",
+        "100:50 en peso (2:1)",
+        "Hasta 2 cm",
+        "45–60 min a 20 °C",
+        "Doble espesor que ECO y buena protección UV"
+      ],
+      [
+        "Epodex ECO",
+        "100:50 en peso (2:1)",
+        "Hasta 1 cm",
+        "35–45 min a 20 °C",
+        "Más rápida y económica para capas finas"
+      ],
+      [
+        "Resin Pro Transparente",
+        "100:60 en peso",
+        "Hasta 2 cm",
+        "40–50 min a 22 °C",
+        "Menor viscosidad para moldes detallados"
+      ],
+      [
+        "ArtResin",
+        "1:1 en volumen",
+        "3–6 mm",
+        "45 min a 22 °C",
+        "Olor casi nulo y certificación ASTM artística"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epodex PRO",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Bandejas gruesas, bloques de 2 cm, mesas por capas y recubrimientos",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24–36 h desmolde / 7 días total",
+      "priceRange": "28–45 € / $30–$48",
+      "keySpecs": [
+        "Viscosidad media (~900–1.200 mPa·s a 20 °C)",
+        "Dureza final Shore D 80",
+        "Aditivos estabilizadores UV integrados"
+      ],
+      "pros": [
+        "Permite coladas de hasta 2 cm sin picos exotérmicos agresivos a 20 °C",
+        "Proporción 2:1 en peso fácil de calcular mentalmente con báscula",
+        "Excelente relación calidad-precio en kits de 1,5 kg, 3 kg y formatos grandes"
+      ],
+      "cons": [
+        "A menos de 18 °C espesa notablemente y retiene microburbujas si no se templa",
+        "El curado completo es algo más lento que en resinas rápidas 1:1 (24–36 h)"
+      ],
+      "analysis": "Epodex PRO es el equilibrio dentro del catálogo de la marca alemana. A diferencia de la gama ECO (pensada para capas de hasta 1 cm y desmolde rápido), la versión PRO reduce la reactividad inicial del endurecedor para permitir vertidos de hasta 2 cm por capa sin que el molde se caliente en exceso ni se contraiga. En taller se nota una mezcla cómoda de calcular (100 g de resina por cada 50 g de endurecedor), con unos 45 a 60 minutos de tiempo útil antes de empezar a gelificar. Su claridad óptica es cristalina siempre que respetes el batido lento de 3 minutos y el cambio de vaso. Frente a resinas de joyería ultrafluidas, presenta una viscosidad media que funciona igual de bien para nivelar tableros de madera como para rellenar moldes de posavasos o letras decorativas, aunque en geometrías muy intrincadas agradece calentar los botes al baño María a 30 °C antes de mezclar.",
+      "queryES": "Epodex PRO resina epoxi transparente 2:1",
+      "queryUS": "Epodex PRO epoxy resin crystal clear"
+    },
+    {
+      "name": "Epodex ECO",
+      "badge": "Capas Finas y Rápidas",
+      "bestFor": "Posavasos finos, laminados, sellado de madera y prácticas",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "1 cm por capa",
+      "cureTime": "18–24 h desmolde",
+      "priceRange": "20–34 € / $22–$36",
+      "keySpecs": [
+        "Curado más rápido que la versión PRO",
+        "Espesor límite estricto de 10 mm",
+        "Coste por kilo muy ajustado"
+      ],
+      "pros": [
+        "Desmolde más temprano en talleres templados",
+        "Ideal para sellar madera porosa antes de una colada principal",
+        "Precio muy competitivo para proyectos con color opaco o micas"
+      ],
+      "cons": [
+        "Amarillea antes que la PRO si se expone a luz intensa",
+        "Se sobrecalienta rápido si superas 1 cm de espesor en un molde cerrado"
+      ],
+      "analysis": "Epodex ECO es la hermana económica de Epodex PRO y conviene entender bien su límite: 1 cm máximo por colada. Si intentas ahorrar usándola en un bloque de 2,5 cm, la mezcla hervirá en el molde generando grietas y burbujas blancas. En cambio, para sellar tableros, hacer posavasos de 6 mm o trabajar con pigmentos opacos donde la claridad UV a largo plazo no es crítica, rinde muy bien por menos dinero.",
+      "queryES": "Epodex ECO resina epoxi transparente",
+      "queryUS": "Epodex ECO epoxy resin clear"
+    },
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Rival Más Fluido",
+      "bestFor": "Moldes con muchos detalles, flores secas y bisutería",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Viscosidad más baja (~750 mPa·s)",
+        "Autodesburbujeante en moldes pequeños",
+        "Alta transparencia en bloque"
+      ],
+      "pros": [
+        "Libera el aire con mayor rapidez que Epodex PRO sin calentar los envases",
+        "Penetra mejor en pétalos secos y moldes de silicona con relieve fino",
+        "Soporta también capas de hasta 2 cm con buen control térmico"
+      ],
+      "cons": [
+        "La proporción 100:60 exige más atención que el 2:1 redondo de Epodex",
+        "En recubrimientos planos muy finos tiende a escurrirse más por los bordes"
+      ],
+      "analysis": "Resin Pro Transparente compite directamente con Epodex PRO en el mismo rango de espesor (2 cm), pero con una viscosidad sensiblemente menor. Si tu prioridad son moldes con letras pequeñas, pirámides o encapsulados botánicos donde las burbujas quedan atrapadas bajo los pétalos, Resin Pro libera el aire más fácil. Epodex PRO, en cambio, gana en facilidad de cálculo 2:1 y en cuerpo para recubrimientos.",
+      "queryES": "Resin Pro Transparente resina epoxi 1 kg",
+      "queryUS": "Resin Pro Transparente epoxy resin"
+    },
+    {
+      "name": "ArtResin",
+      "badge": "Estándar Sin Olor",
+      "bestFor": "Cuadros, fotografías y espacios interiores con poca ventilación",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24 h tacto / 72 h total",
+      "priceRange": "38–55 € / $39–$58",
+      "keySpecs": [
+        "Certificación no tóxica ASTM D-4236",
+        "Doble protección UV HALS",
+        "Mezcla 1:1 en volumen"
+      ],
+      "pros": [
+        "Prácticamente sin olor durante el mezclado y curado",
+        "Brillo de galería y excelente resistencia al amarilleo",
+        "Muy fácil de dosificar sin báscula"
+      ],
+      "cons": [
+        "No sirve para coladas de 2 cm ni moldes profundos",
+        "Precio por litro bastante más elevado que Epodex PRO"
+      ],
+      "analysis": "ArtResin no compite en espesor con Epodex PRO (ArtResin está limitada a capas finas de 3 a 6 mm), pero es el rival habitual cuando un usuario duda qué marca comprar para recubrir mesas de café o cuadros. Si necesitas verter más de 1 cm de grosor en moldes o mesas, Epodex PRO es la herramienta correcta; si solo barnizas lienzos en casa, ArtResin es más cómoda.",
+      "queryES": "ArtResin resina epoxi transparente 1:1",
+      "queryUS": "ArtResin epoxy resin clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ficha-tecnica-epodex-pro",
+      "heading": "Ficha técnica, ratios y rendimiento real de Epodex PRO",
+      "level": 2,
+      "paragraphs": [
+        "Epodex PRO trabaja con una proporción estricta de 100:50 en peso (2 partes de componente A por 1 parte de componente B medidas en báscula digital). Nunca debes medirla por volumen en vasos graduados, porque la resina base es más densa que el endurecedor y alterarías la estequiometría.",
+        "Con una densidad de mezcla cercana a 1,1 g/cm³, 1 kilogramo de Epodex PRO cubre aproximadamente 1 metro cuadrado a 1 milímetro de espesor, o rellena un volumen de unos 900 ml en moldes. A 20–22 °C dispones de unos 45 a 60 minutos de tiempo abierto antes de que la viscosidad suba."
+      ],
+      "bullets": [
+        "Proporción exacta: 100 g de A + 50 g de B (tolerancia máxima ±1–2 %).",
+        "Espesor máximo recomendado: 2 cm por colada en moldes abiertos.",
+        "Dureza tras 7 días de curado: ~80 Shore D."
+      ]
+    },
+    {
+      "id": "epodex-pro-vs-eco-vs-pro-plus",
+      "heading": "Epodex PRO frente a Epodex ECO y Epodex PRO+: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la propia marca Epodex hay tres escalones que suelen confundirse al comprar en Amazon. Epodex ECO es la gama básica de hasta 1 cm; Epodex PRO sube el listón a 2 cm con mejor filtro UV y mayor resistencia térmica; y Epodex PRO+ es la versión de colada profunda (Deep Pour) capaz de llegar a 5–10 cm en mesas río.",
+        "Para el 80 % de proyectos artesanales (bandejas, posavasos gruesos, relojes, encapsulados por capas y recubrimiento de muebles), Epodex PRO es el punto dulce porque no tarda 3 días en curar como la PRO+ ni se calienta tan rápido como la ECO."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si tu taller está a 17–19 °C en invierno, templa el bote A de Epodex PRO en agua tibia durante 10 minutos antes de pesar. La mezcla quedará mucho más fluida y soltará el 90 % de las burbujas por sí sola."
+      }
+    },
+    {
+      "id": "errores-comunes-con-epodex-pro",
+      "heading": "Errores frecuentes al usar Epodex PRO y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual con Epodex PRO es desmoldar demasiado pronto pensando que es una resina rápida. Si intentas sacar una bandeja grande a las 16 horas en una habitación fresca (19 °C), la pieza aún estará ligeramente flexible y puede deformarse al apoyarla en una superficie irregular. Espera siempre 24 a 36 horas.",
+        "También es crítico no raspar las paredes del primer vaso al verter directamente en el molde: utiliza la técnica del doble vaso (mezcla 3 minutos en el vaso 1, pasa al vaso 2 raspando bien y mezcla 1 minuto más). Así eliminas cualquier hilo de endurecedor sin reaccionar."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-epodex-pro",
+      "heading": "Para quién merece la pena Epodex PRO (y cuándo buscar otra opción)",
+      "level": 2,
+      "paragraphs": [
+        "Epodex PRO merece mucho la pena si buscas una resina europea fiable, con proporción 2:1 sencilla en báscula, capaz de hacer capas de hasta 2 cm sin gastar el presupuesto de una resina de galería estadounidense. Funciona muy bien en talleres domésticos y semiprofesionales para decoración y carpintería ligera.",
+        "En cambio, si quieres hacer una mesa río de 5 cm de grosor en un solo vertido sin líneas de unión, deberás saltar a Epodex PRO+ o JDiction Deep Pour. Y si haces bisutería diminuta en minutos, una resina UV te ahorrará días de espera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves antes de comprar Epodex PRO en Amazon",
+    "paragraphs": [
+      "Al elegir formato de Epodex PRO, calcula primero el volumen real de tus moldes o tableros para no quedarte corto a mitad de proyecto. Los kits de 1,5 kg (1 kg A + 0,5 kg B) y 3 kg ofrecen un precio por kilo mucho más bajo que los botes pequeños de 750 g, y mantienen la relación exacta 2:1 ya dosificada en los envases.",
+      "Verifica siempre que compras una báscula digital con resolución de 1 gramo (o 0,1 g para tandas pequeñas) si aún no tienes una, ya que Epodex PRO no incluye vasos graduados pensados para mezcla por volumen y exige pesaje preciso para curar completamente dura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La proporción de Epodex PRO es por peso o por volumen?",
+      "answer": "Es estrictamente en peso: 100 partes de resina (A) por 50 partes de endurecedor (B), es decir, una relación 2:1 en báscula. Medirla por volumen con vasos provoca errores de mezcla y zonas pegajosas."
+    },
+    {
+      "question": "¿Cuánto tarda en secar Epodex PRO completamente?",
+      "answer": "A unos 20–22 °C es segura para desmoldar entre las 24 y las 36 horas. Alcanza su dureza mecánica y resistencia química completa pasados 7 días desde el vertido."
+    },
+    {
+      "question": "¿Sirve Epodex PRO para hacer mesas río de madera y resina?",
+      "answer": "Sirve únicamente si viertes la mesa por capas sucesivas de máximo 2 cm cada una (aprovechando la ventana tacky o lijando con grano 220). Para verter 4 o 5 cm de una sola vez necesitas Epodex PRO+."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-resinas-epoxi-mesas-rio-alto-espesor",
+    "resin-pro-transparente-analisis",
+    "epodex-pro-plus-resina-epoxi-analisis",
+    "artresin-resina-epoxi-no-toxica-analisis"
+  ]
+}

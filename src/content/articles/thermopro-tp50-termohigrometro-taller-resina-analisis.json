@@ -1,0 +1,237 @@
+{
+  "id": 171,
+  "slug": "thermopro-tp50-termohigrometro-taller-resina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "ThermoPro TP50 Termohigrómetro de Taller: Análisis",
+  "metaDescription": "Por qué controlar 21–24 °C y <50% de humedad con un termohigrómetro fiable como el ThermoPro TP50 evita velos opacos y amine blush.",
+  "primaryKeyword": "thermopro tp50 taller resina analisis",
+  "secondaryKeywords": [
+    "thermopro tp50 taller resina analisis amazon",
+    "thermopro tp50 taller resina analisis opiniones",
+    "ThermoPro TP50 ficha tecnica",
+    "precio thermopro tp50 taller resina analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir ThermoPro TP50, ThermoPro TP49, Govee Higrómetro Bluetooth en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "ThermoPro TP50",
+    "ThermoPro TP49",
+    "Govee Higrómetro Bluetooth"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Rango óptimo taller: 21 °C – 24 °C y Humedad < 50–55% HR",
+    "maxPourThickness": "Vital para coladas deep pour (control nocturno de 48–72 h)",
+    "cureTime": "Actualización de lectura cada 10 segundos",
+    "recommendedFor": "Mesas de curado, cabinas cerradas, talleres en garajes y sótanos",
+    "safetyAlert": "Un descenso nocturno por debajo de 16 °C o > 65% HR causa amine blush y curado blando"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1788,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ThermoPro TP50 es el termohigrómetro más práctico y rentable para un taller de resina epoxi gracias a su sensor rápido (refresco cada 10 segundos), su pantalla grande con registro de máximas y mínimas de 24 horas y su imán trasero. Permite detectar caídas térmicas nocturnas o picos de humedad (> 55%) antes de que provoquen velos grasosos (amine blush) o piezas pegajosas.",
+  "comparisonTable": {
+    "caption": "Comparativa de termohigrómetros para taller de resina: ThermoPro TP50 vs TP49 vs Govee Bluetooth",
+    "headers": [
+      "Modelo",
+      "Precisión Temp / HR",
+      "Registro Máx / Mín",
+      "Conectividad / App",
+      "Alimentación",
+      "Uso recomendado en taller"
+    ],
+    "rows": [
+      [
+        "ThermoPro TP50",
+        "±1 °C / ±2–3% HR",
+        "Sí (24h o histórico total)",
+        "No (lectura directa LCD)",
+        "1 pila AAA",
+        "Mesa de mezcla y cabina de curado"
+      ],
+      [
+        "ThermoPro TP49",
+        "±1 °C / ±2–3% HR",
+        "No (solo lectura actual)",
+        "No (pantalla compacta)",
+        "1 pila AAA",
+        "Estanterías o cajas de secado pequeñas"
+      ],
+      [
+        "Govee Higrómetro Bluetooth H5075",
+        "±0,3 °C / ±3% HR",
+        "Sí (gráfica 20 días en app)",
+        "Bluetooth (alertas al móvil)",
+        "2 pilas AAA",
+        "Control remoto de garajes o sótanos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP50 Termohigrómetro Digital de Interior",
+      "badge": "Producto Analizado",
+      "bestFor": "Control diario en la mesa de trabajo y verificación de mínimos nocturnos sin depender del móvil",
+      "mixRatio": "Rango -50 °C a 70 °C | 10% a 99% Humedad Relativa",
+      "maxPour": "Mide el microclima exacto junto al molde",
+      "cureTime": "Muestreo cada 10 segundos",
+      "priceRange": "12–16 € / $11–$15",
+      "keySpecs": [
+        "Pantalla LCD de dígitos grandes con indicador visual DRY / COMFORT / WET",
+        "Memoria de temperatura y humedad máxima y mínima (ALL TIME / 24h)",
+        "Soporte abatible de mesa e imán trasero para estanterías metálicas"
+      ],
+      "pros": [
+        "Registro 24h imprescindible para saber si el garaje bajó de 18 °C durante la madrugada",
+        "Respuesta rápida cada 10 segundos al abrir ventanas o encender calefactores",
+        "Precio muy bajo y pila AAA con autonomía superior a un año"
+      ],
+      "cons": [
+        "Carece de luz de fondo (backlight) para leerlo a oscuras",
+        "No envía alertas al teléfono si estás fuera del taller"
+      ],
+      "analysis": "La mayoría de fallos en resina epoxi que parecen 'resina defectuosa' —superficies aceitosas, velos blanquecinos o piezas que quedan blandas tras 48 horas— tienen en realidad un origen climático. Confiar en el termostato del pasillo de casa es un error grave, porque un garaje o una habitación pegada a una ventana puede estar 5 °C más fría y un 20% más húmeda justo a ras de mesa. El ThermoPro TP50 resuelve esto con una inversión mínima de unos 13 euros. Su mayor baza frente a modelos más pequeños es la memoria de máximas y mínimas de 24 horas: al entrar al taller por la mañana y ver que la mínima nocturna cayó a 15 °C mientras tu mesa río curaba, entiendes al instante por qué la reacción se ralentizó y puedes corregir con calefacción antes de desmoldar antes de tiempo. Su precisión de ±2–3% en humedad es más que suficiente para mantener el rango seguro por debajo del 50–55%.",
+      "queryES": "ThermoPro TP50 termohigrometro digital",
+      "queryUS": "ThermoPro TP50 digital hygrometer thermometer"
+    },
+    {
+      "name": "ThermoPro TP49 Mini Termohigrómetro Digital",
+      "badge": "Alternativa Ultra-Compacta",
+      "bestFor": "Meter dentro de cajas anti-polvo transparentes o cabinas de curado pequeñas",
+      "mixRatio": "Rango -50 °C a 70 °C | 10% a 99% HR",
+      "maxPour": "Formato bolsillo (5,5 x 6,6 cm)",
+      "cureTime": "Refresco cada 10 segundos",
+      "priceRange": "9–12 € / $8–$11",
+      "keySpecs": [
+        "Mismo sensor rápido que el TP50 en cuerpo mini",
+        "Carita indicadora de nivel de confort ambiental",
+        "Soporte de mesa, imán y orificio para colgar"
+      ],
+      "pros": [
+        "Cabe dentro de cualquier táper o caja invertida donde cures piezas",
+        "Muy barato para comprar packs de 2 o 3 unidades y repartir por el taller",
+        "Lectura clara a pesar de su tamaño reducido"
+      ],
+      "cons": [
+        "No guarda registro de máximas y mínimas nocturnas",
+        "Sin retroiluminación"
+      ],
+      "analysis": "El ThermoPro TP49 utiliza esencialmente la misma electrónica de medición que el TP50, pero recorta el tamaño de la pantalla y prescinde de la memoria de máximas y mínimas. Es un complemento fantástico si ya tienes un TP50 en la mesa principal y quieres meter sensores baratos dentro de tus cajas de curado o junto a la estantería de almacenamiento de botes de resina para vigilar que no superen los 25 °C en verano. Como sensor único principal, el TP50 sigue siendo superior precisamente por el historial de 24 horas.",
+      "queryES": "ThermoPro TP49 mini termohigrometro",
+      "queryUS": "ThermoPro TP49 mini digital hygrometer"
+    },
+    {
+      "name": "Govee Higrómetro Termómetro Bluetooth H5075",
+      "badge": "Mejor con Registro en Móvil",
+      "bestFor": "Talleres en sótanos, trasteros o garajes alejados donde necesitas gráficas y alertas",
+      "mixRatio": "Sensor suizo Sensirion de alta precisión (±0,3 °C / ±3% HR)",
+      "maxPour": "Almacenamiento interno de datos hasta 20 días",
+      "cureTime": "Refresco cada 2 segundos en pantalla",
+      "priceRange": "15–20 € / $14–$18",
+      "keySpecs": [
+        "Sensor suizo Sensirion con respuesta muy rápida",
+        "Aplicación móvil con gráficas hora a hora y exportación CSV",
+        "Alertas configurables por Bluetooth si supera el umbral de humedad"
+      ],
+      "pros": [
+        "Puedes ver la curva exacta de temperatura durante las 72 horas de una colada deep pour",
+        "Precisión térmica de ±0,3 °C superior a la media",
+        "Pantalla retroiluminada en algunos modos / gran contraste"
+      ],
+      "cons": [
+        "El alcance Bluetooth se limita a unos 15–30 metros sin muros gruesos",
+        "Requiere instalar aplicación en el smartphone para exprimir sus funciones"
+      ],
+      "analysis": "Si tu taller está en un garaje independiente o haces coladas profundas de varios días donde un pico térmico a las 4 de la mañana puede disparar la exotermia, el Govee H5075 ofrece un salto técnico real gracias a su sensor Sensirion y al registro gráfico en la app. Puedes programar una alerta si la humedad sube del 55% para encender el deshumidificador. Frente al ThermoPro TP50, es ligeramente más caro y depende del móvil para ver el histórico detallado, por lo que el TP50 sigue siendo más directo para un vistazo rápido sin pantallas ni apps.",
+      "queryES": "Govee termohigrometro bluetooth H5075",
+      "queryUS": "Govee hygrometer thermometer bluetooth H5075"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-un-termohigrometro-en-resina",
+      "heading": "Por qué 3 °C o un 15% de humedad deciden el éxito de tu colada",
+      "level": 2,
+      "paragraphs": [
+        "La polimerización de la resina epoxi es una reacción química exotérmica altamente dependiente de la temperatura ambiente. A 23 °C, una resina de colada estándar fluye con baja viscosidad, libera las burbujas por sí sola y reticula en 24 horas alcanzando su dureza nominal. Si la temperatura de la mesa cae a 16 °C, la velocidad de reacción se reduce aproximadamente a la mitad: la resina se vuelve espesa como miel fría, atrapa microburbujas y puede tardar 3 días en dejar de estar blanda.",
+        "La humedad relativa es el otro enemigo silencioso. Cuando la humedad supera el 55–60%, los endurecedores amínicos reaccionan con el dióxido de carbono y el vapor de agua del aire antes de enlazarse con la resina, formando carbamatos en la superficie. Ese fenómeno, conocido como amine blush, deja una capa opaca, aceitosa y pegajosa que impide pegar capas posteriores sin lijar y lavar."
+      ],
+      "bullets": [
+        "Zona verde ideal: 21 °C – 24 °C y 35% – 50% de humedad relativa.",
+        "Zona de riesgo de burbujas: < 18 °C (viscosidad alta y curado incompleto).",
+        "Zona de riesgo de amine blush: > 60% HR (especialmente en días de lluvia o sótanos)."
+      ],
+      "callout": {
+        "label": "Truco de Precalentado",
+        "text": "Si el ThermoPro TP50 marca 18–19 °C en invierno, no viertas todavía. Sumerge los botes cerrados de Parte A y Parte B en un baño de agua tibia a 35 °C durante 15 minutos y enciende un calefactor en el cuarto antes de mezclar."
+      }
+    },
+    {
+      "id": "donde-colocar-el-thermopro-tp50-para-lectura-real",
+      "heading": "Dónde colocar el ThermoPro TP50 en el taller para evitar lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Colocar el termohigrómetro en una estantería alta a dos metros del suelo arroja lecturas engañosas: el aire caliente sube y puede haber hasta 3 °C de diferencia respecto a la superficie de trabajo. Para saber lo que realmente siente tu resina, apoya el ThermoPro TP50 directamente sobre la mesa de colado o fíjalo con su imán a la altura del tablero.",
+        "Evita situarlo justo delante del chorro de un calefactor, pegado al cristal frío de una ventana o encima de un molde que esté en plena fase exotérmica (el calor de la propia resina falsearía la temperatura ambiente). Resetea la memoria MAX/MIN justo antes de empezar cada proyecto importante para tener una auditoría limpia de las últimas 24 horas."
+      ],
+      "bullets": [
+        "Altura recomendada: a nivel del tablero o dentro de la cabina de curado.",
+        "Distancia de fuentes de calor directas: mínimo 1,5 metros.",
+        "Comprueba el histórico MIN de la mañana siguiente antes de desmoldar."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-interpretar-temperatura-y-humedad",
+      "heading": "Errores frecuentes al controlar el clima del taller de resina",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy común en invierno es encender un calefactor potente 20 minutos antes de verter y apagarlo al irse a dormir. El aire se calienta rápido en el ThermoPro TP50, pero los botes de resina, los moldes de silicona y los tablones de madera siguen fríos por dentro, y a las dos de la madrugada la habitación vuelve a caer a 14 °C justo en el punto crítico de gelificación.",
+        "Otro fallo habitual es pensar que la humedad no importa si trabajas dentro de casa. En realidad, cocinar, ducharse, tender ropa dentro o abrir la ventana en un día lluvioso dispara la humedad interior del 45% al 70% en cuestión de minutos. Mirar la cifra de humedad del TP50 antes de abrir los botes de epoxi te ahorra perder materiales mucho más caros que el propio aparato."
+      ]
+    },
+    {
+      "id": "cuando-combinar-tp50-con-deshumidificador-o-esterilla",
+      "heading": "Cómo actuar cuando el ThermoPro TP50 marca fuera de rango",
+      "level": 2,
+      "paragraphs": [
+        "Tener el dato preciso solo sirve si sabes corregirlo. Si el TP50 marca más del 58% de humedad de forma constante en tu sótano o zona costera, la inversión más rentable es un deshumidificador eléctrico pequeño con depósito que mantenga el cuarto en torno al 45%.",
+        "Si el problema es el frío (< 20 °C) y solo haces piezas pequeñas como posavasos, joyería o bandejas, no necesitas calentar toda la habitación durante 24 horas: basta con usar una esterilla térmica específica para resina cubierta con una caja invertida, metiendo el ThermoPro TP50 dentro de la caja para verificar que el microclima interior se mantiene estable a 24–26 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "ThermoPro TP50 vs TP49 vs Govee: cuál comprar para tu taller",
+    "paragraphs": [
+      "Para la gran mayoría de talleres domésticos y carpinteros de resina, el ThermoPro TP50 es la compra más equilibrada. Por apenas 12–15 euros te ofrece pantalla grande legible de un vistazo, imán robusto y el imprescindible registro de máximas y mínimas de 24 horas.",
+      "Elige el Govee H5075 únicamente si trabajas en un garaje o nave separada y quieres consultar las gráficas de temperatura nocturna desde el móvil sin bajar al taller, o compra un par de ThermoPro TP49 extra para vigilar el interior de tus cajas anti-polvo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El ThermoPro TP50 viene calibrado de fábrica o hay que calibrarlo?",
+      "answer": "Viene calibrado de fábrica con una tolerancia de ±1 °C y ±2–3% de humedad relativa, precisión más que sobrada para trabajar resina epoxi. Si deseas comprobarlo, puedes hacer la prueba de la sal húmeda en bolsa hermética (debe marcar ~75% HR tras unas horas), aunque no permite ajuste manual."
+    },
+    {
+      "question": "¿Qué humedad máxima tolera la resina epoxi sin estropearse?",
+      "answer": "El límite seguro general para resina epoxi bicomponente es del 55% de humedad relativa, siendo ideal trabajar entre el 35% y el 50%. Por encima del 60–65% aumenta muchísimo el riesgo de amine blush (velo aceitoso opaco) y microburbujas en maderas porosas."
+    },
+    {
+      "question": "¿Puedo dejar el ThermoPro TP50 dentro de una cabina de curado con calor?",
+      "answer": "Sí, soporta perfectamente hasta 70 °C, por lo que puedes colocarlo dentro de cajas de curado o junto a esterillas térmicas sin ningún problema. Solo evita que le caiga resina líquida encima de los orificios traseros del sensor."
+    }
+  ],
+  "relatedSlugs": [
+    "ozeri-pronto-zk14-bascula-resina-analisis",
+    "tabla-proporciones-resina-epoxi-100-50-100-60-2-1",
+    "etekcity-bascula-digital-10kg-mesas-rio-analisis",
+    "cuanta-merma-anadir-al-calcular-resina-epoxi"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 72,
+  "slug": "como-hacer-joyeria-botanica-flores-secas-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Cómo Hacer Joyería Botánica con Flores Secas en Resina",
+  "metaDescription": "Selección de pétalos finos, cómo evitar que floten o se quemen marrones y sellado limpio en colgantes y pendientes.",
+  "primaryKeyword": "joyeria botanica flores secas resina",
+  "secondaryKeywords": [
+    "joyeria botanica flores secas resina guia",
+    "joyeria botanica flores secas resina paso a paso",
+    "joyeria botanica flores secas resina trucos",
+    "errores joyeria botanica flores secas resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"joyeria botanica flores secas resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro iCrystal",
+    "Flores Secas Prensadas"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:60 en peso (epoxi) o monocomponente (resina UV)",
+    "maxPourThickness": "2–3 mm por capa en bisutería / hasta 3 cm en bloques botánicos",
+    "cureTime": "24 h desmolde (epoxi) o 2 min (UV)",
+    "recommendedFor": "Colgantes, pendientes, marcapáginas y preservación de flores en bisutería",
+    "safetyAlert": "Trabajar con guantes de nitrilo y ventilación adecuada con filtros A2/6055"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1118,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer joyería botánica sin que las flores se pongan marrones, transparentes o floten a la superficie, debes usar flores 100 % deshidratadas (prensadas o en gel de sílice) y trabajar en dos capas: una primera capa fina para fijar la flor y una segunda capa de encapsulado tras gelar o curar. Usa una resina muy fluida y cristalina con filtro UV como Resin Pro iCrystal para evitar microburbujas atrapadas entre los pétalos.",
+  "comparisonTable": {
+    "caption": "Métodos de secado de flores según el tipo de joya que vas a fabricar",
+    "headers": [
+      "Método de secado",
+      "Tiempo",
+      "Forma resultante",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Prensado en libro o prensa",
+        "2 a 3 semanas",
+        "Plana (2D)",
+        "Pendientes, colgantes planos, fundas y marcapáginas"
+      ],
+      [
+        "Cristales de gel de sílice",
+        "3 a 7 días",
+        "Volumen 3D original",
+        "Esferas, cubos, pirámides y preservación de ramos"
+      ],
+      [
+        "Flores secas comerciales",
+        "Listas para usar",
+        "Plana o 3D teñida",
+        "Producción rápida con colores estables"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro iCrystal (Alta Transparencia y Baja Viscosidad)",
+      "badge": "Estándar Joyería Botánica",
+      "bestFor": "Encapsular pétalos delicados sin atrapar burbujas ni amarillear",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "3 cm por colada",
+      "cureTime": "24 h desmolde",
+      "priceRange": "26–36 € / $30–$42",
+      "keySpecs": [
+        "Viscosidad extra baja que penetra entre estambres y hojas",
+        "Filtro anti-amarilleo UV reforzado",
+        "Baja exotermia para no 'cocer' pétalos sensibles"
+      ],
+      "pros": [
+        "Transparencia tipo agua cristalina en colgantes",
+        "Libera microburbujas con mucha facilidad"
+      ],
+      "cons": [
+        "Exige báscula digital de 0,1 g para pesar 100:60"
+      ],
+      "analysis": "En joyería botánica, una resina espesa atrapa cientos de burbujas plateadas debajo de las hojas y genera calor excesivo que tuesta los pétalos blancos. Resin Pro iCrystal destaca precisamente por su fluidez extrema y reacción suave, permitiendo rodear flores diminutas sin dañar su color.",
+      "queryES": "resin pro icrystal resina epoxi",
+      "queryUS": "resin pro icrystal epoxy resin"
+    },
+    {
+      "name": "Set de Flores Secas Prensadas Naturales para Resina",
+      "badge": "Listas para Encapsular",
+      "bestFor": "Empezar de inmediato sin esperar semanas de prensado casero",
+      "mixRatio": "N/A",
+      "maxPour": "Grosor plano < 1,5 mm",
+      "cureTime": "N/A",
+      "priceRange": "11–17 € / $10–$16",
+      "keySpecs": [
+        "Envasadas al vacío para evitar humedad residual",
+        "Tamaño calibrado para bisutería (helechos, margaritas, gypsophila)",
+        "Incluye pinzas de precisión para manipular sin romper"
+      ],
+      "pros": [
+        "Cero humedad interna: no arruinan el curado de la resina",
+        "Colores vibrantes seleccionados para contraste en colgantes"
+      ],
+      "cons": [
+        "Abrir el envase al vacío y guardar sobrantes en caja hermética con sílice"
+      ],
+      "analysis": "Las flores prensadas envasadas al vacío garantizan que la planta esté completamente seca antes de tocar la resina, evitando el fallo clásico de principiante: encapsular flores frescas que se pudren en marrón en 48 horas.",
+      "queryES": "flores secas prensadas para resina epoxi",
+      "queryUS": "pressed dried flowers for resin jewelry"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-flores-frescas-en-resina",
+      "heading": "1. Por qué las flores frescas se vuelven marrones y pudren la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Nunca encapsules una flor recién cortada. Aunque parezca sellada del aire, la flor fresca contiene hasta un 80 % de agua. Ese agua reacciona con el endurecedor epoxi creando zonas blanquecinas y, además, el calor exotérmico de la resina cuece la savia vegetal volviendo los pétalos marrones o negros en pocos días.",
+        "Toda materia orgánica (flores, hojas, musgo) debe estar 100 % seca antes de entrar al molde. Si prensas flores en casa, cámbiales el papel secante cada dos días durante tres semanas hasta que crujan ligeramente al tacto."
+      ]
+    },
+    {
+      "id": "como-evitar-que-las-flores-se-vuelvan-transparentes",
+      "heading": "2. Cómo evitar que los pétalos blancos se vuelvan translúcidos",
+      "level": 2,
+      "paragraphs": [
+        "Algunas flores de pétalos muy finos (como rosas blancas o margaritas delicadas) absorben la resina líquida como una esponja, volviéndose casi invisibles o grisáceas dentro del colgante.",
+        "Para protegerlas, aplica un sellado previo con barniz acrílico transparente mate en spray (dos capas muy finas dejando secar 2 horas) o pincela una película finísima de cola blanca transparente que seque mate antes de sumergir la flor en la resina."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Haz siempre una prueba con un pétalo suelto del mismo lote antes de sellar una flor sentimental de un ramo de bodas."
+      }
+    },
+    {
+      "id": "tecnica-de-dos-capas-para-que-no-floten",
+      "heading": "3. La técnica de las dos capas: adiós a las flores flotando",
+      "level": 2,
+      "paragraphs": [
+        "Las flores secas contienen microbolsas de aire y pesan menos que la resina líquida; si llenas todo el molde de una vez, la flor subirá a la superficie y sobresaldrá como una isla áspera.",
+        "Vierte primero una capa base de apenas 1 a 2 mm en el molde. Coloca la flor prensada con pinzas boca abajo (si el fondo del molde será el frente del colgante) y presiónala suavemente para que quede pegada por tensión superficial. Cuando esa primera capa esté en estado gomoso (4–6 horas en epoxi) o curada (en resina UV), vierte la segunda capa hasta cubrir por completo."
+      ]
+    },
+    {
+      "id": "como-sacar-burbujas-atrapadas-en-los-petalos",
+      "heading": "4. Cómo eliminar las microburbujas pegadas debajo de las hojas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de colocar la flor en el molde, sumérgela un segundo en un vasito aparte con un poco de resina ya mezclada y sácala con pinzas; así la resina moja todos los recovecos antes de entrar al molde.",
+        "Una vez posicionada, usa un palillo de dientes o aguja fina para levantar suavemente los pétalos y liberar cualquier burbuja de aire atrapada debajo. Remata con una pasada rápida de pistola de calor a 20 cm o un toque ligero de spray de alcohol isopropílico."
+      ]
+    },
+    {
+      "id": "resina-uv-vs-epoxi-en-joyeria-botanica",
+      "heading": "5. Cuándo usar resina epoxi y cuándo resina UV en piezas botánicas",
+      "level": 2,
+      "paragraphs": [
+        "Si fabricas colgantes planos en biseles metálicos abiertos o pendientes muy delgados (menos de 3 mm), la resina UV de baja viscosidad te permite curar cada capa en 2 minutos sin esperar al día siguiente. Sin embargo, para moldes profundos, esferas, letras o piezas con flores gruesas en 3D, usa siempre resina epoxi A+B porque cura de manera uniforme sin riesgo de zonas blandas ocultas bajo los pétalos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista mínima para empezar con joyería botánica",
+    "paragraphs": [
+      "Necesitarás una resina muy transparente y fluida con filtro UV (como Resin Pro iCrystal), pinzas metálicas de punta curva para no romper pétalos secos, moldes de silicona con acabado espejo y flores prensadas envasadas al vacío.",
+      "Guarda tus piezas terminadas en cajitas cerradas lejos de ventanas soleadas directas cuando no las lleves puestas: todas las pigmentaciones vegetales naturales tienden a apagarse lentamente si reciben sol directo meses seguidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar laca del pelo para sellar flores secas antes de meterlas en resina?",
+      "answer": "No es recomendable porque muchas lacas contienen disolventes o aceites que pueden reaccionar con la resina creando halos blanquecinos o manchas amarillas con el tiempo. Es mucho mejor usar barniz acrílico transparente en spray o un sellado ligero con cola blanca mate diluida."
+    },
+    {
+      "question": "¿Por qué mis flores verdes se volvieron amarillentas dentro de la resina?",
+      "answer": "La clorofila se degrada rápidamente por el calor exotérmico y la luz UV. Para mantener hojas verdes vibrantes, usa flores secadas en gel de sílice (que conservan mejor el pigmento que el prensado lento), evita acelerar el curado con calor excesivo y usa resinas con buen estabilizador UV."
+    },
+    {
+      "question": "¿Cómo evito que los bordes del colgante raspen la piel?",
+      "answer": "Si el molde dejó una rebaba fina en el reverso, pásale suavemente una lima de uñas de grano 240–400 o un bloque de lija fina y aplica una gota mínima de resina UV o epoxi en la parte trasera (doming) para dejar un borde redondeado y suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-resinas-uv-joyeria-manualidades",
+    "lampara-uv-doble-cara-lets-resin-analisis",
+    "mejores-lamparas-uv-led-curar-resina",
+    "resina-uv-baja-viscosidad-moldes-detallados"
+  ]
+}

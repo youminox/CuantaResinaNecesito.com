@@ -1,0 +1,209 @@
+{
+  "id": 88,
+  "slug": "inhibicion-curado-silicona-platino-azufre-impresion-3d",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "moldes-silicona-desmoldantes",
+  "title": "Inhibición de Curado en Siliconas de Platino: Soluciones",
+  "metaDescription": "Por qué las piezas impresas en resina 3D SLA/DLP, el látex y ciertas plastilinas impiden que cure la silicona de platino.",
+  "primaryKeyword": "inhibicion curado silicona platino 3d",
+  "secondaryKeywords": [
+    "inhibicion curado silicona platino 3d guia",
+    "inhibicion curado silicona platino 3d paso a paso",
+    "inhibicion curado silicona platino 3d trucos",
+    "errores inhibicion curado silicona platino 3d"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"inhibicion curado silicona platino 3d\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Smooth-On OOMOO 30",
+    "Smooth-On Mold Star 15"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Silicona platino 1:1 (muy sensible) vs Silicona estaño 100:5 (inmune)",
+    "maxPourThickness": "Aplicable al moldeo de piezas maestras SLA/DLP, plastilina y látex",
+    "cureTime": "Postcurado 3D + reposo térmico o barrera Inhibit X",
+    "recommendedFor": "Fabricación de moldes propios para resina epoxi y joyería",
+    "safetyAlert": "Lavar piezas impresas en resina 3D con alcohol isopropílico usando guantes nitrilo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La inhibición de curado ocurre cuando compuestos de azufre, aminas, estaño o fotoiniciadores residuales de impresiones 3D SLA/DLP envenenan el catalizador de platino de la silicona, dejando una capa viscosa e incurable pegada al modelo maestro. Para evitarlo, postcura bien la pieza 3D con UV y calor, sella con imprimación acrílica o Smooth-On Inhibit X, o cambia a silicona de estaño como OOMOO 30.",
+  "comparisonTable": {
+    "caption": "Materiales que envenenan la silicona de platino y cómo neutralizarlos",
+    "headers": [
+      "Material del modelo maestro",
+      "Agente inhibidor",
+      "Solución práctica antes de verter"
+    ],
+    "rows": [
+      [
+        "Resina 3D SLA/DLP/MSLA sin tratar",
+        "Fotoiniciadores y monómeros acrilatos libres",
+        "Lavado doble IPA + UV prolongado + horneado 60 °C + Inhibit X o laca"
+      ],
+      [
+        "Plastilina escolar o industrial clásica",
+        "Azufre en su formulación",
+        "Sustituir por plastilina libre de azufre (Chavant NSP / Monster Clay)"
+      ],
+      [
+        "Guantes de látex natural",
+        "Azufre y acelerantes del vulcanizado",
+        "Usar exclusivamente guantes de nitrilo o vinilo sin polvo"
+      ],
+      [
+        "Madera o masilla epoxi fresca",
+        "Aminas libres y humedad",
+        "Dejar curar 7 días y sellar con barniz acrílico o laca poliuretano"
+      ],
+      [
+        "Moldes o restos de silicona de estaño",
+        "Sales de estaño residuales",
+        "No mezclar nunca utillaje ni verter platino sobre estaño sin barrera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smooth-On OOMOO 30",
+      "badge": "Silicona de estaño inmune",
+      "bestFor": "Copiar piezas impresas en 3D SLA/DLP y plastilinas con azufre sin inhibición",
+      "mixRatio": "1:1 en volumen (muy fácil de medir)",
+      "maxPour": "Moldes de joyería, miniaturas y prototipos",
+      "cureTime": "6 horas a 23 °C (tiempo de trabajo 30 min)",
+      "priceRange": "34–45 € / $30–$40",
+      "keySpecs": [
+        "Curado por condensación (estaño): inmune a resinas 3D y azufre",
+        "Dureza Shore 30A con buena resistencia al desgarro",
+        "No requiere báscula de precisión (1:1 en volumen)"
+      ],
+      "pros": [
+        "Cura de forma fiable sobre impresiones 3D recién lavadas",
+        "Elimina dolores de cabeza cuando fallan las siliconas de platino"
+      ],
+      "cons": [
+        "Vida útil del molde más corta (menor durabilidad frente a platino)",
+        "Ligera contracción lineal (~0,5 %) con el paso de los meses"
+      ],
+      "analysis": "Smooth-On OOMOO 30 es el salvavidas técnico cuando necesitas sacar moldes de piezas maestras impresas en resina 3D o esculpidas en plastilina tradicional con azufre. Al curar por condensación de estaño y no por adición de platino, ignora los fotoiniciadores residuales y entrega un molde seco y limpio en 6 horas.",
+      "queryES": "Smooth-On OOMOO 30 silicona moldes",
+      "queryUS": "Smooth-On OOMOO 30 silicone rubber"
+    },
+    {
+      "name": "Smooth-On Mold Star 15",
+      "badge": "Platino de alta durabilidad",
+      "bestFor": "Moldes de larga vida útil para resina epoxi tras sellar el maestro",
+      "mixRatio": "1:1 en volumen (Slow: 50 min trabajo / 4 h curado)",
+      "maxPour": "Moldes complejos con socavados y detalle fino",
+      "cureTime": "4 horas a temperatura ambiente",
+      "priceRange": "36–48 € / $32–$42",
+      "keySpecs": [
+        "Silicona de platino Shore 15A muy elástica",
+        "Cero contracción dimensional y resistencia térmica > 200 °C",
+        "Baja viscosidad que apenas requiere cámara de vacío"
+      ],
+      "pros": [
+        "Resiste decenas de coladas de resina epoxi sin perder detalle",
+        "Desmolde suave gracias a su baja dureza Shore 15A"
+      ],
+      "cons": [
+        "Se inhibe de inmediato ante azufre, látex o resina 3D mal postcurada"
+      ],
+      "analysis": "Smooth-On Mold Star 15 ofrece una elasticidad Shore 15A y una longevidad muy superiores a las siliconas de estaño para producir piezas de resina epoxi en serie. Eso sí, exige disciplina absoluta de taller: solo guantes de nitrilo y modelos maestros completamente libres de inhibidores químicos.",
+      "queryES": "Smooth-On Mold Star 15 silicona platino",
+      "queryUS": "Smooth-On Mold Star 15 platinum silicone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-envenenamiento-catalizador-platino",
+      "heading": "Qué ocurre químicamente cuando una silicona de platino no cura",
+      "level": 2,
+      "paragraphs": [
+        "Las siliconas translúcidas o de alto rendimiento para resina epoxi curan mediante una reacción de adición catalizada por platino. Ese metal precioso está presente en partes por millón (ppm), por lo que basta una contaminación microscópica de azufre, aminas o compuestos organometálicos para bloquear el catalizador.",
+        "Cuando esto sucede, el exterior del molde parece sólido, pero la cara interna que tocó el modelo maestro queda cubierta de una baba pegajosa que no endurecerá jamás. Raspar esa zona o esperar una semana más no sirve de nada."
+      ]
+    },
+    {
+      "id": "problema-especifico-impresion-3d-sla-dlp",
+      "heading": "El caso crítico de la impresión 3D en resina (SLA / DLP / MSLA)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos diseñadores imprimen un colgante o una figura en resina fotosensible 3D, la lavan rápido con alcohol, la pasan dos minutos por la lámpara UV y vierten encima silicona de platino como Mold Star 15. Casi siempre fracasan porque los fotoiniciadores de óxido de fosfina presentes en la resina 3D migran a la superficie y envenenan el platino.",
+        "Para imprimir en 3D y moldear con platino sin fallos debes aplicar un protocolo de desgasificación y sellado estricto tras la impresión:"
+      ],
+      "bullets": [
+        "Lavado en dos baños de alcohol isopropílico limpio (sin residuos saturados) y secado completo 24 horas.",
+        "Postcurado UV prolongado sumergiendo la pieza en agua transparente (el oxígeno del aire inhibe la superficie 3D; el agua bloquea el oxígeno y cura al 100 %).",
+        "Tratamiento térmico en horno de taller a 55–65 °C durante 2 a 4 horas para volatilizar restos de monómero.",
+        "Opcional pero definitivo: aplicar una capa fina de Smooth-On Inhibit X o dos manos finas de barniz acrílico transparente."
+      ]
+    },
+    {
+      "id": "contaminantes-ocultos-en-taller",
+      "heading": "Otros culpables invisibles: guantes, cintas y plastilinas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un maestro de madera o vidrio limpio, la silicona de platino puede fallar si tocaste la pieza con guantes de látex (contienen azufre del vulcanizado) o si usaste ciertas cintas adhesivas de carrocero cuyo pegamento libera aminas o compuestos de caucho.",
+        "Utiliza exclusivamente guantes de nitrilo o vinilo sin polvo, sella las cajas de contención con silicona neutra o pistola termofusible caliente y comprueba que cualquier plastilina de sellado indique claramente 'Sulfur-Free' (libre de azufre)."
+      ],
+      "callout": {
+        "label": "Prueba del parche obligatoria",
+        "text": "Antes de gastar 500 g de silicona de platino en un molde grande, mezcla 10 g (5 g + 5 g) y pon una gota sobre la base o parte trasera del modelo maestro tratado. Si a las 4–6 horas está completamente seca y no pringa al tacto, puedes verter el molde entero con total seguridad."
+      }
+    },
+    {
+      "id": "platino-vs-estano-cuando-cambiar",
+      "heading": "Cuándo rendirse con el platino y usar silicona de estaño",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas copiar un modelo maestro de resina 3D con geometrías internas muy complejas donde el pincelado de barniz sellador borraría microtexturas, o si trabajas con plastilinas escolares antiguas, cambiar a una silicona de condensación (estaño) como Smooth-On OOMOO 30 te ahorra días de pruebas.",
+        "Otra estrategia híbrida muy usada en talleres de joyería es sacar un primer molde maestro en OOMOO 30 (estaño), colar dentro una copia en resina epoxi o poliuretano rígido —que tras curar 48 horas no inhibe el platino— y usar esa copia perfecta para fabricar los moldes definitivos en silicona de platino."
+      ]
+    },
+    {
+      "id": "como-limpiar-pieza-maestra-si-ya-se-inhibio",
+      "heading": "Cómo limpiar una pieza si la silicona ya quedó pegajosa",
+      "level": 2,
+      "paragraphs": [
+        "Si al desmoldar encuentras el maestro pringoso, retira el grueso de la silicona líquida con papel seco y lava la pieza con abundante alcohol isopropílico y cepillo suave de cerdas blandas. No viertas nueva silicona de platino encima sin antes repetir el postcurado térmico y aplicar una barrera acrílica aislante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué silicona elegir según tu flujo de trabajo",
+    "paragraphs": [
+      "Si fabricas moldes a partir de objetos de vidrio, metal, acrílico cortado a láser o copias de resina epoxi curada, la silicona de platino como Smooth-On Mold Star 15 te dará la mayor vida útil y cero deformación para coladas repetidas.",
+      "Si tu fuente principal de maestros son impresoras 3D de resina o esculturas en plastilina común y quieres evitar tratamientos largos, ten siempre un bote de silicona de estaño como Smooth-On OOMOO 30 para el primer moldeo sin inhibición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo esperar tras imprimir en resina 3D antes de usar silicona de platino?",
+      "answer": "Más que el tiempo de espera pasivo, importa el postcurado UV sumergido en agua y un horneado suave a 60 °C durante 2–4 horas, seguido de 48 horas de aireación o una capa de Inhibit X. Aun así, haz siempre una prueba pequeña antes de cubrir toda la pieza."
+    },
+    {
+      "question": "¿La cinta de carrocero o el pegamento de barra inhiben la silicona de platino?",
+      "answer": "Algunas cintas adhesivas con base de caucho natural contienen trazas de azufre y pueden dejar el borde pegajoso. Para sellar la caja del molde es mucho más seguro usar barras de silicona caliente (hot glue) o cinta de polipropileno transparente."
+    },
+    {
+      "question": "¿El aire frío o la humedad del taller también causan inhibición?",
+      "answer": "El frío por debajo de 18 °C no destruye el catalizador, pero ralentiza muchísimo el curado haciendo que parezca inhibido. Calentar suavemente la estancia a 22–24 °C suele completar el curado si no hubo contaminación química real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-moldes-silicona-resina-epoxi",
+    "moldes-silicona-profundos-encapsular-flores",
+    "smooth-on-mold-star-15-silicona-moldes-analisis",
+    "mejores-siliconas-liquidas-hacer-moldes-resina"
+  ]
+}

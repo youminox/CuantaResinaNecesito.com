@@ -1,0 +1,211 @@
+{
+  "id": 43,
+  "slug": "como-lijar-y-pulir-resina-epoxi-hasta-brillo-espejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Cómo Lijar y Pulir Resina Epoxi hasta Brillo Espejo",
+  "metaDescription": "Progresión completa de granos al agua (120 a 3000/5000) y pulido mecánico sin hologramas para recuperar la transparencia cristal.",
+  "primaryKeyword": "como lijar y pulir resina epoxi espejo",
+  "secondaryKeywords": [
+    "como lijar y pulir resina epoxi espejo guia",
+    "como lijar y pulir resina epoxi espejo paso a paso",
+    "como lijar y pulir resina epoxi espejo trucos",
+    "errores como lijar y pulir resina epoxi espejo"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como lijar y pulir resina epoxi espejo\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Makita BO5041",
+    "Mirka Abranet",
+    "3M Perfect-It Fast Cut Plus"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Esperar curado completo (5–7 días antes de pulir)",
+    "maxPourThickness": "Lijado seco 120–320 / Al agua 400–5000",
+    "cureTime": "Pulido en 2 pasos (corte + acabado)",
+    "recommendedFor": "Mesas río, bandejas, joyería, bloques encapsulados y cantos",
+    "safetyAlert": "Lijado en seco exige mascarilla P2/P3 y gafas; el polvo de epoxi irrita vías respiratorias"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr brillo espejo en resina epoxi curada (mínimo 5–7 días tras el vertido), lija primero en seco con granos 120, 180, 240 y 320 para nivelar marcas, pasa a lijado al agua con granos 400, 600, 800, 1000, 1500, 2000 y 3000 limpiando entre cada cambio, y termina con pulimento automotriz de corte medio y fino usando esponja o boina a bajas revoluciones.",
+  "comparisonTable": {
+    "caption": "Esquema completo de lijado y pulido por fases para recuperar transparencia cristal",
+    "headers": [
+      "Fase",
+      "Granos / Producto",
+      "En seco o al agua",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "1. Desbaste y nivelado",
+        "120 – 180 – 240 – 320",
+        "En seco (con aspiración)",
+        "Eliminar marcas de fresadora, gotas y desniveles"
+      ],
+      [
+        "2. Afinado intermedio",
+        "400 – 600 – 800",
+        "Al agua (con gota de jabón)",
+        "Borrar los arañazos del grano 320 sin emplastar"
+      ],
+      [
+        "3. Pre-pulido satinado",
+        "1000 – 1500 – 2000 – 3000",
+        "Al agua",
+        "Dejar superficie translúcida suave al tacto"
+      ],
+      [
+        "4. Pulido de corte",
+        "3M Perfect-It Fast Cut + boina",
+        "Con pulidora (1,200–1,600 RPM)",
+        "Devolver el brillo óptico y transparencia"
+      ],
+      [
+        "5. Abrillantado sin hologramas",
+        "Pulimento fino + esponja negra",
+        "Con pulidora o roto-orbital",
+        "Eliminar micro-espirales y sellar brillo espejo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita BO5041",
+      "badge": "Lijadora Roto-Orbital Fiable",
+      "bestFor": "Mesas río, tableros y superficies planas sin dejar marcas circulares",
+      "mixRatio": "Plato 125 mm / órbita 2.8 mm",
+      "maxPour": "Control electrónico 4,000–12,000 OPM",
+      "cureTime": "Empuñadura delantera desmontable",
+      "priceRange": "95–125 € / $99–$135",
+      "keySpecs": [
+        "Velocidad variable para evitar que el epoxi se caliente y funda",
+        "Toma de aspiración compatible con taller",
+        "Movimiento roto-orbital que minimiza 'rabos de cochino' (pigtails)"
+      ],
+      "pros": [
+        "Muy equilibrada para lijar plano sin clavarse en los bordes",
+        "La regulación de velocidad permite trabajar suave en granos altos",
+        "Repuestos de plato de velcro económicos"
+      ],
+      "cons": [
+        "Para pulido húmedo intensivo es mejor usar una pulidora dedicada",
+        "La bolsa de polvo de serie se llena rápido; mejor conectar aspirador"
+      ],
+      "analysis": "Lijar resina epoxi a mano sobre una mesa o bandeja grande lleva horas y suele dejar ondas irregulares. La Makita BO5041 ofrece una órbita controlada de 2.8 mm y selector de velocidad que evita recalentar la resina, un problema típico cuando las lijadoras baratas giran demasiado rápido y derriten el polvo formando bolitas que rayan el tablero.",
+      "queryES": "makita bo5041 lijadora orbital",
+      "queryUS": "makita bo5041 random orbit sander"
+    },
+    {
+      "name": "3M Perfect-It Fast Cut Plus",
+      "badge": "Pulimento de Corte Profesional",
+      "bestFor": "Recuperar la transparencia cristal tras el lijado al agua hasta grano 2000–3000",
+      "mixRatio": "Compuesto líquido de corte rápido",
+      "maxPour": "Aplicar 3–4 gotas por sección 40×40 cm",
+      "cureTime": "Trabajar hasta que quede película translúcida",
+      "priceRange": "32–44 € / $35–$48 (botella 1 L)",
+      "keySpecs": [
+        "Abrasivo de óxido de aluminio diseñado para lacas duras y epoxi",
+        "No contiene ceras de relleno engañosas",
+        "Rinde decenas de piezas y varias mesas completas"
+      ],
+      "pros": [
+        "Devuelve la claridad óptica en pocos segundos tras grano 2000 o 3000",
+        "Fácil de limpiar con paño de microfibra sin dejar grasa",
+        "Resultados reproducibles en piezas oscuras y transparentes"
+      ],
+      "cons": [
+        "En resinas muy negras conviene dar un segundo paso con pulimento fino anti-hologramas",
+        "Envase de 1 litro grande si solo haces bisutería ocasional"
+      ],
+      "analysis": "Muchos kits baratos de pulido incluyen pastas con ceras y siliconas que tapan los rayones temporalmente pero dejan la pieza opaca tras la primera limpieza. 3M Perfect-It Fast Cut Plus corta mecánicamente las micro-crestas que dejó la lija 3000, logrando transparencia real y duradera.",
+      "queryES": "3m perfect it fast cut plus 1l",
+      "queryUS": "3m perfect-it rubbing compound"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-empezar-a-lijar-curado",
+      "heading": "Regla previa: cuándo está realmente lista la resina para lijar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una resina epoxi de colada indique 'desmolde a las 24 horas', eso no significa que haya alcanzado su dureza Shore D definitiva. Si intentas lijar una pieza tierna a las 24 o 48 horas, el calor de la fricción ablandará el polímero, emplastará el disco de lija al instante y dejará surcos gomosos.",
+        "Espera al menos 5 días en resinas rápidas y entre 7 y 10 días en mesas de colada profunda (o haz la prueba de la uña: si al presionar fuerte en un canto no queda marca alguna, puedes empezar)."
+      ]
+    },
+    {
+      "id": "lijado-en-seco-nivelacion",
+      "heading": "Fase 1: Lijado en seco para nivelar y quitar rebabas (120 a 320)",
+      "level": 2,
+      "paragraphs": [
+        "Empieza con grano 120 o 150 solo si hay desniveles marcados, rebabas de molde o huellas de fresadora; si la superficie ya es bastante plana, arranca directamente en 180 o 220 para no crear rayas profundas innecesarias.",
+        "Usa discos de malla tipo Mirka Abranet conectados a aspiración para evacuar el polvo blanco. Dibuja líneas suaves con lápiz de grafito sobre la resina antes de cada cambio de grano: cuando desaparezcan todas las marcas de lápiz de forma uniforme, la superficie está nivelada."
+      ],
+      "callout": {
+        "label": "Seguridad Obligatoria",
+        "text": "El polvo fino de resina epoxi es irritante y sensibilizante. Usa siempre mascarilla de partículas P2/N95 (o prefiltro 5925/5N11 en tu 3M 6200) y gafas cerradas durante todo el lijado en seco."
+      }
+    },
+    {
+      "id": "lijado-al-agua-sin-aranaazos",
+      "heading": "Fase 2: Lijado al agua de 400 a 3000/5000 sin dejar 'rabos de cochino'",
+      "level": 2,
+      "paragraphs": [
+        "A partir del grano 400, la fricción en seco genera demasiado calor y funde las partículas de epoxi sobre la lija creando pequeños pegotes duros que rayan en espiral. Cambia a discos de carburo de silicio al agua (wet/dry) y pulveriza agua limpia con un par de gotas de jabón lavavajillas para lubricar.",
+        "Limpia el lodo lechoso con papel húmedo y paño limpio entre cada salto de grano (400 → 600 → 800 → 1000 → 1500 → 2000 → 3000). Un solo grano de polvo del 600 que quede sobre la pieza cuando pasas al 1500 arruinará todo el trabajo anterior."
+      ]
+    },
+    {
+      "id": "pulido-mecanico-sin-quemar",
+      "heading": "Fase 3: Pulido mecánico en dos pasos sin recalentar la resina",
+      "level": 2,
+      "paragraphs": [
+        "Tras el grano 3000 (o 5000 si trabajas a mano en joyería), la resina se verá suave y translúcida como un vidrio esmerilado, pero todavía sin brillo. Aplica 3 o 4 gotas de compuesto de corte como 3M Fast Cut Plus sobre una boina de espuma firme o lana.",
+        "Trabaja en zonas de 40 × 40 cm a velocidad baja-media (1,200 a 1,600 RPM), manteniendo la almohadilla plana y moviéndola sin parar. Toca la superficie con el dorso de la mano: si la notas caliente, para 2 minutos para que enfríe. Remata con un pulimento fino anti-hologramas y esponja negra blanda."
+      ],
+      "bullets": [
+        "Nunca pulas los cantos vivos con el borde de la boina girando rápido: puedes quemar o redondear la arista.",
+        "En piezas pequeñas de bisutería, usa discos Micromesh o pasta pulidora con paño de algodón."
+      ]
+    },
+    {
+      "id": "alternativa-flood-coat",
+      "heading": "Cuándo conviene dar una capa final (flood coat) en lugar de pulir",
+      "level": 2,
+      "paragraphs": [
+        "Lijar y pulir hasta espejo consume mucho tiempo y discos abrasivos. Si tu pieza es plana (como una bandeja o mesa río) y buscas un brillo líquido ultraprofundo, existe un atajo profesional: lija solo hasta grano 320 o 400 para dejar la superficie mate y perfectamente plana, limpia a fondo con alcohol isopropílico al 99% y vierte una capa fina de recubrimiento (flood coat).",
+        "Esa capa nueva de 1.5 mm autonivelará sobre la base lijada restaurando el brillo cristal al 100% en una fracción del tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué después de pulir sigo viendo rayas circulares bajo la luz del sol?",
+      "answer": "Esas rayas circulares (hologramas o 'rabos de cochino') indican que te saltaste un grano en el lijado previo o que pasaste al pulimento demasiado pronto (por ejemplo desde grano 800). El pulimento solo borra marcas de lija 2000–3000 o superiores."
+    },
+    {
+      "question": "¿Se puede lijar y pulir resina epoxi completamente a mano sin máquina?",
+      "answer": "Sí, en piezas pequeñas como llaveros, colgantes, peines o cantos de posavasos el lijado a mano con taco de goma y hojas al agua de 400 a 5000 (o paños Micromesh) da resultados excelentes. En mesas o bandejas grandes, hacerlo a mano resulta agotador y desigual."
+    },
+    {
+      "question": "¿Debo usar aceite o cera después de pulir la resina?",
+      "answer": "Si la pieza es 100% resina, no hace falta cera tras un buen pulido de dos pasos (aunque una cera de carnauba pura protege frente a huellas). Si es una mesa río combinada con madera, protege la madera con aceite duro 2C antes o después de pulir el río."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulimentos-pastas-brillo-espejo-resina",
+    "progresion-granos-lija-resina-epoxi-120-a-5000",
+    "como-quitar-rayones-y-marcas-en-resina-epoxi-curada",
+    "mejores-lijadoras-roto-orbitales-resina-epoxi"
+  ]
+}

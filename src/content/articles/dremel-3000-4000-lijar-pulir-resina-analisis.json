@@ -1,0 +1,239 @@
+{
+  "id": 129,
+  "slug": "dremel-3000-4000-lijar-pulir-resina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Dremel 3000 vs 4000 para Joyería y Cantos de Resina",
+  "metaDescription": "Análisis de Dremel 3000 y 4000 con discos de fieltro y eje flexible para rebajar rebabas y pulir piezas pequeñas de resina.",
+  "primaryKeyword": "dremel 3000 4000 resina analisis",
+  "secondaryKeywords": [
+    "dremel 3000 4000 resina analisis amazon",
+    "dremel 3000 4000 resina analisis opiniones",
+    "Dremel 3000 ficha tecnica",
+    "precio dremel 3000 4000 resina analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Dremel 3000, Dremel 4000, Dremel Stylo+ en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Dremel 3000",
+    "Dremel 4000",
+    "Dremel Stylo+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Rango útil en resina: 5.000 a 15.000 RPM (evitar >20.000 RPM)",
+    "maxPourThickness": "Piezas de joyería, cantos de posavasos, letras, dados y cabujones",
+    "cureTime": "Lijar/pulir solo tras curado duro (>48–72 h) para no embotar las fresas",
+    "recommendedFor": "Taladrado fino, eliminación de rebabas, biselado de cantos y pulido con fieltro",
+    "safetyAlert": "OBLIGATORIO usar mascarilla P2/P3 (N95/P100) y gafas: el polvo fino de epoxi es muy irritante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1583,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para trabajar joyería y cantos pequeños de resina epoxi, la Dremel 4000 (o su sucesora 4250) supera claramente a la Dremel 3000 porque arranca a 5.000 RPM reales con control electrónico constante, evitando derretir la resina al lijar o taladrar. La Dremel 3000 parte de 10.000 RPM con menos par en baja velocidad, siendo suficiente para rebajar rebabas puntuales pero más exigente con la mano.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Dremel 3000 frente a Dremel 4000 y Dremel Stylo+ en resina epoxi",
+    "headers": [
+      "Modelo",
+      "Potencia",
+      "Rango de RPM",
+      "Control electrónico par",
+      "Eje flexible compatible",
+      "Mejor uso en resina"
+    ],
+    "rows": [
+      [
+        "Dremel 3000",
+        "130 W",
+        "10.000 – 33.000 RPM",
+        "No (pierde fuerza al bajar)",
+        "Sí (incluido en kits 1/25)",
+        "Rebabas rápidas y pulido ligero"
+      ],
+      [
+        "Dremel 4000 (4250)",
+        "175 W",
+        "5.000 – 35.000 RPM",
+        "Sí (mantiene RPM bajo carga)",
+        "Sí (incluido en kits 4/65)",
+        "Joyería fina, taladrado y pulido espejo"
+      ],
+      [
+        "Dremel Stylo+",
+        "9 W (bajo voltaje)",
+        "5.000 – 22.000 RPM",
+        "Básico (ergonomía lápiz)",
+        "No lo necesita (pesa 105 g)",
+        "Grabado suave, taladro 1 mm y uñas/joyas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dremel 4000 (o Dremel 4250) Multiherramienta 175W",
+      "badge": "Mejor Para Resina",
+      "bestFor": "Taladrar sin fundir el plástico, pulir con discos de fieltro y rebajar cantos con control",
+      "mixRatio": "Velocidad variable 5.000–35.000 RPM con dial independiente",
+      "maxPour": "175 W con retroalimentación electrónica",
+      "cureTime": "Incluye eje flexible en los kits avanzados",
+      "priceRange": "95–135 € / $89–$129",
+      "keySpecs": [
+        "Arranque suave a 5.000 RPM reales: el punto dulce para no quemar la resina epoxi",
+        "Botón de encendido separado del dial de velocidad para no perder el ajuste",
+        "Motor de 175 W que no se frena al presionar suavemente un disco de fieltro"
+      ],
+      "pros": [
+        "Las 5.000–8.000 RPM permiten pulir con pasta y fieltro sin generar calor excesivo",
+        "Al tener control electrónico constante, no tienes que subir revoluciones para que no se pare al lijar",
+        "Compatible con portabrocas universal 4486 para brocas de 0,8 a 3,2 mm sin cambiar boquillas"
+      ],
+      "cons": [
+        "Cuerpo algo pesado y voluminoso si trabajas sin eje flexible durante más de 20 minutos",
+        "Precio sensiblemente superior al de la Dremel 3000 básica"
+      ],
+      "analysis": "En el trabajo con resina epoxi, la velocidad excesiva es el enemigo número uno: por encima de 15.000 RPM, la fricción de una banda de lija o un disco de fieltro calienta el polímero por encima de su temperatura de transición vítrea (~65 °C), reblandeciendo la resina y dejando marcas pegajosas o surcos imposibles de disimular. Aquí es donde la Dremel 4000 justifica cada euro extra frente a la 3000. Su motor de 175 W con regulación electrónica te permite trabajar a 5.000–10.000 RPM con fuerza constante, logrando biseles limpios en posavasos y un pulido brillante con pasta diamantada o compuesto azul en colgantes.",
+      "queryES": "dremel 4000 4250 multiherramienta eje flexible",
+      "queryUS": "dremel 4000 rotary tool kit"
+    },
+    {
+      "name": "Dremel 3000 Multiherramienta 130W",
+      "badge": "Opción Económica",
+      "bestFor": "Presupuestos ajustados para cortar rebabas, lijar cantos y trabajos puntuales",
+      "mixRatio": "5 velocidades escalonadas (10.000–33.000 RPM)",
+      "maxPour": "130 W estándar",
+      "cureTime": "Compatible con eje flexible 225",
+      "priceRange": "55–79 € / $54–$75",
+      "keySpecs": [
+        "Diseño ligero con punta EZ Twist para cambiar accesorios sin llave",
+        "Excelente disponibilidad de kits con 15 o 25 accesorios básicos",
+        "Motor fiable para uso doméstico y artesanal moderado"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la serie 4000 en su versión básica",
+        "Más ligera y manejable si no tienes el eje flexible montado"
+      ],
+      "cons": [
+        "Su velocidad mínima de 10.000 RPM resulta algo rápida para brocas de 1 mm o pulido delicado",
+        "Pierde par motor en la posición 1 si aprietas el disco de pulir contra la pieza"
+      ],
+      "analysis": "La Dremel 3000 es la puerta de entrada más popular en talleres artesanales. Cumple muy bien para rebajar goterones en el reverso de llaveros, alisar bordes de moldes con bandas de lija fina o abrir orificios con pasadas muy breves e intermitentes. Sin embargo, al arrancar en 10.000 RPM y carecer de compensación electrónica de par, obliga a trabajar con toques suaves ('punteo') para no fundir la resina ni embotar las fresas de carburo.",
+      "queryES": "dremel 3000 multiherramienta accesorios",
+      "queryUS": "dremel 3000 rotary tool"
+    },
+    {
+      "name": "Dremel Stylo+ (2050)",
+      "badge": "Especial Joyería Ligera",
+      "bestFor": "Bisutería miniatura, grabado en resina, taladrado de letras y acabado de precisión",
+      "mixRatio": "5.000–22.000 RPM en formato lápiz ultrafino",
+      "maxPour": "Motor compacto 9 W / 12V",
+      "cureTime": "Cable fino de 2 metros muy flexible",
+      "priceRange": "49–65 € / $49–$62",
+      "keySpecs": [
+        "Peso pluma (~105 gramos) que se agarra exactamente como un bolígrafo",
+        "Muy silenciosa y sin vibraciones bruscas en la muñeca",
+        "Portabrocas de apriete rápido compatible con brocas finas"
+      ],
+      "pros": [
+        "Control milimétrico para taladrar pendientes o grabar iniciales sin cansar los dedos",
+        "Arranca a 5.000 RPM suaves ideales para no astillar piezas finas"
+      ],
+      "cons": [
+        "No tiene fuerza para desbastar cantos gruesos de posavasos ni para discos grandes de pulido"
+      ],
+      "analysis": "Si tu taller se centra al 100 % en pendientes, anillos y llaveros pequeños, la Dremel Stylo+ resulta mucho más cómoda que sostener una Dremel 3000 o 4000. Eso sí, en cuanto quieras pulir una bandeja o rebajar el canto grueso de un bloque de resina, su motor compacto se quedará corto.",
+      "queryES": "dremel stylo plus 2050 manualidades",
+      "queryUS": "dremel stylo plus craft tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-las-rpm-en-resina-epoxi",
+      "heading": "Por qué las RPM mínimas deciden si pules o derrites la resina",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la madera o el metal, la resina epoxi es un polímero termoestable con baja conductividad térmica. Cuando aplicas un tambor de lija o un rodillo de fieltro a 20.000 RPM, el calor por fricción no se disipa hacia el interior de la pieza, sino que se concentra en la superficie hasta superar los 65–75 °C.",
+        "En ese punto, la resina se vuelve gomosa, se pega al abrasivo formando bolitas negras y deja una cicatriz mate muy difícil de sacar. Por eso la diferencia entre empezar a 5.000 RPM (Dremel 4000) o a 10.000 RPM (Dremel 3000) es crítica en piezas pequeñas de joyería."
+      ],
+      "bullets": [
+        "Taladrado de letras y colgantes: 5.000–8.000 RPM entrando y saliendo cada 2 segundos para evacuar viruta.",
+        "Lijado de rebabas: máximo 10.000 RPM con bandas de grano 240–400 sin apretar.",
+        "Pulido con fieltro y pasta: 8.000–12.000 RPM moviendo continuamente la pieza."
+      ],
+      "callout": {
+        "label": "Accesorio Imprescindible",
+        "text": "Añade siempre el portabrocas universal Dremel 4486 (~12 €). Te permite cambiar entre brocas de 0,8 mm, discos de fieltro y fresas en 5 segundos sin pelearte con las boquillas metálicas."
+      }
+    },
+    {
+      "id": "eje-flexible-y-discos-de-fieltro-para-pulir",
+      "heading": "Uso del eje flexible y discos de fieltro para recuperar el brillo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Dremel 3000 como la 4000 aceptan el eje flexible Dremel 225, un latiguillo que cuelga el motor en un soporte y deja en tu mano únicamente un lápiz ligero. En sesiones de pulido de 15 o 20 piezas seguidas, el eje flexible marca la diferencia entre trabajar con precisión o acabar con fatiga en el antebrazo.",
+        "Para pulir un canto que dejaste mate tras lijar al agua hasta grano 2000, carga un disco de fieltro suave con una cantidad mínima de pasta de pulir para plásticos/resina (o pulimento de faros) y pásalo a 8.000–10.000 RPM en movimientos circulares continuos sin detenerte en un punto."
+      ],
+      "bullets": [
+        "Usa un disco de fieltro distinto para cada grano de pasta de pulir.",
+        "Si ves líneas opacas tras pulir, significa que te saltaste un grano de lija previo (nunca pases de grano 400 directo a pulimento)."
+      ]
+    },
+    {
+      "id": "errores-comunes-con-dremel-en-resina",
+      "heading": "Errores comunes con Dremel que estropean piezas recién desmoldadas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es intentar usar la Dremel en una pieza que solo lleva 24 horas de curado. Aunque al tacto parezca dura, la resina epoxi tarda entre 5 y 7 días en alcanzar su dureza estructural definitiva (Shore D). Si lijas a máquina a las 24 horas, la fresa se emboza al instante con pasta blanda.",
+        "Otro fallo peligroso es prescindir de la mascarilla de partículas. El polvo generado por una herramienta rotativa a 10.000 RPM es polvo micrométrico de epoxi curado que queda suspendido en el aire durante horas; usa siempre mascarilla P2/P3 (N95/P100) y gafas de seguridad."
+      ],
+      "bullets": [
+        "Espera mínimo 48–72 horas antes de meter Dremel a una pieza de epoxi estándar.",
+        "Sujeta la pieza con mordaza acolchada o sobre tapete antideslizante, nunca en el aire entre los dedos cerca de una fresa."
+      ]
+    },
+    {
+      "id": "cual-elegir-dremel-3000-o-4000",
+      "heading": "Veredicto: cuándo elegir Dremel 3000 y cuándo dar el salto a la 4000",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Dremel 3000 si trabajas de forma ocasional, tu presupuesto es ajustado y la quieres principalmente para perforar algún llavero puntual o quitar rebabas gruesas antes de dar una capa final de doming.",
+        "Elige la Dremel 4000 (o 4250) si vendes joyería, dados de rol o piezas pequeñas y necesitas pulir cantos con discos de fieltro sin quemar la resina ni perder fuerza al bajar a 5.000 RPM. A medio plazo, el ahorro en piezas estropeadas compensa la diferencia de precio."
+      ],
+      "bullets": [
+        "Si el presupuesto da para el kit con eje flexible incluido, ahorras bastante frente a comprarlo suelto después."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué accesorios necesitas realmente para resina epoxi (y cuáles sobran)",
+    "paragraphs": [
+      "Los maletines de 100 accesorios suelen traer decenas de discos de corte para metal que no usarás jamás en resina. Para un taller epoxi, céntrate en conseguir: brocas HSS de 0,8 a 1,5 mm, bandas de lija fina (grano 240–320), discos de fieltro o algodón para pulir, el portabrocas rápido 4486 y, si vas a trabajar varias horas, el eje flexible 225."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Dremel para pulir una mesa río entera de madera y resina?",
+      "answer": "No. La Dremel es para cantos, esquinas estrechas, joyería y piezas pequeñas. Para superficies planas grandes como bandejas o mesas río necesitas una lijadora roto-orbital de 125 o 150 mm (como Makita BO5041 o Bosch GEX 125) y una pulidora rotativa/orbital con boina de espuma."
+    },
+    {
+      "question": "¿Puedo lijar en húmedo con una Dremel enchufada a la corriente?",
+      "answer": "No sumerjas ni salpiques directamente la herramienta eléctrica por riesgo de cortocircuito. Si necesitas refrigerar una pieza al taladrar o lijar, trabaja a bajas RPM con el eje flexible manteniendo la máquina seca lejos del agua, o aplica apenas unas gotas sobre la pieza."
+    },
+    {
+      "question": "¿Por qué se derrite la resina cuando intento pulirla con el disco de fieltro?",
+      "answer": "Porque estás usando demasiadas revoluciones (más de 12.000 RPM), apretando demasiado contra el fieltro o trabajando en seco sin pasta de pulir. Baja al mínimo de velocidad, aplica pasta de pulir y haz pasadas muy cortas."
+    }
+  ],
+  "relatedSlugs": [
+    "dewalt-dwe6423-lijadora-orbital-resina-analisis",
+    "makita-rt0702c-fresadora-mesas-rio-analisis",
+    "como-acabar-mesas-madera-resina-aceite-cera-barniz",
+    "mejores-lijadoras-roto-orbitales-resina-epoxi"
+  ]
+}

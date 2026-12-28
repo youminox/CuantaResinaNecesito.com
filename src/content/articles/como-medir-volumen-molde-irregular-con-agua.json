@@ -1,0 +1,197 @@
+{
+  "id": 150,
+  "slug": "como-medir-volumen-molde-irregular-con-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Método del Agua y Semillas para Medir Moldes Irregulares",
+  "metaDescription": "El truco exacto con agua (1 g = 1 ml) o arroz en moldes orgánicos y de madera para multiplicar por 1,12 y no desperdiciar ni un gramo.",
+  "primaryKeyword": "medir volumen molde irregular resina",
+  "secondaryKeywords": [
+    "medir volumen molde irregular resina guia",
+    "medir volumen molde irregular resina paso a paso",
+    "medir volumen molde irregular resina trucos",
+    "errores medir volumen molde irregular resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"medir volumen molde irregular resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Bonvoisin 5000g",
+    "Vasos Silicona Graduados"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Densidad epoxi ~1,12 g/cm³ (12% más pesada que el agua)",
+    "maxPourThickness": "Válido para cualquier molde 3D o río irregular",
+    "cureTime": "Secar completamente el molde tras medir con agua",
+    "recommendedFor": "Moldes orgánicos, calaveras, bandejas geoda y ríos de madera",
+    "safetyAlert": "El agua residual arruina la resina: secar el molde 100% antes de verter"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el volumen exacto de un molde irregular de silicona, llénalo de agua hasta el borde sobre una báscula tarada a cero: como 1 gramo de agua equivale a 1 ml (1 cm³), ese peso es el volumen neto. Multiplícalo por 1,12 (densidad media del epoxi) más un 8–10% de merma. En moldes de madera donde no puedes mojar el soporte, sustituye el agua por arroz o semillas.",
+  "comparisonTable": {
+    "caption": "Comparativa entre el método del agua y el método de semillas/arroz para medir moldes",
+    "headers": [
+      "Método",
+      "Tipo de molde ideal",
+      "Conversión a gramos de resina",
+      "Precisión",
+      "Precaución crítica"
+    ],
+    "rows": [
+      [
+        "Agua directa en báscula",
+        "Silicona, plástico, metal, vidrio",
+        "Gramos agua x 1,12 (+10% merma)",
+        "99% exacta",
+        "Secar 100% el molde antes de verter resina"
+      ],
+      [
+        "Arroz o sémola fina",
+        "Encofrados de madera (mesas río), MDF",
+        "Pasar arroz a vaso graduado (ml x 1,12)",
+        "93% – 96% (huecos entre granos)",
+        "Sacudir suave para asentar el grano; limpiar polvillo"
+      ],
+      [
+        "Agua dentro de bolsa fina",
+        "Piezas de madera sellada con bordes irregulares",
+        "Gramos agua x 1,12 (+10% merma)",
+        "97% exacta",
+        "Asegurar que la bolsa adapte las esquinas sin aire"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bonvoisin Báscula Digital de Laboratorio 5000g x 0.1g",
+      "badge": "Medición Exacta",
+      "bestFor": "Pesar el agua dentro de moldes de silicona y dosificar luego la mezcla A+B",
+      "mixRatio": "Resolución 0,1 g hasta 5 kg",
+      "maxPour": "Soporta moldes medianos y grandes",
+      "cureTime": "Lectura instantánea",
+      "priceRange": "35–48 € / $38–$52",
+      "keySpecs": [
+        "Precisión de décima de gramo para moldes pequeños y grandes",
+        "Función tara para descontar el peso propio del molde",
+        "Plato amplio de acero inoxidable"
+      ],
+      "pros": [
+        "Convierte cualquier báscula en medidor volumétrico instantáneo usando agua (1 g = 1 ml)",
+        "Sirve tanto para el cálculo previo como para pesar resina y endurecedor"
+      ],
+      "cons": [
+        "Necesita superficie totalmente nivelada para no variar décimas"
+      ],
+      "analysis": "Con una báscula estable como la Bonvoisin de 5000 g no necesitas hacer geometría compleja ni estimar a ojo cuánto cabe en un molde de geoda o una figura 3D. Apoyas el molde vacío, pulsas tara, llenas de agua hasta el nivel deseado y multiplicas la cifra en pantalla por 1,12 para saber los gramos exactos de resina.",
+      "queryES": "bonvoisin bascula precision 5000g 0.1g",
+      "queryUS": "bonvoisin digital scale 5000g 0.1g"
+    },
+    {
+      "name": "Vasos de Silicona Graduados Reutilizables (Medición Volumétrica)",
+      "badge": "Apoyo para Arroz",
+      "bestFor": "Medir los mililitros que ocupó el arroz o las semillas al vaciar un encofrado de madera",
+      "mixRatio": "Escalas en ml y fl oz",
+      "maxPour": "Hasta 500 ml / 1000 ml",
+      "cureTime": "Reutilizables",
+      "priceRange": "12–18 € / $13–$20",
+      "keySpecs": [
+        "Lectura directa de volumen en mililitros para semillas o arroz",
+        "Silicona flexible fácil de vaciar y limpiar",
+        "Boquilla estrecha para verter en moldes complejos"
+      ],
+      "pros": [
+        "Permite medir el volumen de arroz sin usar su peso (ya que el arroz pesa menos que el agua)",
+        "Útil después para mezclar la resina calculada"
+      ],
+      "cons": [
+        "En moldes de más de 2 litros conviene usar jarras medidoras de 2 L o 5 L"
+      ],
+      "analysis": "Cuando mides un río de madera usando arroz o semillas de mijo, no puedes multiplicar su peso por 1,12 porque el arroz es mucho menos denso que el agua. Ahí es donde entra un vaso graduado limpio: vuelcas el arroz del encofrado en el vaso para leer los mililitros reales que ocupaba y multiplicas esos mililitros por 1,12.",
+      "queryES": "vasos silicona graduados resina epoxi",
+      "queryUS": "silicone measuring cups epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-agua-en-moldes-silicona",
+      "heading": "El método del agua paso a paso (1 gramo = 1 mililitro)",
+      "level": 2,
+      "paragraphs": [
+        "Los moldes de bordes orgánicos tipo geoda, bandejas onduladas, pirámides o esculturas 3D son imposibles de calcular con la fórmula clásica de largo x ancho x alto. El método del agua aprovecha que la densidad del agua dulce a temperatura ambiente es prácticamente 1,00 g/ml.",
+        "Coloca el molde de silicona limpio sobre una superficie rígida (como una bandeja plana si es muy blando para que no se deforme al llenarse), ponlo encima de tu báscula y pulsa TARA para dejarla a 0,0 g. Llénalo despacio con agua del grifo hasta la altura exacta a la que quieres que llegue la resina."
+      ],
+      "bullets": [
+        "Anota los gramos que marca la báscula: si marca 240 g, tu molde tiene exactamente 240 ml (cm³) de capacidad.",
+        "Multiplica por 1,12 (densidad media de la resina epoxi mezclada): 240 x 1,12 = 268,8 g netos de resina.",
+        "Añade un 10% de merma para compensar lo que queda pegado al vaso: 268,8 x 1,10 = 295,7 g totales a preparar."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica",
+        "text": "La humedad es enemiga mortal de la resina epoxi: provoca velos blancos lechosos y microburbujas. Tras vaciar el agua, seca el molde con papel sin pelusa y déjalo airear al menos 2 horas antes de verter resina."
+      }
+    },
+    {
+      "id": "metodo-arroz-y-semillas-en-madera",
+      "heading": "Método del arroz o semillas para encofrados de madera y mesas río",
+      "level": 2,
+      "paragraphs": [
+        "Si estás construyendo una mesa río con cantos vivos irregulares de nogal u olivo dentro de un cajón de melamina, nunca metas agua dentro porque hincharías la madera y arruinarías las juntas antes de la colada. En esos casos, sustituye el agua por arroz seco, lentejas o semillas pequeñas (como mijo o alpiste).",
+        "Rellena el hueco del río con el arroz hasta el nivel previsto, alísalo con una regla y luego recógelo con un recogedor limpio o aspirador de mano con bolsa limpia para volcarlo en jarras graduadas en litros/mililitros. ¡Ojo! Aquí debes leer el volumen en mililitros, nunca el peso del arroz en la báscula."
+      ]
+    },
+    {
+      "id": "por-que-multiplicar-por-1-12",
+      "heading": "Por qué se multiplica por 1,12 y no por 1,00",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes cometen el error de pensar que si un molde carga 300 ml de agua, necesita 300 g de resina. Aunque el volumen sea idéntico, la resina epoxi es aproximadamente un 12% más densa que el agua (entre 1,10 y 1,15 g/cm³ según la marca).",
+        "Si preparas solo 300 g de resina para un molde de 300 ml, te quedarás corto unos 36 gramos y la pieza saldrá con el borde hundido o sin llenar del todo. Multiplicar siempre el volumen en ml por 1,12 te da el peso real exacto."
+      ]
+    },
+    {
+      "id": "ajuste-cuando-hay-inclusiones",
+      "heading": "Cómo descontar flores secas, piedras o madera sumergida",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a encapsular objetos sólidos pesados dentro del molde (como piedras de río, piñas de pino grandes, conchas o trozos de madera), esos objetos desplazarán su propio volumen de resina. Si mides el molde vacío, terminarás preparando resina de más.",
+        "Cuando vayas a usar el método del agua con un molde de silicona, puedes introducir previamente una réplica del objeto o descontar a ojo entre un 10% y un 25% si el relleno sólido ocupa bastante espacio, teniendo siempre a mano un par de moldes pequeños de llavero para aprovechar el excedente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas sencillas para no fallar nunca con el cálculo de moldes",
+    "paragraphs": [
+      "Tener una báscula de 0,1 g de resolución con capacidad de hasta 5 kg y un juego de vasos graduados de silicona elimina por completo las conjeturas al estrenar moldes nuevos. En apenas dos minutos obtienes el volumen real de cualquier pieza orgánica.",
+      "Apunta con rotulador permanente en el reverso exterior de cada molde de silicona su volumen neto en mililitros y los gramos totales de resina que necesita; así no tendrás que repetir la medición con agua cada vez que vuelvas a usarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar arena fina en lugar de arroz para medir un molde de madera?",
+      "answer": "La arena es muy precisa porque casi no deja huecos entre granos, pero es mucho más difícil de limpiar después de los poros y grietas de la corteza de la madera. El arroz, las lentejas o el alpiste limpio se aspiran o recogen en segundos sin dejar polvo mineral."
+    },
+    {
+      "question": "¿Cuánto margen de error tiene el método del arroz respecto al volumen real?",
+      "answer": "Entre los granos de arroz siempre queda un pequeño porcentaje de aire (alrededor del 5% al 8%), por lo que el volumen leído en la jarra suele ser ligeramente superior al volumen líquido exacto. Eso juega a tu favor, ya que prácticamente equivale a incluir la merma del vaso."
+    },
+    {
+      "question": "¿Qué pasa si quedan dos gotitas de agua en el fondo del molde de silicona antes de verter?",
+      "answer": "Incluso unas pocas gotas de agua pueden reaccionar con el endurecedor de amina formando manchas blanquecinas opacas, puntos blandos o cráteres en la cara vista. Usa papel absorbente y dale un toque breve con aire tibio de secador para asegurarte de que está 100% seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-precision-resina-epoxi",
+    "resiners-mezclador-electrico-doble-resina-analisis",
+    "basculas-precision-0-01g-joyeria-resina",
+    "mejores-mezcladores-electricos-resina-sin-burbujas"
+  ]
+}

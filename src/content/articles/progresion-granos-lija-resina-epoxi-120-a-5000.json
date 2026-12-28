@@ -1,0 +1,217 @@
+{
+  "id": 44,
+  "slug": "progresion-granos-lija-resina-epoxi-120-a-5000",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijado-pulido-carpinteria-epoxi",
+  "title": "Progresión Exacta de Granos de Lija para Resina (120–5000)",
+  "metaDescription": "Por qué saltarse un grano deja arañazos profundos imposibles de pulir y cuándo pasar de lijado en seco a lijado al agua.",
+  "primaryKeyword": "granos de lija para resina epoxi",
+  "secondaryKeywords": [
+    "granos de lija para resina epoxi guia",
+    "granos de lija para resina epoxi paso a paso",
+    "granos de lija para resina epoxi trucos",
+    "errores granos de lija para resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"granos de lija para resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Mirka Abranet",
+    "3M Trizact Hookit"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Secuencia estándar: 120 → 180 → 240 → 320 → 400 → 600 → 800 → 1000 → 1500 → 2000 → 3000/5000",
+    "maxPourThickness": "Regla del 50%: no dupliques el número de grano de golpe",
+    "cureTime": "Lijado en seco hasta 320 / Al agua desde 400",
+    "recommendedFor": "Carpintería epoxi, joyería, bloques de torneo y encimeras",
+    "safetyAlert": "Limpia el lodo entre granos para evitar contaminación cruzada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La progresión exacta de granos para llevar resina epoxi a acabado espejo es 120, 180, 240 y 320 en seco, seguidos de 400, 600, 800, 1000, 1500, 2000, 3000 y opcionalmente 5000 al agua. La regla técnica consiste en no aumentar el número de grano más de un 50% en cada salto; saltarse pasos deja surcos profundos que el pulimento nunca podrá borrar.",
+  "comparisonTable": {
+    "caption": "Guía rápida de cada grano de lija en resina epoxi: función, método y cuándo avanzar",
+    "headers": [
+      "Grano (FEPA P)",
+      "Método",
+      "Función principal",
+      "¿Se puede saltar?"
+    ],
+    "rows": [
+      [
+        "P120 – P150",
+        "Seco + aspiración",
+        "Quitar escalones de fresadora o goterones gruesos",
+        "Sí, si la pieza ya está plana"
+      ],
+      [
+        "P180 – P240",
+        "Seco + aspiración",
+        "Igualar resina y madera, borrar marcas del 120",
+        "No (base de planitud)"
+      ],
+      [
+        "P320",
+        "Seco (lento) o húmedo",
+        "Preparar para flood coat o paso al agua",
+        "No"
+      ],
+      [
+        "P400 – P600 – P800",
+        "Al agua con jabón",
+        "Cerrar el poro abrasivo sin emplastar",
+        "No (crítico para transparencia)"
+      ],
+      [
+        "P1000 – P1500 – P2000",
+        "Al agua",
+        "Eliminar niebla de rayado fino",
+        "No"
+      ],
+      [
+        "P3000 – P5000",
+        "Al agua (ej. 3M Trizact)",
+        "Dejar brillo satinado listo para pulir en minutos",
+        "5000 opcional con pulidora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mirka Abranet",
+      "badge": "Mejor Lija de Malla en Seco (80–400)",
+      "bestFor": "Desbaste y nivelado en seco de mesas río y piezas planas sin atascos",
+      "mixRatio": "Malla abrasiva de óxido de aluminio",
+      "maxPour": "Discos 125 mm o 150 mm velcro",
+      "cureTime": "Dura 3–4× más que discos de papel",
+      "priceRange": "22–35 € / $24–$38 (caja 50 uds)",
+      "keySpecs": [
+        "Estructura de red abierta que evacua el polvo de epoxi por toda la superficie",
+        "Evita la acumulación de bolitas de resina fundida",
+        "Compatible con cualquier lijadora roto-orbital de 125/150 mm"
+      ],
+      "pros": [
+        "No se emplasta casi nada frente a las lijas de papel convencionales",
+        "Reduce drásticamente los arañazos en espiral por partículas atrapadas",
+        "Aspiración casi total del polvo blanco en taller"
+      ],
+      "cons": [
+        "Requiere un protector de plato (pad saver) para no desgastar el velcro de la máquina",
+        "No está diseñada para inmersión continua al agua en granos altos"
+      ],
+      "analysis": "El mayor enemigo del lijado en seco de epoxi es el emplastado: el polvo fino se calienta y se pega al disco formando grumos duros que rayan la pieza. La malla Mirka Abranet deja pasar todo ese polvo a través de miles de microagujeros hacia el aspirador, manteniendo el grano limpio y cortando plano desde P120 hasta P320.",
+      "queryES": "mirka abranet 125mm surtido",
+      "queryUS": "mirka abranet 5 inch sanding discs"
+    },
+    {
+      "name": "3M Trizact Hookit",
+      "badge": "Acabado Uniforme 1500–5000",
+      "bestFor": "Pasos finales al agua para ahorrar la mitad de tiempo de pulido",
+      "mixRatio": "Estructura piramidal micro-replicada",
+      "maxPour": "Granos P1500, P3000 y P5000",
+      "cureTime": "Uso húmedo suave a bajas RPM",
+      "priceRange": "18–32 € / $20–$35 (pack discos)",
+      "keySpecs": [
+        "Soporte de espuma que se adapta a ligeras curvaturas",
+        "Abrasivo uniforme que no deja rayas aisladas profundas",
+        "Deja la superficie casi brillante antes de tocar el pulimento"
+      ],
+      "pros": [
+        "El salto con Trizact P3000 y P5000 acorta muchísimo el pulido mecánico",
+        "Dura varias piezas si se enjuaga bajo el grifo tras cada pasada",
+        "Evita quemar bordes gracias a su base acolchada"
+      ],
+      "cons": [
+        "Precio por disco más alto que los papeles chinos genéricos",
+        "Solo rentable para los últimos granos finos (no para desbaste)"
+      ],
+      "analysis": "Las hojas baratas de grano 3000 suelen traer granos sueltos mal calibrados que dejan una raya gruesa en medio de un mar fino. Los discos 3M Trizact Hookit de espuma con estructura piramidal aseguran un patrón de rayado completamente homogéneo en P3000 y P5000, permitiendo que el pulimento deje un espejo perfecto en la primera pasada.",
+      "queryES": "3m trizact 3000 5000 discos 125mm",
+      "queryUS": "3m trizact 3000 5000 sanding discs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-saltar-granos",
+      "heading": "Por qué saltarse un grano arruina el brillo final",
+      "level": 2,
+      "paragraphs": [
+        "Cada grano de lija no 'borra' mágicamente la superficie: lo que hace es reemplazar las rayas profundas del grano anterior por un patrón de rayas más finas y juntas. Si pasas directamente de grano 240 a grano 800 pensando que ahorrarás tiempo, el grano 800 apenas pulirá las crestas superiores de los surcos del 240, dejando el fondo del arañazo intacto.",
+        "Cuando llegues al pulimento brillante, esos surcos olvidados del 240 destacarán como cicatrices blancas bajo cualquier foco de luz, obligándote a volver atrás hasta el principio."
+      ]
+    },
+    {
+      "id": "cuando-empezar-en-120-o-220",
+      "heading": "Con qué grano empezar según el estado de tu pieza",
+      "level": 2,
+      "paragraphs": [
+        "No todas las piezas deben empezar en grano 120. Utilizar un abrasivo demasiado grueso en una pieza que salió casi perfecta del molde solo añade trabajo extra para borrar las rayas que tú mismo acabas de crear.",
+        "Evalúa la superficie antes de elegir el primer disco:"
+      ],
+      "bullets": [
+        "Grano 80–120: solo si hay escalones de fresadora CNC, desniveles > 1 mm o chorretones curados.",
+        "Grano 180–220: punto de partida habitual tras un planado limpio o en cantos con rebaba ligera.",
+        "Grano 320–400: si solo quieres quitar una mota de polvo superficial o preparar para capa de sellado."
+      ]
+    },
+    {
+      "id": "transicion-seco-a-agua",
+      "heading": "El punto exacto de transición del lijado en seco al lijado al agua",
+      "level": 2,
+      "paragraphs": [
+        "El límite práctico del lijado en seco sobre epoxi está alrededor del grano 320. A partir del 400, los huecos entre partículas abrasivas son tan pequeños que el polvo seco los tapona en pocos segundos y el calor de fricción empieza a ablandar la superficie.",
+        "Al pasar a P400 al agua, la película líquida arrastra las partículas cortadas, refrigera la resina y permite que el carburo de silicio corte limpio hasta P5000."
+      ],
+      "callout": {
+        "label": "Truco de Verificación",
+        "text": "Seca por completo la pieza con un paño de microfibra y mírala a contraluz tras cada grano. Mientras veas un brillo distinto en el fondo de alguna raya vieja, no subas de grano todavía."
+      }
+    },
+    {
+      "id": "diferencia-fepa-p-y-micromesh",
+      "heading": "Equivalencia entre escala FEPA (P120–P5000) y paños Micromesh",
+      "level": 2,
+      "paragraphs": [
+        "En joyería y torneado de resina es muy común encontrar kits de almohadillas Micromesh numeradas del 1500 al 12000. Es importante saber que esa escala NO equivale a la norma europea FEPA (P) de los discos convencionales.",
+        "Un paño Micromesh 12000 equivale aproximadamente a un grano P3000–P4000 en escala FEPA, y un Micromesh 1500 corresponde a un P400–P600 normal. Conocer esta equivalencia evita confusiones al combinar hojas de ferretería con almohadillas de bisutería."
+      ]
+    },
+    {
+      "id": "preparar-pieza-antes-de-pulir",
+      "heading": "Cómo saber que ya puedes pasar del grano 3000/5000 al pulimento",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar el grano 3000 o 5000 al agua y secar la pieza, la resina debe mostrar un aspecto satinado uniforme, completamente homogéneo desde cualquier ángulo, donde ya empiezas a intuir reflejos difusos de las lámparas del techo.",
+        "Si ves puntos brillantes aislados rodeados de zonas mates, significa que no lijaste plano en las fases medias y quedaron pequeños valles sin tocar. Repasa con P1500 y P3000 antes de sacar la pulidora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio llegar hasta grano 5000 antes de pulir resina epoxi?",
+      "answer": "Si usas una pulidora mecánica con compuesto de corte profesional como 3M Fast Cut Plus y boina de lana o espuma firme, puedes empezar a pulir perfectamente tras un lijado uniforme con grano P2000 o P3000. Llegar a 5000 es muy útil si vas a pulir a mano."
+    },
+    {
+      "question": "¿Puedo lijar al agua si la resina está combinada con madera?",
+      "answer": "Con precaución: el agua hincha la fibra de la madera sin sellar y puede levantar el repelo. En mesas río mixtas, sella antes la madera o trabaja con lijado húmedo mínimo usando un pulverizador ligero solo sobre la zona del epoxi y secando de inmediato."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo cambiar el disco de lija?",
+      "answer": "En cuanto notes que el disco patina sin sacar polvo blanco (en seco) o lodo lechoso (al agua). Un disco gastado genera calor y bruñe la resina sin nivelarla; es mucho más barato cambiar de disco a tiempo que reparar marcas térmicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-roto-orbitales-resina-epoxi",
+    "compuesto-pulido-3m-perfect-it-resina-analisis",
+    "mejores-discos-lija-agua-pulir-resina-epoxi",
+    "mejores-pulimentos-pastas-brillo-espejo-resina"
+  ]
+}

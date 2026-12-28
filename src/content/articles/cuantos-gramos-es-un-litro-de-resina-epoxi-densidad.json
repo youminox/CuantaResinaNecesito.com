@@ -1,0 +1,231 @@
+{
+  "id": 56,
+  "slug": "cuantos-gramos-es-un-litro-de-resina-epoxi-densidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cuántos Gramos Es un Litro de Resina Epoxi (Densidad Real)",
+  "metaDescription": "Por qué 1 litro de resina epoxi NO pesa 1.000 gramos sino entre 1.080 g y 1.150 g: densidad de componente A, endurecedor B y tabla de conversión.",
+  "primaryKeyword": "cuantos gramos es un litro de resina epoxi",
+  "secondaryKeywords": [
+    "cuantos gramos es un litro de resina epoxi guia",
+    "cuantos gramos es un litro de resina epoxi paso a paso",
+    "cuantos gramos es un litro de resina epoxi trucos",
+    "errores cuantos gramos es un litro de resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuantos gramos es un litro de resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Epodex PRO"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Densidad media mezcla A+B: 1,10 a 1,14 g/cm³ (1 litro ≈ 1.120 g)",
+    "maxPourThickness": "Densidad Parte A (~1,15 g/ml) > Parte B (~0,98–1,03 g/ml)",
+    "cureTime": "Conversión exacta: gramos = mililitros × 1,12",
+    "recommendedFor": "Cálculo de compras, moldes medidos con agua y ajuste de báscula",
+    "safetyAlert": "Nunca confundas 100 ml con 100 g al mezclar resinas especificadas en peso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1489,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un litro (1.000 ml) de resina epoxi mezclada pesa entre 1.080 y 1.150 gramos, siendo 1.120 gramos (densidad 1,12 g/cm³) el valor estándar para resinas transparentes sin cargas minerales. No pesa 1.000 gramos como el agua porque la resina base (componente A) es más densa (~1,15 g/ml) mientras que el endurecedor (componente B) ronda los 0,98–1,03 g/ml.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de conversión de mililitros/litros a gramos de resina epoxi (densidad media 1,12)",
+    "headers": [
+      "Volumen del molde (ml o cm³)",
+      "Peso equivalente en agua",
+      "Peso real en resina epoxi (× 1,12)",
+      "Recomendación con +8 % de merma"
+    ],
+    "rows": [
+      [
+        "100 ml (1/10 de litro)",
+        "100 g",
+        "112 g",
+        "121 g"
+      ],
+      [
+        "250 ml (1/4 de litro)",
+        "250 g",
+        "280 g",
+        "302 g"
+      ],
+      [
+        "500 ml (1/2 litro)",
+        "500 g",
+        "560 g",
+        "605 g"
+      ],
+      [
+        "1.000 ml (1 litro)",
+        "1.000 g",
+        "1.120 g",
+        "1.210 g"
+      ],
+      [
+        "5.000 ml (5 litros)",
+        "5.000 g",
+        "5.600 g",
+        "6.048 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Referencia en Peso Exacto",
+      "bestFor": "Proyectos donde necesitas calcular al gramo por densidad real (1,12 g/cm³)",
+      "mixRatio": "100:60 en peso (o 100:50 en iCrystal) siempre con báscula",
+      "maxPour": "1 a 2 cm por capa según versión",
+      "cureTime": "24–36 horas a 22 °C",
+      "priceRange": "24–35 € / $26–$38",
+      "keySpecs": [
+        "Densidad combinada calibrada en ~1,12 g/cm³",
+        "Ficha técnica clara con dosificación gravimétrica en gramos",
+        "Envases etiquetados por peso neto real (kg) y no solo por volumen"
+      ],
+      "pros": [
+        "Elimina confusiones entre botes de distinto tamaño físico (el B es más ligero)",
+        "Permite escalar lotes pequeños o grandes con total repetibilidad"
+      ],
+      "cons": [
+        "Obliga a usar báscula digital (no sirve medir en vasitos graduados por ml)",
+        "Sensible a errores de lectura si no taras el vaso entre A y B"
+      ],
+      "analysis": "Resin Pro comercializa sus kits especificando exactamente el peso en gramos y la proporción gravimétrica (por ejemplo, 100:50 o 100:60). Esto es clave cuando ves que la garrafa del componente A y la del componente B tienen distinto nivel o volumen aparente: como la resina A tiene mayor densidad (~1,15 g/cm³) que el endurecedor B (~1,00 g/cm³), 1 kg de A ocupa menos espacio físico que 1 kg de B. Calcular por peso real evita errores de estequiometría.",
+      "queryES": "Resin Pro resina epoxi transparente 1 kg",
+      "queryUS": "Resin Pro transparent epoxy resin"
+    },
+    {
+      "name": "Epodex PRO",
+      "badge": "Colada Profunda y Mesas",
+      "bestFor": "Calcular grandes volúmenes en litros para mesas río y bloques gruesos",
+      "mixRatio": "100:45 en peso (baja densidad combinada ~1,10 g/cm³)",
+      "maxPour": "Hasta 5 cm en una sola colada (PRO)",
+      "cureTime": "48–72 horas de curado lento",
+      "priceRange": "28–45 € / $30–$48",
+      "keySpecs": [
+        "Calculadora oficial y densidad estable para grandes volúmenes",
+        "Baja viscosidad que facilita el cálculo exacto en garrafas de 1,45 kg a 14,5 kg",
+        "Mínima contracción al pasar de líquido a sólido"
+      ],
+      "pros": [
+        "Ahorra dinero al comprar el peso exacto necesario para mesas río grandes",
+        "Proporción 100:45 en peso muy tolerante y con baja exotermia"
+      ],
+      "cons": [
+        "Al tener ratio 100:45 en peso, medir en mililitros arruinaría la mezcla",
+        "Tarda más en curar que resinas rápidas de recubrimiento"
+      ],
+      "analysis": "Cuando vas a llenar una mesa río de 15 litros de volumen, confundir litros con kilos supone quedarse corto en casi 2 kilos de material a mitad de colada. Epodex PRO especifica sus kits en kilogramos totales (por ejemplo, 1,45 kg o 7,25 kg) y su densidad de mezcla se sitúa en torno a 1,10–1,12 g/cm³. Saber que cada litro de hueco exige ~1,12 kg de mezcla te permite comprar el formato justo sin quedarte corto ni desperdiciar medio bidón.",
+      "queryES": "Epodex PRO resina epoxi transparente",
+      "queryUS": "Epodex PRO deep pour epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-pesa-igual-que-el-agua",
+      "heading": "1. Por qué un litro de resina pesa más de un kilo",
+      "level": 2,
+      "paragraphs": [
+        "Estamos acostumbrados a la equivalencia del agua pura: 1 litro = 1.000 mililitros = 1.000 gramos (densidad 1,00 g/cm³). Sin embargo, la resina epoxi es un polímero líquido derivado del bisfenol A/F con una estructura molecular más compacta y pesada que el agua.",
+        "La resina base (Parte A) suele tener una densidad de entre 1,13 y 1,18 g/cm³, mientras que el endurecedor de aminas (Parte B) es más ligero, oscilando entre 0,96 y 1,04 g/cm³. Al mezclarlos, la densidad resultante de la colada transparente se sitúa casi siempre entre 1,08 y 1,15 g/cm³ (media estándar: 1,12 g/cm³)."
+      ],
+      "bullets": [
+        "1 litro de resina epoxi mezclada = ~1.120 gramos (1,12 kg).",
+        "1 kilogramo de resina epoxi mezclada = ~893 mililitros (0,89 litros)."
+      ]
+    },
+    {
+      "id": "diferencia-densidad-componente-a-y-b",
+      "heading": "2. Por qué el bote A y el bote B tienen distinto nivel siendo ambos de 1 kg",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios escriben preocupados al fabricante pensando que falta líquido en la botella del componente A cuando compran un kit 1:1 en peso. Si ambas botellas pesan exactamente 500 gramos, la botella A (densidad ~1,15) ocupará unos 435 ml, mientras que la botella B (densidad ~0,98) ocupará unos 510 ml.",
+        "Visualmente parece que hay menos A que B, pero en báscula pesan exactamente lo mismo. Por eso nunca debes juzgar la cantidad de un kit por el nivel de llenado del envase."
+      ],
+      "bullets": [
+        "Si un fabricante vende un kit '1 Litro 1:1 en volumen', la botella A pesará ~575 g y la B ~490 g (total ~1.065 g).",
+        "Si vende '1 kg 1:1 en peso', ambas pesan 500 g exactos pero ocupan distinto volumen."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si llenas un molde de silicona con agua para medir su capacidad en una jarra medidora (en ml) o pesando el agua (1 g agua = 1 ml), recuerda multiplicar ese número por 1,12 para saber los gramos reales de resina que necesitas."
+      }
+    },
+    {
+      "id": "como-afectan-cargas-y-pigmentos-al-peso",
+      "heading": "3. Cómo cambia la densidad si añades pigmentos o cargas minerales",
+      "level": 2,
+      "paragraphs": [
+        "La densidad de 1,12 g/cm³ aplica a resinas epoxi transparentes puras o teñidas ligeramente con tintas al alcohol o micas (que apenas suponen un 1–3 % en peso). Sin embargo, si haces suelos de porcelanato líquido o morteros epoxi con arena de cuarzo, carbonato cálcico o polvo metálico de bronce, la densidad sube drásticamente a 1,40–1,90 g/cm³.",
+        "En ese caso, un litro de mezcla pesará entre 1.400 y 1.900 gramos. Si vas a rellenar un molde con muchas piedras o cuarzo, primero coloca las piedras y mide el volumen libre restante con agua (o calcula el porcentaje ocupado) para no preparar el doble de resina."
+      ],
+      "bullets": [
+        "Resina transparente o con tintas líquidas: multiplica los ml por 1,12.",
+        "Resina con alta carga mineral o purpurina muy densa: descuenta el volumen de los sólidos antes de mezclar."
+      ]
+    },
+    {
+      "id": "error-medir-volumen-con-receta-en-peso",
+      "heading": "4. El peligro de confundir gramos con mililitros al hacer la mezcla",
+      "level": 2,
+      "paragraphs": [
+        "Si tu resina indica 'Proporción 100:50 en peso', significa 100 gramos de A por cada 50 gramos de B. Si en su lugar usas un vaso graduado y echas 100 ml de A y 50 ml de B, en realidad estarás echando ~115 g de A y ~50 g de B (una proporción real de 100:43 en peso).",
+        "Ese desajuste de casi un 15 % de endurecedor es suficiente para dejar la pieza blanda, pegajosa o propensa a doblarse con el calor."
+      ],
+      "bullets": [
+        "Lee siempre la etiqueta: 'by weight / en peso' exige báscula en gramos.",
+        "'By volume / en volumen' exige vasos medidores en mililitros (o conocer la densidad exacta de A y B para convertirlo a peso)."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-compra-por-litros",
+      "heading": "5. Ejemplo práctico: cuánto comprar para no quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que quieres rellenar una mesa río cuyo hueco mide 100 cm × 15 cm × 3 cm. El volumen es 4.500 cm³ (4,5 litros). Multiplicando 4.500 × 1,12 = 5.040 gramos de resina necesarios. Añadiendo un 8 % de merma por lo que queda en vasos y espátulas, necesitas 5.443 gramos (unos 5,5 kg).",
+        "Si hubieras comprado un kit de 4,5 kg pensando que 4,5 litros equivalen a 4,5 kilos, te habrías quedado corto en casi 1 kilogramo entero a mitad del vertido."
+      ],
+      "bullets": [
+        "Redondea siempre tus compras al alza (+10 %).",
+        "Usa nuestra calculadora web de volumen antes de abrir los botes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo leer las etiquetas al comprar kits de resina",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, comprueba si el fabricante vende el kit por peso neto (kg/g) o por volumen (litros/oz líquidas). Marcas técnicas como Epodex PRO y Resin Pro indican el peso total en kilos y la proporción exacta en peso para que no haya margen de error.",
+      "Si compras en Amazon un kit estadounidense etiquetado en galones o 'fl oz' (onzas líquidas, medida de volumen), multiplica los litros totales por 1,12 para saber los kilos reales que estás comprando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos mililitros son 100 gramos de resina epoxi?",
+      "answer": "Dividiendo 100 gramos entre la densidad media (1,12 g/ml), 100 gramos de resina epoxi mezclada equivalen aproximadamente a 89 mililitros. Si es solo el componente A (más denso), 100 g son unos 86–87 ml; si es solo endurecedor B, 100 g son unos 98–102 ml."
+    },
+    {
+      "question": "¿La resina epoxi pesa más o menos después de curar?",
+      "answer": "En una resina epoxi 100 % sólidos (sin disolventes), la masa se conserva prácticamente intacta tras el curado (el volumen puede contraerse un 0,3–0,5 %, aumentando ligeramente la densidad sólida a ~1,15 g/cm³, pero el peso en gramos de la pieza es el mismo que echaste)."
+    },
+    {
+      "question": "¿Puedo medir con agua el volumen de un molde irregular y pasarlo a gramos?",
+      "answer": "Sí, es el método más exacto para moldes orgánicos o figuras 3D. Pesa el molde vacío, llénalo de agua y vuelve a pesar: los gramos de agua equivalen exactamente a los mililitros (cm³) del molde. Multiplica esa cifra por 1,12 y suma un 8 % extra para obtener los gramos exactos de resina."
+    }
+  ],
+  "relatedSlugs": [
+    "epodex-pro-plus-resina-epoxi-analisis",
+    "artresin-resina-epoxi-no-toxica-analisis",
+    "resin-pro-icrystal-analisis",
+    "como-calcular-cuanta-resina-epoxi-necesito-molde"
+  ]
+}

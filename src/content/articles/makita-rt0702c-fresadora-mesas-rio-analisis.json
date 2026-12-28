@@ -1,0 +1,226 @@
+{
+  "id": 115,
+  "slug": "makita-rt0702c-fresadora-mesas-rio-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lijado-pulido-herramientas-mesas-rio",
+  "title": "Makita RT0702C Fresadora para Aplanar Mesas Río",
+  "metaDescription": "Análisis de la fresadora Makita RT0702C (710 W) para aplanar mesas río de madera y resina epoxi con trineo: pinza 6/8 mm, par, límites y rivales.",
+  "primaryKeyword": "makita rt0702c fresadora mesas rio",
+  "secondaryKeywords": [
+    "makita rt0702c fresadora mesas rio amazon",
+    "makita rt0702c fresadora mesas rio opiniones",
+    "Makita RT0702C ficha tecnica",
+    "precio makita rt0702c fresadora mesas rio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a analizar y comprar Makita RT0702C en Amazon ES y US frente a sus rivales directos.",
+  "amazonBrandsModels": [
+    "Makita RT0702C",
+    "Bosch POF 1400 ACE",
+    "Fresa Aplanado Carburo"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Potencia 710 W / Velocidad variable 10.000–34.000 rpm",
+    "maxPourThickness": "Pasadas recomendadas en epoxi: 1 a 2 mm por pasada",
+    "cureTime": "Fresar solo con resina 100 % curada (mínimo 7 días en colada profunda)",
+    "recommendedFor": "Aplanado con trineo (router sled), cantos redondeados y mesas pequeñas/medianas",
+    "safetyAlert": "Usar gafas herméticas, protección auditiva y mascarilla P3/FFP3 contra polvo de epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Makita RT0702C (710 W, pinzas de 6 mm y 8 mm) es una fresadora compacta excelente para perfilar cantos, rebajar bisagras y aplanar tablas de servir o mesas río pequeñas/medianas con un trineo realizando pasadas suaves de 1–1,5 mm. Si vas a aplanar tableros gigantes de comedor (> 150 cm) con fresas anchas de 50 mm, necesitarás una fresadora de 1.400 W+ como la Bosch POF 1400 ACE.",
+  "comparisonTable": {
+    "caption": "Makita RT0702C frente a fresadora de superficie pesada y fresa de aplanado",
+    "headers": [
+      "Modelo / Herramienta",
+      "Potencia",
+      "Pinza (vástago)",
+      "Peso aprox.",
+      "Uso óptimo en mesas río"
+    ],
+    "rows": [
+      [
+        "Makita RT0702C",
+        "710 W",
+        "6 mm y 8 mm",
+        "1,8 kg",
+        "Cantos, tablas y mesas pequeñas/medias"
+      ],
+      [
+        "Bosch POF 1400 ACE",
+        "1.400 W",
+        "6 mm y 8 mm",
+        "3,5 kg",
+        "Aplanado pesado de mesas grandes con trineo"
+      ],
+      [
+        "Fresa Aplanado Carburo (Vástago 8 mm)",
+        "Accesorio (35–50 mm Ø)",
+        "8 mm",
+        "N/A",
+        "Rebaje plano limpio de madera y epoxi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita RT0702C",
+      "badge": "Compacta Precisión",
+      "bestFor": "Perfilado de cantos en mesas río, tablas de servir y aplanado ligero con fresa de 25–35 mm",
+      "mixRatio": "Control electrónico constante (10.000–34.000 rpm)",
+      "maxPour": "Pasadas de 1–1,5 mm en resina epoxi curada",
+      "cureTime": "Arranque suave sin tirones en el trineo",
+      "priceRange": "135–195 € / $129–$179",
+      "keySpecs": [
+        "Motor de 710 W con electrónica constante que mantiene rpm bajo carga",
+        "Cuerpo de aluminio fundido robusto con base recta (y versión CX2 con base de inmersión)",
+        "Incluye pinzas de 6 mm y 8 mm (compatible con fresas de aplanado de 8 mm)"
+      ],
+      "pros": [
+        "Muy ligera (1,8 kg) y manejable con una mano para redondear cantos tras desmoldar",
+        "Arranque suave y dial de velocidad para bajar rpm y no derretir la resina epoxi",
+        "Ecosistema enorme de accesorios, guías y compatibilidad con trineos ligeros"
+      ],
+      "cons": [
+        "Con 710 W no admite fresas anchas de 50–60 mm en pasadas agresivas sobre maderas duras",
+        "La versión básica (C sin CX2) solo trae la base fija de perfilado, no la de inmersión"
+      ],
+      "analysis": "La Makita RT0702C (actualización directa de la mítica RT0700C con protección anti-rearranque) es la fresadora de mano más querida en talleres de carpintería con epoxi. Su cuerpo de aluminio mecanizado ofrece una rigidez muy superior a las fresadoras baratas de plástico, lo que se nota al instante cuando deslizas la máquina por un trineo casero sin vibraciones que dejen escalones en la resina. Su dial de velocidad (posiciones 1 a 6) permite bajar a unas 14.000–18.000 rpm, punto clave para cortar resina epoxi curada en viruta limpia en lugar de fundirla por fricción. Aunque sus 710 W no están pensados para devorar 4 mm de golpe en un tablón de roble de dos metros, con una fresa de carburo de 32–38 mm y pasadas de 1 mm logra un aplanado impecable en tablas de servir, mesitas auxiliares y escritorios sin fatigar los brazos ni doblar los raíles del trineo.",
+      "queryES": "Makita RT0702C fresadora electrica",
+      "queryUS": "Makita RT0702C compact router"
+    },
+    {
+      "name": "Bosch POF 1400 ACE",
+      "badge": "Potencia Aplanado XL",
+      "bestFor": "Aplanar mesas de comedor grandes (> 120 cm) con trineo y fresas anchas de 45–50 mm",
+      "mixRatio": "1.400 W / 11.000–28.000 rpm",
+      "maxPour": "Pasadas de 2–3 mm en madera y epoxi",
+      "cureTime": "Base de inmersión con ajuste micrométrico",
+      "priceRange": "140–185 € / $150–$195",
+      "keySpecs": [
+        "Motor de 1.400 W con electrónica constante Bosch y luz LED integrada",
+        "Base de inmersión con ajuste fino de profundidad en décimas de milímetro",
+        "Adaptador de aspiración integrado muy eficaz para recoger viruta de epoxi"
+      ],
+      "pros": [
+        "Doble de potencia que la Makita para mover fresas grandes sin perder revoluciones",
+        "Toma de aspiración excelente que reduce la nube de polvo plástico en el taller"
+      ],
+      "cons": [
+        "Pesa el doble (3,5 kg), resultando incómoda para redondear cantos a pulso",
+        "Mayor envergadura que exige un trineo de perfiles metálicos más rígidos"
+      ],
+      "analysis": "Si tu proyecto principal son mesas de comedor grandes, la Bosch POF 1400 ACE ofrece el par motor necesario para mover fresas de aplanado anchas sin calarse al pasar de la madera blanda al epoxi duro. Es menos ágil que la Makita para cantos finos, pero muy superior en desbaste plano continuo.",
+      "queryES": "Bosch POF 1400 ACE fresadora superficie",
+      "queryUS": "Bosch 1617EVSPK plunge router 12 amp"
+    },
+    {
+      "name": "Fresa Aplanado Carburo",
+      "badge": "Imprescindible Trineo",
+      "bestFor": "Dejar madera y resina totalmente coplanares antes de pasar a la lijadora orbital",
+      "mixRatio": "Vástago 8 mm (compatible Makita RT0702C)",
+      "maxPour": "Diámetro de corte 35–38 mm (3 o 4 filos)",
+      "cureTime": "Cuchillas de carburo de tungsteno reemplazables o fijas",
+      "priceRange": "18–35 € / $19–$38",
+      "keySpecs": [
+        "Geometría de corte inferior plano (Spoilboard Surfacing Bit) sin marca central",
+        "Vástago de 8 mm mucho más rígido que los vástagos finos de 6 mm",
+        "3 o 4 alas de carburo que evacúan viruta de epoxi sin embozarse"
+      ],
+      "pros": [
+        "Reduce de 4 horas de lijado a 20 minutos de fresado cualquier desnivel de molde",
+        "Deja una superficie uniforme lista para empezar a lijar en grano 120"
+      ],
+      "cons": [
+        "En fresadoras de 710 W conviene limitar el diámetro a 35–38 mm máximo",
+        "Si golpeas un tornillo oculto en madera reciclada, las cuchillas se mellarán"
+      ],
+      "analysis": "De nada sirve tener la Makita RT0702C si intentas aplanar una mesa río con una fresa recta estrecha de 12 mm: tardarías horas y dejarías decenas de surcos. Una fresa específica de aplanado con vástago de 8 mm y diámetro moderado (35–38 mm) aprovecha exactamente el par de la RT0702C dejando una superficie plana lista para lijado.",
+      "queryES": "fresa aplanar madera vastago 8mm carburo",
+      "queryUS": "spoilboard surfacing router bit 1/4 8mm shank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ficha-tecnica-y-comportamiento-en-epoxi",
+      "heading": "Ficha técnica de la Makita RT0702C y su comportamiento con resina",
+      "level": 2,
+      "paragraphs": [
+        "La Makita RT0702C monta un motor de 710 W con electrónica de velocidad constante y arranque suave. Esto es fundamental al trabajar con resina epoxi curada: una fresadora barata sin control electrónico acelera en vacío y cae de revoluciones al entrar en el epoxi duro, provocando vibraciones y marcas de quemado.",
+        "Al contar con pinza de 8 mm incluida en la caja europea (además de 6 mm), puedes montar fresas de aplanado de vástago robusto sin vibraciones ni riesgo de flexión."
+      ],
+      "bullets": [
+        "Ajusta el dial entre el nivel 2 y el 3 (~15.000–18.000 rpm) para fresar resina sin fundirla.",
+        "Realiza pasadas de máximo 1 a 1,5 mm de profundidad por ciclo.",
+        "Mueve el trineo a velocidad constante; nunca te detengas en un punto con la fresa girando."
+      ],
+      "callout": {
+        "label": "Seguridad en Taller",
+        "text": "El fresado de resina epoxi genera viruta fina y polvo electrostático irritante. Conecta siempre un aspirador al adaptador de la base y trabaja con mascarilla FFP3 y gafas cerradas."
+      }
+    },
+    {
+      "id": "trineo-casero-y-capacidad-real",
+      "heading": "Rendimiento real en trineo (router sled) para mesas río",
+      "level": 2,
+      "paragraphs": [
+        "Para usar la Makita RT0702C como cepilladora de mesas río, necesitas dos rieles paralelos perfectamente nivelados (perfiles de aluminio o tableros de melamina rectos) sobre los que desliza un carro puente que sujeta la fresadora.",
+        "Al pesar solo 1,8 kg, la Makita no comba los carros de contrachapado ligero, permitiendo construir un trineo preciso con poco presupuesto. En tablas de charcutería, escritorios de hasta 120 × 60 cm y mesas de centro, el rendimiento es sobresaliente si respetas pasadas suaves y traslape del 50 %."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-fresar-mesas-rio",
+      "heading": "Errores comunes al fresar resina epoxi y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más caro es intentar aplanar la mesa demasiado pronto: si la resina lleva solo 48 horas vertida y aún está ligeramente elástica en el núcleo, la fresa se embozará de plástico chicloso en tres segundos. Espera siempre al curado completo (5 a 7 días en coladas profundas).",
+        "Otro error habitual es usar la velocidad máxima (nivel 6, 34.000 rpm) con una fresa de 38 mm: el exceso de velocidad periférica sobrecalienta la resina, la derrite sobre los filos de carburo y deja marcas oscuras difíciles de lijar."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-rt0702c",
+      "heading": "Para quién merece la pena la Makita RT0702C",
+      "level": 2,
+      "paragraphs": [
+        "Si fabricas tablas de corte con río de epoxi, mesas auxiliares, cuadros y muebles medianos, y buscas una fresadora polivalente que sirva tanto para aplanar en trineo como para redondear cantos a pulso con fresa de radio, la Makita RT0702C (especialmente el kit CX2 con base de inmersión) es la compra más equilibrada del mercado.",
+        "En cambio, si tu taller produce exclusivamente mesas de comedor de 2,5 metros todas las semanas, te compensa pasar directamente a una fresadora pesada de 1.400–2.200 W o a un servicio de calibre industrial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión de Makita RT0702C elegir y qué fresa comprar",
+    "paragraphs": [
+      "En Amazon verás dos versiones principales: la Makita RT0702C (solo base recta estándar) y la Makita RT0702CX2 (maletín con base recta, base de inmersión y base inclinable). Para aplanar mesas río, la base de inmersión del pack CX2 facilita muchísimo bajar la fresa milímetro a milímetro entre pasadas.",
+      "Acompáñala siempre de una fresa de aplanado con vástago de 8 mm de diámetro moderado (30–38 mm) y una fresa copiadora o de radio R3/R6 para rematar los cantos exteriores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre la Makita RT0700C antigua y la RT0702C?",
+      "answer": "Son prácticamente idénticas en potencia (710 W) y compatibilidad de bases, pero la RT0702C añade protección anti-rearranque por seguridad tras un corte eléctrico y pequeñas mejoras en el interruptor."
+    },
+    {
+      "question": "¿Qué diámetro máximo de fresa de aplanado soporta la Makita RT0702C?",
+      "answer": "Para trabajar holgado en madera dura y resina epoxi sin forzar el motor de 710 W, lo recomendable es usar fresas de entre 25 mm y 38 mm de diámetro de corte con vástago de 8 mm."
+    },
+    {
+      "question": "¿Sirve para hacer el fresado de canales de patas o perfiles metálicos C-channel?",
+      "answer": "Sí, especialmente si compras la versión con base de inmersión (RT0702CX2) junto con una fresa recta de carburo de 8 mm y guía paralela."
+    }
+  ],
+  "relatedSlugs": [
+    "capa-final-flood-coat-vs-lijado-y-pulido-resina",
+    "makita-bo5041-lijadora-resina-epoxi-analisis",
+    "como-quitar-marcas-circulares-pigtails-al-lijar-resina",
+    "bosch-gex-125-1-ae-lijadora-resina-analisis"
+  ]
+}

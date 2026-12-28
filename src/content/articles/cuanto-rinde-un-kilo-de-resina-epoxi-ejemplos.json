@@ -1,0 +1,213 @@
+{
+  "id": 288,
+  "slug": "cuanto-rinde-un-kilo-de-resina-epoxi-ejemplos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cuánto Rinde 1 Kilo de Resina Epoxi: Ejemplos Reales",
+  "metaDescription": "Cuántos posavasos, llaveros, bandejas o centímetros cuadrados de recubrimiento salen exactamente de un kit de 1 kg.",
+  "primaryKeyword": "cuanto rinde 1 kilo de resina epoxi",
+  "secondaryKeywords": [
+    "cuanto rinde 1 kilo de resina epoxi guia",
+    "cuanto rinde 1 kilo de resina epoxi paso a paso",
+    "cuanto rinde 1 kilo de resina epoxi trucos",
+    "errores cuanto rinde 1 kilo de resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"cuanto rinde 1 kilo de resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Let's Resin Crystal Clear"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:50 / 100:60 peso o 1:1 volumen",
+    "maxPourThickness": "1 mm recubrimiento a 1,5 cm moldes",
+    "cureTime": "24h desmolde / 7 días total",
+    "recommendedFor": "Cálculo de costes en lotes de llaveros, posavasos y cuadros",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1357,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un kit de 1 kilo de resina epoxi (componente A + B ya mezclados) equivale aproximadamente a 900 ml de volumen líquido real, debido a que la densidad media de la mezcla ronda los 1,10–1,12 g/cm³. Con 1 kg puedes fabricar entre 14 y 16 posavasos estándar de 60 g, unos 45 a 55 llaveros planos de 18 g, 3 bandejas rectangulares medianas o recubrir 0,9 m² a 1 mm de espesor.",
+  "comparisonTable": {
+    "caption": "Rendimiento práctico real de 1 kg de resina epoxi mezclada (≈ 900 cm³ útiles)",
+    "headers": [
+      "Proyecto o molde",
+      "Dimensiones típicas",
+      "Consumo por pieza",
+      "Unidades con 1 kg (incl. 8 % merma)",
+      "Coste aprox. en resina por pieza (kit 28 €/kg)"
+    ],
+    "rows": [
+      [
+        "Llavero letra o placa",
+        "4,5 × 4,5 × 0,8 cm",
+        "16–20 g",
+        "45–55 unidades",
+        "0,50 – 0,62 €"
+      ],
+      [
+        "Posavasos redondo/ágata",
+        "Ø 10 cm × 0,7 cm",
+        "58–65 g",
+        "14–15 unidades",
+        "1,85 – 2,00 €"
+      ],
+      [
+        "Bandeja rectangular con asas",
+        "30 × 20 × 0,6 cm",
+        "310–350 g",
+        "2–3 bandejas",
+        "9,30 – 14,00 €"
+      ],
+      [
+        "Recubrimiento de cuadro (1 mm)",
+        "Superficie plana",
+        "1,1 kg por m²",
+        "0,85–0,90 m² (ej. 3 lienzos 50×60 cm)",
+        "31,00 € por m²"
+      ],
+      [
+        "Recubrimiento encimera (2 mm)",
+        "Capa gruesa autonivelante",
+        "2,2 kg por m²",
+        "0,40–0,45 m²",
+        "62,00 € por m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Referencia por Peso",
+      "bestFor": "Calcular lotes exactos con báscula en moldes y recubrimientos",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "1,5 cm por capa",
+      "cureTime": "24h desmolde / 7 días total",
+      "priceRange": "22–34 € / $25–$36",
+      "keySpecs": [
+        "Densidad mezclada de ~1,11 g/cm³",
+        "Kit disponible en 800 g, 1,6 kg y 3,2 kg reales",
+        "Viscosidad ideal para minimizar goteos y mermas"
+      ],
+      "pros": [
+        "Permite preparar lotes pequeños desde 32 g sin alterar la proporción",
+        "Rendimiento muy predecible tanto en moldes como en efecto domo"
+      ],
+      "cons": [
+        "Exige báscula digital precisa para no desperdiciar componente A o B"
+      ],
+      "analysis": "Resin Pro Transparente se comercializa por peso neto real (por ejemplo, el bote de 1,6 kg contiene 1.000 g de resina A y 600 g de endurecedor B), lo que facilita enormemente el cálculo de rendimiento para artesanos que venden llaveros o posavasos. Al dividir tus mezclas en múltiplos exactos de 100:60 (como 160 g para un par de posavasos y un llavero de aprovechamiento), reduces al mínimo los restos en el fondo del vaso y aprovechas casi el 95 % del envase.",
+      "queryES": "Resin Pro Transparente 1.6 kg",
+      "queryUS": "Resin Pro Transparent epoxy resin"
+    },
+    {
+      "name": "Let's Resin Crystal Clear",
+      "badge": "Referencia 1:1 Volumen",
+      "bestFor": "Lotes rápidos de manualidades midiendo en mililitros",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "1,2 cm por capa",
+      "cureTime": "24h desmolde / 7 días total",
+      "priceRange": "24–36 € / $22–$34",
+      "keySpecs": [
+        "Mezcla directa 1:1 en volumen (ej. 100 ml + 100 ml)",
+        "Baja formación de burbujas en moldes poco profundos",
+        "Incluye vasos medidores en la mayoría de kits"
+      ],
+      "pros": [
+        "Cálculo instantáneo en centímetros cúbicos sin convertir a gramos",
+        "Acabado brillante y buen desmolde en silicona fina"
+      ],
+      "cons": [
+        "Menor tiempo abierto en coladas grandes por encima de 300 ml"
+      ],
+      "analysis": "Let's Resin Crystal Clear simplifica el cálculo mental cuando mides moldes con agua o por dimensiones geométricas: si un molde admite 60 ml de agua, necesitas exactamente 30 ml de resina A y 30 ml de endurecedor B. Ten en cuenta que sus kits suelen expresarse en volumen total (por ejemplo 32 oz / 946 ml o 1 galón), donde 1 litro de mezcla pesa aproximadamente 1,1 kg. Es una opción muy práctica para talleres de bisutería y posavasos donde se prioriza la rapidez de dosificación.",
+      "queryES": "Lets Resin resina epoxi cristalina",
+      "queryUS": "Lets Resin crystal clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-kilo-de-resina-no-es-un-litro",
+      "heading": "Por qué 1 kilo de resina epoxi no equivale exactamente a 1 litro",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores de cálculo más habituales en el taller es asumir que 1 kg de resina equivale a 1.000 ml. El agua tiene una densidad de 1,00 g/cm³, pero la resina epoxi mezclada con su endurecedor es más densa: su peso específico oscila entre 1,10 y 1,15 gramos por centímetro cúbico según la formulación.",
+        "Esto significa que 1.000 gramos de mezcla ya preparada ocupan aproximadamente entre 870 ml y 910 ml de volumen real. Si calculas tus moldes llenándolos de agua primero, recuerda multiplicar los mililitros obtenidos por 1,12 para saber los gramos exactos de resina que vas a consumir."
+      ],
+      "bullets": [
+        "Fórmula rápida: Gramos necesarios = Volumen del molde (ml o cm³) × 1,12.",
+        "Para recubrimientos planos: Gramos = Largo (cm) × Ancho (cm) × Espesor (cm) × 1,12.",
+        "Añade siempre un 5 % a 10 % extra para compensar la resina que queda pegada en vasos y espátulas."
+      ],
+      "callout": {
+        "label": "Truco del Agua",
+        "text": "Llena tu molde de silicona vacío con agua y pésala en la báscula. Multiplica ese peso en gramos por 1,12 y tendrás el peso exacto de epoxi que necesitas."
+      }
+    },
+    {
+      "id": "rendimiento-en-moldes-pequenos-y-joyeria",
+      "heading": "Rendimiento real en llaveros, colgantes y posavasos",
+      "level": 2,
+      "paragraphs": [
+        "En moldes de joyería y pequeños accesorios, la merma porcentual suele ser mayor porque se preparan vasos pequeños con frecuencia. Un colgante estándar consume entre 4 y 8 gramos; un llavero de letra gruesa de 4,5 cm ronda los 16 a 20 gramos. Con un kit de 1 kg bien gestionado salen entre 45 y 55 llaveros completos.",
+        "En el caso de posavasos redondos u octagonales de 10 cm de diámetro y 7 mm de grosor, cada unidad se lleva unos 60 gramos. De 1 kg obtendrás 14 a 15 posavasos (tres juegos completos de 4 unidades y sobrante para piezas pequeñas)."
+      ]
+    },
+    {
+      "id": "rendimiento-en-recubrimientos-planos-y-mesas",
+      "heading": "Cuántos metros cuadrados cubre 1 kg en cuadros, barras y encimeras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas resina sobre una superficie plana (efecto cristal sobre fotografía, cuadro acrílico o encimera), el consumo depende directamente del espesor autonivelante que busques. La resina epoxi por tensión superficial tiende a estabilizarse sola alrededor de 1,5 a 2 mm cuando se vierte libremente sin bordes.",
+        "A 1 mm de espesor (capa selladora o barniz grueso aplicado con llana dentada fina), 1 kg rinde unos 0,90 m². A 2 mm de espesor (capa espejo estándar para mesas y encimeras), ese mismo kilo apenas cubrirá 0,45 m², es decir, una mesita auxiliar de 70 × 65 cm. Además, si parte de la resina cae por los cantos en cascada, debes sumar un 15 % adicional."
+      ]
+    },
+    {
+      "id": "como-reducir-la-merma-y-aprovechar-cada-gramo",
+      "heading": "Cómo evitar desperdicios y aprovechar el 100 % del kit",
+      "level": 2,
+      "paragraphs": [
+        "En lotes pequeños se pierde fácilmente entre un 8 % y un 12 % de resina en las paredes de los vasos y paletas. Una práctica profesional muy rentable es tener siempre un par de moldes pequeños de reserva (marcapáginas, peines, botones o pendientes) junto a tu proyecto principal para verter ahí los últimos gramos de cada vaso.",
+        "Asimismo, utiliza espátulas de silicona flexibles para rebañar los vasos en lugar de palos de madera planos que absorben y arrastran producto. Si haces recubrimientos sobre madera porosa, aplica primero una capa selladora fina con brocha; ahorrarás hasta un 20 % de resina en la capa final al evitar que la madera siga chupando mezcla."
+      ]
+    },
+    {
+      "id": "errores-al-comprar-resina-por-peso-vs-volumen",
+      "heading": "Cuidado al comparar precios: kits en gramos vs kits en mililitros",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven fabricantes europeos que venden por peso (ej. 1 kg o 1,6 kg) y marcas estadounidenses que venden por volumen (ej. 32 oz / 946 ml o 1 galón / 3,78 litros). Un kit de 1 litro pesa aproximadamente 1,1 kg, por lo que rinde un 10 % más que un kit de 1 kg exacto.",
+        "Comprueba siempre si el peso anunciado incluye solo la resina o la suma de resina + endurecedor, y si el bote tiene envase incluido en el peso bruto. Calcular el coste por gramo útil de mezcla es la única forma fiable de comparar rentabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de resina necesito para un posavasos estándar?",
+      "answer": "Un posavasos estándar de 10 cm de diámetro y 6 a 8 mm de grosor consume entre 55 y 65 gramos de resina mezclada. Si incluye flores secas o piedras que desplazan volumen, el consumo baja a unos 45-50 gramos."
+    },
+    {
+      "question": "¿Cuánta resina epoxi necesito para cubrir una mesa de 1 metro cuadrado?",
+      "answer": "Para una capa de recubrimiento estándar de 2 mm de espesor sobre 1 m² necesitas aproximadamente 2,2 kg de mezcla (más un 10 % extra si dejas caer resina por los bordes). Para una capa fina selladora de 1 mm bastan 1,1 kg."
+    },
+    {
+      "question": "¿Por qué me sobra siempre componente A o B al final del kit?",
+      "answer": "Suele ocurrir cuando se mide a ojo o por volumen una resina formulada por peso (como 100:60), o cuando queda más resina viscosa pegada en el vaso trasvasado. Pesa siempre en báscula digital con precisión de 0,1 gramos para agotar ambos botes a la vez."
+    }
+  ],
+  "relatedSlugs": [
+    "west-system-105-207-epoxi-madera-analisis",
+    "como-reparar-grietas-nudos-madera-resina-epoxi",
+    "mejores-resinas-resin-pro-modelos",
+    "mejores-resinas-epoxi-transparentes"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 55,
+  "slug": "como-calcular-cuanta-resina-epoxi-necesito-molde",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Calcular Cuánta Resina Epoxi Necesito por Molde",
+  "metaDescription": "Fórmulas exactas en cm³, ml y gramos para moldes rectangulares, redondos y esféricos aplicando densidad real y margen de merma.",
+  "primaryKeyword": "como calcular cuanta resina epoxi necesito",
+  "secondaryKeywords": [
+    "como calcular cuanta resina epoxi necesito guia",
+    "como calcular cuanta resina epoxi necesito paso a paso",
+    "como calcular cuanta resina epoxi necesito trucos",
+    "errores como calcular cuanta resina epoxi necesito"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como calcular cuanta resina epoxi necesito\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "Bonvoisin 5000g"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Conversión volumen a peso: V (cm³) × 1,12 = gramos totales",
+    "maxPourThickness": "Variable según resina (1 cm a 5 cm)",
+    "cureTime": "Añadir +8 % a +10 % de margen de merma en vaso",
+    "recommendedFor": "Moldes rectangulares, cilíndricos, esféricos y mesas río",
+    "safetyAlert": "Pesar siempre sobre báscula protegida con film con guantes de nitrilo 6-8 mil"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuánta resina epoxi necesitas, obtén primero el volumen del molde en centímetros cúbicos (cm³ = ml). Multiplica esos cm³ por la densidad media de la mezcla (1,12 g/cm³) para pasar a gramos y suma un 8 % a 10 % extra por la merma que queda adherida a las paredes del vaso y la espátula.",
+  "comparisonTable": {
+    "caption": "Fórmulas rápidas de volumen y peso para los moldes más habituales",
+    "headers": [
+      "Forma del molde",
+      "Fórmula de volumen (en cm)",
+      "Paso a gramos (× 1,12)",
+      "Ejemplo práctico (con +10 % merma)"
+    ],
+    "rows": [
+      [
+        "Rectangular / Mesa",
+        "Largo × Ancho × Alto",
+        "cm³ × 1,12",
+        "20 × 10 × 1,5 cm = 300 cm³ → 370 g"
+      ],
+      [
+        "Redondo / Posavasos",
+        "π (3,1416) × Radio² × Alto",
+        "cm³ × 1,12",
+        "Diámetro 10 cm (r=5) × 1 cm = 78,5 cm³ → 97 g"
+      ],
+      [
+        "Esférico",
+        "(4 / 3) × π × Radio³",
+        "cm³ × 1,12",
+        "Diámetro 6 cm (r=3) = 113 cm³ → 139 g"
+      ],
+      [
+        "Molde irregular",
+        "Llenar con agua y pesar gramos (= cm³)",
+        "cm³ × 1,12",
+        "Si caben 150 g de agua = 150 cm³ → 185 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente (100:60 en peso)",
+      "badge": "Resina de Referencia",
+      "bestFor": "Coladas calculadas por peso en moldes de silicona y madera",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días total",
+      "priceRange": "24–34 € / $29–$39",
+      "keySpecs": [
+        "Densidad combinada aproximada de 1,12 g/cm³",
+        "Fácil división de gramos totales: Total ÷ 1,6 = gramos de A",
+        "Transparencia alta para moldes medianos y pequeños"
+      ],
+      "pros": [
+        "Ficha técnica clara con relación gravimétrica exacta",
+        "Permite escalar lotes pequeños o grandes sin desperdicio"
+      ],
+      "cons": [
+        "Requiere báscula digital obligatoria para respetar el 100:60"
+      ],
+      "analysis": "Al trabajar con una resina de proporción 100:60 en peso como Resin Pro Transparente, el cálculo desde los gramos totales es inmediato: divide los gramos totales que necesitas (incluyendo el 10 % de merma) entre 1,6 para obtener los gramos exactos del componente A, y multiplica ese resultado por 0,6 para obtener el componente B. Por ejemplo, para 160 g totales mezclarás 100 g de A y 60 g de B.",
+      "queryES": "Resin Pro resina epoxi transparente 100 60",
+      "queryUS": "Resin Pro transparent epoxy resin"
+    },
+    {
+      "name": "Báscula Digital Bonvoisin 5000g (0,1 g)",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Pesar lotes pequeños de joyería y grandes coladas con precisión de décima de gramo",
+      "mixRatio": "Resolución 0,1 g hasta 5.000 g",
+      "maxPour": "Capacidad 5 kg",
+      "cureTime": "Lectura instantánea",
+      "priceRange": "22–32 € / $25–$35",
+      "keySpecs": [
+        "Precisión de 0,1 g imprescindible para piezas menores de 50 g",
+        "Plato de acero inoxidable fácil de limpiar con alcohol",
+        "Función tara rápida y alimentación por corriente o pilas"
+      ],
+      "pros": [
+        "Cubre desde colgantes de 8 g hasta coladas de 4 kg en un solo equipo",
+        "Evita errores de estequiometría por redondeo en resinas 100:45 o 100:60"
+      ],
+      "cons": [
+        "Conviene proteger el plato con film transparente para evitar manchas permanentes"
+      ],
+      "analysis": "Calcular el volumen exacto sirve de poco si pesas la mezcla en una báscula de cocina con saltos de 2 o 5 gramos. En un lote pequeño de 30 gramos, un error de 3 gramos supone un 10 % de desvío y deja la pieza blanda. Una balanza gramera con resolución de 0,1 g y capacidad de hasta 5 kg cubre prácticamente cualquier proyecto de taller, desde pendientes hasta bandejas grandes.",
+      "queryES": "Bonvoisin bascula laboratorio 5000g 0.1g",
+      "queryUS": "Bonvoisin lab scale 5000g 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-calcular-volumen-cm3",
+      "heading": "Paso 1: Cómo obtener el volumen exacto en cm³ (y ml)",
+      "level": 2,
+      "paragraphs": [
+        "En el sistema métrico, 1 centímetro cúbico (cm³) equivale exactamente a 1 mililitro (ml). Por tanto, todo cálculo de resina empieza midiendo las dimensiones interiores del molde en centímetros, nunca en milímetros sin convertir, para evitar multiplicar por diez o por cien por error.",
+        "Para un molde rectangular (como una bandeja o un bloque), multiplica largo × ancho × alto. Si es un molde redondo o cilíndrico (posavasos), multiplica 3,1416 × radio² × alto, recordando que el radio es la mitad del diámetro. Si el molde tiene formas orgánicas, letras 3D o cavidades irregulares, no pierdas tiempo con geometría compleja: llena el molde limpio con agua hasta el borde, viértela en un vaso sobre tu báscula y anota los gramos. Como la densidad del agua es 1 g/cm³, esos gramos son exactamente los cm³ de tu molde."
+      ],
+      "bullets": [
+        "Si usas el método del agua, seca el molde por completo con papel y secador frío antes de verter resina: la humedad arruina el epoxi."
+      ]
+    },
+    {
+      "id": "paso-2-aplicar-densidad-real",
+      "heading": "Paso 2: Por qué no debes confundir mililitros con gramos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al empezar es pensar que 100 ml de resina pesan 100 gramos. La resina epoxi líquida es más densa que el agua: la densidad media de una mezcla A+B estándar ronda los 1,10 a 1,15 g/cm³ (usamos 1,12 g/cm³ como valor técnico seguro).",
+        "Eso significa que si tu molde tiene 200 cm³ de volumen y preparas solo 200 gramos de mezcla, te quedarás corto en unos 24 gramos (casi un 12 %), dejando el molde sin llenar hasta arriba y obligándote a preparar una segunda mezcla de emergencia."
+      ]
+    },
+    {
+      "id": "paso-3-margen-merma-y-objetos",
+      "heading": "Paso 3: Margen de merma en vaso y descuento por inclusiones",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando el método de doble vaso y espátula de silicona, entre un 5 % y un 10 % de la mezcla se queda adherida a las paredes de los recipientes y al palo mezclador. En lotes pequeños (menos de 50 g), esa pérdida porcentual es aún mayor, por lo que conviene sumar siempre un +10 % al peso calculado.",
+        "¿Qué pasa si vas a encapsular piedras, madera o una figura dentro del molde? El volumen ocupado por el objeto desplaza resina. Para saber cuánta resina ahorras, calcula el volumen del objeto (o sumérgelo en un vaso con agua medido para ver cuántos ml sube el nivel) y réstalo al volumen total del molde antes de multiplicar por 1,12. En madera porosa sin sellar, no restes demasiado volumen porque la madera absorberá parte de la resina."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Ten siempre a mano un molde pequeño secundario (como un portavelas o un llavero) cerca de tu zona de trabajo para aprovechar ese 10 % de resina sobrante en lugar de tirarla."
+      }
+    },
+    {
+      "id": "paso-4-dividir-segun-proporcion",
+      "heading": "Paso 4: Cómo dividir los gramos totales entre Componente A y B",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tienes los gramos totales necesarios (GT), divídelos según la proporción en peso del fabricante. La regla universal consiste en sumar las dos cifras de la proporción para obtener el divisor total.",
+        "Por ejemplo, si tu resina es 100:60 en peso, suma 100 + 60 = 160 (o trabaja con factor 1,60). Divide GT ÷ 1,60 y tendrás los gramos de A; multiplica ese resultado por 0,60 para los gramos de B. Si tu resina es 2:1 en peso (100:50), divide GT ÷ 3 para obtener B y multiplica por 2 para obtener A. Si es 100:45, divide GT ÷ 1,45 para A y resta del total para B."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-calcular",
+      "heading": "Errores frecuentes que hacen que falte o sobre resina",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es medir moldes flexibles de silicona cuando están deformados o apoyados sobre una superficie inclinada: usa siempre un nivel de burbuja sobre una tabla rígida antes de verter. El segundo error es olvidar la contracción mínima del epoxi (~0,15 %) y el menisco cóncavo en los bordes si llenas justo al ras: si quieres un borde abombado, añade un 3 % adicional.",
+        "Por último, nunca intentes 'estirar' una mezcla que se ha quedado corta añadiendo un chorrito de A o B sin pesar: romperás la estequiometría y toda la superficie quedará pegajosa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para medir y pesar resina sin errores",
+    "paragraphs": [
+      "Para trasladar estos cálculos a resultados consistentes en el taller, necesitas únicamente tres elementos: un calibre o regla en centímetros, una báscula gramera con resolución de 0,1 g (como la Bonvoisin 5000g) y vasos transparentes con espátula de silicona. Evita mezclar en vasos de cartón encerado porque la cera puede contaminar la resina transparente.",
+      "Si trabajas con resinas de proporción en peso como Resin Pro Transparente o Epodex PRO, anota en una libreta las fórmulas de tus moldes recurrentes (gramos de A y gramos de B exactos) para no tener que recalcular cada vez que repites una pieza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de resina epoxi necesito para 100 ml de molde?",
+      "answer": "Para un molde de 100 ml (100 cm³), la masa de resina será de unos 112 gramos aplicando una densidad media de 1,12 g/cm³. Sumando un 10 % de margen por lo que queda en el vaso mezclador, prepara aproximadamente 123 gramos totales de mezcla."
+    },
+    {
+      "question": "¿Cómo calculo un molde con forma de corazón o letra?",
+      "answer": "La forma más exacta es llenar el molde seco con agua hasta el nivel deseado usando una báscula tarada a cero. El peso del agua en gramos equivale directamente al volumen en cm³; solo queda secar muy bien el molde y multiplicar ese número por 1,12 y por 1,10."
+    },
+    {
+      "question": "¿Qué hago si me faltó resina para llenar el molde?",
+      "answer": "Si te das cuenta en los primeros 30 minutos, mezcla rápidamente un nuevo lote pequeño respetando la proporción exacta y viértelo encima. Si la capa ya empezó a gelificar o curó, espera 6–8 horas (punto mordiente) o lija suavemente con grano 220 y limpia con alcohol antes de la segunda colada."
+    }
+  ],
+  "relatedSlugs": [
+    "resin-pro-icrystal-analisis",
+    "cuantos-gramos-es-un-litro-de-resina-epoxi-densidad",
+    "diferencia-mezclar-resina-epoxi-por-peso-vs-volumen",
+    "mejores-resinas-epoxi-transparentes"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 200,
+  "slug": "como-perforar-resina-epoxi-sin-agrietarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Cómo Perforar Resina Epoxi y UV sin Rajar la Pieza",
+  "metaDescription": "Diámetro de broca ideal para cáncamos, velocidad correcta para no fundir viruta y el momento exacto de dureza para taladrar.",
+  "primaryKeyword": "como perforar resina sin agrietar",
+  "secondaryKeywords": [
+    "como perforar resina sin agrietar guia",
+    "como perforar resina sin agrietar paso a paso",
+    "como perforar resina sin agrietar trucos",
+    "errores como perforar resina sin agrietar"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como perforar resina sin agrietar\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Pin Vise Manual",
+    "Dremel Stylo+"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Brocas HSS de 0,8 a 2,0 mm",
+    "maxPourThickness": "Taladrar a < 5.000 RPM o manual",
+    "cureTime": "Esperar curado completo (no verde)",
+    "recommendedFor": "Colgantes, llaveros, pendientes y bisagras",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1701,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perforar resina epoxi o UV sin agrietarla, utiliza brocas helicoidales HSS afiladas (de 0,8 a 1,5 mm para cáncamos de joyería), trabaja con un taladro manual tipo Pin Vise o una miniherramienta a bajas revoluciones (< 5.000 RPM), refrigera con una gota de agua o taladrina si el agujero es profundo y apoya siempre la pieza sobre una madera de sacrificio para evitar astillamientos al salir.",
+  "comparisonTable": {
+    "caption": "Guía rápida de brocas, diámetros y velocidades según el proyecto en resina",
+    "headers": [
+      "Tipo de pieza",
+      "Diámetro de broca",
+      "Herramienta recomendada",
+      "Velocidad / Técnica"
+    ],
+    "rows": [
+      [
+        "Cáncamos de rosca en colgantes (1–1,2 mm)",
+        "0,8 mm a 1,0 mm",
+        "Pin Vise manual",
+        "Giro lento manual sacando viruta cada 2 vueltas"
+      ],
+      [
+        "Argollas pasantes y llaveros",
+        "1,5 mm a 2,0 mm",
+        "Pin Vise o Dremel Stylo+ (nivel 1)",
+        "3.000–5.000 RPM sin hacer presión excesiva"
+      ],
+      [
+        "Piezas finas de resina UV (< 4 mm)",
+        "0,8 mm a 1,2 mm",
+        "Pin Vise manual obligatorio",
+        "La resina UV es más frágil; nunca usar taladro grande"
+      ],
+      [
+        "Bisagras o tiradores en bandejas",
+        "2,5 mm a 4,0 mm",
+        "Atornillador eléctrico lento",
+        "500–800 RPM + gota de agua jabonosa"
+      ],
+      [
+        "Pasacables en bloques gruesos (> 2 cm)",
+        "6,0 mm a 10,0 mm",
+        "Taladro de columna / atornillador",
+        "400 RPM entrando en 3–4 pasos con limpieza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Taladro Manual Pin Vise con Set de Brocas HSS",
+      "badge": "Cero Grietas en Joyería",
+      "bestFor": "Perforar colgantes, pendientes, piezas de resina UV y llaveros pequeños",
+      "mixRatio": "Mandril de 0,3 a 3,2 mm",
+      "maxPour": "Ideal para espesores de 2 a 15 mm",
+      "cureTime": "30–60 s por orificio",
+      "priceRange": "10–16 € / $11–$18",
+      "keySpecs": [
+        "Cabezal giratorio sobre rodamiento",
+        "Incluye 20–25 microbrocas HSS (0,5 a 3,0 mm)",
+        "Control táctil absoluto sin calor por fricción"
+      ],
+      "pros": [
+        "Imposible fundir la resina o romper una broca de 0,8 mm por exceso de revoluciones",
+        "Permite sentir si la broca se atasca y retroceder medio giro antes de rajar la pieza",
+        "Económico, silencioso y no genera polvo fino en suspensión"
+      ],
+      "cons": [
+        "Lento para perforar bloques gruesos de más de 2 cm o hacer decenas de agujeros seguidos",
+        "Las brocas por debajo de 0,8 mm se doblan si aplicas fuerza lateral"
+      ],
+      "analysis": "El Pin Vise manual es la herramienta más segura para cualquier trabajo de joyería en resina epoxi o resina UV. Cuando intentas perforar un colgante de 3 milímetros de grosor con un taladro convencional, el par de arranque suele enganchar la punta de la broca y partir la pieza por la mitad en una fracción de segundo. Con el mandril manual apoyas la palma sobre el cabezal giratorio y rotas con los dedos índice y pulgar. La viruta sale en forma de espiral limpia, sin calor y con un borde interior totalmente transparente. Si necesitas hacer diez agujeros en una tarde, sigue siendo rápido; solo cuando pasas a producción en serie o piezas gruesas conviene dar el salto a una microherramienta eléctrica.",
+      "queryES": "pin vise taladro manual resina joyas",
+      "queryUS": "pin vise hand drill micro bits resin jewelry"
+    },
+    {
+      "name": "Dremel Stylo+ 2050-15 Miniherramienta",
+      "badge": "Producción Ágil",
+      "bestFor": "Perforación en serie de llaveros, piezas medianas y desbarbado",
+      "mixRatio": "Velocidad variable 5.000–22.000 RPM",
+      "maxPour": "Boquilla compatible hasta 3,2 mm",
+      "cureTime": "5–10 s por orificio",
+      "priceRange": "55–70 € / $55–$68",
+      "keySpecs": [
+        "Diseño ergonómico fino tipo lápiz",
+        "Arranque controlado desde 5.000 RPM",
+        "Compatible con brocas y fresas de 3,2 mm"
+      ],
+      "pros": [
+        "Mucho más ligera y precisa que una Dremel 3000 o un taladro convencional",
+        "El nivel 1 a 5.000 RPM permite taladrar epoxi curado sin quemar la viruta si se entra en pulsos",
+        "Sirve también para lijar rebabas y pulir cantos con fieltros pequeños"
+      ],
+      "cons": [
+        "Aun al mínimo (5.000 RPM), exige no presionar fuerte en piezas muy delgadas de resina UV",
+        "El motor no tiene fuerza para brocas grandes (> 4 mm) en bloques macizos"
+      ],
+      "analysis": "Cuando haces llaveros, marcapáginas o piezas decorativas en serie, el taladro manual acaba cansando los dedos. La Dremel Stylo+ 2050-15 ocupa el punto medio perfecto: se sujeta como un bolígrafo grueso y ofrece un control visual total sobre la punta de la broca. Para usarla en resina sin agrietar la pieza, colócala siempre en la velocidad más baja (nivel 1), entra en el material con toques cortos de 2 segundos y retira la broca para evacuar la viruta antes de que se caliente y se suelde dentro del túnel.",
+      "queryES": "dremel stylo plus 2050 resina",
+      "queryUS": "dremel stylo plus 2050 rotary tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-perforar-dureza-exacta",
+      "heading": "El momento exacto de curado: por qué no taladrar demasiado pronto ni tarde",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes ocurre al desmoldar una pieza a las 18 o 24 horas y taladrarla inmediatamente cuando el núcleo todavía está ligeramente elástico. En ese estado semicurado, la broca no corta viruta limpia: desgarra el interior, se atasca y deja un túnel opaco y pegajoso alrededor del cáncamo.",
+        "Por el contrario, las piezas de resina UV curadas en exceso o las resinas epoxi rígidas tras más de 7 días presentan una dureza Shore D superior a 80–85, comportándose casi como un acrílico quebradizo. El punto óptimo en epoxi estándar se alcanza entre las 48 y 72 horas (cuando ya está completamente dura al tacto pero aún conserva una mínima tenacidad), aunque con la técnica adecuada puedes perforar piezas de cualquier antigüedad sin problemas."
+      ],
+      "bullets": [
+        "Si al empezar a girar sale polvo blanco fino en lugar de viruta continua, la pieza está muy dura y seca: baja la velocidad y lubrica con una gota de agua.",
+        "Si la viruta se pega a la broca formando una pasta gomosa, falta curado: espera 24–48 horas más."
+      ]
+    },
+    {
+      "id": "regla-diametro-cancamos",
+      "heading": "Qué diámetro de broca usar según el grosor del cáncamo o tornillo",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de grietas radiales en colgantes ocurre al enroscar un cáncamo demasiado grueso en un agujero demasiado estrecho. A diferencia de la madera, la resina curada no se comprime; si fuerzas una rosca de 1,2 mm en un orificio de 0,7 mm, la cuña metálica genera una presión interna brutal que raja la pieza en estrella al instante o dos días después.",
+        "La regla matemática segura es elegir una broca cuyo diámetro coincida con el núcleo sólido del tornillo (sin contar la altura de los filetes de la rosca). Para los cáncamos estándar de joyería de 1,2 mm exteriores, una broca de 0,9 o 1,0 mm permite que los filetes muerdan la pared con firmeza sin partirla, asegurando la fijación con una microgota de resina UV o cianoacrilato en gel."
+      ],
+      "bullets": [
+        "Cáncamo fino (0,9–1,0 mm): broca de 0,8 mm.",
+        "Cáncamo estándar (1,2–1,3 mm): broca de 1,0 mm.",
+        "Tornillo para bisagra en bandeja (3,0 mm): broca de 2,2–2,5 mm."
+      ],
+      "callout": {
+        "label": "Fijación Eterna",
+        "text": "Moja la punta del cáncamo en una gota mínima de resina UV o epoxi fresca antes de enroscarlo definitivamente. Rellena el hueco microscópico de la rosca y lo sella para siempre."
+      }
+    },
+    {
+      "id": "tecnica-paso-a-paso-sin-astillar",
+      "heading": "Técnica paso a paso para evitar astillamientos en la entrada y salida",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apoyar la punta metálica sobre la resina brillante, pega un trozo pequeño de cinta de carrocero en el punto exacto y marca el centro con un punzón o aguja. La cinta impide que la broca patine al iniciar el giro y evita las microesquirlas en el borde superior del orificio.",
+        "Si el agujero va a atravesar la pieza de lado a lado (como en cuentas, pendientes o llaveros), coloca siempre una tablilla de madera blanda o goma EVA densa debajo de la resina. Justo cuando la punta de la broca asoma por la cara inferior, la fuerza de empuje tiende a arrancar un cráter de salida si la pieza está al aire; apoyarla firmemente contra la madera absorbe esa presión y deja un borde limpio."
+      ],
+      "bullets": [
+        "Pega cinta de carrocero en ambas caras en perforaciones pasantes.",
+        "Saca la broca cada 2–3 milímetros de avance para expulsar la viruta caliente.",
+        "Si notas chirrido agudo o resistencia súbita, detente y limpia la espiral."
+      ]
+    },
+    {
+      "id": "refrigeracion-y-disipacion-calor",
+      "heading": "Control térmico: cómo perforar bloques gruesos sin derretir la resina",
+      "level": 2,
+      "paragraphs": [
+        "En bloques profundos de más de 1,5 cm (pisapapeles, lámparas o patas de muebles), la fricción continua calienta el metal de la broca por encima de los 70 °C. Cuando esto sucede, la resina que rodea el túnel se derrite, se adhiere a la broca y al enfriarse dos segundos después queda soldada, partiendo la broca al volver a girar.",
+        "Para perforaciones profundas con taladro eléctrico o de columna, pon una gota de agua con lavavajillas dentro del agujero cada pocos segundos. Además de mantener la punta fría, el agua deja un acabado mucho más translúcido en las paredes internas del túnel."
+      ],
+      "bullets": [
+        "Nunca uses velocidad de percusión (martillo) en ningún taladro.",
+        "Las brocas de acero rápido (HSS) bien afiladas o de titanio cortan mejor la resina que las brocas viejas de madera."
+      ]
+    },
+    {
+      "id": "errores-comunes-resina-uv",
+      "heading": "Particularidades críticas al perforar piezas de resina UV",
+      "level": 2,
+      "paragraphs": [
+        "La resina UV de un solo componente polimeriza mucho más rápido que el epoxi tradicional (en 2 o 3 minutos bajo lámpara), pero esa rapidez genera una estructura reticulada más rígida y quebradiza en espesores finos. Por eso las piezas finas de resina UV se rajan con mucha mayor facilidad bajo un taladro eléctrico.",
+        "Limítate siempre al taladro manual Pin Vise en piezas de resina UV menores de 5 mm de grosor. Si necesitas hacer varios agujeros cercanos al borde (por ejemplo, para anillas en pendientes), deja al menos 2,5 milímetros de margen sólido entre el borde del agujero y el perímetro exterior de la pieza."
+      ],
+      "bullets": [
+        "Margen de seguridad mínimo al borde: 2 veces el diámetro de la broca.",
+        "Evita perforar justo sobre flores secas grandes o conchas encapsuladas cerca de la superficie."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué se vuelve blanco el interior del agujero al perforar resina transparente?",
+      "answer": "El aspecto blanquecino se debe a las microestrías que deja el filo de la broca en las paredes del túnel. Si vas a meter un pasador o un cáncamo mojado en una gota de resina UV o epoxi fresca, la propia resina líquida rellena esas rayas microscópicas y el interior vuelve a quedar completamente transparente al curar."
+    },
+    {
+      "question": "¿Sirven las brocas normales de pared o madera para la resina epoxi?",
+      "answer": "No uses brocas de pared (widia) porque no tienen filo cortante y romperán la resina por impacto. Las de madera con punta de centrar funcionan en diámetros medianos (4–8 mm), pero para diámetros finos de joyería y acabados limpios las mejores son siempre las brocas helicoidales para metal (HSS)."
+    },
+    {
+      "question": "¿Se puede perforar resina justo al sacarla del molde a las 24 horas?",
+      "answer": "Depende del grosor y la fórmula, pero en general es arriesgado. A las 24 horas muchas resinas aún tienen el núcleo blando; la broca puede atascarse o deformar el orificio. Espera al menos 48–72 horas en piezas pequeñas, o 7 días en bloques gruesos, antes de taladrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-resinas-uv-joyeria-manualidades",
+    "lampara-uv-doble-cara-lets-resin-analisis",
+    "mejores-lamparas-uv-led-curar-resina",
+    "resina-uv-baja-viscosidad-moldes-detallados"
+  ]
+}

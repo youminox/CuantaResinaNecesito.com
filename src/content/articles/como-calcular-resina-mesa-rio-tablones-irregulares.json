@@ -1,0 +1,205 @@
+{
+  "id": 214,
+  "slug": "como-calcular-resina-mesa-rio-tablones-irregulares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Cómo Calcular Cuánta Resina Lleva una Mesa Río Irregular",
+  "metaDescription": "Dos métodos exactos (geometría por secciones y método del peso de semillas/agua) para no quedarte corto en mitad de la colada.",
+  "primaryKeyword": "calcular resina mesa rio irregular",
+  "secondaryKeywords": [
+    "calcular resina mesa rio irregular guia",
+    "calcular resina mesa rio irregular paso a paso",
+    "calcular resina mesa rio irregular trucos",
+    "errores calcular resina mesa rio irregular"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"calcular resina mesa rio irregular\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Epodex PRO+",
+    "Superclear Deep Pour"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Densidad media epoxi mezclada: ~1,10 kg por litro",
+    "maxPourThickness": "3 a 6 cm habitualmente en mesas río",
+    "cureTime": "48–72h según resina de colada profunda",
+    "recommendedFor": "Tablones de nogal, olivo o fresno con canto vivo irregular",
+    "safetyAlert": "Añadir siempre un 10 % de margen extra sobre el cálculo neto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1339,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la resina de una mesa río con tablones irregulares sin quedarte corto, divide el canal en tramos de 10 cm y promedia su ancho (método geométrico), o rellena el hueco con arroz o semillas secas pesándolas y multiplicando el volumen por 1,10 kg/litro. Añade siempre un 10 % extra para absorción de la madera y merma del vaso.",
+  "comparisonTable": {
+    "caption": "Comparativa de precisión entre métodos de cálculo para mesas río irregulares",
+    "headers": [
+      "Método de cálculo",
+      "Precisión estimada",
+      "Tiempo requerido",
+      "Cuándo conviene usarlo"
+    ],
+    "rows": [
+      [
+        "Promedio por secciones (cada 10–15 cm)",
+        "92–95 %",
+        "10 minutos",
+        "Antes de comprar la resina, cuando los tablones aún no están en el molde"
+      ],
+      [
+        "Relleno con semillas/arroz + jarra medidora",
+        "97–99 %",
+        "20 minutos",
+        "Con el encofrado ya montado y sellado antes de mezclar el primer lote"
+      ],
+      [
+        "Cálculo de rectángulo único (ancho medio a ojo)",
+        "70–80 % (riesgoso)",
+        "2 minutos",
+        "No recomendado en cantos vivos muy sinuosos o con huecos ocultos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epodex PRO+ Resina Alto Espesor",
+      "badge": "Opción Práctica en Garrafas",
+      "bestFor": "Mesas río grandes donde conviene comprar formato de 7 kg, 14 kg o 28 kg",
+      "mixRatio": "100:40 en peso",
+      "maxPour": "5 cm por capa",
+      "cureTime": "48–72 horas desmolde",
+      "priceRange": "28–140 € / $34–$165",
+      "keySpecs": [
+        "Densidad mezclada aproximada: 1,10 g/cm³",
+        "Disponible en múltiples tamaños para ajustar al cálculo exacto",
+        "Baja viscosidad para penetrar grietas de canto vivo"
+      ],
+      "pros": [
+        "Fácil ajustar el pedido al kilo exacto gracias a sus envases escalonados",
+        "Buena relación coste-litro en coladas de más de 15 litros"
+      ],
+      "cons": [
+        "Requiere controlar la temperatura del taller por debajo de 22 °C en coladas de 5 cm"
+      ],
+      "analysis": "Cuando hayas calculado los litros exactos de tu canal irregular, Epodex PRO+ facilita comprar la cantidad justa sin sobras excesivas gracias a sus formatos progresivos. Recuerda convertir siempre tus litros calculados a kilogramos multiplicando por 1,10.",
+      "queryES": "Epodex PRO+ resina epoxi alto espesor",
+      "queryUS": "Epodex PRO+ deep pour epoxy resin"
+    },
+    {
+      "name": "Superclear Deep Pour Epoxy",
+      "badge": "Referencia en EE. UU.",
+      "bestFor": "Coladas profundas de 5 a 10 cm con excelente estabilidad térmica",
+      "mixRatio": "2:1 en volumen",
+      "maxPour": "5–10 cm según volumen",
+      "cureTime": "48–72 horas desmolde",
+      "priceRange": "55–180 € / $60–$195",
+      "keySpecs": [
+        "Formulación estadounidense muy estable frente al amarilleo",
+        "Proporción 2:1 sencilla de calcular en litros o galones",
+        "Excelente transparencia óptica en canales profundos"
+      ],
+      "pros": [
+        "Muy tolerante en coladas gruesas sin generar ondas térmicas",
+        "Ideal si calculas directamente en litros o galones"
+      ],
+      "cons": [
+        "Precio de importación más elevado en Europa frente a marcas locales"
+      ],
+      "analysis": "Superclear Deep Pour es una referencia consolidada para mesas río en Norteamérica. Su proporción 2:1 en volumen hace muy intuitiva la conversión tras medir el hueco con semillas o jarras graduadas.",
+      "queryES": "Superclear Deep Pour epoxy resin",
+      "queryUS": "Superclear Deep Pour epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-calculo-simple",
+      "heading": "Por qué falla el cálculo simple en tablones con canto vivo",
+      "level": 2,
+      "paragraphs": [
+        "En una mesa río rectangular con bordes rectos, multiplicar largo × ancho × alto da el volumen exacto al mililitro. Sin embargo, los tablones naturales (canto vivo o live edge) tienen curvas pronunciadas, corteza entrante, nudos abiertos y diferencias de grosor de hasta 5 mm entre un extremo y otro.",
+        "Además, el propio proceso de trabajo consume resina que no queda dentro del río: el sellado previo de la madera porosa absorbe entre 300 y 600 gramos, otro 2–4 % se queda pegado en las paredes de los vasos mezcladores y las grietas internas pueden tragarse medio litro adicional sin que lo veas desde arriba."
+      ],
+      "bullets": [
+        "1 litro de volumen = 1.000 cm³.",
+        "1 litro de resina epoxi mezclada pesa aproximadamente 1,10 kg (no 1,00 kg).",
+        "Margen de seguridad obligatorio: +10 % sobre el volumen neto medido."
+      ]
+    },
+    {
+      "id": "metodo-1-geometria-por-secciones",
+      "heading": "Método 1: Geometría por secciones (antes de construir el molde)",
+      "level": 2,
+      "paragraphs": [
+        "Este método te sirve para saber cuánta resina comprar antes incluso de cerrar el encofrado de melamina. Coloca los dos tablones sobre el banco en la posición definitiva que tendrán en la mesa. Con una regla o flexómetro, mide el ancho del hueco entre ambos tablones cada 10 o 15 centímetros a lo largo de toda la longitud.",
+        "Suma todas las mediciones de ancho y divídelas entre el número de mediciones tomadas para obtener el ancho promedio real. Después aplica la fórmula clásica en centímetros y divide entre 1.000 para pasar a litros."
+      ],
+      "bullets": [
+        "Ejemplo práctico: mesa de 200 cm de largo, 4,5 cm de espesor y 11 mediciones de ancho cuyo promedio es 24,5 cm.",
+        "Volumen en cm³ = 200 × 24,5 × 4,5 = 22.050 cm³ = 22,05 litros.",
+        "Peso en kg = 22,05 × 1,10 = 24,25 kg. Con +10 % de margen = 26,7 kg totales."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si los tablones tienen grietas o nudos pasantes que también vas a rellenar con resina, estima su volumen aparte sumando otros 0,5 a 1,5 litros al cálculo final."
+      }
+    },
+    {
+      "id": "metodo-2-relleno-con-semillas-o-arroz",
+      "heading": "Método 2: Relleno con arroz o semillas secas (precisión del 98 %)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya tienes el molde de melamina montado, sellado con silicona neutra y los tablones sujetos con sargentos para que no floten, el método más exacto del mundo consiste en rellenar el canal del río con un material granular seco y barato: arroz de grano largo, lentejas secas o bolitas de poliestireno.",
+        "Llena el hueco hasta la altura exacta a la que quieres que llegue la resina (normalmente 2 mm por encima de la cara inferior si vas a cepillar después, o a ras de la madera). Luego aspira o recoge todo ese arroz dentro de cubos graduados por litros. El volumen exacto de arroz en litros es exactamente el volumen en litros de resina que necesitas verter."
+      ],
+      "bullets": [
+        "Nunca uses agua directamente sobre madera sin sellar: hincharía los tablones y arruinaría la humedad interna.",
+        "Aspira el polvo del arroz con un aspirador de taller antes de aplicar la capa de sellado epoxi."
+      ]
+    },
+    {
+      "id": "conversion-litros-a-kilos-y-proporciones",
+      "heading": "Cómo convertir litros a kilos según la proporción de tu resina",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de resinas de colada profunda en Europa se venden y dosifican por peso (por ejemplo, 100:45 o 100:40), mientras que muchas resinas estadounidenses se miden por volumen (2:1). Confundir litros con kilos es el error clásico que deja el río 3 mm por debajo del nivel deseado.",
+        "Si tu cálculo dio 20 litros netos (+10 % = 22 litros) y usas una resina 100:45, multiplica 22 × 1,10 = 24,2 kg totales. Para saber cuántos gramos de componente A y B necesitas, divide 24.200 g entre 145 (100+45): obtienes 166,9, lo que equivale a 16.690 g de resina A y 7.510 g de endurecedor B."
+      ]
+    },
+    {
+      "id": "que-hacer-si-te-quedas-corto-o-sobra",
+      "heading": "Qué hacer si te quedas corto a mitad de colada (y cómo aprovechar sobras)",
+      "level": 2,
+      "paragraphs": [
+        "Si durante el vertido notas que la resina no llega hasta el borde superior, no entres en pánico ni mezcles a toda prisa una resina rápida incompatible. Mientras la primera capa siga en fase de gelificación pegajosa (generalmente entre las 12 y las 24 horas), puedes preparar un segundo lote de la misma resina y verterlo encima sin lijar: se fusionará químicamente sin dejar línea de unión visible.",
+        "Si ya pasaron más de 48 horas y la superficie curó por completo, deberás esperar al endurecimiento, lijar toda la cara superior con grano 120–180, limpiar con acetona o alcohol y realizar una segunda colada. Si por el contrario te sobra mezcla en el cubo, ten siempre listos dos o tres moldes pequeños de posavasos para no desperdiciar ni un gramo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuánta resina absorbe la madera en el sellado previo de una mesa río?",
+      "answer": "Depende de la especie y porosidad, pero unos cantos vivos de nogal o roble de 2 metros de largo suelen absorber entre 300 y 600 gramos de resina en la mano de sellado. Conviene calcular esa cantidad aparte del volumen del río."
+    },
+    {
+      "question": "¿Puedo usar bolsas de plástico dentro del molde para medir con agua en lugar de arroz?",
+      "answer": "Es posible forrar el hueco con plástico fino muy bien adaptado y medir con agua, pero el agua tiende a filtrar por cualquier doblez y el peso puede mover el plástico en las esquinas agudas. El arroz seco es mucho más limpio, seguro para la madera y fácil de aspirar después."
+    },
+    {
+      "question": "¿Por qué conviene añadir 2 o 3 mm extra de altura en el cálculo?",
+      "answer": "Al curar, la resina sufre una ligera retracción y forma un menisco cóncavo o convexo en los bordes contra la madera. Sobrepasar 2 mm la altura del tablón asegura que, tras pasar la fresadora o lijadora de banda, toda la mesa quede perfectamente plana al mismo nivel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maderas-para-mesas-rio-humedad-ideal",
+    "resin-pro-epoxytable-colada-profunda-analisis",
+    "mejores-resinas-epoxi-transparentes",
+    "mejores-resinas-epoxi-mesas-rio-alto-espesor"
+  ]
+}

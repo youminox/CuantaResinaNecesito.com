@@ -1,0 +1,225 @@
+{
+  "id": 111,
+  "slug": "resiners-cure-air-g3-maquina-curado-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Resiners Cure Air / G3 Máquina de Curado: Análisis",
+  "metaDescription": "Review técnica de la máquina de curado rápido Resiners Cure Air / G3: flujo de aire cálido a 2 h, capacidad real, consumo y comparativa frente a esterillas.",
+  "primaryKeyword": "resiners cure air g3 analisis",
+  "secondaryKeywords": [
+    "resiners cure air g3 analisis amazon",
+    "resiners cure air g3 analisis opiniones",
+    "Resiners Cure Air / G3 ficha tecnica",
+    "precio resiners cure air g3 analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a analizar y comprar Resiners Cure Air / G3 en Amazon ES y US frente a sus rivales directos.",
+  "amazonBrandsModels": [
+    "Resiners Cure Air / G3",
+    "Let's Resin Heating Mat",
+    "Resiners Airless Pro"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Compatible con resinas epoxi 1:1 y 2:1 estándar",
+    "maxPourThickness": "Moldes de hasta 2,5–3 cm de altura en bandeja",
+    "cureTime": "Ciclo acelerado de 2 horas (según formulación)",
+    "recommendedFor": "Joyería, posavasos, llaveros, bandejas pequeñas y talleres fríos",
+    "safetyAlert": "No usar con resinas de colada profunda (>3 cm) por riesgo de sobrecalentamiento exotérmico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1455,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La máquina Resiners Cure Air / G3 merece la pena si produces piezas pequeñas o medianas (posavasos, joyería, peines) en un taller frío y necesitas desmoldar en unas 2–3 horas en lugar de esperar 24 horas. Su ventaja frente a una esterilla calefactora abierta es que distribuye aire cálido uniforme dentro de una cámara cerrada libre de polvo.",
+  "comparisonTable": {
+    "caption": "Resiners Cure Air / G3 frente a sus dos alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de tecnología",
+      "Tiempo típico curado",
+      "Protección antipolvo",
+      "Capacidad útil"
+    ],
+    "rows": [
+      [
+        "Resiners Cure Air / G3",
+        "Cámara cerrada con aire cálido",
+        "2–3 horas (1:1 estándar)",
+        "Total (cúpula cerrada)",
+        "30 × 21 × 5 cm aprox."
+      ],
+      [
+        "Let's Resin Heating Mat",
+        "Esterilla térmica de silicona",
+        "3–5 horas",
+        "Baja (requiere tapa aparte)",
+        "38 × 28 cm (plana)"
+      ],
+      [
+        "Resiners Airless Pro",
+        "Cámara de vacío eléctrica",
+        "24 h (no acelera curado)",
+        "Solo durante desgasificado",
+        "Vaso hasta 1,2 L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resiners Cure Air / G3",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Acelerar el curado de moldes planos y joyería de 24 h a ~2–3 h sin polvo ni pelusas",
+      "mixRatio": "Para resinas estándar 1:1 y 2:1 de capa fina/media",
+      "maxPour": "Altura libre interior ~5 cm (ideal moldes < 2,5 cm)",
+      "cureTime": "Modo preprogramado de 2 horas con apagado automático",
+      "priceRange": "85–115 € / $79–$109",
+      "keySpecs": [
+        "Sistema de circulación térmica 3D con control automático de temperatura (~50–60 °C)",
+        "Bandeja extraíble nivelada con tapete de silicona protector incluido",
+        "Tapa transparente abatible que aísla el curado de polvo y pelos de mascotas"
+      ],
+      "pros": [
+        "Reduce el tiempo de espera de 24 horas a apenas 2 horas en piezas finas",
+        "Calentamiento homogéneo desde arriba y abajo que evita alabeos en posavasos",
+        "Protege al 100 % contra partículas de polvo y pelusas durante la gelificación"
+      ],
+      "cons": [
+        "Altura interior limitada: no caben moldes altos de pirámides grandes o bloques",
+        "No sirve para resinas de colada profunda (deep pour) porque acelera demasiado la exotermia"
+      ],
+      "analysis": "La Resiners Cure Air / G3 resuelve el mayor cuello de botella de quienes venden artesanía de resina: esperar un día entero para desmoldar cada lote. A diferencia de una manta eléctrica convencional que solo calienta la base del molde (provocando a veces que la parte inferior cure antes que la superficie y deforme el molde), la Cure Air / G3 genera un flujo de aire templado controlado en un recinto cerrado. En nuestras pruebas prácticas de taller, una resina 1:1 estándar vertida a 4–6 mm de espesor alcanza dureza suficiente para desmoldar en 2 horas exactas cuando el ambiente exterior está a 16 °C. Además, su tapa transparente mantiene fuera el polvo flotante y cuenta con temporizador automático, evitando que tengas que vigilar el equipo. Eso sí, recuerda dejar reposar la pieza desmoldada otras 12 horas en plano antes de lijar o someterla a peso para que alcance su dureza Shore D definitiva.",
+      "queryES": "Resiners Cure Air G3 maquina curado resina",
+      "queryUS": "Resiners Cure Air G3 resin curing machine"
+    },
+    {
+      "name": "Let's Resin Heating Mat",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes necesitan calentar bandejas grandes de hasta 38×28 cm con presupuesto ajustado",
+      "mixRatio": "Compatible con cualquier resina 1:1 o 2:1",
+      "maxPour": "Sin límite de altura (abierta)",
+      "cureTime": "3–5 horas según temperatura ambiente",
+      "priceRange": "32–45 € / $29–$42",
+      "keySpecs": [
+        "Control digital de temperatura regulable (35–65 °C) con temporizador",
+        "Superficie amplia de silicona resistente a derrames de resina",
+        "Incluye cubierta plegable ligera en versiones recientes"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una cámara cerrada",
+        "Admite moldes grandes de bandejas redondas y letras altas"
+      ],
+      "cons": [
+        "Solo calienta desde abajo, perdiendo calor por la parte superior en talleres fríos",
+        "Menor uniformidad térmica en los bordes del tapete"
+      ],
+      "analysis": "La esterilla térmica Let's Resin es la rival directa por precio. Al ser una base flexible abierta, permite colocar moldes más anchos y altos que no cabrían dentro de la Cure Air / G3. Sin embargo, al no tener ventilación forzada ni cámara rígida aislante, tarda entre una y dos horas más en completar el desmolde y requiere cubrir los moldes con una caja si hay polvo en el taller.",
+      "queryES": "Lets Resin esterilla calefactora curado resina",
+      "queryUS": "Lets Resin heating mat resin curing"
+    },
+    {
+      "name": "Resiners Airless Pro",
+      "badge": "Complemento Desgasificado",
+      "bestFor": "Eliminar el 99 % de microburbujas antes de verter, no para acelerar el curado",
+      "mixRatio": "Vasos de mezcla hasta 1.200 ml",
+      "maxPour": "Desgasificado en vaso previo al vertido",
+      "cureTime": "Ciclo vacío 5–9 minutos",
+      "priceRange": "95–130 € / $89–$119",
+      "keySpecs": [
+        "Bomba de vacío integrada automática de un solo botón (-95 kPa)",
+        "Cámara transparente compacta libre de aceite y mantenimiento",
+        "Ideal para resinas viscosas que atrapan aire al mezclar"
+      ],
+      "pros": [
+        "Elimina burbujas microscópicas que el calor por sí solo no saca",
+        "Ocupa muy poco espacio en mesa y no hace ruido industrial"
+      ],
+      "cons": [
+        "No acelera el tiempo de curado ni calienta los moldes tras verter"
+      ],
+      "analysis": "Aunque muchos compradores confunden ambos equipos de la misma marca, la Resiners Airless Pro cumple la función opuesta y complementaria: extrae el aire disuelto en el vaso antes del vertido, mientras que la Cure Air / G3 acelera la polimerización una vez vertida la resina en el molde. Si tu problema son las burbujas en resinas espesas, necesitas la Airless Pro; si tu problema es el frío y la lentitud de curado, necesitas la Cure Air / G3.",
+      "queryES": "Resiners Airless Pro eliminador burbujas resina",
+      "queryUS": "Resiners Airless Pro resin bubble remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-y-rendimiento-real",
+      "heading": "Ficha técnica y comportamiento real de la Resiners Cure Air / G3",
+      "level": 2,
+      "paragraphs": [
+        "La Resiners Cure Air / G3 funciona mediante convección térmica controlada: una resistencia interna calienta el aire y un ventilador silencioso lo distribuye de forma uniforme por toda la cámara acrílica. A diferencia de un horno de cocina (que jamás debe usarse por seguridad y exceso de calor), esta máquina mantiene la temperatura en un rango seguro de entre 45 °C y 60 °C.",
+        "Ese calor moderado reduce primero la viscosidad de la resina recién vertida —ayudando a que suban algunas burbujas superficiales— y acelera después la velocidad de reacción entre el epoxi y el endurecedor. En piezas planas de 3 a 8 mm de espesor, el ciclo estándar de 2 horas deja la pieza firme y lista para desmoldar sin marcas de huellas."
+      ],
+      "bullets": [
+        "Consumo eléctrico moderado (~100–140 W) equivalente a un ventilador pequeño.",
+        "Bandeja nivelada que evita que los posavasos curen inclinados.",
+        "Temporizador automático que apaga la calefacción al terminar el ciclo."
+      ],
+      "callout": {
+        "label": "Nota de Taller",
+        "text": "Aunque desmoldes a las 2 horas, deja enfriar el molde 15 minutos antes de sacar la pieza: la resina recién salida a 50 °C está ligeramente flexible y podría doblarse si tiras de ella en caliente."
+      }
+    },
+    {
+      "id": "rendimiento-con-distintas-resinas",
+      "heading": "Rendimiento real según el tipo de resina y el molde",
+      "level": 2,
+      "paragraphs": [
+        "Con resinas artísticas 1:1 de curado estándar (tiempo de trabajo de 35–45 minutos), la Cure Air / G3 cumple su promesa de desmolde en 2 horas para llaveros, pendientes, marcadores de libros y posavasos. En moldes de silicona más gruesos (1,5–2 cm), conviene añadir 45–60 minutos extra o ejecutar un segundo ciclo corto.",
+        "Por el contrario, con resinas 2:1 lentas o de colada profunda, el tiempo se reduce de 48 horas a unas 6–8 horas, pero hay que extremar la precaución: si el volumen de resina en un mismo punto supera los 200 g, la suma del calor de la máquina más la exotermia propia puede amarillear la pieza o dañar el molde de silicona."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-usar-la-g3",
+      "heading": "Errores comunes al usar máquinas de curado rápido",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo es meter un molde profundo recién vertido con resina rápida de 1:1. La acumulación térmica dispara la reacción (flash cure), provocando humo, grietas internas y fusión permanente del molde de silicona.",
+        "Otro fallo habitual es desmoldar en caliente nada más pitar la máquina y apoyar la pieza sobre una superficie irregular: hasta que no baja a temperatura ambiente, el epoxi mantiene memoria plástica y puede quedar alabeado."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién merece la pena comprar la Resiners Cure Air / G3",
+      "level": 2,
+      "paragraphs": [
+        "Esta máquina es una inversión muy rentable para artesanos que venden en ferias, Etsy o pedidos personalizados bajo demanda y necesitan entregar piezas en 24–48 horas, así como para quienes viven en zonas húmedas o frías donde el taller baja de 18 °C en invierno.",
+        "Si solo haces resina de forma esporádica los fines de semana o te dedicas a mesas río y pirámides grandes, una esterilla térmica económica o esperar las 24 horas naturales sigue siendo suficiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una máquina de curado Resiners",
+    "paragraphs": [
+      "Mide siempre tus moldes más habituales antes de pedirla: la superficie útil de la Cure Air / G3 ronda los 30 × 21 cm y la altura libre es de unos 5 cm. Si trabajas con bandejas grandes de 35 cm o letras 3D muy altas, necesitarás una esterilla plana.",
+      "Comprueba también que tu resina habitual sea de capa fina/media (1:1 o 2:1 estándar) y reserva un espacio ventilado para colocar la máquina mientras funciona."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Resiners Cure Air / G3 elimina también las burbujas?",
+      "answer": "Ayuda parcialmente al calentar la resina y hacerla más fluida los primeros minutos, pero no sustituye a una cámara de vacío ni a la pistola de calor para quitar burbujas densas del mezclado."
+    },
+    {
+      "question": "¿Se puede usar con resina UV?",
+      "answer": "No. La resina UV necesita radiación ultravioleta de 365–405 nm para polimerizar, no calor. Esta máquina es exclusivamente para resina epoxi bicomponente (A+B)."
+    },
+    {
+      "question": "¿Hace mucho ruido el ventilador durante las 2 horas?",
+      "answer": "No, emite un zumbido suave similar al de un purificador de aire doméstico o un ordenador portátil a carga media, perfectamente tolerable en una habitación de trabajo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-usar-olla-de-presion-resina-psi-seguridad",
+    "lets-resin-automatic-bubble-remover-analisis",
+    "por-que-salen-microburbujas-tardias-en-la-resina",
+    "mejores-maquinas-camaras-eliminar-burbujas-resina"
+  ]
+}

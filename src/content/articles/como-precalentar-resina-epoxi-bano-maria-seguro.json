@@ -1,0 +1,207 @@
+{
+  "id": 120,
+  "slug": "como-precalentar-resina-epoxi-bano-maria-seguro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Cómo Calentar Resina Epoxi al Baño María sin Acelerar Gel",
+  "metaDescription": "Temperatura exacta del agua (40–45 °C), por qué solo debes calentar el envase cerrado de Parte A y nunca introducir humedad.",
+  "primaryKeyword": "calentar resina epoxi bano maria",
+  "secondaryKeywords": [
+    "calentar resina epoxi bano maria guia",
+    "calentar resina epoxi bano maria paso a paso",
+    "calentar resina epoxi bano maria trucos",
+    "errores calentar resina epoxi bano maria"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"calentar resina epoxi bano maria\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro Transparente",
+    "ThermoPro TP50"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Calentar SOLO la Parte A (resina) cerrada a 40–45 °C",
+    "maxPourThickness": "No exceder 45 °C o reducirás a la mitad el tiempo de trabajo",
+    "cureTime": "Baño de 10–15 min antes de pesar y mezclar con Parte B",
+    "recommendedFor": "Talleres fríos (< 19 °C), resinas viscosas y eliminación de burbujas",
+    "safetyAlert": "Secar por fuera el bote antes de abrir: ni una gota de agua debe caer en la mezcla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para precalentar resina epoxi al baño María sin acelerar el curado ni provocar flash cure, sumerge únicamente la botella cerrada de Parte A (la más densa) en agua templada a 40–45 °C durante 10–15 minutos. Nunca calientes el endurecedor (Parte B), seca el bote por fuera antes de abrirlo y no metas vasos abiertos en el agua.",
+  "comparisonTable": {
+    "caption": "Efecto de la temperatura del agua en la viscosidad y tiempo de trabajo de la resina",
+    "headers": [
+      "Temperatura del baño",
+      "Efecto en viscosidad (Parte A)",
+      "Impacto en tiempo de trabajo",
+      "Nivel de riesgo"
+    ],
+    "rows": [
+      [
+        "15–17 °C (fría de taller)",
+        "Muy espesa (> 2.500 mPa·s)",
+        "Se alarga, pero atrapa miles de burbujas",
+        "Bajo (mal acabado)"
+      ],
+      [
+        "40–45 °C (óptima)",
+        "Fluida como aceite (< 400 mPa·s)",
+        "Reduce ~15–20 % el pot life (manejable)",
+        "Mínimo (resultado cristalino)"
+      ],
+      [
+        "55–65 °C (agua muy caliente)",
+        "Ultra líquida",
+        "Reduce > 50 %; riesgo de gel en vaso",
+        "Alto (exotermia rápida)"
+      ],
+      [
+        "> 75 °C / microondas",
+        "Degradación térmica",
+        "Curado violento (flash cure) y humo",
+        "Extremo (prohibido)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro Transparente",
+      "badge": "Excelente Fluidez a 22–25 °C",
+      "bestFor": "Joyería, bandejas y recubrimientos sin burbujas tras un templado suave en invierno",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Resina epoxi bicomponente cristalina sensible al frío invernal",
+        "Recupera su transparencia y baja viscosidad rápidamente al templar la Parte A",
+        "Sin disolventes añadidos"
+      ],
+      "pros": [
+        "Responde de inmediato a un baño templado de 40 °C eliminando microburbujas al batir",
+        "Mantiene un tiempo de trabajo cómodo de ~35 minutos si no se sobrecalienta"
+      ],
+      "cons": [
+        "En talleres por debajo de 16 °C requiere precalentado previo obligatorio"
+      ],
+      "analysis": "Resin Pro Transparente, como cualquier resina epoxi pura sin disolventes, espesa notablemente cuando la temperatura del taller baja de 18 °C. Templar ligeramente su Parte A antes de dosificar devuelve a la mezcla una fluidez sedosa que permite batir despacio sin atrapar aire y verter en moldes finos con acabado espejo.",
+      "queryES": "Resin Pro resina epoxi transparente",
+      "queryUS": "Resin Pro clear epoxy resin"
+    },
+    {
+      "name": "ThermoPro TP50",
+      "badge": "Control Taller Higrómetro",
+      "bestFor": "Vigilar temperatura y humedad real del taller antes de decidir si hace falta baño María",
+      "mixRatio": "Rango -50 °C a 70 °C / Humedad 10–99 %",
+      "maxPour": "Registro de mínimas y máximas 24 h",
+      "cureTime": "Lectura cada 10 segundos",
+      "priceRange": "12–18 € / $11–$16",
+      "keySpecs": [
+        "Sensor preciso de temperatura ambiente y humedad relativa en pantalla grande",
+        "Registro de mínima nocturna para detectar bajadas térmicas en el taller",
+        "Imán trasero y soporte de sobremesa"
+      ],
+      "pros": [
+        "Te avisa al instante si el taller está por debajo de 20 °C o por encima del 65 % de humedad",
+        "Económico y fiable para evitar curados pegajosos en invierno"
+      ],
+      "cons": [
+        "Es un termohigrómetro ambiental, no debe sumergirse en el agua del baño María"
+      ],
+      "analysis": "Antes de calentar botes a ciegas, necesitas saber a qué temperatura real está tu resina en la estantería. El ThermoPro TP50 registra la temperatura y la humedad del taller las 24 horas: si marca 16 °C por la mañana, sabes de inmediato que necesitas templar la Parte A al baño María y controlar la humedad por debajo del 60 %.",
+      "queryES": "ThermoPro TP50 termometro higrometro digital",
+      "queryUS": "ThermoPro TP50 digital hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-calentar-solo-parte-a-y-no-parte-b",
+      "heading": "Por qué debes calentar solo la Parte A y dejar la Parte B a temperatura ambiente",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi (Parte A) es el componente extremadamente viscoso, especialmente por debajo de 20 °C; en cambio, el endurecedor (Parte B) es naturalmente fluido como aceite ligero incluso en invierno. Si calientas la Parte A a 40–45 °C y mantienes la Parte B a 20 °C, al mezclarlos la temperatura resultante rondará los 32–34 °C: el punto dulce perfecto.",
+        "En ese rango térmico, la viscosidad cae en picado para que el aire escape solo al remover, pero la reacción exotérmica no se dispara. Si calientas ambos botes a 45 °C, la mezcla arrancará ya caliente y perderás más de la mitad de tu tiempo de trabajo."
+      ],
+      "bullets": [
+        "Parte A caliente (40 °C) + Parte B ambiente (20 °C) = fluidez máxima con pot life seguro.",
+        "Nunca metas las botellas de resina en el microondas ni sobre estufas de resistencia directa.",
+        "Si la Parte A tiene cristales blancos por frío intenso, el baño María a 45–50 °C los disuelve por completo."
+      ],
+      "callout": {
+        "label": "Peligro de Humedad",
+        "text": "Seca meticulosamente la botella y el tapón con una toalla antes de abrirla. Si cae una sola gota de agua o condensación dentro de la mezcla, la resina curará con vetas turbias o efecto piel de naranja."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-bano-maria-seguro",
+      "heading": "Protocolo paso a paso para un baño María seguro en taller",
+      "level": 2,
+      "paragraphs": [
+        "Llena un recipiente amplio con agua caliente del grifo (o agua templada medida con termómetro de cocina entre 40 °C y 45 °C: debe sentirse caliente al tacto pero sin quemar la mano). Comprueba que el tapón de la botella de Parte A esté cerrado herméticamente y que el nivel del agua no supere el cuello del envase.",
+        "Deja reposar la botella sumergida entre 10 y 15 minutos. Si es una garrafa de 5 litros, conviene dividir antes la cantidad aproximada que vas a usar en una botella auxiliar limpia con tapa, para no calentar y enfriar toda la garrafa principal decenas de veces."
+      ]
+    },
+    {
+      "id": "cuando-no-debes-precalentar-la-resina",
+      "heading": "Cuándo NO debes precalentar la resina epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Nunca precalientes la resina si vas a realizar una colada profunda (deep pour) de más de 2–3 cm de espesor, ni si la temperatura de tu taller ya supera los 25 °C en verano. En esos casos, el calor inicial se suma al calor exotérmico de la masa y puede provocar gelificación violenta (flash cure), grietas o amarilleamiento.",
+        "Tampoco precalientes si buscas suspender purpurina gruesa o polvo luminiscente pesado: cuanto más caliente y líquida esté la mezcla, más rápido se hundirá el glitter al fondo del molde."
+      ]
+    },
+    {
+      "id": "alternativa-vaso-mezclado-en-agua-tibia",
+      "heading": "¿Es seguro poner el vaso ya mezclado al baño María?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tutoriales sugieren meter el vaso con la resina A+B ya mezclada dentro de un cuenco con agua caliente para quitar burbujas. Es una práctica arriesgada: una vez iniciada la reacción química entre A y B, cualquier aporte externo de calor acelera exponencialmente la polimerización y además aumenta el riesgo de que entre vapor de agua en el vaso abierto.",
+        "Calentar únicamente la Parte A cerrada antes de pesar es siempre más limpio, más predecible y evita sustos en el vaso."
+      ]
+    },
+    {
+      "id": "solucion-para-resina-cristalizada-en-invierno",
+      "heading": "Cómo recuperar una resina cristalizada (con grumos blancos) por frío",
+      "level": 2,
+      "paragraphs": [
+        "Si tras un envío invernal abres el bote de Parte A y ves una pasta blanca sólida o cristales parecidos a la miel azucarada, la resina no está estropeada: el bisfenol A cristaliza por debajo de 12–15 °C. Un baño María suave a 45–50 °C durante 20–30 minutos agitando ocasionalmente el bote cerrado disuelve por completo los cristales y devuelve la transparencia original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento básico para controlar la temperatura en talleres fríos",
+    "paragraphs": [
+      "Un termohigrómetro sencillo en la pared del taller y un termómetro de cocina para el agua del baño María evitan el 90 % de los fallos invernales con resina.",
+      "Si trabajas con frecuencia por debajo de 18 °C, considera almacenar tus botellas dentro de una caja térmica o habitación calefactada para no tener que hacer baño María en cada colada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo calentar la resina con pistola de calor dentro del vaso antes de mezclar?",
+      "answer": "No es recomendable porque solo calienta la superficie, puede fundir el vaso plástico y genera corrientes térmicas desiguales. El baño María cerrado a 40–45 °C calienta toda la masa de forma uniforme."
+    },
+    {
+      "question": "¿Qué pasa si el agua del baño María estaba hirviendo?",
+      "answer": "Deformarás el envase de plástico PET/HDPE, degradarás los aditivos de la resina y, al mezclarla con la Parte B, se gelificará en cuestión de minutos echando humo y burbujas."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el efecto del precalentado tras sacar el bote?",
+      "answer": "Unos 15–20 minutos en vaso abierto. Pesa, mezcla despacio y vierte sin demoras para aprovechar la baja viscosidad antes de que vuelva a enfriarse en el molde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-camaras-eliminar-burbujas-resina",
+    "mejores-pistolas-calor-resina-epoxi",
+    "resiners-airless-pro-eliminador-burbujas-analisis",
+    "mejores-camaras-vacio-bomba-desgasificar-resina"
+  ]
+}

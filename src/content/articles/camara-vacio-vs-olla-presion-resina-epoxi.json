@@ -1,0 +1,206 @@
+{
+  "id": 269,
+  "slug": "camara-vacio-vs-olla-presion-resina-epoxi",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Cámara de Vacío vs Olla de Presión para Resina Epoxi",
+  "metaDescription": "Explicación física y práctica: cuándo desgasificar antes de verter (vacío) y cuándo comprimir burbujas al curar (olla de presión).",
+  "primaryKeyword": "camara de vacio vs olla de presion resina",
+  "secondaryKeywords": [
+    "camara de vacio vs olla de presion resina amazon",
+    "camara de vacio vs olla de presion resina opiniones",
+    "Vevor Cámara Vacío 3 Gal ficha tecnica",
+    "precio camara de vacio vs olla de presion resina"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Vevor Cámara Vacío 3 Gal, California Air Tools 255C en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Vevor Cámara Vacío 3 Gal",
+    "California Air Tools 255C"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Válido para todo tipo de resinas epoxi, poliuretano y siliconas de moldeo",
+    "maxPourThickness": "Vacío en vaso antes del vertido | Presión con molde dentro durante curado",
+    "cureTime": "Vacío: 3–5 min previos | Presión: mantener 45–50 PSI durante 12–24 h",
+    "recommendedFor": "Joyería cristalina, dados poliédricos, madera estabilizada y moldes de silicona",
+    "safetyAlert": "Nunca aplicar presión positiva a una cámara de vacío ni superar los PSI certificados del tanque"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cámara de vacío (como Vevor 3 Gal) extrae las burbujas del líquido en el vaso ANTES de verter, siendo ideal para fabricar moldes de silicona y desgasificar resinas densas. La olla de presión (como California Air Tools 255C) comprime las burbujas dentro del molde DURANTE el curado hasta volverlas invisibles, siendo la única solución 100 % eficaz para joyería, dados y madera porosa.",
+  "comparisonTable": {
+    "caption": "Física y aplicación práctica: Cámara de Vacío vs Olla de Presión",
+    "headers": [
+      "Criterio técnico",
+      "Cámara de Vacío (Vevor 3 Gal)",
+      "Olla de Presión (California Air Tools 255C)"
+    ],
+    "rows": [
+      [
+        "Momento de uso",
+        "Antes de verter (con el vaso dentro)",
+        "Después de verter (con el molde dentro)"
+      ],
+      [
+        "Principio físico",
+        "Presión negativa (-29 inHg): expande y saca el aire",
+        "Presión positiva (40–60 PSI): encoge burbujas a < 1 micra"
+      ],
+      [
+        "Ideal para silicona de moldes",
+        "Sí (imprescindible para moldes sin poros)",
+        "Solo si el molde se cura bajo presión"
+      ],
+      [
+        "Ideal para flores, madera y dados",
+        "No (el vacío saca más aire de la madera y espuma)",
+        "Sí (resultado cristalino 100 % libre de burbujas)"
+      ],
+      [
+        "Equipo auxiliar necesario",
+        "Bomba de vacío eléctrica (suele venir en kit)",
+        "Compresor de aire externo"
+      ],
+      [
+        "Riesgo de desbordamiento",
+        "Alto (la resina triplica su volumen al espumar)",
+        "Nulo (la resina se contrae y baja de nivel)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vevor Cámara de Vacío 3 Galones con Bomba 3,5 CFM",
+      "badge": "Mejor para Silicona y Desgasificado",
+      "bestFor": "Fabricar moldes de silicona sin burbujas y desgasificar resina limpia antes de verter",
+      "mixRatio": "Usar vasos con al menos 60 % de espacio libre para la espuma",
+      "maxPour": "Lotes de hasta 1,5 kg por ciclo",
+      "cureTime": "Ciclos de 3 a 6 minutos en vaso",
+      "priceRange": "115–155 € / $120–$160",
+      "keySpecs": [
+        "Olla de acero inoxidable 304 de 11,3 L con tapa acrílica de visión total",
+        "Alcanza -29 inHg de vacío profundo en menos de 90 segundos",
+        "Manómetro con glicerina y válvula de alivio manual"
+      ],
+      "pros": [
+        "Elimina por completo el aire atrapado durante el batido de silicona para moldes",
+        "No exige comprar compresor aparte: incluye la bomba rotativa",
+        "Útil también para estabilizar madera seca con resinas termocurables (Cactus Juice)"
+      ],
+      "cons": [
+        "Al verter la resina desgasificada en moldes con esquinas o flores, puedes volver a atrapar aire",
+        "Si usas resinas rápidas (< 25 min pot life), pierdes 5 minutos valiosos en el vacío"
+      ],
+      "analysis": "La cámara de vacío Vevor de 3 galones resuelve el problema desde el origen: antes de que la mezcla toque el molde, la somete a presión negativa para que las burbujas microscópicas crezcan, suban a la superficie y revienten. Es insustituible cuando fabricas tus propios moldes de silicona de platino o cuando viertes resina de viscosidad media en moldes abiertos sencillos. Sin embargo, tiene un límite físico claro: en cuanto viertes la resina en un molde lleno de aristas, flores secas o madera sin sellar, esas superficies introducen aire nuevo que la cámara de vacío ya no puede quitar.",
+      "queryES": "vevor camara de vacio 3 galones resina",
+      "queryUS": "vevor 3 gallon vacuum chamber resin"
+    },
+    {
+      "name": "California Air Tools 255C Olla de Presión 2,5 Galones (o equiv. 10 L)",
+      "badge": "Estándar Joyería y Dados",
+      "bestFor": "Encapsulados cristalinos perfectos en dados, joyería, bolígrafos híbridos y dioramas",
+      "mixRatio": "Compatible con cualquier resina (incluso resinas rápidas)",
+      "maxPour": "Moldes que quepan en cilindro de ~24 cm de diámetro",
+      "cureTime": "Presurizada a 45–50 PSI durante todo el curado (12–24 h)",
+      "priceRange": "185–245 € / $195–$250 (alternativa Vevor 10L desde 95 €)",
+      "keySpecs": [
+        "Acero pintado con recubrimiento antiadherente y ruedas desmontables",
+        "Diseñada específicamente para fundición de resina (no es un calderín de pintura adaptado)",
+        "Sellado superior con 4 palomillas robustas y manómetro hasta 60 PSI"
+      ],
+      "pros": [
+        "Garantiza transparencia óptica absoluta incluso en resinas rápidas y piezas con mil esquinas",
+        "No hay riesgo de que la resina desborde el molde ni de perder tiempo de trabajo antes de verter",
+        "Mantiene la presión estable toda la noche sin fugas gracias a su junta de calidad"
+      ],
+      "cons": [
+        "Requiere disponer de un compresor de aire (idealmente silencioso)",
+        "Limitada por el tamaño físico del tanque: no caben mesas ni bandejas grandes"
+      ],
+      "analysis": "La California Air Tools 255C es la referencia mundial entre fabricantes de dados de rol, joyería botánica y bloques híbridos de madera y resina. A diferencia de los tanques de pintura baratos que exigen quitar el tubo sifón interior y sellar fugas, la 255C viene lista de fábrica para resina. Al meter los moldes recién llenados y subir la presión a 50 PSI, las leyes de los gases (ley de Boyle) reducen el volumen de cualquier burbuja a menos de una cuarta parte, disolviéndolas en la matriz líquida mientras cura. Al abrir la olla al día siguiente, las piezas salen con claridad de cristal óptico.",
+      "queryES": "olla de presion resina epoxi 10 litros",
+      "queryUS": "california air tools 255c pressure pot resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-ley-de-boyle-explicada-en-el-taller",
+      "heading": "Física sencilla: sacar el aire vs comprimirlo hasta hacerlo invisible",
+      "level": 2,
+      "paragraphs": [
+        "En una cámara de vacío bajas la presión atmosférica casi a cero. Al desaparecer la presión externa, las burbujas atrapadas en el vaso se expanden enormemente, ganan flotabilidad y suben disparadas a la superficie como espuma. Cuando abres la válvula, la espuma cae y el líquido queda limpio.",
+        "En una olla de presión ocurre exactamente lo opuesto: multiplicas por cuatro la presión atmosférica dentro del tanque cerrado (unos 50 PSI equivalen a ~3,4 bares extra). Ese empuje comprime las burbujas microscópicas hasta reducirlas a un tamaño inferior al límite de visibilidad del ojo humano y fuerza al aire a disolverse en la resina mientras solidifica."
+      ]
+    },
+    {
+      "id": "por-que-la-camara-de-vacio-falla-con-madera-y-flores",
+      "heading": "Por qué nunca debes meter madera o flores en una cámara de vacío con epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos al empezar es meter un molde lleno de resina con una piña, madera porosa o flores secas dentro de la cámara de vacío. Al hacer vacío, el aire contenido en las células microscópicas de la madera se expande sin fin y brota como un volcán continuo durante 15 minutos, haciendo que la resina rebose el molde y manche toda la cámara.",
+        "Si trabajas con elementos orgánicos porosos y quieres cero burbujas, la única herramienta correcta es la olla de presión: la presión positiva empuja la resina hacia el interior de los poros de la madera en lugar de sacar aire hacia afuera."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si quieres fabricar un molde de silicona para luego usarlo en la olla de presión, desgasifica primero la silicona en vacío O cura el propio molde de silicona dentro de la olla de presión a 55 PSI (si luego curas resina a 45 PSI, el molde no se deformará)."
+      }
+    },
+    {
+      "id": "tamano-de-piezas-y-flujo-de-trabajo",
+      "heading": "Qué pasa con las piezas grandes que no caben en ningún tanque",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la cámara de vacío de 3 galones como la olla de presión de 10 litros tienen un diámetro útil de unos 24 cm. Si haces bandejas de 40 cm o mesas río, ninguna de las dos te servirá para curar la pieza entera.",
+        "En piezas grandes, el desgasificado se consigue combinando tres técnicas: elegir resinas de baja viscosidad y curado lento (como Nazza Alto Espesor o Epodex PRO+), precalentar ligeramente los botes cerrados al baño María a 30 °C antes de mezclar, y pasar la pistola de calor sobre la superficie tras verter."
+      ]
+    },
+    {
+      "id": "seguridad-en-equipos-de-presion-y-vacio",
+      "heading": "Seguridad imprescindible al operar con presión positiva",
+      "level": 2,
+      "paragraphs": [
+        "Un tanque presurizado almacena mucha energía. Comprueba siempre que la válvula de alivio de seguridad funciona antes de cada tirada, aprieta las palomillas o abrazaderas de forma cruzada (como las ruedas de un coche) para asentar la junta por igual, y jamás excedas la presión máxima indicada en la placa del fabricante."
+      ],
+      "bullets": [
+        "Presión dulce para resina epoxi: 40 a 50 PSI (no aporta mejora visible subir a 70 PSI y fuerzas las juntas).",
+        "No abras jamás las abrazaderas sin purgar antes el manómetro a cero PSI."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según lo que fabricas cada semana",
+    "paragraphs": [
+      "Compra la Olla de Presión (California Air Tools 255C o Vevor 10 L + compresor silencioso) si tu negocio son los dados poliédricos, joyería botánica, llaveros premium, mangos híbridos de cuchillos o figuras encapsuladas: es la herramienta con mayor impacto en la calidad visual.",
+      "Compra la Cámara de Vacío (Vevor 3 Gal) si fabricas tus propios moldes de silicona a medida o estabilizas bloques de madera al vacío antes de trabajarlos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito tener tanto cámara de vacío como olla de presión?",
+      "answer": "La mayoría de talleres pequeños empiezan solo con una. Si solo vas a comprar moldes hechos para hacer joyería o dados, te basta la olla de presión. Si fabricas moldes propios de silicona y piezas con madera porosa, acabarás necesitando ambos sistemas."
+    },
+    {
+      "question": "¿Qué compresor necesito para una olla de presión de 10 litros?",
+      "answer": "Cualquier compresor doméstico pequeño (incluso de 6 a 24 litros) que alcance 6 bares (85 PSI) sirve perfectamente, porque solo se usa 30 segundos para llenar el tanque a 45–50 PSI y luego se desconecta la manguera."
+    },
+    {
+      "question": "¿Puedo desgasificar resina UV dentro de una olla de presión?",
+      "answer": "No tiene sentido salvo que metas una linterna UV con temporizador dentro de la olla cerrada, ya que la resina UV no cura sin luz. En resina UV es mucho más práctico calentar ligeramente el bote al baño María antes de verter."
+    }
+  ],
+  "relatedSlugs": [
+    "como-precalentar-resina-epoxi-bano-maria-seguro",
+    "lets-resin-heating-mat-esterilla-termica-analisis",
+    "temperatura-y-humedad-ideal-taller-resina-epoxi",
+    "como-acelerar-secado-resina-epoxi-sin-danar-pieza"
+  ]
+}

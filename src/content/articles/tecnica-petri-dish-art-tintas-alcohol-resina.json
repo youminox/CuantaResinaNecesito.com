@@ -1,0 +1,225 @@
+{
+  "id": 50,
+  "slug": "tecnica-petri-dish-art-tintas-alcohol-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Técnica Petri Dish Art con Tintas al Alcohol en Resina",
+  "metaDescription": "El secreto de la tinta blanca pesada (Piñata Blanco) que empuja hacia el fondo a los colores creando filamentos 3D.",
+  "primaryKeyword": "tecnica petri dish resina tintas alcohol",
+  "secondaryKeywords": [
+    "tecnica petri dish resina tintas alcohol guia",
+    "tecnica petri dish resina tintas alcohol paso a paso",
+    "tecnica petri dish resina tintas alcohol trucos",
+    "errores tecnica petri dish resina tintas alcohol"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tecnica petri dish resina tintas alcohol\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Jacquard Piñata Alcohol Ink",
+    "Resin Pro iCrystal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Resina transparente baja viscosidad (<800 mPa·s) para mejor caída",
+    "maxPourThickness": "Espesor ideal de molde: 10 mm a 20 mm (posavasos/bandejas)",
+    "cureTime": "Goteo entre minuto 15 y 25 tras mezclar; desmolde 24–48 h",
+    "recommendedFor": "Posavasos, pisapapeles, cabujones y colgantes con efecto orgánico 3D",
+    "safetyAlert": "No pasar soplete de llama tras echar tintas al alcohol: el alcohol es inflamable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1561,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica Petri Dish Art en resina epoxi consiste en goteos alternos de tintas al alcohol de color y tinta blanca densa (como Piñata Blanco Blanco) sobre resina transparente recién desgasificada. La tinta blanca contiene dióxido de titanio pesado que se hunde por gravedad, arrastrando los tintes de color hacia el fondo en forma de filamentos y medusas tridimensionales.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de fallos habituales en Petri Dish Art con tintas al alcohol",
+    "headers": [
+      "Resultado no deseado",
+      "Por qué ocurre",
+      "Ajuste técnico exacto",
+      "Proporción de tinta recomendada"
+    ],
+    "rows": [
+      [
+        "La pieza queda pegajosa o gomosa por debajo",
+        "Exceso de tinta blanca o de color (>5 % del volumen total de resina)",
+        "Reducir el número de gotas y sellar con capa trasera de respaldo",
+        "Máximo 1 gota de color + 1 gota blanca por cada 10 g de resina"
+      ],
+      [
+        "Las tintas se quedan flotando en la superficie sin bajar",
+        "Tinta blanca sin suficiente dióxido de titanio o resina ya muy espesa",
+        "Usar Piñata Blanco Blanco como tinta de hundimiento y resina fluida",
+        "Goteo entre minuto 10 y 20 tras terminar la mezcla"
+      ],
+      [
+        "Los colores se mezclan en un barro gris o marrón",
+        "Demasiados colores complementarios juntos o exceso de blanco",
+        "Limitar a 2–3 tonos análogos (ej. azul, turquesa y violeta)",
+        "Dejar 30–60 s entre rondas de goteo"
+      ],
+      [
+        "El color desaparece casi por completo al curar",
+        "Tintas de baja resistencia UV quemadas por pico exotérmico",
+        "Evitar moldes demasiado gruesos con resinas rápidas",
+        "Usar tintas de calidad artística y resinas de curado medio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jacquard Piñata Alcohol Ink",
+      "badge": "Estándar en Petri Dish",
+      "bestFor": "Lograr el efecto medusa y estalactita gracias a su blanco Blanco de alta densidad",
+      "mixRatio": "Goteo directo desde el gotero (color + blanco alternado)",
+      "maxPour": "No superar el 4–5 % de tinta respecto al peso total de resina",
+      "cureTime": "Evaporación rápida del alcohol en superficie",
+      "priceRange": "28–38 € / $26–$35",
+      "keySpecs": [
+        "El tono Blanco Blanco posee la mayor carga de pigmento pesado del mercado",
+        "Colores saturados y translúcidos que no enturbian la resina cristalina",
+        "Compatible con todas las resinas epoxi transparentes"
+      ],
+      "pros": [
+        "Es la tinta de referencia mundial porque su blanco hunde de forma predecible",
+        "Gran variedad de colores vivos que conservan nitidez al bajar"
+      ],
+      "cons": [
+        "Algunos tonos púrpuras o rosas pueden virar ligeramente si la resina calienta mucho",
+        "El alcohol es inflamable: exige precaución si usas fuentes de calor"
+      ],
+      "analysis": "En Petri Dish Art, puedes usar tintas de color de varias marcas, pero la tinta blanca de hundimiento (sinker) es irremplazable. Jacquard Piñata Blanco Blanco tiene una concentración de dióxido de titanio superior a las tintas blancas genéricas, lo que le permite perforar la tensión superficial de la resina epoxi y descender en columnas finas sin dispersarse en una nube lechosa. Agitar vigorosamente el bote blanco durante 30 segundos antes de gotear garantiza que el pigmento decantado esté bien suspendido.",
+      "queryES": "Jacquard Pinata tintas al alcohol blanco",
+      "queryUS": "Jacquard Pinata Alcohol Ink Blanco Blanco"
+    },
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Resina Fluida Cristalina",
+      "bestFor": "Posavasos, pisapapeles y bandejas Petri con caída limpia de filamentos",
+      "mixRatio": "100:50 en peso (2:1) con báscula digital",
+      "maxPour": "Hasta 2 cm por capa sin sobrecalentamiento",
+      "cureTime": "Tiempo de trabajo ~40 min; desmolde 24–36 h",
+      "priceRange": "24–34 € / $26–$35",
+      "keySpecs": [
+        "Baja viscosidad que facilita el descenso vertical de las tintas al alcohol",
+        "Alta transparencia óptica con filtros anti-amarilleo",
+        "Libera burbujas con facilidad antes de iniciar el goteo"
+      ],
+      "pros": [
+        "Su fluidez inicial permite que las gotas bajen hasta el fondo en moldes de 1,5 cm",
+        "Menor exotermia que resinas 1:1 rápidas, evitando que los colores se quemen"
+      ],
+      "cons": [
+        "Requiere pesaje estricto en báscula (no es 1:1 en volumen)",
+        "Si goteas demasiado pronto con la resina recién mezclada el pigmento cae en plancha"
+      ],
+      "analysis": "Para que las tintas al alcohol dibujen columnas largas y ramificadas en lugar de quedarse aplastadas arriba, la resina necesita baja viscosidad y un tiempo de gelificación progresivo. Resin Pro iCrystal ofrece esa ventana ideal: tras mezclar y dejar reposar 10 minutos para que suban las burbujas, su fluidez permite que las gotas de tinta blanca penetren lentamente durante 20 minutos mientras la resina va ganando cuerpo y congela las estructuras 3D en suspensión.",
+      "queryES": "Resin Pro iCrystal resina epoxi transparente",
+      "queryUS": "clear casting epoxy resin low viscosity 2:1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tinta-blanca-hundimiento",
+      "heading": "1. Por qué la tinta blanca empuja los colores hacia el fondo",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas al alcohol de color (cian, magenta, amarillo, verde) son colorantes disueltos en alcohol isopropílico o etanol sin partículas sólidas pesadas; si las echas solas sobre resina epoxi, se quedan flotando en los primeros milímetros superiores.",
+        "La tinta blanca específica para Petri Dish (como Piñata Blanco Blanco) contiene partículas sólidas de dióxido de titanio en suspensión. Al gotearla justo encima de la gota de color, su mayor densidad rompe la tensión superficial y arrastra el tinte hacia el fondo del molde por gravedad, creando estalactitas y efectos de medusa invertida."
+      ],
+      "bullets": [
+        "Agita el frasco de tinta blanca al menos 30 segundos antes de abrirlo: el titanio siempre se posa en el fondo.",
+        "Ten en cuenta que la cara inferior del molde será la cara vista al desmoldar, así que el efecto se lee al revés."
+      ]
+    },
+    {
+      "id": "paso-a-paso-goteo-petri",
+      "heading": "2. Secuencia exacta de goteo y tiempos de espera",
+      "level": 2,
+      "paragraphs": [
+        "Vierte la resina transparente en el molde dejando 2–3 mm libres hasta el borde superior para evitar desbordamientos y para poder aplicar luego una capa de respaldo si hace falta. Elimina todas las burbujas superficiales ANTES de empezar a echar tinta.",
+        "Espera unos 10–15 minutos tras la mezcla para que el alcohol no se disperse demasiado rápido. Aplica una gota de color y, a los 5 segundos, una gota de tinta blanca justo en el centro de esa gota de color. Repite en 6–8 puntos repartidos por el posavasos sin saturar los bordes."
+      ],
+      "bullets": [
+        "Haz un máximo de 2 rondas de goteo separadas por 5 minutos.",
+        "Deja espacios de resina transparente entre gotas para que el patrón respire y se vea la profundidad 3D."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "NUNCA acerques un soplete ni una pistola de calor caliente inmediatamente después de echar tintas al alcohol: los vapores de alcohol inflamable pueden encenderse sobre el molde."
+      }
+    },
+    {
+      "id": "capa-respaldo-evitar-pegajosidad",
+      "heading": "3. El problema de la superficie pegajosa y la capa de respaldo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso respetando la dosis, las zonas donde cae mucha tinta blanca concentran alcohol y pigmento que pueden interferir con el curado completo de la capa superior (la que será la base del posavasos). Al desmoldar a las 24 horas, es común notar puntos ligeramente blandos o pegajosos en la cara trasera.",
+        "La solución profesional es esperar 12–16 horas a que la pieza esté firme en el molde, limpiar suavemente cualquier exceso de alcohol superficial con papel seco y verter una fina capa trasera de resina pura (transparente, negra o blanca opaca) de 2 mm para encapsular el Petri y sellar la pieza."
+      ],
+      "bullets": [
+        "Una capa trasera negra o azul oscuro multiplica el contraste de los colores translúcidos.",
+        "Si el molde ya está lleno hasta arriba, desmolda a las 48 horas, lija suavemente la base trasera si quedó pegajosa y sella encima."
+      ]
+    },
+    {
+      "id": "eleccion-colores-sin-barro",
+      "heading": "4. Combinaciones de color que funcionan y cuáles evitar",
+      "level": 2,
+      "paragraphs": [
+        "Al caer y expandirse dentro de la resina, las tintas se mezclan entre sí. Si combinas colores opuestos en el círculo cromático (por ejemplo, rojo y verde, o naranja y azul) en la misma zona, obtendrás manchas marrones o grisáceas poco atractivas.",
+        "Trabaja siempre con paletas de 2 o 3 colores vecinos (azul cobalto + turquesa + violeta, o magenta + naranja + amarillo dorado) para garantizar transiciones limpias y luminosas."
+      ],
+      "bullets": [
+        "Evita abusar del negro al principio: una sola gota de tinta negra puede teñir medio posavasos.",
+        "Las tintas metálicas (dorado o cobre) añaden vetas brillantes, pero son aún más pesadas que el blanco: úsalas en cantidad mínima."
+      ]
+    },
+    {
+      "id": "temperatura-taller-y-viscosidad",
+      "heading": "5. Control de temperatura y viscosidad de la resina",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura del taller cambia por completo el resultado del Petri Dish. A 18 °C la resina es más espesa y las gotas bajan poco, quedándose cerca de la superficie; a 26 °C es muy fluida y la tinta blanca cae hasta aplastarse contra el fondo del molde formando manchas planas.",
+        "La temperatura ideal de trabajo es 21–23 °C. Si ves que tus primeros posavasos quedan demasiado planos en el fondo, espera 20–25 minutos tras mezclar la resina antes de gotear para que tenga algo más de resistencia."
+      ],
+      "bullets": [
+        "Moldes de menos de 8 mm de profundidad dan poco recorrido para ver el efecto 3D; lo ideal son 12–18 mm.",
+        "No muevas el molde de sitio durante las primeras 6 horas o inclinarás las columnas verticales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Materiales esenciales para Petri Dish Art sin fallos",
+    "paragraphs": [
+      "Para empezar con éxito necesitas únicamente una resina epoxi cristalina de baja viscosidad y tiempo de curado medio (como Resin Pro iCrystal) y un set básico de tintas al alcohol que incluya Jacquard Piñata Blanco Blanco.",
+      "Evita packs genéricos sin tinta blanca de alta carga de titanio, ya que son la causa principal de que los colores floten arriba sin formar filamentos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no me bajan las gotas de tinta al alcohol hasta el fondo?",
+      "answer": "Suele ocurrir por dos motivos: o bien la tinta blanca que estás usando no tiene suficiente dióxido de titanio (es demasiado ligera), o esperaste demasiado tiempo tras mezclar la resina y ya estaba empezando a gelificar. Agita bien el blanco Piñata y gotea entre el minuto 10 y el 20."
+    },
+    {
+      "question": "¿Cuántas gotas de tinta puedo echar sin que la resina quede blanda?",
+      "answer": "Como regla segura, no superes el 4–5 % de líquido añadido respecto al peso total de resina en el molde. En un posavasos estándar de unos 80 gramos, eso equivale a unas 12–16 gotas totales repartidas entre colores y blanco."
+    },
+    {
+      "question": "¿Puedo hacer Petri Dish Art con resina UV?",
+      "answer": "No funciona bien en piezas gruesas. La resina UV es demasiado espesa para que las gotas caigan con naturalidad, y además la tinta blanca opaca bloquea la luz ultravioleta impidiendo que el interior de la pieza cure por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pigmentos-polvos-mica-resina-epoxi",
+    "tintas-alcohol-jacquard-pinata-resina-analisis",
+    "mejores-tintas-alcohol-resina-efecto-petri",
+    "pastas-pigmento-opacas-olas-mar-resina"
+  ]
+}

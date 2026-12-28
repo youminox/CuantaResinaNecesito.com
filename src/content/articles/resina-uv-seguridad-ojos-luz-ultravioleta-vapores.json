@@ -1,0 +1,191 @@
+{
+  "id": 224,
+  "slug": "resina-uv-seguridad-ojos-luz-ultravioleta-vapores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Seguridad con Resina UV: Protección Ocular y Vapores",
+  "metaDescription": "Los fotoiniciadores de la resina UV emiten vapores acrílicos intensos al curar: ventilación, gafas UV400 y guantes de nitrilo.",
+  "primaryKeyword": "seguridad resina uv ojos vapores",
+  "secondaryKeywords": [
+    "seguridad resina uv ojos vapores guia",
+    "seguridad resina uv ojos vapores paso a paso",
+    "seguridad resina uv ojos vapores trucos",
+    "errores seguridad resina uv ojos vapores"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"seguridad resina uv ojos vapores\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "3M 6200 + 6055/6001",
+    "Uvex Ultrasonic Antivaho"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Monocomponente con oligómeros acrílicos y fotoiniciadores",
+    "maxPourThickness": "Curado en capas de 1–2 mm (evitar picos de vapor por calor)",
+    "cureTime": "60–180 segundos bajo lámpara UV 365–405 nm",
+    "recommendedFor": "Bisutería, doming y reparaciones rápidas en ambiente ventilado",
+    "safetyAlert": "Usar gafas UV400, nitrilo 6–8 mil y máscara con filtros A2/6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resina UV no es inofensiva aunque venga lista en un bote pequeño: está formulada con acrilatos y fotoiniciadores que emiten vapores irritantes intensos justo al curar bajo la lámpara. Trabaja siempre junto a una ventana con extracción o máscara de carbón activado (A2/6001), usa guantes de nitrilo y protege tus ojos con gafas certificadas UV400.",
+  "comparisonTable": {
+    "caption": "Riesgos reales de la resina UV y equipo de protección (EPI) necesario en cada fase",
+    "headers": [
+      "Riesgo en taller",
+      "Qué lo provoca",
+      "Protección (EPI) obligatoria"
+    ],
+    "rows": [
+      [
+        "Inhalación de vapores acrílicos",
+        "Evaporación acelerada durante el pico térmico de curado UV",
+        "Ventilación cruzada + máscara 3M 6200 con filtros 6055/6001"
+      ],
+      [
+        "Daño ocular por radiación UV",
+        "Exposición directa o reflejo de lámparas LED 365–405 nm y linternas",
+        "Gafas cerradas o envolventes con filtro UV400 (EN 166 / EN 170)"
+      ],
+      [
+        "Dermatitis de contacto alérgica",
+        "Contacto repetido de acrilatos líquidos sin curar con la piel",
+        "Guantes de nitrilo sin polvo de 6 a 8 mil de espesor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Máscara 3M 6200 + Filtros 6055 (A2) / 6001 (OV)",
+      "badge": "Protección Respiratoria Real",
+      "bestFor": "Bloquear los vapores acrílicos pungentes que libera la resina UV al curar",
+      "mixRatio": "Filtros de carbón activado para vapores orgánicos",
+      "maxPour": "Uso en habitaciones cerradas o sesiones largas",
+      "cureTime": "Guardar filtros en bolsa hermética tras usar",
+      "priceRange": "28–42 € / $25–$38",
+      "keySpecs": [
+        "Sellado facial cómodo de silicona/elastómero",
+        "Filtra compuestos orgánicos volátiles (COV) de acrilatos y epoxis",
+        "Las mascarillas quirúrgicas o FFP2 NO filtran vapores químicos"
+      ],
+      "pros": [
+        "Elimina por completo el olor penetrante y el picor de garganta al curar resina UV",
+        "Sirve tanto para resina UV como para resina epoxi bicomponente"
+      ],
+      "cons": [
+        "Requiere cambiar los cartuchos periódicamente según horas de uso"
+      ],
+      "analysis": "Mucha gente trabaja resina UV con mascarilla de tela o FFP2 pensando que está protegida, pero las partículas de carbón activado de un filtro A2/6001 son lo único capaz de atrapar los vapores gaseosos de los acrilatos durante la polimerización.",
+      "queryES": "3M 6200 mascara filtros 6055 vapores organicos",
+      "queryUS": "3M 6200 respirator mask 6001 cartridges"
+    },
+    {
+      "name": "Gafas de Seguridad Uvex Ultrasonic (UV400 Antivaho)",
+      "badge": "Protección Ocular Recomendada",
+      "bestFor": "Proteger los ojos frente a reflejos de lámparas UV y salpicaduras líquidas",
+      "mixRatio": "Protección 100 % UV hasta 400 nm",
+      "maxPour": "Compatibles sobre gafas graduadas",
+      "cureTime": "Tratamiento antivaho interno y antirrayaduras",
+      "priceRange": "15–22 € / $16–$24",
+      "keySpecs": [
+        "Certificación óptica UV400 contra radiación ultravioleta de lámparas LED",
+        "Montura cerrada que impide salpicaduras accidentales de resina",
+        "No se empañan al llevarlas junto a una máscara 3M"
+      ],
+      "pros": [
+        "Bloquean los reflejos laterales de las linternas UV sobre superficies brillantes",
+        "Cómodas incluso si llevas gafas de ver debajo"
+      ],
+      "cons": [
+        "Son algo más voluminosas que unas gafas de patilla abierta"
+      ],
+      "analysis": "Las lámparas de curado UV trabajan en el rango de 365 a 405 nm, una banda capaz de fatigar la retina y dañar la córnea si miras el haz o su reflejo en moldes brillantes. Unas gafas envolventes UV400 antivaho como las Uvex Ultrasonic protegen tanto de la luz como de cualquier gota accidental.",
+      "queryES": "Uvex Ultrasonic gafas proteccion antivaho UV400",
+      "queryUS": "Uvex Ultrasonic safety goggles UV400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-resina-uv-no-toxica-vapores-acrilicos",
+      "heading": "El mito de la resina UV «sin olor»: por qué libera vapores al curar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la resina epoxi bicomponente suele llevarse toda la fama de toxicidad, la resina UV monocomponente suele oler mucho más fuerte y picar más en la nariz durante el curado. Químicamente, la mayoría de resinas UV artesanales están basadas en oligómeros de acrilato de uretano o epoxi-acrilato mezclados con fotoiniciadores.",
+        "Cuando aplicas la lámpara ultravioleta, la reacción pasa de líquido a sólido en apenas 30–60 segundos, generando un pico térmico rápido que volatiliza monómeros acrílicos y restos de fotoiniciadores en forma de vapor invisible (e incluso una pequeña voluta de humo si la capa es gruesa). Inhalar esos vapores en un dormitorio sin ventilación provoca dolor de cabeza, irritación ocular y sensibilización respiratoria."
+      ]
+    },
+    {
+      "id": "proteccion-ocular-frente-a-lamparas-365-405nm",
+      "heading": "Protección ocular frente a lámparas y linternas UV (365–405 nm)",
+      "level": 2,
+      "paragraphs": [
+        "Las lámparas de uñas o túneles LED específicos para resina emiten radiación ultravioleta concentrada en el espectro UVA cercano (365 a 405 nm). Aunque no sientas quemazón inmediata como con el sol de verano, mirar directamente hacia los LEDs encendidos o trabajar con una linterna UV de mano sin pantalla protectora expone la córnea y el cristalino a estrés fotoquímico acumulativo.",
+        "Utiliza siempre lámparas tipo túnel o caja cerrada que dirijan la luz hacia abajo, coloca un cartón o cubierta opaca delante mientras cura la pieza y ponte gafas certificadas UV400 si usas linternas de mano para fijar piezas en vertical."
+      ],
+      "bullets": [
+        "Nunca mires directamente a los diodos UV para comprobar si la resina ya está endureciendo.",
+        "Las gafas graduadas normales sin tratamiento UV400 específico dejan pasar parte de la radiación por los laterales."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si trabajas con linterna UV para soldar piezas mientras las sujetas, coloca la pieza sobre un tapete de silicona oscuro mate en lugar de un espejo o mesa blanca brillante, reduciendo así el reflejo ultravioleta hacia tu cara."
+      }
+    },
+    {
+      "id": "guantes-nitrilo-y-alergia-a-acrilatos",
+      "heading": "Guantes de nitrilo y prevención de alergias por acrilatos",
+      "level": 2,
+      "paragraphs": [
+        "Los acrilatos de la resina UV son sensibilizantes cutáneos muy potentes: tocar resina sin curar con los dedos desnudos o limpiar la capa pegajosa (capa de inhibición) sin guantes puede desencadenar con el tiempo una dermatitis alérgica crónica en manos y yemas.",
+        "Usa guantes de nitrilo desechables de al menos 6 mil de grosor (los guantes de látex fino o vinilo dejan traspasar los monómeros en pocos minutos). Además, si te cae resina UV en el guante o en la piel mientras estás bajo la lámpara encendida, el calor de la polimerización rápida puede provocar una quemadura térmica dolorosa."
+      ]
+    },
+    {
+      "id": "ventilacion-y-curado-completo-de-piezas",
+      "heading": "Ventilación del espacio y curado completo antes de tocar la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Nunca trabajes resina UV en dormitorios, cocinas ni sobre mesas donde comas. Monta tu zona junto a una ventana abierta con un ventilador pequeño empujando el aire hacia fuera (extracción, nunca soplando hacia tu cara) y combina esto con una máscara de carbón activado si haces sesiones de más de 15 minutos.",
+        "Por último, una pieza de joyería de resina UV no es segura para llevar puesta sobre la piel si ha quedado ligeramente pegajosa por falta de luz en el reverso. Gira siempre la pieza en molde transparente, cura ambos lados durante 2–3 minutos y déjala reposar al sol indirecto o bajo lámpara hasta que esté 100 % dura y sin olor."
+      ]
+    },
+    {
+      "id": "que-hacer-en-caso-de-contacto-accidental",
+      "heading": "Qué hacer si te cae resina UV en la piel o en los ojos",
+      "level": 2,
+      "paragraphs": [
+        "Si te mancha la piel, retira el exceso inmediatamente con una toallita de papel seca y lava la zona con abundante agua tibia y jabón neutro. Jamás uses acetona ni alcohol para limpiarte la resina de las manos, porque disuelven los aceites naturales de la piel y facilitan que los acrilatos penetren en el torrente dérmico.",
+        "Si por accidente salpicara una gota cerca o dentro del ojo, enjuaga de inmediato con suero fisiológico o agua corriente limpia durante 15 minutos manteniendo los párpados abiertos y acude a urgencias médicas llevando la etiqueta del envase."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve una mascarilla FFP2 o quirúrgica para trabajar con resina UV?",
+      "answer": "No. Las mascarillas FFP2/N95 están diseñadas para filtrar polvo sólido (como al lijar resina curada), pero los vapores gaseosos de los acrilatos atraviesan el filtro textil sin problemas. Necesitas cartuchos de carbón activado para vapores orgánicos (A2 o 6001)."
+    },
+    {
+      "question": "¿Es peligroso usar resina UV en casa si hay niños o mascotas cerca?",
+      "answer": "Sí, conviene mantener a niños y mascotas fuera de la habitación mientras aplicas y curas resina UV debido a los vapores acrílicos y al riesgo de radiación directa de las lámparas. Ventila bien al terminar antes de permitir el acceso."
+    },
+    {
+      "question": "¿Por qué sigue oliendo una pieza de resina UV después de sacarla de la lámpara?",
+      "answer": "El olor residual indica que la polimerización no se completó del todo en el núcleo o en la cara inferior. Dale un ciclo extra de 2 minutos por la parte trasera y déjala airear en un lugar ventilado durante 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mascaras-vapores-organicos-resina-epoxi",
+    "mejores-guantes-nitrilo-grosor-resina-epoxi",
+    "mejores-purificadores-aire-carbon-activado-taller-resina",
+    "respirador-3m-6200-filtros-resina-analisis"
+  ]
+}

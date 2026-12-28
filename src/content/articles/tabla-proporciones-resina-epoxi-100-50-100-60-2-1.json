@@ -1,0 +1,267 @@
+{
+  "id": 122,
+  "slug": "tabla-proporciones-resina-epoxi-100-50-100-60-2-1",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Tabla de Proporciones Resina Epoxi: 100:50, 100:60 y 1:1",
+  "metaDescription": "Tabla lista para imprimir en tu taller desde 30 gramos hasta 5 kilos con los gramos exactos de Parte A y Parte B.",
+  "primaryKeyword": "tabla proporciones resina epoxi gramos",
+  "secondaryKeywords": [
+    "tabla proporciones resina epoxi gramos guia",
+    "tabla proporciones resina epoxi gramos paso a paso",
+    "tabla proporciones resina epoxi gramos trucos",
+    "errores tabla proporciones resina epoxi gramos"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tabla proporciones resina epoxi gramos\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "My Weigh KD-8000",
+    "Resin Pro Transparente"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "100:50 (2:1), 100:60, 100:45 y 1:1 en peso exacto",
+    "maxPourThickness": "Depende de la ficha técnica (1 cm a 10 cm)",
+    "cureTime": "24 h a 72 h según formulación y temperatura ambiente",
+    "recommendedFor": "Cualquier proyecto con resina epoxi bicomponente (joyería, posavasos, mesas río)",
+    "safetyAlert": "Un error superior al 2 % en el catalizador impide el curado completo y deja partes blandas tóxicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1692,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mezclar resina epoxi sin fallos de curado debes dividir el peso total que necesitas entre la suma de las partes de la fórmula (por ejemplo, entre 150 si es 100:50, entre 160 si es 100:60 o entre 2 si es 1:1 en peso). Nunca confundas proporción en peso (gramos en báscula) con proporción en volumen (mililitros en vaso), ya que la Parte A suele ser más densa que la Parte B.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de gramos exactos de Parte A (Resina) y Parte B (Endurecedor) según peso total",
+    "headers": [
+      "Total mezcla (g)",
+      "100:50 / 2:1 (A + B)",
+      "100:60 (A + B)",
+      "100:45 (A + B)",
+      "1:1 en peso (A + B)"
+    ],
+    "rows": [
+      [
+        "30 g",
+        "20 g + 10 g",
+        "18,8 g + 11,2 g",
+        "20,7 g + 9,3 g",
+        "15 g + 15 g"
+      ],
+      [
+        "60 g",
+        "40 g + 20 g",
+        "37,5 g + 22,5 g",
+        "41,4 g + 18,6 g",
+        "30 g + 30 g"
+      ],
+      [
+        "100 g",
+        "66,7 g + 33,3 g",
+        "62,5 g + 37,5 g",
+        "69,0 g + 31,0 g",
+        "50 g + 50 g"
+      ],
+      [
+        "150 g",
+        "100 g + 50 g",
+        "93,8 g + 56,2 g",
+        "103,4 g + 46,6 g",
+        "75 g + 75 g"
+      ],
+      [
+        "300 g",
+        "200 g + 100 g",
+        "187,5 g + 112,5 g",
+        "206,9 g + 93,1 g",
+        "150 g + 150 g"
+      ],
+      [
+        "500 g",
+        "333,3 g + 166,7 g",
+        "312,5 g + 187,5 g",
+        "344,8 g + 155,2 g",
+        "250 g + 250 g"
+      ],
+      [
+        "1.000 g (1 kg)",
+        "666,7 g + 333,3 g",
+        "625 g + 375 g",
+        "689,7 g + 310,3 g",
+        "500 g + 500 g"
+      ],
+      [
+        "2.000 g (2 kg)",
+        "1.333,3 g + 666,7 g",
+        "1.250 g + 750 g",
+        "1.379,3 g + 620,7 g",
+        "1.000 g + 1.000 g"
+      ],
+      [
+        "5.000 g (5 kg)",
+        "3.333,3 g + 1.666,7 g",
+        "3.125 g + 1.875 g",
+        "3.448,3 g + 1.551,7 g",
+        "2.500 g + 2.500 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "My Weigh KD-8000",
+      "badge": "Báscula Recomendada Taller",
+      "bestFor": "Pesar desde 30 g hasta 8 kg con resolución de 1 g y función porcentaje",
+      "mixRatio": "Capacidad 8.000 g / precisión 1 g",
+      "maxPour": "Bandeja de acero inoxidable extraíble",
+      "cureTime": "Pantalla retroiluminada con cubierta antisalpicaduras",
+      "priceRange": "45–60 € / $42–$55",
+      "keySpecs": [
+        "Modo porcentaje para calcular endurecedor automáticamente",
+        "No se apaga rápido en mitad del vertido cuando funciona con adaptador",
+        "Plataforma amplia para cubos de 5 litros"
+      ],
+      "pros": [
+        "Incluye protectores transparentes de pantalla contra gotas de resina",
+        "Muy rápida en la lectura sin retraso al verter el catalizador"
+      ],
+      "cons": [
+        "Para piezas minúsculas (<20 g) conviene complementarla con una balanza de 0,01 g"
+      ],
+      "analysis": "En el taller de resina, el mayor enemigo de una mezcla exacta es una báscula de cocina lenta que se apaga a los 60 segundos mientras buscas el bote del endurecedor. La My Weigh KD-8000 resuelve ese problema con una respuesta instantánea al gramo, plataforma de acero fácil de limpiar y función de cálculo porcentual directo.",
+      "queryES": "my weigh kd 8000 bascula digital",
+      "queryUS": "my weigh kd 8000 digital scale"
+    },
+    {
+      "name": "Resin Pro Transparente 100:60",
+      "badge": "Referencia 100:60 en Peso",
+      "bestFor": "Joyas, posavasos, bandejas y capas de hasta 2 cm con alta transparencia",
+      "mixRatio": "100:60 en peso exacto",
+      "maxPour": "2 cm por capa",
+      "cureTime": "24 h desmolde / 7 días total",
+      "priceRange": "24–34 € (1,6 kg) / $28–$38",
+      "keySpecs": [
+        "Proporción estándar europea 100:60 en gramos",
+        "Baja viscosidad que facilita el desgasificado sin cámara de vacío",
+        "Alta resistencia mecánica y brillo vítreo"
+      ],
+      "pros": [
+        "Etiquetado muy claro en gramos para evitar confusiones con volumen",
+        "Rendimiento estable en mezclas desde 50 g hasta 1,5 kg"
+      ],
+      "cons": [
+        "Exige balanza digital fiable; medir 100:60 a ojo en vaso provoca fallos"
+      ],
+      "analysis": "Resin Pro Transparente es el ejemplo clásico de formulación europea 100:60 en peso. Su densidad distinta entre componente A (~1,15 g/cm³) y componente B (~0,98 g/cm³) demuestra por qué jamás debes usar vasos medidores por mililitros cuando el fabricante especifica gramos.",
+      "queryES": "resin pro resina epoxi transparente 100 60",
+      "queryUS": "resin pro clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-matematica-calcular-cualquier-cantidad",
+      "heading": "La fórmula matemática para calcular cualquier peso sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Si tu molde requiere una cantidad intermedia que no aparece en la tabla (por ejemplo, 240 gramos totales para una bandeja), el cálculo universal consta de dos pasos sencillos. Primero suma las dos cifras de la proporción indicada en la etiqueta del fabricante: en una resina 100:60 la suma es 160; en una 100:50 la suma es 150; en una 100:45 es 145.",
+        "Después divide el peso total deseado entre esa suma y multiplica el resultado por 100 para obtener los gramos de Parte A, y por la segunda cifra para obtener los gramos de Parte B. Con 240 g en proporción 100:60: 240 / 160 = 1,5. Por tanto, necesitas 1,5 × 100 = 150 g de Parte A y 1,5 × 60 = 90 g de Parte B."
+      ],
+      "bullets": [
+        "Fórmula 100:50 (2:1): Parte A = Total × 0,667 | Parte B = Total × 0,333.",
+        "Fórmula 100:60: Parte A = Total × 0,625 | Parte B = Total × 0,375.",
+        "Fórmula 100:45: Parte A = Total × 0,690 | Parte B = Total × 0,310.",
+        "Fórmula 100:30 (colada profunda típica): Parte A = Total × 0,769 | Parte B = Total × 0,231."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Taller",
+        "text": "Si te pasas por 2 o 3 gramos al echar la Parte A en el vaso, NO lo intentes compensar a ojo. Recalcula inmediatamente cuánto endurecedor (Parte B) corresponde al nuevo peso real de Parte A que hay en el vaso."
+      }
+    },
+    {
+      "id": "diferencia-peso-gramos-vs-volumen-mililitros",
+      "heading": "Por qué nunca debes confundir peso (gramos) con volumen (mililitros)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos al empezar con resinas epoxi consiste en verter 100 ml de resina y 60 ml de endurecedor en un vaso graduado cuando la etiqueta indica 100:60 en peso. La resina base (Parte A) tiene una densidad aproximada de 1,12 a 1,16 g/ml, mientras que el endurecedor amínico (Parte B) es más ligero, en torno a 0,95 a 1,00 g/ml.",
+        "Esa diferencia del 15 % de densidad provoca que, al medir por volumen una fórmula pensada para peso, añadas menos endurecedor del necesario. El resultado químico son moléculas de resina sin reactivo para enlazarse, dejando una pieza permanentemente blanda, gomosa o con manchas pegajosas imposibles de salvar."
+      ],
+      "bullets": [
+        "Resinas estadounidenses (ArtResin, Let's Resin 1:1): suelen formularse 1:1 en VOLUMEN (50 ml + 50 ml).",
+        "Resinas europeas y de colada profunda (Resin Pro, Epodex): casi siempre se formulan en PESO (gramos).",
+        "En mezclas pequeñas (<50 g), usa siempre una báscula de 0,1 g o 0,01 g de resolución."
+      ]
+    },
+    {
+      "id": "margen-tolerancia-quimica-y-recalculo",
+      "heading": "Margen de tolerancia química: cuánto error soporta una resina epoxi",
+      "level": 2,
+      "paragraphs": [
+        "La polimerización epoxi funciona por estequiometría exacta: cada grupo epóxido de la Parte A necesita un hidrógeno activo de la amina de la Parte B. La mayoría de fabricantes tolera una desviación máxima del ±2 % en el peso del catalizador sin comprometer la dureza Shore D ni la transparencia.",
+        "En una mezcla de 100 gramos totales, ese 2 % equivale a apenas 2 gramos de margen. Por eso en joyería (mezclas de 20 g o 30 g) una báscula de cocina con saltos de 1 o 2 gramos resulta imprecisa y dispara el riesgo de piezas blandas. Para lotes pequeños es imprescindible trabajar con balanza gramera de 0,1 g o 0,01 g."
+      ],
+      "bullets": [
+        "Mezcla de 30 g: margen de error máximo ±0,6 g (requiere balanza 0,1 g).",
+        "Mezcla de 500 g: margen de error máximo ±10 g (báscula estándar de 1 g suficiente).",
+        "Mezcla de 5 kg: margen de error máximo ±100 g (pesar en cubos calibrados)."
+      ]
+    },
+    {
+      "id": "protocolo-pesado-doble-vaso-sin-desperdicio",
+      "heading": "Protocolo de pesado y trasvase a doble vaso para no perder proporción",
+      "level": 2,
+      "paragraphs": [
+        "Incluso pesando al gramo exacto, una parte de la mezcla puede quedarse sin catalizar adherida a las paredes del vaso si no sigues un orden limpio. Coloca el vaso vacío sobre la báscula, pulsa TARA a cero, vierte primero la Parte A (más espesa) y anota el peso real obtenido.",
+        "Vuelve a pulsar TARA a cero y añade con cuidado la Parte B hasta alcanzar el valor exacto de la tabla. Mezcla lentamente durante 3 minutos raspando paredes y fondo, pasa todo el contenido a un segundo vaso limpio y vuelve a remover 1 minuto más antes de verter en el molde."
+      ],
+      "bullets": [
+        "Echar primero la Parte A facilita retirar un posible exceso con una espátula limpia antes de añadir la B.",
+        "Nunca raspes las paredes del primer vaso directamente sobre el molde al final del vertido.",
+        "Ten la tabla plastificada junto a la báscula para no depender del móvil con los guantes manchados."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-te-equivocaste-en-la-proporcion",
+      "heading": "Qué hacer si ya mezclaste mal la proporción antes o después de verter",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas el fallo antes de verter en el molde, aún estás a tiempo de corregirlo añadiendo el componente que falte según el cálculo real, siempre que la resina no haya empezado a calentarse ni a espesar. Remueve de nuevo otros 3 minutos completos en un vaso nuevo.",
+        "Si ya vertiste la mezcla mal proporcionada en el molde y tras 48 horas sigue pegajosa o flexible como goma, el fallo es irreversible en esa capa. Deberás raspar todo el material blando con espátula, limpiar los restos con acetona o alcohol isopropílico, lijar si es madera y aplicar una nueva colada perfectamente pesada."
+      ],
+      "bullets": [
+        "Nunca intentes curar una resina mal mezclada añadiendo calor extremo o endurecedor encima.",
+        "Una capa blanda atrapada bajo una capa dura nueva acaba sudando amina y despegándose."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir báscula para medir proporciones de resina epoxi",
+    "paragraphs": [
+      "No existe una sola báscula válida para todo. Si haces pendientes, anillos o piezas de menos de 50 gramos, necesitas una mini balanza de precisión de 0,01 g con capacidad hasta 500 g. Para posavasos, bandejas y mesas río, busca una báscula de 5 kg a 10 kg con plataforma amplia de acero inoxidable y autoapagado largo (o cable de corriente)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un poco más de endurecedor para que la resina seque más rápido?",
+      "answer": "No. Añadir endurecedor extra no acelera el curado ni endurece más la pieza; al contrario, deja moléculas de amina libres sin reaccionar que provocan una superficie grasienta, amarilleamiento acelerado y reblandecimiento crónico."
+    },
+    {
+      "question": "¿Cómo paso una proporción 2:1 a gramos exactos para 150 gramos?",
+      "answer": "En una proporción 2:1 en peso (equivalente a 100:50), divides 150 entre 3 partes totales, lo que da 50 gramos por parte. Por tanto, necesitas 100 gramos de resina (Parte A) y 50 gramos de endurecedor (Parte B)."
+    },
+    {
+      "question": "¿Sirve la misma tabla para resina 100:60 y resina 100:50?",
+      "answer": "No. Cada formulación química tiene su estequiometría fija. Usar proporciones 100:50 en una resina formulada a 100:60 deja un déficit del 16 % de catalizador y la pieza nunca alcanzará su dureza definitiva."
+    }
+  ],
+  "relatedSlugs": [
+    "basculas-precision-0-01g-joyeria-resina",
+    "mejores-mezcladores-electricos-resina-sin-burbujas",
+    "como-calcular-precio-de-venta-artesanias-resina-epoxi",
+    "como-calcular-costo-de-produccion-pieza-resina-epoxi"
+  ]
+}

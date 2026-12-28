@@ -1,0 +1,228 @@
+{
+  "id": 233,
+  "slug": "sondiko-s400-soplete-butano-resina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Sondiko S400 / S907 Soplete de Butano para Resina",
+  "metaDescription": "El soplete económico recargable más popular en Amazon para arte con resina: seguridad de bloqueo, autonomía y uso correcto sin fundir moldes.",
+  "primaryKeyword": "sondiko s400 soplete resina analisis",
+  "secondaryKeywords": [
+    "sondiko s400 soplete resina analisis amazon",
+    "sondiko s400 soplete resina analisis opiniones",
+    "Sondiko S400 ficha tecnica",
+    "precio sondiko s400 soplete resina analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Sondiko S400, Sondiko S907, Dremel VersaTip en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Sondiko S400",
+    "Sondiko S907",
+    "Dremel VersaTip"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Gas butano refinado (no incluido en envío)",
+    "maxPourThickness": "Elimina burbujas superficiales en 2–5 mm superiores",
+    "cureTime": "Uso inmediato en los primeros 10–25 min tras verter",
+    "recommendedFor": "Cuadros Fluid Art, bandejas grandes, tableros y encimeras",
+    "safetyAlert": "Nunca usar en moldes de silicona ni cerca de vapores de alcohol/acetona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1506,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sondiko S400 es el soplete de butano recargable con mejor relación calidad-precio en Amazon para eliminar burbujas superficiales en cuadros, tableros y bandejas de resina epoxi. Su llama azul regulable alcanza hasta 1.300 °C con encendido piezoeléctrico fiable y bloqueo de seguridad infantil, superando en ergonomía a los mecheros de cocina baratos sin llegar al precio del Dremel VersaTip.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Sondiko S400 frente a Sondiko S907 y Dremel VersaTip",
+    "headers": [
+      "Modelo",
+      "Tipo de llama",
+      "Capacidad / Autonomía",
+      "Bloqueo continuo",
+      "Uso ideal en resina"
+    ],
+    "rows": [
+      [
+        "Sondiko S400",
+        "Llama azul regulable (hasta 1.300 °C)",
+        "10 g gas (~35–45 min uso)",
+        "Sí (botón de llama continua)",
+        "Cuadros Fluid Art y bandejas medianas"
+      ],
+      [
+        "Sondiko S907",
+        "Doble llama regulable + visor gas",
+        "14 g gas (~50–60 min uso)",
+        "Sí + medidor nivel de butano",
+        "Mesas río grandes y sesiones largas"
+      ],
+      [
+        "Dremel VersaTip",
+        "Multiherramienta 6 en 1 (llama + aire)",
+        "17 ml gas (~45–90 min)",
+        "Sí (bloqueo mecánico robusto)",
+        "Uso mixto: aire caliente en moldes y llama"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sondiko S400",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Arte fluido, tableros de madera, posavasos y uso doméstico",
+      "mixRatio": "Recargable con gas butano universal",
+      "maxPour": "Pasadas rápidas a 15–20 cm de la superficie",
+      "cureTime": "Encendido piezoeléctrico instantáneo",
+      "priceRange": "14–22 € / $15–$22",
+      "keySpecs": [
+        "Cuerpo de aleación metálica ligera con base ancha estable",
+        "Regulador lateral de intensidad de llama y flujo de aire",
+        "Seguro infantil integrado y pestaña de llama continua"
+      ],
+      "pros": [
+        "Enciende a la primera casi siempre y mantiene una llama azul estable sin toser",
+        "Muy ligero para hacer barridos rápidos sobre cuadros de 80 × 100 cm sin cansar la muñeca",
+        "Compatible con la mayoría de botellas de gas butano estándar con boquilla larga o adaptador"
+      ],
+      "cons": [
+        "No tiene ventanilla transparente para ver cuánto gas queda en el depósito",
+        "La llama directa funde moldes de silicona si se acerca demasiado"
+      ],
+      "analysis": "El Sondiko S400 se ha ganado miles de valoraciones en Amazon porque resuelve el problema típico de los sopletes económicos de bazar: el fallo prematuro del chispero piezoeléctrico y las fugas en la válvula de recarga. En taller de resina, su punto fuerte es el control preciso de la llama mediante el deslizador lateral: puedes bajarla a un dardo azul suave para barrer microburbujas en un cuadro recién vertido sin empujar los pigmentos con fuerza de aire, algo que sí ocurre con las pistolas de calor. Además, la base plana permite apoyarlo en vertical con seguridad mientras trabajas con la espátula. Su única carencia real es no incluir indicador visual de nivel de butano, por lo que conviene pesarlo en la báscula o rellenarlo antes de coladas grandes.",
+      "queryES": "Sondiko S400 soplete cocina butano",
+      "queryUS": "Sondiko S400 butane torch lighter"
+    },
+    {
+      "name": "Sondiko S907",
+      "badge": "Mayor Autonomía",
+      "bestFor": "Mesas río, encimeras y talleres con vertidos diarios frecuentes",
+      "mixRatio": "Recargable con butano refinado",
+      "maxPour": "Barridos amplios de superficie",
+      "cureTime": "Encendido piezoeléctrico mejorado",
+      "priceRange": "19–28 € / $20–$29",
+      "keySpecs": [
+        "Ventana indicadora de nivel de gas en el cuerpo",
+        "Modo de llama simple o llama ancha dual",
+        "Depósito ampliado para sesiones prolongadas"
+      ],
+      "pros": [
+        "Permite comprobar de un vistazo si queda gas antes de empezar una mesa",
+        "Cubre más superficie por pasada gracias a su boquilla ligeramente más potente",
+        "Empuñadura ergonómica antideslizante muy cómoda con guantes de nitrilo"
+      ],
+      "cons": [
+        "Algo más pesado y voluminoso que el S400",
+        "Llega vacío por normativa de transporte y exige comprar gas aparte"
+      ],
+      "analysis": "El Sondiko S907 es la evolución lógica del S400 para quienes pasan de hacer bandejas pequeñas a cubrir tableros de más de un metro cuadrado. La inclusión de una mirilla lateral para ver el butano líquido evita quedarse sin llama a mitad de un vertido crítico, y su depósito de mayor capacidad reduce la frecuencia de recarga. Si ya trabajas con cierta regularidad, la pequeña diferencia de precio frente al S400 se amortiza rápido en comodidad.",
+      "queryES": "Sondiko S907 soplete butano recargable",
+      "queryUS": "Sondiko S907 butane torch fuel gauge"
+    },
+    {
+      "name": "Dremel VersaTip",
+      "badge": "Alternativa 6 en 1",
+      "bestFor": "Quienes combinan moldes de silicona (aire caliente) y tableros",
+      "mixRatio": "Gas butano refinado",
+      "maxPour": "Hasta 1.200 °C llama / 680 °C aire caliente",
+      "cureTime": "Encendido manual con pulsador",
+      "priceRange": "42–58 € / $44–$60",
+      "keySpecs": [
+        "Incluye boquilla deflectora de aire caliente sin llama abierta",
+        "Construcción robusta de grado taller con estuche metálico",
+        "Funciona también como soldador y pirograbador en madera"
+      ],
+      "pros": [
+        "La boquilla de aire caliente permite eliminar burbujas en moldes de silicona sin quemarlos",
+        "Calidad de materiales y válvulas muy superior a los sopletes de cocina",
+        "Sirve para deshacer cristalizaciones puntuales o reparar desperfectos"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Sondiko S400",
+        "Cambiar de boquilla requiere esperar a que la punta metálica se enfríe"
+      ],
+      "analysis": "Dremel VersaTip juega en otra liga: es una herramienta de bricolaje multifunción que incluye cabezal de aire caliente sin llama. Esto resulta muy útil si trabajas mucho con moldes de silicona pequeños donde la llama abierta del Sondiko S400 podría fusionar el epoxi con las paredes del molde. Para cuadros planos grandes, sin embargo, el Sondiko S400 es más ágil, rápido y económico.",
+      "queryES": "Dremel VersaTip 2000 soplete butano",
+      "queryUS": "Dremel VersaTip butane soldering torch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-soplete-sobre-resina",
+      "heading": "Cómo elimina burbujas el Sondiko S400 sin mover los pigmentos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas la llama del Sondiko S400 rápidamente sobre la resina recién vertida, el calor instantáneo reduce de golpe la tensión superficial de la película superior y dilata el aire atrapado en las microburbujas, haciéndolas estallar al instante.",
+        "La gran ventaja frente a una pistola de aire caliente es que el soplete no genera un chorro de viento fuerte. En trabajos de Fluid Art o tintas al alcohol donde no quieres desplazar las vetas ya dibujadas, el soplete limpia la superficie sin alterar el diseño."
+      ],
+      "bullets": [
+        "Mantén la boquilla a 15–20 cm de la resina en movimiento continuo, como si barrieras con una brocha.",
+        "Realiza dos o tres pasadas espaciadas cada 5 minutos durante los primeros 15 minutos tras verter.",
+        "Si ves que la resina empieza a humear o huele fuerte, estás demasiado cerca o te has detenido en un punto."
+      ]
+    },
+    {
+      "id": "peligro-en-moldes-de-silicona",
+      "heading": "Precaución crítica: por qué no debes abusar del soplete en moldes",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quienes compran el Sondiko S400 es usarlo dentro de moldes de silicona profundos (posavasos, letras, pirámides o llaveros). La llama azul alcanza más de 1.200 °C y, aunque la silicona aguanta bien el calor seco moderado, el choque térmico de la llama directa funde la capa superficial del epoxi contra la silicona.",
+        "Cuando eso ocurre, la pieza queda literalmente soldada al molde y al desmoldar arrancas trozos de silicona pegados a la resina. En moldes de silicona es mucho más seguro usar una pistola de aire caliente o pulverizar ligeramente alcohol isopropílico fino, reservando el soplete para superficies abiertas sobre madera o lienzo."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "Jamás enciendas el Sondiko S400 si acabas de rociar alcohol isopropílico sobre la resina o si trabajas con tintas al alcohol recién vertidas: los vapores se inflaman al instante creando una llamarada invisible."
+      }
+    },
+    {
+      "id": "recarga-y-mantenimiento-butano",
+      "heading": "Cómo recargar el Sondiko S400 correctamente para que no falle",
+      "level": 2,
+      "paragraphs": [
+        "Todos los sopletes Sondiko llegan vacíos por normativa de seguridad aérea y terrestre. Antes de la primera carga, gira el regulador de llama al mínimo (-), coloca el soplete boca abajo y purga el aire residual presionando la válvula inferior con un destornillador fino durante dos segundos.",
+        "Presiona la botella de gas butano refinado en vertical firme hacia abajo durante 5–8 segundos. Después de recargar, espera siempre 3 minutos antes de pulsar el encendido para que el gas se estabilice a temperatura ambiente y no genere llamaradas irregulares."
+      ]
+    },
+    {
+      "id": "diferencias-sondiko-s400-vs-s907",
+      "heading": "Cuándo elegir el Sondiko S400 frente al S907",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos comparten la misma filosofía de uso y calidad de chispero, el Sondiko S400 es más compacto, ligero y barato, ideal si haces sesiones cortas de cuadros, relojes o tablas de madera de tamaño medio.",
+        "El Sondiko S907 compensa si pasas horas en el taller haciendo mesas río o encimeras grandes: su depósito ampliado y el visor transparente de nivel de gas eliminan la incertidumbre de quedarte a medias en una colada grande."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta antes de comprar un soplete para resina",
+    "paragraphs": [
+      "Lo más importante al comprar un soplete económico como el Sondiko S400 en Amazon es recordar añadir a la cesta una botella de gas butano universal de buena pureza (butano refinado para mecheros, con adaptadores en el tapón). El gas sucio de baja calidad obstruye los microinyectores de latón en pocas semanas.",
+      "Valora también el tipo de proyectos que realizas el 80 % del tiempo. Si trabajas principalmente tableros, lienzos, geodas y encimeras, un soplete de llama como el S400 o S907 es indispensable. Si tu trabajo diario consiste en moldes pequeños de silicona para bisutería o llaveros, combina o sustituye el soplete por una mini pistola de calor eléctrica de 300 W para proteger tus moldes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sondiko S400 viene con gas incluido en la caja?",
+      "answer": "No. Por normativas de seguridad en el transporte de mercancías inflamables, tanto el Sondiko S400 como el S907 y el Dremel VersaTip se envían completamente vacíos y requieren comprar gas butano refinado aparte."
+    },
+    {
+      "question": "¿Puedo usar el Sondiko S400 en moldes de silicona para posavasos?",
+      "answer": "Solo con extremo cuidado, pasadas ultrarrápidas a más de 20 cm y nunca deteniendo la llama sobre los bordes de silicona. Si acercas la llama a las paredes del molde, la resina se soldará a la silicona y lo arruinarás."
+    },
+    {
+      "question": "¿Qué es mejor para quitar burbujas: el soplete Sondiko o una pistola de calor?",
+      "answer": "El soplete es mejor para cuadros planos y superficies amplias porque elimina burbujas al instante sin mover los colores con corriente de aire. La pistola de calor es más segura dentro de moldes de silicona y para empujar olas en Fluid Art."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-esterillas-curado-rapido-resina",
+    "mejores-mini-pistolas-calor-300w-joyeria-resina",
+    "como-usar-olla-de-presion-resina-psi-seguridad",
+    "lets-resin-automatic-bubble-remover-analisis"
+  ]
+}

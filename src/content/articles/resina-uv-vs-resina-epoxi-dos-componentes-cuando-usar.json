@@ -1,0 +1,230 @@
+{
+  "id": 54,
+  "slug": "resina-uv-vs-resina-epoxi-dos-componentes-cuando-usar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-bisuteria",
+  "title": "Resina UV vs Resina Epoxi Dos Componentes: Cuándo Usar Cada Una",
+  "metaDescription": "Comparativa de coste por gramo, espesor máximo, amarilleamiento, seguridad y tiempos para elegir entre resina UV y epoxi A+B.",
+  "primaryKeyword": "resina uv vs resina epoxi diferencias",
+  "secondaryKeywords": [
+    "resina uv vs resina epoxi diferencias guia",
+    "resina uv vs resina epoxi diferencias paso a paso",
+    "resina uv vs resina epoxi diferencias trucos",
+    "errores resina uv vs resina epoxi diferencias"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"resina uv vs resina epoxi diferencias\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Let's Resin UV",
+    "Resin Pro iCrystal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "UV: 1 componente (luz) | Epoxi: 2 componentes A+B (báscula)",
+    "maxPourThickness": "UV: 2–3 mm máx | Epoxi: 1 cm a 10 cm según fórmula",
+    "cureTime": "UV: 2 min con lámpara | Epoxi: 24–72 horas a 22 °C",
+    "recommendedFor": "UV para bisutería rápida y sellados; Epoxi para moldes, mesas y series",
+    "safetyAlert": "Ambas requieren guantes de nitrilo y ventilación; UV emite acrilatos intensos al curar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Usa resina UV para piezas pequeñas de hasta 3 mm de grosor que necesites terminadas en 2 minutos (pendientes, biseles metálicos, reparación de burbujas o fijar flores). Usa resina epoxi de dos componentes (A+B) para moldes opacos, piezas gruesas de más de 5 mm, posavasos, mesas río y producción en serie, ya que cuesta entre 3 y 4 veces menos por gramo y no encoge.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Resina UV vs Resina Epoxi A+B",
+    "headers": [
+      "Criterio técnico",
+      "Resina UV (Monocomponente)",
+      "Resina Epoxi (2 Componentes A+B)"
+    ],
+    "rows": [
+      [
+        "Tiempo de curado",
+        "60–180 segundos con lámpara 365–405 nm",
+        "12–24 h (recubrimiento) o 48–72 h (colada profunda)"
+      ],
+      [
+        "Coste aproximado por 100 g",
+        "6,50 € – 9,50 € (muy cara para volumen)",
+        "1,60 € – 2,80 € (muy económica en garrafas)"
+      ],
+      [
+        "Espesor máximo por capa",
+        "2 a 3 mm (riesgo de curvatura y calor)",
+        "1 cm (estándar) hasta 5–10 cm (deep pour)"
+      ],
+      [
+        "Compatibilidad con moldes",
+        "Solo moldes translúcidos/transparentes",
+        "Cualquier molde (opaco, silicona, madera, metal)"
+      ],
+      [
+        "Contracción al curar",
+        "Moderada-alta (2–4 % en capas gruesas)",
+        "Muy baja (<0,5 %, mantiene medidas exactas)"
+      ],
+      [
+        "Uso de pigmentos opacos",
+        "Muy limitado (bloquean la luz UV)",
+        "Total libertad (micas, pastas, tintas, cargas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin UV",
+      "badge": "Mejor para Inmediatez y Biseles",
+      "bestFor": "Pendientes, anillos, reparaciones puntuales y sellado instantáneo",
+      "mixRatio": "Monocomponente directa del bote",
+      "maxPour": "2–3 mm por capa",
+      "cureTime": "90–120 segundos en lámpara 48 W",
+      "priceRange": "16–24 € / $15–$22",
+      "keySpecs": [
+        "Cero desperdicio: aplicas exactamente las gotas que necesitas",
+        "Ideal para pegar elementos dentro de un molde antes de echar epoxi",
+        "Acabado duro y brillante en dos minutos"
+      ],
+      "pros": [
+        "Ahorra horas de espera en piezas diminutas o reparaciones rápidas",
+        "No requiere báscula ni vasos de mezcla"
+      ],
+      "cons": [
+        "Invendible por coste para hacer posavasos, bandejas o bloques",
+        "No cura en moldes opacos ni con pigmentos muy cargados"
+      ],
+      "analysis": "La resina UV de Let's Resin brilla cuando el volumen de material es mínimo y la velocidad lo es todo. En bisutería con biseles abiertos o en el montaje de pendientes con múltiples capas y calcomanías, esperar 24 horas entre capa con epoxi sería desesperante. Con resina UV curas cada detalle en minuto y medio. Además, es una herramienta auxiliar fantástica en talleres de epoxi para sellar poros de madera o tapar un cráter en segundos.",
+      "queryES": "Lets Resin resina UV transparente",
+      "queryUS": "Lets Resin UV Resin crystal clear"
+    },
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Mejor para Volumen y Moldes",
+      "bestFor": "Posavasos, pirámides, encapsulados, moldes opacos y tiradas múltiples",
+      "mixRatio": "100:50 en peso (2:1)",
+      "maxPour": "Hasta 2 cm por capa sin contracción",
+      "cureTime": "24–36 horas a 22 °C",
+      "priceRange": "24–34 € / $26–$35",
+      "keySpecs": [
+        "Coste por gramo entre 3 y 4 veces inferior al de la resina UV",
+        "Permite usar moldes de cualquier color, siliconas gruesas y pigmentos opacos",
+        "Contracción casi nula y excelente estabilidad dimensional"
+      ],
+      "pros": [
+        "Permite colar decenas de piezas a la vez en una sola mezcla",
+        "Mucho más estable al paso del tiempo y menos propensa a doblarse"
+      ],
+      "cons": [
+        "Exige pesaje exacto en báscula y espera de 24–36 h para desmoldar",
+        "Lo que sobre en el vaso se pierde si no tienes moldes auxiliares listos"
+      ],
+      "analysis": "En cuanto pasas de 15–20 gramos por pieza o quieres llenar varios moldes en serie, la resina epoxi A+B como Resin Pro iCrystal es imbatible. Al polimerizar mediante reacción química entre resina y endurecedor y no por luz, cura por igual en el centro de un bloque opaco negro, dentro de un molde de silicona grueso o rodeando madera. Su estabilidad sin encogimiento la hace imprescindible para cualquier objeto funcional.",
+      "queryES": "Resin Pro iCrystal resina epoxi 2 componentes",
+      "queryUS": "Resin Pro iCrystal clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "coste-real-por-gramo-y-volumen",
+      "heading": "1. Diferencia económica: por qué la resina UV arruina proyectos grandes",
+      "level": 2,
+      "paragraphs": [
+        "Un error típico al empezar es comprar botes de resina UV pensando en hacer posavasos, llaveros grandes o bandejas porque 'seca más rápido'. Si haces cuentas, un bote de 200 g de resina UV cuesta alrededor de 16–20 € (unos 8–10 € cada 100 g), mientras que un kit de 1 kg de resina epoxi de calidad cuesta entre 20 y 28 € (unos 2–2,80 € cada 100 g).",
+        "Hacer un juego de 4 posavasos consume unos 320 g de resina. Con resina epoxi te cuesta unos 7–8 € de material; con resina UV te costaría casi 30 €, y además tendrías que curarlo en tres capas finas dentro de una lámpara pequeña."
+      ],
+      "bullets": [
+        "Regla práctica: si la pieza pesa menos de 15 gramos o mide menos de 4 cm, la UV es cómoda y rentable.",
+        "Si supera los 20 gramos o quieres hacer 10 llaveros a la vez, la epoxi A+B gana por goleada en coste y acabado."
+      ]
+    },
+    {
+      "id": "amarilleamiento-y-resistencia-mecanica",
+      "heading": "2. Amarilleamiento, dureza y estabilidad con el paso del tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Históricamente, las resinas UV basadas en acrilatos tienden a amarillear antes que una resina epoxi de buena calidad con filtros UV (HALS). Además, las piezas finas hechas con resina UV pueden sufrir ligera contracción y arquearse con el tiempo si las capas superaron los 3 mm.",
+        "La resina epoxi de dos componentes, una vez curada durante 7 días, ofrece mayor resistencia al impacto, mejor estabilidad térmica y menor contracción (<0,5 %), manteniendo aristas rectas y planos perfectos."
+      ],
+      "bullets": [
+        "Para piezas expuestas al sol (colgantes de coche, exteriores), el epoxi con estabilizadores UV resiste mejor que la resina UV básica.",
+        "Ninguna de las dos es 100 % inmune al sol directo indefinido, pero el epoxi profesional envejece de forma más uniforme."
+      ]
+    },
+    {
+      "id": "cuando-combinar-ambas-en-el-mismo-proyecto",
+      "heading": "3. Cómo combinar resina UV y resina epoxi en un mismo taller",
+      "level": 2,
+      "paragraphs": [
+        "Los talleres más eficientes no eligen solo una: utilizan ambas como herramientas complementarias. La resina UV es un pegamento y sellador instantáneo excepcional para preparar proyectos de epoxi sin perder un día entero.",
+        "Por ejemplo, puedes fijar flores secas al fondo de un molde de epoxi con una gota de resina UV y 30 segundos de linterna para que no floten al verter la colada principal. También sirve para tapar un poro o un cráter puntual tras desmoldar una pieza de epoxi sin tener que mezclar 50 gramos de A+B."
+      ],
+      "bullets": [
+        "Usa UV para fijar bisagras, enganches traseros de pendientes o bases de madera antes de barnizar con epoxi.",
+        "Usa epoxi para el cuerpo principal y el recubrimiento final brillante (doming) de piezas medianas y grandes."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si haces reparación de un pequeño hoyo en una pieza de epoxi con resina UV, lija muy fino el contorno tras curar y aplica un toque de pulimento para igualar el índice de refracción."
+      }
+    },
+    {
+      "id": "seguridad-y-olores-comparados",
+      "heading": "4. Olores y riesgos químicos: ¿cuál es más segura?",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que la resina UV es más inofensiva porque viene en botes pequeños de manualidades. En realidad, los monómeros de acrilato de la resina UV suelen ser más volátiles y tienen un olor más penetrante durante el curado bajo lámpara que una resina epoxi sin disolventes (VOC free).",
+        "Por su parte, la resina epoxi A+B tiene un riesgo mayor de sensibilización alérgica por contacto cutáneo repetido con el endurecedor de aminas. En ambos casos, guantes de nitrilo y ventilación cruzada o mascarilla A2 son obligatorios."
+      ],
+      "bullets": [
+        "Nunca cures resina UV en un dormitorio sin ventilar: los vapores de acrilato irritan vías respiratorias.",
+        "Nunca mezcles resina epoxi y resina UV en el mismo vaso: son químicas incompatibles y no curarán."
+      ]
+    },
+    {
+      "id": "guia-rapida-decision",
+      "heading": "5. Resumen de decisión según tu tipo de proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es montar pendientes ligeros en biseles metálicos, sellar pegatinas en chapas o hacer pruebas rápidas en 5 minutos, empieza con un kit de resina UV y una lámpara de 48 W.",
+        "Si quieres hacer posavasos, bandejas, letras 3D, encapsular ramos de flores, mesas río o vender series de llaveros, ve directo a la resina epoxi de dos componentes."
+      ],
+      "bullets": [
+        "Bisutería rápida y miniaturas < 3 mm: Resina UV.",
+        "Moldes profundos, madera, colores opacos y producción: Resina Epoxi A+B."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué elegir si solo vas a comprar una para empezar",
+    "paragraphs": [
+      "Si todavía no tienes claro qué vas a fabricar, una resina epoxi de dos componentes de viscosidad media (como Resin Pro iCrystal) es mucho más versátil: sirve tanto para bisutería en moldes como para posavasos, bandejas y encapsulados gruesos, a una fracción del precio por gramo.",
+      "Deja la resina UV (como Let's Resin UV) como compra específica si tu prioridad absoluta es la joyería rápida sin tiempos de espera o como complemento para reparaciones y fijación instantánea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner resina UV encima de resina epoxi ya curada?",
+      "answer": "Sí, se adhieren bien entre sí siempre que la resina epoxi esté completamente curada, limpia y libre de grasa. Si la superficie de epoxi está muy pulida, conviene matizarla ligeramente con lija fina o limpiar con alcohol antes de aplicar la capa de UV para asegurar el agarre mecánico."
+    },
+    {
+      "question": "¿Puedo usar resina epoxi encima de resina UV?",
+      "answer": "Sí, siempre que la capa de resina UV esté 100 % curada, seca y fría (sin capa pegajosa superficial). De hecho, es habitual fijar piezas o sellar papel con resina UV y luego encapsular todo el conjunto dentro de un bloque de resina epoxi."
+    },
+    {
+      "question": "¿Cuál es más resistente a los arañazos para un llavero de uso diario?",
+      "answer": "Una resina epoxi curada durante 7 días suele tener mayor resistencia al impacto y al desgaste mecánico continuo que la resina UV básica, que puede volverse ligeramente más quebradiza en las esquinas si recibe golpes fuertes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-resinas-uv-joyeria-manualidades",
+    "lampara-uv-doble-cara-lets-resin-analisis",
+    "mejores-lamparas-uv-led-curar-resina",
+    "resina-uv-baja-viscosidad-moldes-detallados"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 160,
+  "slug": "como-aplicar-pan-de-oro-plata-en-resina-sin-bolas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Cómo Aplicar Pan de Oro en Resina sin que Se Apele",
+  "metaDescription": "Diferencia entre copos flotantes y lámina entera, cómo rasgarlo con pinzas antiestáticas y distribución equilibrada.",
+  "primaryKeyword": "como usar pan de oro en resina",
+  "secondaryKeywords": [
+    "como usar pan de oro en resina guia",
+    "como usar pan de oro en resina paso a paso",
+    "como usar pan de oro en resina trucos",
+    "errores como usar pan de oro en resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como usar pan de oro en resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Copos Pan de Oro",
+    "Resin Pro iCrystal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Dosificación visual baja (1–3 pizcas por cada 100 ml)",
+    "maxPourThickness": "Colada en dos capas o mezcla a media viscosidad",
+    "cureTime": "Esperar 20–40 min de espesado si buscas suspensión 3D",
+    "recommendedFor": "Joyería botánica, posavasos efecto geoda, bandejas y llaveros",
+    "safetyAlert": "Apagar ventiladores al manipular láminas; no inhalar polvo metálico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1309,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aplicar pan de oro o plata en resina sin que se haga bolas ni se apelmace en un rincón, rasga los copos previamente sobre un papel seco con pinzas antiestáticas (nunca con los dedos húmedos ni dentro del bote), mézclalos suavemente con una espátula de silicona en un vaso aparte con poca resina o colócalos por capas entre dos vertidos finos para controlar su posición exacta.",
+  "comparisonTable": {
+    "caption": "Tipos de pan de oro/plata para resina y cuándo usar cada formato",
+    "headers": [
+      "Formato",
+      "Composición habitual",
+      "Efecto visual en resina",
+      "Tendencia a apelmazarse",
+      "Técnica recomendada"
+    ],
+    "rows": [
+      [
+        "Copos metálicos (Gold Foil Flakes)",
+        "Aleación cobre/zinc (oro imitación) o aluminio (plata)",
+        "Fragmentos irregulares con destello 3D flotante",
+        "Media (si se agita rápido se enrollan)",
+        "Pre-rasgar y añadir al final con giro lento"
+      ],
+      [
+        "Láminas enteras en librillo (8×8 / 14×14 cm)",
+        "Latón batido o aluminio ultrafino",
+        "Vetas continuas o cobertura tipo geoda",
+        "Alta si cae doblada sobre resina muy líquida",
+        "Colocar con pinzas sobre capa mordiente (tacky)"
+      ],
+      [
+        "Oro comestible 24K auténtico",
+        "Oro puro 999 (sin cobre)",
+        "Brillo cálido inalterable",
+        "Muy alta (extrema fragilidad electrostática)",
+        "Solo en joyería fina y en capa intermedia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Copos Pan de Oro",
+      "badge": "Formato Más Cómodo",
+      "bestFor": "Posavasos, llaveros, geodas y bisutería con fragmentos metálicos suspendidos",
+      "mixRatio": "Botes individuales oro, plata y cobre (3–5 g cada uno)",
+      "maxPour": "Compatible con epoxi y resina UV",
+      "cureTime": "Integración mecánica inmediata",
+      "priceRange": "9–14 € / $9–$15 (set 3 botes + pinzas)",
+      "keySpecs": [
+        "Copos ligeros de imitación oro, plata y oro rosa en botes de boca ancha",
+        "Incluye pinzas de punta fina antiestáticas para dosificar sin volar por la mesa",
+        "No se oxida dentro de resina epoxi curada libre de humedad"
+      ],
+      "pros": [
+        "Mucho más fácil de dosificar que los librillos de hojas enteras",
+        "Se integra en microfragmentos brillantes sin tapar las flores secas o pigmentos de fondo",
+        "Excelente rendimiento: un bote de 5 g dura decenas de proyectos"
+      ],
+      "cons": [
+        "Al ser imitación de cobre/zinc, si queda asomando al aire sin cubrir por resina puede oxidarse y ponerse verdoso con el tiempo",
+        "Vuela con la mínima corriente de aire o respiración fuerte"
+      ],
+      "analysis": "Los botes de copos de pan de oro, plata y cobre son la opción más práctica para trabajar con resina. Aunque el oro de imitación pesa poquísimo, tiene mucha carga electrostática: si metes un palillo húmedo de resina en el bote o intentas trocearlo con los dedos, se hace una pelota arrugada al instante. El truco está en sacar una pizca con pinzas secas sobre un folio, desmenuzarla al tamaño deseado con la punta de dos palillos secos y luego espolvorearla sobre la resina.",
+      "queryES": "copos pan de oro plata resina epoxi pinzas",
+      "queryUS": "gold foil flakes for resin crafting tweezers"
+    },
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Suspensión Cristalina Alta",
+      "bestFor": "Piezas transparentes donde los copos de pan de oro deben verse nítidos sin velo amarillo",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "25–36 € / $28–$40 (kit 1,6 kg)",
+      "keySpecs": [
+        "Transparencia óptica tipo cristal con filtros UV reforzados",
+        "Baja formación de burbujas alrededor de copos metálicos plegados",
+        "Viscosidad media que frena el hundimiento rápido de las láminas"
+      ],
+      "pros": [
+        "Realza el contraste entre el metal dorado y la transparencia total",
+        "Permite trabajar con calma unos 35 minutos antes de espesar",
+        "No amarillea fácilmente en llaveros o joyería expuesta a luz"
+      ],
+      "cons": [
+        "Si añades el pan de oro nada más mezclar en capa gruesa, parte de los copos bajarán al fondo",
+        "Requiere báscula de precisión 0,1 g para lotes pequeños de bisutería"
+      ],
+      "analysis": "Cuando trabajas con lámina metálica transparente, cualquier turbidez o tono amarillento de la resina arruina el efecto lujo. Resin Pro iCrystal ofrece una claridad muy limpia y una viscosidad media que, tras reposar 20 minutos en el vaso, mantiene los fragmentos de pan de oro repartidos en tres dimensiones sin que se vayan todos al fondo del molde.",
+      "queryES": "resin pro icrystal resina transparente",
+      "queryUS": "crystal clear epoxy resin jewelry casting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-hace-bolas-el-pan-de-oro",
+      "heading": "Por qué el pan de oro se hace bolas y se hunde en un rincón",
+      "level": 2,
+      "paragraphs": [
+        "El pan de oro para manualidades tiene un grosor de apenas unas décimas de micra. Cuando lo echas directamente en resina recién mezclada y bates en círculos rápidos, la fuerza centrífuga y el rozamiento de la espátula pliegan las láminas sobre sí mismas formando bolitas compactas que pierden todo su brillo plano.",
+        "El segundo culpable es la electricidad estática y la humedad: si usas guantes ligeramente húmedos o con restos de resina pegajosa, el metal se pega al guante y se enrolla al intentar despegarlo."
+      ],
+      "bullets": [
+        "Desmenuza siempre los copos en seco sobre papel antes de tocar la resina.",
+        "Remueve en forma de '8' muy lento o a toques verticales, nunca batiendo con fuerza."
+      ]
+    },
+    {
+      "id": "tecnica-dos-capas-vs-mezcla-en-vaso",
+      "heading": "Dos técnicas limpias: mezcla controlada vs colocación por capas",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas un efecto confeti repartido por toda la pieza (como en llaveros o mangos), mezcla primero la resina y déjala reposar 15–25 minutos hasta que adquiera una textura ligeramente más densa. Añade los copos ya troceados, gira suavemente tres o cuatro veces y vierte.",
+        "Si en cambio quieres crear un borde dorado de geoda o una franja flotante exacta en medio de un posavasos, vierte una primera capa fina de resina transparente, deja que cure hasta punto mordiente (pegajosa al tacto, sin manchar el dedo, a las 4–6 horas), coloca las láminas con pinzas antiestáticas y sella encima con la segunda colada."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si vas a cubrir el canto exterior de un posavasos desmoldado con lámina de oro, aplica primero una fina película de pegamento mixtión al agua, espera 15 minutos a que quede transparente y presiona la hoja con un pincel suave seco."
+      }
+    },
+    {
+      "id": "cuidado-con-burbujas-atrapadas-y-oxidacion",
+      "heading": "Cómo evitar burbujas atrapadas debajo del pan de oro y oxidación verde",
+      "level": 2,
+      "paragraphs": [
+        "Las láminas metálicas planas actúan como pequeños paraguas: si viertes resina encima de una hoja grande ya apoyada en el fondo del molde, puede quedar una bolsa de aire atrapada justo debajo.",
+        "Para evitarlo, humedece primero el fondo del molde con una película fina de resina, asienta el copo presionando suavemente con un palillo de silicona para expulsar el aire lateralmente y luego termina de llenar el molde. Además, asegúrate de que ningún filo del pan de oro de imitación quede asomando fuera de la resina, porque el cobre de la aleación se oxida con la humedad de las manos."
+      ]
+    },
+    {
+      "id": "cantidad-justa-para-no-tapar-diseno",
+      "heading": "Cuánta cantidad añadir para lograr equilibrio visual",
+      "level": 2,
+      "paragraphs": [
+        "Con el pan de oro menos es más. Añadir demasiados copos en un molde transparente convierte la pieza en una masa metálica opaca donde no se aprecia la profundidad ni el color de fondo.",
+        "Como referencia práctica, para un posavasos estándar de 10 cm (unos 60–70 ml de resina), basta con dos pizcas pequeñas tomadas con la punta de las pinzas, equivalentes a menos de 0,1 gramos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de pan de oro comprar para empezar",
+    "paragraphs": [
+      "Elige un pack que incluya al menos tres botes separados (oro, plata y oro rosa/cobre) junto con unas pinzas de punta fina curvada. Los botes rígidos con tapa de rosca evitan que las corrientes de aire vacíen el contenido por todo el taller cada vez que los abres.",
+      "Si vas a combinar el pan de oro con piezas de resina que llevarán contacto constante o bordes expuestos, recúbrelos siempre con una capa de resina transparente de sellado final para proteger el metal del roce y la oxidación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El pan de oro se oxida o se pone verde dentro de la resina epoxi?",
+      "answer": "Si queda completamente encapsulado y sellado dentro de la resina epoxi curada, no entra en contacto con el oxígeno ni la humedad y mantiene su brillo durante años. Solo se oxida si queda asomando por un borde lijado o sin cubrir."
+    },
+    {
+      "question": "¿Se puede mezclar pan de oro con resina UV sin problemas?",
+      "answer": "Sí, pero añade poca cantidad y en fragmentos pequeños. Los copos metálicos reflejan la luz ultravioleta: si formas una lámina continua opaca, la resina que quede justo debajo tardará más o no recibirá luz suficiente para curar desde arriba."
+    },
+    {
+      "question": "¿Por qué mis copos de pan de oro se fueron todos al fondo del molde?",
+      "answer": "Porque los añadiste cuando la resina epoxi estaba recién mezclada y muy líquida (baja viscosidad). Aunque los copos parecen ligeros, la densidad del metal es mayor que la de la resina líquida; espera 20–30 minutos a que espese antes de mezclarlos o trabaja en dos capas."
+    }
+  ],
+  "relatedSlugs": [
+    "tecnica-petri-dish-art-tintas-alcohol-resina",
+    "tecnica-geode-art-cuadros-bandejas-cuarzo-resina",
+    "tintes-liquidos-translucidos-efecto-cristal-resina",
+    "cuanto-pigmento-anadir-a-la-resina-regla-6-por-ciento"
+  ]
+}

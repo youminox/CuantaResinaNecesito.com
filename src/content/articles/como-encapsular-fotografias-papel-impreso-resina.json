@@ -1,0 +1,211 @@
+{
+  "id": 142,
+  "slug": "como-encapsular-fotografias-papel-impreso-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resina-uv-joyeria-accesorios",
+  "title": "Cómo Encapsular Fotos y Papel en Resina sin Transparentarlos",
+  "metaDescription": "Por qué el papel normal se vuelve translúcido o corre la tinta y qué barniz sellador acrílico o laminado protege tus recuerdos.",
+  "primaryKeyword": "encapsular fotos papel en resina",
+  "secondaryKeywords": [
+    "encapsular fotos papel en resina guia",
+    "encapsular fotos papel en resina paso a paso",
+    "encapsular fotos papel en resina trucos",
+    "errores encapsular fotos papel en resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"encapsular fotos papel en resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro iCrystal",
+    "Let's Resin UV"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Sellado previo obligatorio + colada transparente",
+    "maxPourThickness": "Capas de 2–10 mm sobre el soporte sellado",
+    "cureTime": "24 h sellador + 24–48 h resina epoxi",
+    "recommendedFor": "Llaveros con foto, colgantes, bandejas recuerdo y portarretratos",
+    "safetyAlert": "Aplicar barnices selladores en spray al aire libre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para encapsular fotografías o impresiones en papel dentro de resina sin que se vuelvan translúcidas ni se corra la tinta, debes aislar completamente la fibra del papel antes de verter. Sella ambas caras y los cantos con 2 o 3 manos finas de barniz acrílico transparente en spray o cola blanca PVA (tipo Mod Podge), o bien plastifica la imagen en caliente dejando un margen mínimo de 2 mm.",
+  "comparisonTable": {
+    "caption": "Métodos de sellado para papel y fotografías antes de encapsular en resina",
+    "headers": [
+      "Tipo de papel / foto",
+      "Método de sellado óptimo",
+      "Capas / Proceso",
+      "Tiempo de secado previo",
+      "Resultado visual"
+    ],
+    "rows": [
+      [
+        "Papel fotográfico brillante (inkjet)",
+        "Barniz acrílico en spray mate/brillo",
+        "3 capas finas cruzadas + cantos",
+        "12–24 h antes del epoxi",
+        "Colores intactos, cero manchas"
+      ],
+      [
+        "Papel común 80 g (impresora tinta)",
+        "Plastificado térmico + barniz en cantos",
+        "Funda 80 micras + sellado de borde",
+        "Inmediato (si se sella borde)",
+        "Opaco 100%, sin efecto aceitado"
+      ],
+      [
+        "Cartulina / Scrapbook (>200 g)",
+        "Cola selladora PVA (Mod Podge)",
+        "2 manos a brocha suave por ambos lados",
+        "2–4 h entre capas (24 h total)",
+        "Mantiene textura y colores vivos"
+      ],
+      [
+        "Impresión láser en papel couché",
+        "1 capa ligera spray acrílico o PVA",
+        "2 manos sellando bordes cortados",
+        "4–6 h",
+        "No se corre la tinta, muy nítido"
+      ],
+      [
+        "Papel de arroz / servilleta fina",
+        "Cola PVA diluida o adhesivo decoupáge",
+        "2 manos cuidadosas sin rasgar",
+        "6 h",
+        "Integra fondo sin manchas grises"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro iCrystal Resina Epoxi Transparente (Efecto Cristal)",
+      "badge": "Encapsulado Sin Burbujas",
+      "bestFor": "Portarretratos, bandejas con fotos y recuerdos botánicos con papel",
+      "mixRatio": "100:50 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h desmolde / 48–72 h total",
+      "priceRange": "24–38 € / $26–$40",
+      "keySpecs": [
+        "Baja viscosidad que libera microburbujas fácilmente",
+        "Alta resistencia al amarilleamiento por filtros UV",
+        "Transparencia óptica tipo cristal sobre fotografías"
+      ],
+      "pros": [
+        "No genera picos térmicos agresivos en capas de 5–10 mm que puedan ondular el papel",
+        "Autonivela con mucha nitidez sobre fotos selladas"
+      ],
+      "cons": [
+        "Requiere pesar con báscula exacta 100:50"
+      ],
+      "analysis": "Cuando encapsulas recuerdos impresos, el mayor enemigo tras el sellado es el amarilleamiento prematuro y las burbujas atrapadas en el borde de la foto. Resin Pro iCrystal ofrece una fluidez excelente para rodear imágenes previamente selladas sin atrapar aire debajo del papel, manteniendo los blancos de la fotografía limpios durante años gracias a sus estabilizadores UV.",
+      "queryES": "resin pro icrystal resina epoxi transparente",
+      "queryUS": "crystal clear epoxy resin uv resistant photo"
+    },
+    {
+      "name": "Let's Resin UV Crystal Clear (Para Colgantes con Foto)",
+      "badge": "Rápido para Biseles",
+      "bestFor": "Colgantes, camafeos y llaveros pequeños con foto sellada",
+      "mixRatio": "Monocomponente lista para usar",
+      "maxPour": "Capas de 1–3 mm bajo lámpara UV",
+      "cureTime": "2–4 minutos bajo lámpara 36W",
+      "priceRange": "15–22 € / $16–$24",
+      "keySpecs": [
+        "Curado instantáneo con lámpara LED UV 365–405 nm",
+        "Acabado abovedado (doming) de alto brillo",
+        "Cero tiempos de espera de 24 horas"
+      ],
+      "pros": [
+        "Permite fijar la foto sellada al fondo del bisel y hacer el domo en menos de cinco minutos",
+        "No se calienta demasiado si curas en pulsos de 60 segundos"
+      ],
+      "cons": [
+        "No sirve para encapsular fotos grandes en moldes opacos ni capas gruesas"
+      ],
+      "analysis": "En joyería personalizada con fotografías diminutas, la resina UV de Let's Resin agiliza enormemente el proceso. Una vez que la micro-foto ha sido sellada con barniz acrílico o cinta transparente de calidad por ambas caras, puedes colocar una gota base, asentar la foto sin burbujas, curar 60 segundos y rematar con una cúpula cristalina.",
+      "queryES": "lets resin resina uv transparente joyeria",
+      "queryUS": "lets resin uv resin crystal clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-transparenta-el-papel",
+      "heading": "Por qué el papel se vuelve translúcido y se mancha al tocar la resina",
+      "level": 2,
+      "paragraphs": [
+        "El papel es una red porosa de fibras de celulosa llenas de aire microscópico; es precisamente ese aire entre fibras el que dispersa la luz y hace que la hoja se vea blanca y opaca. Cuando la resina epoxi líquida entra en contacto directo con papel sin sellar, penetra por capilaridad desplazando el aire y empapando las fibras igual que hace una gota de aceite sobre una servilleta.",
+        "Al tener la resina un índice de refracción casi idéntico al de la celulosa, el papel se vuelve semitransparente, aparecen manchas oscuras irregulares y, si se imprimió con tinta de inyección soluble, los bordes de la imagen sangran y se difuminan."
+      ],
+      "bullets": [
+        "Papel fotográfico barato: su recubrimiento superior resiste algo más, pero la resina entra por los cantos cortados y por el reverso.",
+        "Tinta inkjet vs láser: el tóner láser es polvo plástico fundido y no se corre, pero el papel sigue absorbiendo resina si no se sella.",
+        "Aire atrapado: el papel sin sellar también suelta microburbujas durante horas mientras la resina desplaza el aire interno."
+      ]
+    },
+    {
+      "id": "metodo-1-barniz-acrilico-spray",
+      "heading": "Método 1: Sellado con barniz acrílico en spray (el más limpio)",
+      "level": 2,
+      "paragraphs": [
+        "Es la técnica favorita para fotografías impresas en casa o recortes de revista porque no añade grosor plástico visible en los bordes. Coloca la foto sobre un cartón desechable al aire libre y aplica tres capas muy finas de barniz acrílico transparente en spray (mate o brillante, base agua o acrílica, nunca esmalte sintético agresivo).",
+        "Deja secar 30 minutos entre manos, da la vuelta a la imagen y aplica dos capas más por el reverso, asegurándote de rociar también los cuatro cantos cortados con las tijeras. Espera 24 horas completas antes de sumergir la foto en resina para que no queden disolventes volátiles atrapados."
+      ],
+      "callout": {
+        "label": "Truco de Corte",
+        "text": "Si vas a recortar la foto en círculo o silueta, haz el corte primero y sella después. Si sellas primero y cortas después, dejarás el canto de papel desnudo expuesto a la resina."
+      }
+    },
+    {
+      "id": "metodo-2-cola-pva-y-plastificado",
+      "heading": "Método 2: Cola selladora PVA (Mod Podge) o laminado térmico",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres trabajar dentro de casa sin aerosoles, usa un sellador líquido acrílico tipo Mod Podge o cola blanca de encuadernar aplicada con pincel suave sintético. Da dos capas finas en cruz por delante, detrás y bordes, evitando dejar marcas gruesas de brocha que luego puedan notarse bajo luz rasante.",
+        "Para llaveros, posavasos o etiquetas que sufren uso diario, el plastificado térmico en funda de 80 micras es casi infalible. El único detalle crítico es dejar un borde transparente sellado de al menos 2 mm alrededor de la foto al recortar; si cortas al ras del papel, la funda se abrirá y entrará resina."
+      ]
+    },
+    {
+      "id": "como-evitar-burbujas-y-flotacion",
+      "heading": "Cómo colocar la foto en el molde sin burbujas ni flotación",
+      "level": 2,
+      "paragraphs": [
+        "Nunca viertas toda la resina de golpe sobre una foto suelta dentro del molde: el papel sellado pesa menos que la resina líquida y flotará hacia la superficie o quedará torcido. Trabaja siempre en dos tiempos.",
+        "Vierte primero una capa base de 2–3 mm y deja que gelatinice parcialmente (unas 4–6 horas en epoxi estándar) hasta estar pegajosa al tacto. Apoya entonces la foto suavemente desde un borde hacia el otro —como quien coloca un protector de pantalla de móvil— para expulsar el aire debajo, presiona con cuidado y vierte la capa superior transparente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué papel e impresora dan mejor resultado bajo resina",
+    "paragraphs": [
+      "Siempre que puedas elegir, imprime tus diseños en papel fotográfico satinado o cartulina couché de 200–250 g con impresora láser o en un laboratorio fotográfico químico tradicional. Las copias reveladas en tienda tienen emulsión mucho más estable frente al paso del tiempo que las impresiones domésticas de tinta.",
+      "Combina ese soporte con una resina epoxi de baja viscosidad y alta protección anti-UV para que los blancos de la imagen no adquieran un tono ambarino con el paso de los meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el papel adhesivo o vinilo imprimible sin necesidad de sellarlo?",
+      "answer": "El vinilo adhesivo plástico (PVC o PET) no absorbe resina por sí mismo, por lo que no se vuelve transparente. Sin embargo, si lo imprimiste con tinta inkjet doméstica, aplica igualmente dos capas finas de spray acrílico protector sobre la cara impresa para que la resina no corra la tinta."
+    },
+    {
+      "question": "¿Puedo usar cinta adhesiva transparente ancha (celo) para plastificar la foto en frío?",
+      "answer": "Funciona como solución de emergencia en piezas pequeñas si presionas bien con una tarjeta para no dejar aire, pero es arriesgado: en muchos casos el adhesivo de la cinta se reblandece con el calor de la resina o deja visible el brillo del borde del celo dentro de la pieza."
+    },
+    {
+      "question": "¿Por qué aparecieron burbujas justo encima de la foto al día siguiente?",
+      "answer": "Suele ocurrir por dos motivos: o quedó aire atrapado debajo de la foto al apoyarla plana sobre resina líquida, o el papel no estaba bien sellado por los cantos y fue soltando aire interno lentamente durante el curado."
+    }
+  ],
+  "relatedSlugs": [
+    "lampara-uv-doble-cara-lets-resin-analisis",
+    "mejores-lamparas-uv-led-curar-resina",
+    "resina-uv-baja-viscosidad-moldes-detallados",
+    "como-usar-resina-uv-principiantes-guia-completa"
+  ]
+}

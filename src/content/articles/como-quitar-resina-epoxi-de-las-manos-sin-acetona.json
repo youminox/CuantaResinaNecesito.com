@@ -1,0 +1,215 @@
+{
+  "id": 82,
+  "slug": "como-quitar-resina-epoxi-de-las-manos-sin-acetona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cómo Quitar Resina Epoxi de las Manos sin Acetona",
+  "metaDescription": "Por qué la acetona o el alcohol diluyen la resina y facilitan que penetre en el torrente sanguíneo, y qué limpiadores usar en su lugar.",
+  "primaryKeyword": "quitar resina epoxi manos sin acetona",
+  "secondaryKeywords": [
+    "quitar resina epoxi manos sin acetona guia",
+    "quitar resina epoxi manos sin acetona paso a paso",
+    "quitar resina epoxi manos sin acetona trucos",
+    "errores quitar resina epoxi manos sin acetona"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"quitar resina epoxi manos sin acetona\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resiners Hand Cleaner",
+    "Ansell Microflex 93-260"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Limpieza en seco primero + emulsión grasa/vinagre o crema sin solventes",
+    "maxPourThickness": "Protocolo de emergencia cutánea para resina líquida o pegajosa",
+    "cureTime": "Actuar en los primeros 5–10 minutos antes de la sensibilización",
+    "recommendedFor": "Talleres de epoxi, carpintería con resina y joyería",
+    "safetyAlert": "NUNCA usar acetona, disolvente nitro ni aguarrás sobre piel manchada de epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar resina epoxi líquida de las manos sin acetona, retira primero el exceso con papel absorbente seco, aplica un aceite vegetal (oliva, coco) o pasta limpiadora mecánica sin disolventes (como vinagre blanco con bicarbonato o crema Resiners) para emulsionar las aminas, y lava después con abundante agua tibia y jabón neutro. Jamás uses acetona porque abre los poros y arrastra los monómeros epoxi al interior de la piel.",
+  "comparisonTable": {
+    "caption": "Seguridad dermatológica y eficacia de los métodos de limpieza de manos",
+    "headers": [
+      "Agente limpiador",
+      "Riesgo de absorción dérmica",
+      "Eficacia en resina fresca",
+      "Veredicto en taller"
+    ],
+    "rows": [
+      [
+        "Papel seco + aceite vegetal + jabón",
+        "Nulo (protege la barrera lipídica)",
+        "Alta en resina líquida o densa",
+        "Recomendado como método casero inmediato"
+      ],
+      [
+        "Limpiador específico epoxi (Resiners / Gojo)",
+        "Muy bajo (tensioactivos + microesferas)",
+        "Muy alta incluso en resina semigelificada",
+        "Óptimo para uso diario en taller"
+      ],
+      [
+        "Vinagre blanco + sal fina o bicarbonato",
+        "Bajo (neutraliza aminas alcalinas)",
+        "Media-Alta por arrastre mecánico",
+        "Útil para eliminar el tacto pegajoso del endurecedor"
+      ],
+      [
+        "Alcohol isopropílico (IPA)",
+        "Alto (desengrasa y facilita penetración)",
+        "Alta pero peligrosa en piel",
+        "Evitar sobre piel; reservar solo para herramientas"
+      ],
+      [
+        "Acetona / disolvente universal",
+        "Crítico (transporta bisfenol y aminas)",
+        "Disuelve rápido pero daña la dermis",
+        "PROHIBIDO sobre piel humana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resiners Hand Cleaner",
+      "badge": "Limpiador específico epoxi",
+      "bestFor": "Retirar resina fresca y pegajosa sin dañar la barrera cutánea",
+      "mixRatio": "Uso directo en seco antes de enjuagar con agua",
+      "maxPour": "Bote dosificador de talleres de manualidades",
+      "cureTime": "Emulsiona la mezcla A+B en 30–45 segundos de frotado",
+      "priceRange": "14–20 € / $12–$18",
+      "keySpecs": [
+        "Fórmula libre de acetona y disolventes aromáticos",
+        "Con agentes hidratantes (aloe / lanolina) y exfoliante suave",
+        "Aroma cítrico suave sin vapores tóxicos"
+      ],
+      "pros": [
+        "Despega la resina semicurada sin resecar ni agrietar los nudillos",
+        "Se aplica primero en seco y luego se aclara fácilmente"
+      ],
+      "cons": [
+        "No disuelve resina ya completamente endurecida (curado sólido)"
+      ],
+      "analysis": "Resiners Hand Cleaner está formulado específicamente para romper la adherencia de sistemas epoxi y aminas sobre la piel sin recurrir a solventes agresivos. Al frotar en seco durante 30 segundos, sus tensioactivos encapsulan la resina viscosa para que el agua posterior la arrastre limpia sin extenderla.",
+      "queryES": "Resiners limpiador manos resina epoxi",
+      "queryUS": "Resiners hand cleaner epoxy resin"
+    },
+    {
+      "name": "Ansell Microflex 93-260",
+      "badge": "Barrera química real",
+      "bestFor": "Evitar cualquier contacto cutáneo durante mezclado y vertido",
+      "mixRatio": "Nitrilo + neopreno tricapa de 0,19 mm (7,5 mil)",
+      "maxPour": "Resistencia certificada EN 374 frente a químicos",
+      "cureTime": "Uso desechable por sesión de trabajo",
+      "priceRange": "22–30 € / $20–$28",
+      "keySpecs": [
+        "Construcción de 3 capas resistente a aminas y solventes",
+        "Puño largo y textura en dedos para agarrar vasos",
+        "Libre de látex y polvo interior"
+      ],
+      "pros": [
+        "Bloquea la permeación de resina epoxi mucho mejor que el nitrilo fino azul",
+        "No se rasga al manipular vasos pesados o moldes"
+      ],
+      "cons": [
+        "Caja de 50 unidades más cara que los guantes médicos básicos"
+      ],
+      "analysis": "La mejor limpieza es no mancharse nunca: los guantes finos de látex o vinilo dejan pasar las aminas de la resina en pocos minutos. Los Ansell Microflex 93-260 combinan nitrilo y neopreno de grado laboratorio, ofreciendo una barrera real frente a componentes epoxi durante toda la sesión de colada.",
+      "queryES": "Ansell Microflex 93-260 guantes nitrilo",
+      "queryUS": "Ansell Microflex 93-260 chemical gloves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nunca-usar-acetona-en-la-piel",
+      "heading": "Por qué la acetona y el alcohol son peligrosos para limpiar resina de las manos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien se mancha las manos con resina epoxi, el primer impulso suele ser coger un algodón con acetona o alcohol isopropílico porque disuelven la pegajosidad al instante. Sin embargo, desde el punto de vista toxicológico, es el peor error posible en un taller.",
+        "La acetona elimina de golpe el manto lipídico protector de la epidermis y actúa como vehículo portador (carrier solvent): diluye los monómeros de bisfenol A y las aminas del endurecedor en una solución líquida capaz de atravesar la barrera cutánea y alcanzar los capilares sanguíneos. Ese contacto repetido dispara el riesgo de desarrollar dermatitis alérgica de contacto irreversible."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-sin-solventes",
+      "heading": "Protocolo paso a paso para quitar resina fresca sin acetona",
+      "level": 2,
+      "paragraphs": [
+        "Si la resina acaba de caer sobre tu piel mientras está líquida o empezando a espesar, actúa de inmediato siguiendo este orden físico sin abrir todavía el grifo del agua:",
+        "El agua sola no disuelve la resina epoxi y, de hecho, puede hacer que el endurecedor forme una película blanca pegajosa más difícil de retirar. Por eso el paso de absorción en seco y emulsión grasa previa es obligatorio."
+      ],
+      "bullets": [
+        "Paso 1 (Retirada en seco): limpia el grueso de la resina con papel de cocina o trapo seco sin frotar hacia zonas limpias.",
+        "Paso 2 (Emulsión): aplica una cucharada de aceite de oliva, aceite de coco o limpiador específico (como Resiners Hand Cleaner) junto con una pizca de azúcar, sal fina o bicarbonato para crear arrastre mecánico.",
+        "Paso 3 (Neutralización si es endurecedor B): si la mancha es solo de catalizador, unas gotas de vinagre blanco doméstico ayudan a neutralizar la alcalinidad de las aminas antes de lavar.",
+        "Paso 4 (Lavado final): frota con jabón lavavajillas suave o jabón neutro y aclara con abundante agua tibia. Hidrata después con crema de manos."
+      ]
+    },
+    {
+      "id": "que-hacer-si-la-resina-ya-esta-curada",
+      "heading": "Qué hacer si la resina ya endureció sobre la piel",
+      "level": 2,
+      "paragraphs": [
+        "Si descubriste una gota de resina al día siguiente ya totalmente sólida y dura sobre el dorso de la mano o entre los dedos, no intentes arrancarla tirando con fuerza ni rascarla con cuchillas o piedra pómez agresiva.",
+        "Una vez polimerizada por completo, la resina curada es químicamente inerte y no sigue liberando monómeros reactivos. Remoja la mano en agua tibia con aceite corporal o crema hidratante densa durante 10 minutos; al reblandecerse la capa superficial de células muertas de la piel, la costra de epoxi se despegará sola con suavidad."
+      ],
+      "callout": {
+        "label": "Alerta médica de sensibilización",
+        "text": "Si notas enrojecimiento intenso, picor persistente, pequeñas ampollas o hinchazón horas después de mancharte con resina sin guantes, suspende el trabajo con epoxi y consulta a un dermatólogo: podrías estar iniciando una sensibilización a las aminas."
+      }
+    },
+    {
+      "id": "prevencion-guantes-adecuados",
+      "heading": "Por qué fallan los guantes baratos y cuáles usar realmente",
+      "level": 2,
+      "paragraphs": [
+        "Muchos artesanos se manchan las manos incluso llevando guantes porque usan guantes de látex doméstico, polietileno de gasolinera o nitrilo ultrafino de 3 mil. Los solventes suaves y las aminas del endurecedor atraviesan el látex por permeación microscópica en menos de 10 minutos.",
+        "Para trabajar seguro necesitas guantes de nitrilo sin polvo con un espesor mínimo de 6 a 8 mil (0,15–0,20 mm) o modelos tricapa nitrilo-neopreno como los Ansell Microflex 93-260. Si un guante se mancha mucho al mezclar, cámbialo por un par limpio antes de tocar moldes, botes o la báscula."
+      ]
+    },
+    {
+      "id": "limpieza-segura-de-herramientas-y-bascula",
+      "heading": "Diferencia entre limpiar la piel y limpiar herramientas",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que en la piel está prohibida la acetona y el alcohol isopropílico, en tus herramientas metálicas, espátulas de acero o la plataforma de la báscula sí puedes usar alcohol isopropílico al 99 % para retirar restos frescos —siempre llevando guantes puestos—.",
+        "Para vasos y espátulas de silicona, en cambio, lo más limpio y económico es dejar que la resina restante cure 24 horas y despegar la lámina sólida entera en una pieza sin gastar una sola gota de disolvente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de higiene dérmica en el taller de resina",
+    "paragraphs": [
+      "Coloca siempre junto a la zona de mezclado un rollo de papel absorbente, un bote dosificador de limpiador sin solventes como Resiners Hand Cleaner (o un bote pequeño de aceite vegetal con sal) y una caja de guantes de nitrilo grueso de 6–8 mil.",
+      "Tener la solución a un brazo de distancia evita que, ante un derrame accidental, corras a buscar acetona o toques pomos de puertas y grifos contaminando toda la casa con endurecedor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El vinagre blanco realmente quita la resina epoxi de las manos?",
+      "answer": "El vinagre blanco contiene ácido acético suave que neutraliza la alcalinidad de las aminas presentes en el endurecedor (componente B), eliminando esa sensación resbaladiza y jabonosa difícil de quitar con agua. Combinado con bicarbonato o aceite vegetal funciona muy bien sobre resina fresca."
+    },
+    {
+      "question": "¿Puedo usar toallitas húmedas de bebé para limpiarme los dedos?",
+      "answer": "Pueden servir para una mancha mínima puntual si las usas rápido y luego te lavas con agua y jabón, aunque algunas contienen alcoholes o fragancias. Es mucho más seguro retirar en seco con papel y lavar con aceite vegetal más jabón neutro."
+    },
+    {
+      "question": "¿La resina UV también es peligrosa si toca la piel y se limpia con acetona?",
+      "answer": "Sí, incluso más irritante. Los monómeros de acrilato de la resina UV son potentes sensibilizantes dérmicos y además pueden causar quemadura térmica exotérmica si reciben luz solar o UV sobre la piel. Límpiala siempre con papel seco, aceite y jabón, nunca bajo la lámpara ni con acetona."
+    }
+  ],
+  "relatedSlugs": [
+    "respirador-3m-6200-filtros-resina-analisis",
+    "es-toxica-la-resina-epoxi-riesgos-reales-y-mitos",
+    "sensibilizacion-alergica-resina-epoxi-dermatitis",
+    "por-que-mascarilla-ffp2-kn95-no-sirve-para-resina"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": 131,
+  "slug": "guia-filtros-cartuchos-3m-resina-epoxi",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "seguridad-epi-mascaras-guantes",
+  "title": "Cartuchos y Filtros 3M para Resina: 6055 vs 6001 vs 60926",
+  "metaDescription": "Diccionario exacto de códigos 3M en Amazon.es y Amazon.com para no equivocarte de cartucho al mezclar resina o lijar piezas.",
+  "primaryKeyword": "cartuchos filtros 3m resina epoxi",
+  "secondaryKeywords": [
+    "cartuchos filtros 3m resina epoxi amazon",
+    "cartuchos filtros 3m resina epoxi opiniones",
+    "3M 6055 (A2 Europa) ficha tecnica",
+    "precio cartuchos filtros 3m resina epoxi"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir 3M 6055 (A2 Europa), 3M 6001 (OV USA), 3M 5925/5935 P2/P3 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "3M 6055 (A2 Europa)",
+    "3M 6001 (OV USA)",
+    "3M 5925/5935 P2/P3",
+    "3M 60921 / 60926 OV+P100"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Anclaje bayoneta compatible con series 3M 6000, 6500 y 7500",
+    "maxPourThickness": "Protección obligatoria frente a vapores orgánicos (A1/A2/OV) + polvo de lijado (P2/P3/P100)",
+    "cureTime": "Vida útil carbón activo: 40 h de uso o 6 meses desde apertura",
+    "recommendedFor": "Mezcla de epoxi, resina UV, poliuretano, alcohol isopropílico y lijado de piezas",
+    "safetyAlert": "Guardar los cartuchos siempre en bolsa zip hermética al terminar; el carbón activo absorbe humedad y se satura al aire"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1731,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para trabajar con resina epoxi líquida sin inhalar vapores orgánicos necesitas cartuchos de carbón activo 3M 6055 (clase A2 en Europa) o 3M 6001 (clase OV en Estados Unidos y Latinoamérica). Si además lijas o pules resina curada, debes acoplar encima los prefiltros de partículas 3M 5925/5935 (P2/P3) con el retenedor 3M 501, o elegir directamente el cartucho combinado todo-en-uno 3M 60921 / 60926 (OV+P100).",
+  "comparisonTable": {
+    "caption": "Diccionario de códigos de filtros y cartuchos 3M para resina epoxi en Europa (EN) y América (NIOSH)",
+    "headers": [
+      "Código 3M",
+      "Normativa / Región",
+      "Qué filtra exactamente",
+      "¿Sirve para mezclar epoxi?",
+      "¿Sirve para lijar resina?",
+      "Requiere retenedor 501"
+    ],
+    "rows": [
+      [
+        "3M 6055 (A2)",
+        "EN 14387 (Europa)",
+        "Vapores orgánicos (alta capacidad)",
+        "Sí (Estándar óptimo)",
+        "No (solo con prefiltro 5925/5935)",
+        "No (para prefiltro sí)"
+      ],
+      [
+        "3M 6001 (OV)",
+        "NIOSH (USA / LATAM)",
+        "Vapores orgánicos (Organic Vapor)",
+        "Sí (Estándar óptimo)",
+        "No (solo con prefiltro 5N11)",
+        "No (para prefiltro sí)"
+      ],
+      [
+        "3M 5925 / 5935 (P2/P3)",
+        "EN 143 (Europa)",
+        "Polvo fino, aerosoles y partículas",
+        "No (sin carbón activo)",
+        "Sí (acoplado sobre 6055)",
+        "Sí (3M 501 obligatorio)"
+      ],
+      [
+        "3M 60921 / 60926",
+        "NIOSH (USA / Global)",
+        "Vapores orgánicos + P100 (99,97 %)",
+        "Sí",
+        "Sí (todo integrado)",
+        "No (diseño sellado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "3M 6055 Filtro A2 Vapores Orgánicos (Europa)",
+      "badge": "Estándar Amazon ES",
+      "bestFor": "Mezclar, verter y curar resina epoxi, resina UV, poliuretano y disolventes en Europa",
+      "mixRatio": "Clasificación A2 (mayor capacidad que A1 6051)",
+      "maxPour": "Sistema bayoneta 3M universal",
+      "cureTime": "Reemplazar cada 6 meses o si percibes olor",
+      "priceRange": "18–26 € (par) / $22–$30",
+      "keySpecs": [
+        "Normativa europea EN 14387 tipo A2 (banda marrón)",
+        "Lecho de carbón activado más grueso que el 6051 (A1) para mayor duración",
+        "Compatible con todas las medias máscaras 3M 6200, 6502QL y 7502"
+      ],
+      "pros": [
+        "Bloquea eficazmente los vapores amínicos, alcohol isopropílico y acrilatos de resina UV",
+        "Mayor vida útil que el modelo 6051 (A1) por un precio muy similar",
+        "Admite acoplar prefiltros 5925 o 5935 para proteger también frente al polvo de lijado"
+      ],
+      "cons": [
+        "Por sí solo NO filtra polvo sólido de lijado (necesita añadir el prefiltro blanco encima)",
+        "Si se deja fuera de bolsa hermética sigue absorbiendo humedad ambiental aunque no lo uses"
+      ],
+      "analysis": "En Amazon España y tiendas europeas, el 3M 6055 (banda marrón A2) es el cartucho de referencia para cualquier taller de resina epoxi. Mucha gente compra por error el 6051 (A1) por ahorrar dos euros o el 6057/6059 pensando que son mejores; aunque estos últimos también cubren gases ácidos o amoníaco, el 6055 dedica todo el volumen de su carcasa a carbón activo específico para vapores orgánicos de clase 2, logrando una vida útil más larga frente a resinas, catalizadores y alcohol isopropílico.",
+      "queryES": "3m 6055 filtros a2 vapores organicos",
+      "queryUS": "3m 6055 a2 organic vapor filter"
+    },
+    {
+      "name": "3M 6001 Cartucho OV Vapores Orgánicos (USA / LATAM)",
+      "badge": "Estándar Amazon US",
+      "bestFor": "Trabajar con resina epoxi, tintas al alcohol y resina UV en Estados Unidos y Latinoamérica",
+      "mixRatio": "Normativa NIOSH OV (etiqueta negra)",
+      "maxPour": "Sistema bayoneta 3M 6000 / 7500",
+      "cureTime": "Reemplazar cada 40 h de exposición o 6 meses",
+      "priceRange": "15–22 € / $13–$19 (par)",
+      "keySpecs": [
+        "Equivalente norteamericano NIOSH al filtro europeo A1/A2 para vapores orgánicos",
+        "Diseño trapezoidal inclinado que no estorba la vista hacia abajo al verter en moldes",
+        "Acoplable con prefiltros NIOSH 5N11 (N95) mediante tapa 3M 501"
+      ],
+      "pros": [
+        "Muy fácil de encontrar en paquetes múltiples económicos en Amazon.com",
+        "Ligero y con baja resistencia respiratoria durante sesiones largas"
+      ],
+      "cons": [
+        "Como el 6055, no frena partículas de lijado sin su prefiltro 5N11 adicional"
+      ],
+      "analysis": "Si compras en Amazon.com o en distribuidores de América Latina, los códigos europeos (6055) casi no aparecen y en su lugar verás el 3M 6001 con banda negra. Su función es idéntica para nuestro taller: atrapar vapores orgánicos de epoxi, estireno y disolventes. Es el cartucho que suele venir incluido en los kits de respirador 3M 6200 o 7502 vendidos en América.",
+      "queryES": "3m 6001 cartucho vapores organicos",
+      "queryUS": "3m 6001 organic vapor cartridge"
+    },
+    {
+      "name": "3M 5925 (P2) / 3M 5935 (P3) + Retenedor 3M 501",
+      "badge": "Escudo Contra Lijado",
+      "bestFor": "Lijar mesas río, usar Dremel y pulir resina sin inhalar polvo micrométrico",
+      "mixRatio": "Prefiltros de partículas P2 (94 %) o P3 (99,95 %)",
+      "maxPour": "Se montan encima del 6055 o 6001 con la tapa 501",
+      "cureTime": "Cambiar cuando se ensucien o cueste respirar",
+      "priceRange": "12–19 € (pack) / $11–$18",
+      "keySpecs": [
+        "Alargan la vida del cartucho de carbón evitando que el serrín y el polvo tapen los poros",
+        "El 5935 P3 ofrece máxima retención para polvo ultrafino de epoxi",
+        "Económicos y fáciles de sustituir por separado"
+      ],
+      "pros": [
+        "Convierte tu filtro de gases en un sistema mixto gases + polvo por muy poco dinero",
+        "Imprescindible si lijas o fresas mesas río en talleres cerrados"
+      ],
+      "cons": [
+        "Necesitas obligatoriamente la pieza plástica retenedora 3M 501 para sujetarlos"
+      ],
+      "analysis": "Un error clásico al equiparse para mesas río es comprar solo los cartuchos 6055 o 6001 y ponerse a lijar con la roto-orbital pensando que ya estás protegido. Los cartuchos de carbón activo dejan pasar polvo sólido o se atascan rápidamente si no llevan encima el prefiltro blanco de partículas (5925 P2 o 5935 P3 en Europa, 5N11 en América) sujeto con la tapa 3M 501.",
+      "queryES": "3m 5935 p3 prefiltro retenedor 501",
+      "queryUS": "3m 5n11 filter 501 retainer"
+    },
+    {
+      "name": "3M 60921 / 60926 Combinado OV + P100",
+      "badge": "Máxima Protección Todo en Uno",
+      "bestFor": "Talleres profesionales que alternan mezcla de resina, fresado y lijado en el mismo día",
+      "mixRatio": "Carbón activo OV/Multigas + Filtro P100 (99,97 %)",
+      "maxPour": "Carcasa única sellada rosa/oliva",
+      "cureTime": "Todo-en-uno sin piezas sueltas",
+      "priceRange": "26–36 € / $22–$32 (par)",
+      "keySpecs": [
+        "Integra en un solo bloque el filtro de vapores orgánicos y partículas P100 (equivalente P3)",
+        "No requiere comprar retenedores 501 ni prefiltros aparte",
+        "El 60926 cubre además gases ácidos, amoníaco y formaldehído"
+      ],
+      "pros": [
+        "Cero errores de montaje: encajas la bayoneta y estás protegido frente a todo (vapores + polvo)",
+        "Ideal si pules o lijas mientras otra colada está curando al lado"
+      ],
+      "cons": [
+        "Algo más pesado y voluminoso en la cara que el 6001/6055 solo",
+        "Cuando se satura el polvo exterior no puedes cambiar solo el prefiltro"
+      ],
+      "analysis": "La serie 3M 60921 (OV + P100, banda negra/rosa) y 60926 (Multigas + P100, banda oliva/rosa) es la solución más cómoda y segura si odias andar montando tapas retenedoras. Aunque el 60921 basta y sobra para epoxi y lijado, el 60926 suele tener muy buena disponibilidad y añade margen extra frente a aminas y vapores variados.",
+      "queryES": "3m 60921 60926 filtro combinado p100",
+      "queryUS": "3m 60921 60926 organic vapor p100 cartridge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-confunden-los-codigos-3m-europa-vs-usa",
+      "heading": "Por qué cambian los códigos 3M entre Amazon España y Amazon Estados Unidos",
+      "level": 2,
+      "paragraphs": [
+        "El motivo por el que tantos artesanos se hacen un lío al buscar filtros en guías de YouTube o blogs es que 3M fabrica bajo dos normativas distintas según el continente: en Europa rige la norma EN 14387 (códigos 6051, 6055, 5925, 5935 con colores marrón y blanco), mientras que en Estados Unidos y gran parte de Latinoamérica rige la norma NIOSH (códigos 6001, 5N11, 2091, 60921 con colores negro y rosa magenta).",
+        "Afortunadamente, la conexión física de bayoneta de las medias máscaras 3M (series 6000, 6500 y 7500) es idéntica en todo el mundo. Un cartucho americano 60921 encaja perfectamente en una máscara comprada en España y viceversa."
+      ],
+      "bullets": [
+        "Europa (Amazon.es): busca 3M 6055 (A2) para vapores + 3M 5935 (P3) + tapa 501 para polvo.",
+        "América (Amazon.com): busca 3M 6001 (OV) + 5N11 + tapa 501, o directamente 3M 60921 / 60926."
+      ],
+      "callout": {
+        "label": "Alerta de Falsificaciones",
+        "text": "Desconfía de packs de 10 cartuchos sin marca 3M por 12 euros. El carbón activado barato suele venir sin sellado hermético o con carbón agotado que deja pasar vapores de resina desde el primer día."
+      }
+    },
+    {
+      "id": "errores-peligrosos-al-elegir-filtros-3m",
+      "heading": "Tres errores comunes que te dejan sin protección respiratoria",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es comprar los discos rosas 3M 2091 o 2097 (P100) pensando que sirven para mezclar resina porque bloquean olores. El 2091 es un filtro exclusivo de partículas sólidas; el 2097 solo añade una capa mínima de alivio contra olores molestos por debajo del límite legal, pero NO sustituye a un cartucho de carbón activo (6055/6001) para vapores orgánicos.",
+        "El segundo fallo es usar mascarillas desechables FFP2 o KN95 blancas para verter resina o tintas al alcohol. Esas mascarillas filtran polvo de lijado, pero los vapores químicos atraviesan el tejido sin ninguna barrera."
+      ],
+      "bullets": [
+        "Si hueles el alcohol isopropílico o la resina con la máscara puesta, el sello facial falla (barba) o el carbón está caducado.",
+        "Las personas con barba poblada no logran sellado hermético en media máscara."
+      ]
+    },
+    {
+      "id": "cuando-caducan-y-como-conservar-cartuchos-3m",
+      "heading": "Cuándo caducan los cartuchos 3M y cómo duplicar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activado dentro de un filtro 6055 o 6001 funciona como una esponja química que atrapa moléculas orgánicas presentes en el aire las 24 horas del día, incluso cuando dejas la máscara colgada en un gancho del taller sin usarla.",
+        "Para que tus filtros duren los 6 meses completos de vida útil (o ~40 horas reales de mezcla), guarda los cartuchos —o toda la máscara— dentro de una bolsa hermética tipo zip o un táper cerrado nada más terminar tu sesión. Así evitas que el carbón se sature absorbiendo la humedad ambiental."
+      ],
+      "bullets": [
+        "Anota con rotulador permanente la fecha de apertura en el lateral del cartucho.",
+        "Cambia el par inmediatamente si empiezas a notar sabor u olor químico dentro de la máscara."
+      ]
+    },
+    {
+      "id": "combinacion-exacta-segun-tu-tipo-de-trabajo",
+      "heading": "Qué combinación exacta comprar según tu tipo de taller epoxi",
+      "level": 2,
+      "paragraphs": [
+        "Si solo haces joyería, llaveros o cuadros con resina UV o epoxi en moldes sin lijar prácticamente nada, compra una máscara 3M 6200 o 7502 con un par de cartuchos 3M 6055 (en Europa) o 3M 6001 (en América). Tendrás ligereza y protección total contra vapores.",
+        "Si construyes mesas río, fresas madera, lijas con orbital o pules con Dremel, añade obligatoriamente los prefiltros 5935 P3 + retenedor 501 encima de tus 6055, o compra directamente el par 3M 60921 / 60926 para tener vapores y partículas P100 resueltos en una sola pieza."
+      ],
+      "bullets": [
+        "Para lijar madera y resina al aire libre sin mezcla líquida cerca: bastan los discos rosas 3M 2091/2097 (P100)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de añadir cartuchos 3M al carrito",
+    "paragraphs": [
+      "Comprueba tres cosas en la ficha del vendedor: que sean cartuchos originales 3M en bolsa sellada de fábrica, que el código corresponda a vapores orgánicos (6055 A2 o 6001 OV o 60921/60926), y si vas a lijar, asegúrate de que el pack incluya los retenedores plásticos 3M 501 junto con los prefiltros blancos, ya que muchos compradores piden solo los prefiltros y luego no tienen cómo sujetarlos al cartucho."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el filtro 3M 6051 (A1) para resina epoxi en lugar del 6055 (A2)?",
+      "answer": "Sí sirve, porque ambos filtran vapores orgánicos (letra A). La diferencia es que el 6051 (A1) tiene menos cantidad de carbón activo y se satura antes que el 6055 (A2). Por una diferencia mínima de precio, el 6055 dura más tiempo en el taller."
+    },
+    {
+      "question": "¿Los cartuchos 3M 6055 o 6001 se pueden lavar con agua para limpiar el polvo?",
+      "answer": "Jamás. Mojar un cartucho de carbón activo lo inutiliza al instante porque el agua bloquea los microporos internos y arruina su capacidad de absorción química. Solo puedes pasar un paño seco por el exterior plástico."
+    },
+    {
+      "question": "¿Qué máscara 3M es más cómoda para llevar los cartuchos 6055 o 60926?",
+      "answer": "La 3M 6200 es la opción económica estándar (muy fiable), pero si trabajas más de 1 hora seguida, la 3M 7502 de silicona blanda es mucho más cómoda sobre el puente de la nariz, no marca la piel y expulsa el calor hacia abajo."
+    }
+  ],
+  "relatedSlugs": [
+    "respirador-3m-6200-filtros-resina-analisis",
+    "es-toxica-la-resina-epoxi-riesgos-reales-y-mitos",
+    "sensibilizacion-alergica-resina-epoxi-dermatitis",
+    "por-que-mascarilla-ffp2-kn95-no-sirve-para-resina"
+  ]
+}

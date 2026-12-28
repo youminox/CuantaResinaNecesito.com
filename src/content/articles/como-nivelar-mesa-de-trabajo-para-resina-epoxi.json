@@ -1,0 +1,197 @@
+{
+  "id": 164,
+  "slug": "como-nivelar-mesa-de-trabajo-para-resina-epoxi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-mezcladores-medicion",
+  "title": "Cómo Nivelar tu Mesa de Taller para que la Resina No Caiga",
+  "metaDescription": "Por qué una inclinación de solo 1° vacía un lado del posavasos o bandeja y cómo nivelar en ambos ejes X/Y antes de verter.",
+  "primaryKeyword": "como nivelar mesa resina epoxi",
+  "secondaryKeywords": [
+    "como nivelar mesa resina epoxi guia",
+    "como nivelar mesa resina epoxi paso a paso",
+    "como nivelar mesa resina epoxi trucos",
+    "errores como nivelar mesa resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"como nivelar mesa resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Let's Resin Acrylic Leveling Board",
+    "Tapete Silicona XL"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "N/A (Calibración geométrica en ejes X e Y)",
+    "maxPourThickness": "Error máximo tolerable < 0,2° (o < 1 mm por metro)",
+    "cureTime": "Verificar nivel justo sobre el molde antes de cada vertido",
+    "recommendedFor": "Posavasos, bandejas, cuadros, doming y encofrados de mesas río",
+    "safetyAlert": "No mover el molde ni la tabla niveladora tras empezar el curado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una inclinación mínima de apenas 1 grado (1,7 cm por metro) hace que la resina epoxi autonivelante fluya hacia el extremo bajo durante las primeras horas de curado, dejando un lado del posavasos o cuadro fino y el opuesto desbordado. Para evitarlo, nivela siempre en los dos ejes perpendiculares (X e Y) usando una tabla niveladora con patas roscadas o un tablero rígido con cuñas bajo un nivel de burbuja largo, midiendo directamente sobre la superficie donde apoyará el molde.",
+  "comparisonTable": {
+    "caption": "Impacto real de una pequeña inclinación en el espesor de resina tras autonivelar",
+    "headers": [
+      "Inclinación de la mesa",
+      "Desnivel en pieza de 30 cm (bandeja)",
+      "Desnivel en mesa de 150 cm",
+      "Resultado en el curado"
+    ],
+    "rows": [
+      [
+        "0,1° (nivelación precisa)",
+        "0,5 mm",
+        "2,6 mm",
+        "Espesor uniforme y doming estable sin derrames"
+      ],
+      [
+        "0,5° (mesa 'a ojo')",
+        "2,6 mm",
+        "13,1 mm",
+        "Desbordamiento en doming y borde grueso desigual"
+      ],
+      [
+        "1,0° (suelo de garaje típico)",
+        "5,2 mm",
+        "26,2 mm",
+        "Mitad de la bandeja seca y mitad rebosada por el borde"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Let's Resin Acrylic Leveling Board",
+      "badge": "Nivelación Instantánea en Ejes X/Y",
+      "bestFor": "Posavasos, bandejas, cuadros pequeños y piezas de doming sobre cualquier mesa irregular",
+      "mixRatio": "Plataforma acrílica rígida ~40×30 cm con 4 patas regulables",
+      "maxPour": "Soporta moldes de silicona y tapetes de hasta 40 cm",
+      "cureTime": "Ajuste en menos de 60 segundos",
+      "priceRange": "24–34 € / $23–$32",
+      "keySpecs": [
+        "Cuatro pies roscados independientes con tuerca de bloqueo",
+        "Nivel de burbuja circular integrado en la esquina",
+        "Superficie de acrílico plano fácil de limpiar si cura alguna gota"
+      ],
+      "pros": [
+        "Convierte cualquier escritorio o mesa vieja combada en una base perfectamente horizontal",
+        "Incluye tapete de silicona antideslizante en muchos kits",
+        "Se guarda plana en un cajón tras terminar el proyecto"
+      ],
+      "cons": [
+        "Tamaño limitado (~40×30 cm): no sirve para mesas río ni cuadros grandes",
+        "El acrílico no debe limpiarse con acetona para no agrietarlo"
+      ],
+      "analysis": "Si trabajas en una mesa plegable, un escritorio de casa o un garaje con suelo en pendiente para desagüe, intentar nivelar las patas de toda la mesa cada vez es poco práctico. Una plataforma niveladora como la Let's Resin Acrylic Leveling Board resuelve el problema en 30 segundos: colocas la tabla sobre el escritorio, giras sus cuatro patas roscadas hasta centrar la burbuja de nivel y apoyas encima tus moldes de posavasos o bandejas. Al tener superficie acrílica rígida, además evita que los moldes blandos de silicona se hundan por el centro.",
+      "queryES": "tabla niveladora resina epoxi lets resin",
+      "queryUS": "lets resin acrylic leveling board for epoxy"
+    },
+    {
+      "name": "Tapete Silicona XL",
+      "badge": "Protección Base Antiderrames",
+      "bestFor": "Proteger la mesa nivelada o el tablero de trabajo frente a goteos de epoxi y pigmentos",
+      "mixRatio": "Silicona alimentaria/industrial de 1,5–2 mm",
+      "maxPour": "Tamaños habituales 60×40 cm o 100×60 cm",
+      "cureTime": "Despegado en seco tras curado de gotas",
+      "priceRange": "14–22 € / $15–$24",
+      "keySpecs": [
+        "Silicona antiadherente flexible donde la resina epoxi curada salta con un dedo",
+        "Borde perimetral elevado en versiones con labio para contener derrames",
+        "Resistente al calor moderado de vasos en reacción"
+      ],
+      "pros": [
+        "Mantiene la mesa nivelada limpia sin tener que rascar madera ni plástico",
+        "Aporta agarre para que los moldes no resbalen al verter",
+        "Se enrolla fácilmente para almacenar"
+      ],
+      "cons": [
+        "Un tapete fino por sí solo no corrige desniveles ni huecos de una mesa combada",
+        "Los tapetes muy baratos pueden venir algo ondulados al desenrollarlos"
+      ],
+      "analysis": "El tapete de silicona XL es el compañero inseparable de la nivelación: una vez que tienes tu tablero de melamina o tu plataforma acrílica perfectamente horizontal, el tapete protege la superficie para que los derrames de doming o gotas de mezcla se despeguen intactos al día siguiente. Eso sí, asegúrate de desenrollarlo y dejarlo plano 10 minutos antes de comprobar el nivel encima.",
+      "queryES": "tapete silicona xl resina epoxi borde",
+      "queryUS": "extra large silicone mat for epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-resina-encuentra-cualquier-pendiente",
+      "heading": "Por qué la resina epoxi delata cualquier pendiente mínima",
+      "level": 2,
+      "paragraphs": [
+        "La resina epoxi recién mezclada es un fluido newtoniano que busca constantemente la horizontalidad perfecta bajo la acción de la gravedad durante las primeras 2 a 6 horas antes de gelificar. A diferencia de la pintura plástica o el barniz de brocha, no se queda quieta donde la dejas.",
+        "En una mesa de comedor o un garaje, una pendiente de apenas 0,8° parece imperceptible a simple vista cuando apoyas un vaso de café. Sin embargo, si haces un recubrimiento o una bandeja de 40 cm sobre esa mesa, toda la resina migrará lentamente hacia el extremo bajo dejando una esquina descubierta y un charco en el suelo."
+      ]
+    },
+    {
+      "id": "como-nivelar-en-ejes-x-y-paso-a-paso",
+      "heading": "Cómo nivelar correctamente en ambos ejes (X e Y) antes de verter",
+      "level": 2,
+      "paragraphs": [
+        "El fallo típico consiste en poner un nivel de burbuja pequeño solo a lo largo de la mesa (eje X) y olvidarse de comprobar el ancho (eje Y). Si la mesa está nivelada de izquierda a derecha pero caída hacia ti, la resina acabará cayendo en tu regazo.",
+        "Usa un nivel de burbuja de al menos 60 cm (o un nivel digital de 0,1° de precisión) y apoya la herramienta directamente sobre el tablero o sobre los bordes del encofrado que vas a llenar, nunca en una esquina vacía de la habitación."
+      ],
+      "bullets": [
+        "Comprueba primero el eje largo (X) y calza las patas o esquinas con cuñas de plástico o madera dura hasta centrar la burbuja.",
+        "Gira el nivel 90° (eje Y) y ajusta las patas delanteras o traseras.",
+        "Vuelve a comprobar ambos ejes en diagonal (en X) para confirmar que la superficie no está alabeada en forma de hélice."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "En mesas río grandes, no niveles las patas de los caballetes al principio: nivela directamente el tablero de melamina del encofrado usando cuñas entre el tablero y los caballetes."
+      }
+    },
+    {
+      "id": "error-nivel-de-burbuja-en-movil-y-tablas-combadas",
+      "heading": "Por qué no fiarte del móvil y cuidado con las tablas combadas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas aplicaciones de nivel en el teléfono móvil tienen un error de calibración de 0,5° a 1° debido al relieve de las cámaras traseras o a sensores mal calibrados. Para un proyecto de resina, ese error equivale a medio centímetro de desnivel en una bandeja.",
+        "Asimismo, vigila el soporte donde apoyas el molde: una mesa de tablero fino de aglomerado o una mesa plegable de plástico se comba en el centro en cuanto pones encima 4 kilos de resina. Apoya siempre tus moldes sobre un tablero rígido de MDF de 19 mm, contrachapado grueso o una tabla acrílica niveladora."
+      ]
+    },
+    {
+      "id": "protocolo-doble-chequeo-antes-de-mezclar",
+      "heading": "Protocolo de doble chequeo antes de abrir los botes",
+      "level": 2,
+      "paragraphs": [
+        "Convierte la nivelación en un hábito previo a abrir la Parte A y la Parte B. Una vez que mezclas la resina, el reloj del pot life empieza a correr y ponerse a buscar cuñas o mover caballetes con el vaso lleno es garantía de desastre.",
+        "Coloca los moldes vacíos en su posición final sobre el tapete, apoya el nivel encima de los propios moldes y verifica que la tapa protectora antipolvo no golpee ni mueva nada al cerrarla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta de nivelación elegir según el tamaño de tus proyectos",
+    "paragraphs": [
+      "Para joyería, posavasos y bandejas de menos de 40 cm, una tabla acrílica con patas roscadas (como la de Let's Resin) ahorra muchísimo tiempo porque se ajusta en segundos sobre cualquier mesa.",
+      "Para mesas río y tableros grandes, invierte en un nivel de burbuja largo de aluminio (60 a 100 cm) o un nivel digital magnético y ten siempre una bolsa de cuñas plásticas de carpintero para calzar debajo del encofrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo nivelar la mesa con trozos de cartón doblado debajo de las patas?",
+      "answer": "No es recomendable para coladas pesadas porque el cartón se comprime lentamente con el peso de la resina y la humedad del taller durante las 24 horas de curado. Usa cuñas de plástico rígido o madera dura."
+    },
+    {
+      "question": "¿Qué hago si ya vertí la resina y noto que se está acumulando en un lado?",
+      "answer": "Si la resina lleva menos de 30–40 minutos mezclada y aún está líquida, desliza con mucha suavidad una cuña fina debajo del lado bajo del tablero o gira ligeramente la pata roscada de la tabla niveladora hasta centrar la burbuja, sin agitar el molde."
+    },
+    {
+      "question": "¿Sirve el nivel de burbuja redondo pequeño que viene en algunos kits?",
+      "answer": "Sirve para una orientación rápida en piezas pequeñas de 10–15 cm, pero para bandejas de 40 cm o mesas es poco sensible; un nivel de burbuja lineal de 60 cm detecta inclinaciones mucho más pequeñas."
+    }
+  ],
+  "relatedSlugs": [
+    "lets-resin-rechargeable-epoxy-mixer-analisis",
+    "como-medir-volumen-molde-irregular-con-agua",
+    "mejores-basculas-precision-resina-epoxi",
+    "resiners-mezclador-electrico-doble-resina-analisis"
+  ]
+}

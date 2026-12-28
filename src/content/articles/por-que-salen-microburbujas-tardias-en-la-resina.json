@@ -1,0 +1,213 @@
+{
+  "id": 106,
+  "slug": "por-que-salen-microburbujas-tardias-en-la-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eliminar-burbujas-camaras-curado",
+  "title": "Por Qué Aparecen Burbujas Horas Después de Verter",
+  "metaDescription": "Desgasificación retardada de madera sin sellar, caídas bruscas de temperatura nocturna y cómo frenar las burbujas tardías.",
+  "primaryKeyword": "burbujas tardias resina epoxi",
+  "secondaryKeywords": [
+    "burbujas tardias resina epoxi guia",
+    "burbujas tardias resina epoxi paso a paso",
+    "burbujas tardias resina epoxi trucos",
+    "errores burbujas tardias resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"burbujas tardias resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Resin Pro EpoxyWood",
+    "Vevor Cámara Vacío 3 Gal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Sellado previo de madera: 1–2 capas finas a brocha",
+    "maxPourThickness": "Coladas profundas: 2 a 5 cm con baja exotermia",
+    "cureTime": "Ventana crítica de desgasificación: primeras 2 a 6 horas",
+    "recommendedFor": "Mesas río, madera porosa, flores secas y moldes hondos",
+    "safetyAlert": "Ventilar el taller y usar mascarilla A2/6001 al trabajar con madera sellada y epoxi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las microburbujas tardías aparecen horas después de verter cuando el sustrato poroso (madera sin sellar, hormigón, piedra o madera estabilizada) expulsa aire atrapado al calentarse por la reacción exotérmica, o cuando la temperatura del taller cae de golpe durante la noche y la resina aumenta de viscosidad antes de que el aire suba a la superficie.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de burbujas tardías según el momento de aparición y su causa física",
+    "headers": [
+      "Momento de aparición",
+      "Aspecto en la pieza",
+      "Causa física real",
+      "Solución preventiva"
+    ],
+    "rows": [
+      [
+        "A las 2–4 horas",
+        "Columnas de burbujas desde la madera",
+        "Desgasificación de poros abiertos al subir la exotermia",
+        "Sellado previo con 2 capas de epoxi rápido"
+      ],
+      [
+        "A las 6–12 horas",
+        "Nube de microburbujas cerca de la superficie",
+        "Caída térmica nocturna (+5 °C menos) que frena el ascenso",
+        "Mantener el taller estable a 21–24 °C las primeras 24 h"
+      ],
+      [
+        "A las 3–5 horas",
+        "Burbujas grandes en el centro de la colada",
+        "Sobrecalentamiento por exceso de espesor (> 5 cm)",
+        "Respetar espesor máximo o bajar temperatura base"
+      ],
+      [
+        "A las 8–16 horas",
+        "Punteado blanco lechoso en flores u objetos",
+        "Humedad residual liberada o aire bajo cavidades",
+        "Secado en gel de sílice y prebaño en resina fluida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Resin Pro EpoxyWood",
+      "badge": "Baja Exotermia para Madera",
+      "bestFor": "Coladas profundas de 3 a 5 cm junto a madera porosa sin sobrecalentamiento",
+      "mixRatio": "100:45 en peso",
+      "maxPour": "Hasta 5 cm por capa",
+      "cureTime": "48–72 h desmolde",
+      "priceRange": "32–48 € / $35–$52",
+      "keySpecs": [
+        "Viscosidad baja (350–500 mPa·s) que facilita el escape del aire",
+        "Curado lento que da margen de 4 a 6 horas antes de gelificar",
+        "Alta transparencia estable frente a radiación UV"
+      ],
+      "pros": [
+        "Libera microburbujas por sí sola sin necesidad de aplicar calor agresivo",
+        "Pico exotérmico contenido que evita que la madera expulse aire de golpe"
+      ],
+      "cons": [
+        "Requiere taller por encima de 20 °C o tarda más de 72 h en endurecer"
+      ],
+      "analysis": "Resin Pro EpoxyWood está formulada específicamente para coladas en contacto con madera natural, donde las burbujas tardías son el fallo más frecuente. Su viscosidad reducida permite que las microburbujas asciendan durante varias horas, mientras que su baja reactividad evita que la madera se caliente en exceso y bombee aire desde los vasos capilares internos.",
+      "queryES": "Resin Pro EpoxyWood resina epoxi madera",
+      "queryUS": "Resin Pro EpoxyWood deep pour epoxy resin"
+    },
+    {
+      "name": "Vevor Cámara Vacío 3 Gal",
+      "badge": "Desgasificación Previa",
+      "bestFor": "Eliminar el 99 % del aire disuelto tras el batido antes de verter en moldes",
+      "mixRatio": "Universal (capacidad 11–12 litros)",
+      "maxPour": "Vasos de hasta 2–3 kg de resina",
+      "cureTime": "Ciclo de vacío de 3 a 5 minutos",
+      "priceRange": "115–145 € / $110–$140",
+      "keySpecs": [
+        "Depósito de acero inoxidable con tapa acrílica de 19 mm",
+        "Vacuómetro integrado con glicerina hasta -1 bar (-29,9 inHg)",
+        "Incluye bomba de vacío de una etapa (3,5–4 CFM)"
+      ],
+      "pros": [
+        "Elimina el aire ocluido en resinas densas antes del vertido",
+        "Reduce drásticamente la aparición de microburbujas tardías en moldes profundos"
+      ],
+      "cons": [
+        "No sirve para resinas de curado muy rápido (< 20 min de pot life)"
+      ],
+      "analysis": "Cuando trabajas con piezas de joyería gruesas, pirámides o moldes de silicona altos, la cámara de vacío Vevor de 3 galones extrae las microburbujas microscópicas que el ojo no detecta al terminar de batir. Al desgasificar previamente, eliminas el gas disuelto que de otro modo coalescería horas después cuando la resina empieza a calentarse.",
+      "queryES": "Vevor camara vacio 3 galones bomba resina",
+      "queryUS": "Vevor vacuum chamber 3 gallon pump resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desgasificacion-retardada-de-la-madera",
+      "heading": "Desgasificación retardada de madera y sustratos porosos",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de las burbujas que aparecen entre dos y cuatro horas después de verter es la porosidad oculta de la madera. Un tablón de olivo, nogal o pino contiene miles de traqueidas y vasos microscópicos llenos de aire a presión atmosférica. Cuando viertes la resina fría encima, la superficie parece impecable durante los primeros treinta minutos.",
+        "Sin embargo, al avanzar la reacción química entre el epoxi y el endurecedor, la mezcla genera calor (exotermia). Ese aumento térmico dilata el aire atrapado dentro de la madera, incrementa su presión interna y lo empuja hacia la resina aún líquida. Como la resina ya ha empezado a ganar viscosidad, esas burbujas quedan atrapadas a medio camino formando columnas visibles o una espuma blanca pegada al canto del tablón."
+      ],
+      "bullets": [
+        "Aplica siempre una o dos capas de sellado previo a brocha o rodillo fino sobre todos los cantos cortados.",
+        "Deja curar la capa selladora hasta que esté al tacto pegajosa (punto B-stage, unas 4–6 horas) o totalmente curada y lijada suavemente con grano 220.",
+        "Evita sellar con barnices acrílicos al agua si vas a hacer coladas gruesas, ya que pueden retener humedad."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Si ves una fila continua de burbujas saliendo del mismo punto de la madera a las 3 horas de verter, no uses llama directa: pincha la zona con una jeringa fina o aplica aire templado suave para romper la tensión superficial sin quemar el epoxi."
+      }
+    },
+    {
+      "id": "caidas-termicas-nocturnas-y-viscosidad",
+      "heading": "Caídas bruscas de temperatura nocturna y bloqueo de ascenso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos artesanos vierten por la tarde a 22 °C en un garaje o taller sin calefacción continua. Al caer la noche, la temperatura ambiente desciende a 14 o 15 °C. Ese salto térmico de apenas siete grados multiplica la viscosidad de la resina epoxi por tres o cuatro veces, frenando en seco la velocidad de ascenso de las microburbujas residuales.",
+        "Además, la propia contracción térmica del aire frío hace que pequeñas bolsas de gas queden suspendidas en el interior de la masa semigelificada. A la mañana siguiente, cuando la pieza endurece, ese velo de puntos diminutos arruina el efecto cristalino."
+      ],
+      "bullets": [
+        "Planifica el vertido por la mañana para que las primeras 8–10 horas coincidan con las horas más cálidas del día.",
+        "Utiliza una caja térmica aislante o una esterilla calefactora regulada a 24–26 °C durante las primeras 12 horas.",
+        "Precalienta ligeramente la Parte A en baño María a 40 °C antes de mezclar si trabajas en invierno."
+      ]
+    },
+    {
+      "id": "diferencia-entre-aire-atrapado-y-reaccion-exotermica",
+      "heading": "Aire ocluido al batir frente a burbujas por sobrecalentamiento",
+      "level": 2,
+      "paragraphs": [
+        "No todas las burbujas tardías provienen del sustrato. Cuando mezclas con demasiada energía, introduces millones de microburbujas invisibles de menos de 0,1 mm que dan un aspecto ligeramente turbio. Con el paso de las horas, la ley de Stokes y el ligero calentamiento inicial hacen que esas microburbujas se fusionen entre sí formando burbujas visibles justo antes de la gelificación.",
+        "Por el contrario, si el defecto se concentra en el núcleo central de una pieza gruesa y muestra ondas de distorsión óptica, estás ante un inicio de ebullición exotérmica: la resina superó los 60–70 °C internos por exceso de espesor para esa formulación."
+      ]
+    },
+    {
+      "id": "como-sellar-y-desgasificar-piezas-complejas",
+      "heading": "Protocolo paso a paso para evitar burbujas en encapsulados",
+      "level": 2,
+      "paragraphs": [
+        "Los objetos con geometrías complejas —como flores secas, piñas, circuitos electrónicos o minerales porosos— retienen bolsas de aire debajo de sus recovecos que se liberan lentamente cuando la resina los humedece por completo.",
+        "La técnica más fiable consiste en sumergir previamente el objeto en una pequeña cantidad de resina mezclada y pasar un pincel fino por las cavidades inferiores antes de colocarlo en el molde definitivo. En moldes profundos, verter un primer milímetro, posicionar la pieza presionando con suavidad y completar la colada 30 minutos después elimina prácticamente el 100 % de las bolsas tardías."
+      ]
+    },
+    {
+      "id": "errores-que-empeoran-las-burbujas-tardias",
+      "heading": "Errores frecuentes al intentar corregir burbujas a destiempo",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar un soplete o una pistola de calor a máxima potencia cuando la resina ya ha empezado a gelificar (estado gomoso o de miel espesa) es el error más destructivo. El calor repentino expande el aire atrapado sin darle salida, creando cráteres permanentes, piel arrugada o marcas amarillentas en la superficie.",
+        "Del mismo modo, rociar alcohol isopropílico pasado el primer tercio del tiempo de trabajo puede enturbiar la capa superior y provocar efecto piel de naranja. Si la resina ya está gelificando, lo más prudente es dejar curar por completo, lijar la zona afectada y aplicar una capa fina de acabado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué considerar al elegir resina y equipo contra microburbujas",
+    "paragraphs": [
+      "Si trabajas con madera natural o moldes de más de 2 cm de profundidad, prioriza siempre resinas de colada profunda (deep pour) con viscosidad inferior a 600 mPa·s y tiempo de trabajo largo. Estas formulaciones permiten que el aire escape durante horas antes de que comience el entrecruzamiento de cadenas.",
+      "Para joyería, encapsulados botánicos y piezas de precisión en moldes altos, combinar una resina fluida con una cámara de vacío o una máquina desgasificadora específica ahorra desperdicio de material y horas de lijado posterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué salen burbujas en la resina al día siguiente si la dejé perfecta?",
+      "answer": "Ocurre por dos motivos principales: madera o piedra sin sellar que libera aire al calentarse la resina, o una bajada brusca de temperatura nocturna que espesa el epoxi e impide que las microburbujas restantes terminen de subir antes de gelificar."
+    },
+    {
+      "question": "¿Puedo usar la pistola de calor 3 horas después de verter?",
+      "answer": "Solo si usas resina de colada profunda muy lenta que siga completamente líquida. En resinas estándar de 1:1 o acabado rápido, a las 3 horas ya estará en fase de gelificación y el calor marcará arrugas o quemará la superficie."
+    },
+    {
+      "question": "¿Cuántas capas de sellado necesita la madera antes de una mesa río?",
+      "answer": "Lo recomendable son dos capas finas aplicadas a brocha en los cantos que estarán en contacto con la resina, dejando entre 4 y 12 horas entre ellas según la ficha técnica del epoxi utilizado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-mezclar-resina-epoxi-sin-meter-aire-doble-vaso",
+    "alcohol-isopropilico-quitar-burbujas-resina-cuando-usar",
+    "como-usar-camara-de-vacio-resina-sin-que-rebose",
+    "mejores-maquinas-esterillas-curado-rapido-resina"
+  ]
+}

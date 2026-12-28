@@ -1,0 +1,207 @@
+{
+  "id": 112,
+  "slug": "por-que-amarillea-la-resina-epoxi-filtros-uv-hals",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "resinas-epoxi-transparentes-colada",
+  "title": "Por Qué Amarillea la Resina Epoxi: Filtros UV vs HALS",
+  "metaDescription": "Explicación química del amarilleamiento por fotooxidación de anillos aromáticos y cómo la sinergia entre absorbentes UV y estabilizadores HALS lo frena.",
+  "primaryKeyword": "por que amarillea la resina epoxi",
+  "secondaryKeywords": [
+    "por que amarillea la resina epoxi guia",
+    "por que amarillea la resina epoxi paso a paso",
+    "por que amarillea la resina epoxi trucos",
+    "errores por que amarillea la resina epoxi"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"por que amarillea la resina epoxi\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "ArtResin Non-Toxic",
+    "Resin Pro iCrystal"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Respetar mezcla exacta: el exceso de amina acelera el tono ámbar",
+    "maxPourThickness": "No superar espesor máximo (exotermia quema el polímero)",
+    "cureTime": "Guardar piezas curadas lejos de radiación UV directa intensa",
+    "recommendedFor": "Joyería transparente, mesas río claras, cuadros y encapsulados",
+    "safetyAlert": "Evitar sobrecalentar con soplete: el calor excesivo oxida al instante la capa superficial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1212,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todas las resinas epoxi basadas en bisfenol A (DGEBA) tienden a amarillear por fotooxidación: la radiación ultravioleta rompe los anillos aromáticos formando cromóforos amarillos. Para retrasarlo años, las resinas de gama alta combinan absorbentes UV (UVA) con estabilizadores de luz de amina impedida (HALS), además de un ligero tinte azulado corrector.",
+  "comparisonTable": {
+    "caption": "Tipos de amarilleamiento en resina epoxi: causas y capacidad de prevención",
+    "headers": [
+      "Tipo de amarilleamiento",
+      "Cuándo aparece",
+      "Causa química",
+      "Cómo se previene"
+    ],
+    "rows": [
+      [
+        "Fotoquímico (Solar)",
+        "Meses / años tras curado",
+        "Rayos UV degradan anillos aromáticos",
+        "Fórmulas con sinergia UVA + HALS"
+      ],
+      [
+        "Térmico (Exotérmico)",
+        "Durante las primeras 24 h",
+        "Pico de >70 °C por exceso de espesor",
+        "Respetar altura máxima de colada"
+      ],
+      [
+        "Estequiométrico",
+        "Semanas tras el desmolde",
+        "Exceso de endurecedor (aminas libres)",
+        "Pesar en báscula con margen ±1 %"
+      ],
+      [
+        "Por soplete",
+        "Inmediato al aplicar llama",
+        "Combustión superficial del polímero",
+        "Usar alcohol isopropílico o calor suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ArtResin Non-Toxic",
+      "badge": "Sinergia UVA + HALS",
+      "bestFor": "Cuadros blancos, fotografía encapsulada y capas de acabado que exigen estabilidad",
+      "mixRatio": "1:1 en volumen",
+      "maxPour": "3–6 mm por capa",
+      "cureTime": "24 h tacto / 72 h curado completo",
+      "priceRange": "42–65 € / $39–$59",
+      "keySpecs": [
+        "Paquete estabilizador dual con absorbentes UV y HALS de grado óptico",
+        "Sin disolventes ni COV que aceleren la oxidación interna",
+        "Excelente retención de transparencia sobre fondos blancos puros"
+      ],
+      "pros": [
+        "Retrasa visiblemente el amarilleamiento frente a resinas epoxi genéricas",
+        "Fórmula limpia de olor casi nulo durante el vertido"
+      ],
+      "cons": [
+        "No está diseñada para coladas gruesas ni para exterior bajo sol directo todo el año"
+      ],
+      "analysis": "ArtResin fue una de las primeras resinas artísticas en popularizar la combinación de filtros absorbentes UV junto con estabilizadores HALS. Mientras los filtros UV absorben los fotones dañinos en la superficie, el aditivo HALS captura los radicales libres antes de que rompan la cadena polimérica, manteniendo fondos blancos y acuarelas nítidos durante años en interior.",
+      "queryES": "ArtResin resina epoxi anti amarilleamiento",
+      "queryUS": "ArtResin epoxy resin non yellowing HALS"
+    },
+    {
+      "name": "Resin Pro iCrystal",
+      "badge": "Alta Transparencia 1:1",
+      "bestFor": "Joyería cristalina, llaveros y piezas transparentes de grosor medio",
+      "mixRatio": "100:60 en peso",
+      "maxPour": "Hasta 2 cm por capa",
+      "cureTime": "24 h desmolde",
+      "priceRange": "24–38 € / $26–$42",
+      "keySpecs": [
+        "Resina epoxi de nueva generación con aditivos anti-UV incorporados",
+        "Acabado efecto cristal con baja viscosidad",
+        "Muy buena estabilidad cromática en interior"
+      ],
+      "pros": [
+        "Gran relación calidad-precio para piezas transparentes sin pigmento",
+        "Permite capas de hasta 2 cm sin picos exotérmicos que tuesten el centro"
+      ],
+      "cons": [
+        "Como cualquier epoxi aromático, si se expone a sol directo exterior acabará virando"
+      ],
+      "analysis": "Resin Pro iCrystal incorpora un paquete estabilizador UV equilibrado y una química de endurecedor de baja coloración inicial (bajo índice Gardner). Esto evita ese tono pajizo de fábrica que traen muchas resinas industriales baratas desde el primer día en el bote.",
+      "queryES": "Resin Pro iCrystal resina transparente",
+      "queryUS": "Resin Pro iCrystal clear epoxy resin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-de-los-anillos-aromaticos-en-epoxi",
+      "heading": "Por qué amarillea el epoxi: la fotooxidación de los anillos aromáticos",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de las resinas epoxi transparentes de uso artístico y carpintería se fabrican a partir de bisfenol A (DGEBA). Esta estructura molecular contiene anillos aromáticos de benceno que aportan dureza mecánica, brillo y resistencia química, pero tienen un punto débil físico: absorben radiación ultravioleta entre los 290 y 350 nanómetros.",
+        "Cuando la luz solar o ciertas lámparas ricas en UV inciden sobre la pieza curada, esa energía rompe enlaces químicos y genera radicales libres que forman grupos quinona y carbonilo. Esos nuevos grupos moleculares absorben la luz azul y reflejan luz amarilla: es el amarilleamiento irreversible."
+      ],
+      "bullets": [
+        "No existe ninguna resina epoxi 100 % inmune al sol directo exterior infinito.",
+        "El tono ámbar es un cambio químico en la masa del polímero, no una mancha superficial lavable.",
+        "El almacenamiento de la Parte B abierta al aire también oxida el endurecedor antes de usarlo."
+      ],
+      "callout": {
+        "label": "Mito del Sector",
+        "text": "Desconfía de cualquier anuncio que prometa '100 % resistente al amarilleamiento de por vida en exterior'. Si una pieza va a estar a la intemperie bajo sol directo, necesita una capa superior de poliuretano alifático con filtro UV o resina acrílica PMMA."
+      }
+    },
+    {
+      "id": "filtros-uv-frente-a-estabilizadores-hals",
+      "heading": "Filtros absorbentes UV (UVA) frente a estabilizadores HALS",
+      "level": 2,
+      "paragraphs": [
+        "Para combatir la fotooxidación, los químicos combinan dos escudos distintos que trabajan en equipo. Los absorbentes UV (UVA, como benzotriazoles) actúan como una crema solar: capturan los fotones ultravioleta y los disipan en forma de calor inofensivo antes de que alcancen la estructura del epoxi.",
+        "Sin embargo, los UVA por sí solos pierden eficacia en capas muy finas de 1–2 mm porque la luz logra atravesar la superficie. Aquí entran los HALS (Hindered Amine Light Stabilizers): no absorben la luz UV, sino que neutralizan químicamente los radicales libres en cuanto se forman, regenerándose en un ciclo continuo. La sinergia UVA + HALS multiplica por tres o cuatro la vida cristalina de la pieza."
+      ]
+    },
+    {
+      "id": "amarilleamiento-por-calor-y-mal-pesaje",
+      "heading": "Amarilleamiento prematuro por calor excesivo y error de mezcla",
+      "level": 2,
+      "paragraphs": [
+        "Si una pieza recién desmoldada ya se ve amarillenta a las 24 horas sin haber visto el sol, el culpable no es la luz UV. Un exceso de espesor en el molde dispara la temperatura interna por encima de 75 °C y 'tuesta' literalmente las aminas del endurecedor.",
+        "De igual modo, añadir más endurecedor del indicado en la báscula deja moléculas de amina sin reaccionar que se oxidan rápidamente con el oxígeno del aire, virando toda la pieza hacia un tono miel en pocas semanas."
+      ]
+    },
+    {
+      "id": "truco-del-tinte-violeta-y-almacenamiento",
+      "heading": "El truco del matiz violeta corrector y conservación de botes",
+      "level": 2,
+      "paragraphs": [
+        "Muchas resinas comerciales ultra transparentes añaden de fábrica una traza microscópica de tinte azul o violeta. Por teoría del color complementario, el violeta neutraliza el ligero tono amarillo natural del endurecedor, haciendo que el ojo perciba un efecto cristal más frío y puro.",
+        "En tu taller, puedes conservar el endurecedor (Parte B) durante más meses cerrando el tapón inmediatamente tras servir, purgando el aire si es posible y guardando las botellas en un armario oscuro y fresco (15–20 °C)."
+      ]
+    },
+    {
+      "id": "proteccion-adicional-para-piezas-en-exterior",
+      "heading": "Cómo proteger piezas de resina que van a estar cerca de ventanas",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio común de las ventanas bloquea casi todo el UVB, pero deja pasar gran parte de la radiación UVA, que sigue degradando la resina epoxi con el tiempo. Si fabricas cuadros o mesas auxiliares que irán junto a un ventanal soleado, aplica una capa final de barniz de poliuretano alifático bicomponente con filtro UV o utiliza tintes translúcidos suaves en lugar de dejar grandes zonas totalmente incoloras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir una resina epoxi que tarde años en amarillear",
+    "paragraphs": [
+      "Busca en la ficha técnica mención explícita a estabilizadores HALS y absorbentes UV, no te conformes con el término genérico 'protección UV'. Además, observa el color del endurecedor en el bote transparente: cuanto más incoloro sea como el agua, mejor punto de partida tendrá tu pieza.",
+      "Evita comprar garrafas enormes que vayas a tardar más de un año en gastar; un endurecedor envejecido ya empieza amarillento antes de verterlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede quitar lo amarillo de una pieza de resina ya curada?",
+      "answer": "No si el amarilleamiento está en el interior de la masa curada. Solo si el daño es muy superficial por un soplete o barniz viejo se puede lijar esa capa fina y pulir o aplicar una nueva capa transparente encima."
+    },
+    {
+      "question": "¿La resina UV amarillea más rápido que la resina epoxi de dos componentes?",
+      "answer": "Las resinas UV económicas suelen amarillear antes si se sobrecuran bajo la lámpara o tienen fotoiniciadores baratos, pero las resinas UV de gama alta con HALS mantienen muy bien la transparencia en joyería pequeña."
+    },
+    {
+      "question": "¿Añadir pigmento blanco oculta el amarilleamiento?",
+      "answer": "Al contrario: sobre fondos blancos puros es donde más se nota cualquier tono amarillento de la resina transparente que lo cubre. Usa siempre resinas con UVA + HALS para trabajos blancos o mármol."
+    }
+  ],
+  "relatedSlugs": [
+    "como-calcular-cuanta-resina-epoxi-necesito-molde",
+    "cuantos-gramos-es-un-litro-de-resina-epoxi-densidad",
+    "diferencia-mezclar-resina-epoxi-por-peso-vs-volumen",
+    "mejores-resinas-epoxi-principiantes-kits"
+  ]
+}

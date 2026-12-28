@@ -1,0 +1,228 @@
+{
+  "id": 204,
+  "slug": "por-que-cambian-color-tintas-alcohol-moradas-rojas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pigmentos-micas-efectos-color",
+  "title": "Por Qué las Tintas Moradas y Rojas Se Vuelven Marrones en Epoxi",
+  "metaDescription": "Reacción alcalina de ciertos tintes frente a los endurecedores de amina y cómo sustituirlos por pigmentos estables.",
+  "primaryKeyword": "tintas alcohol cambian color resina",
+  "secondaryKeywords": [
+    "tintas alcohol cambian color resina guia",
+    "tintas alcohol cambian color resina paso a paso",
+    "tintas alcohol cambian color resina trucos",
+    "errores tintas alcohol cambian color resina"
+  ],
+  "searchIntentSummary": "Intención educativa/tendencia en español resolviendo \"tintas alcohol cambian color resina\" con datos técnicos y cálculo práctico.",
+  "amazonBrandsModels": [
+    "Jacquard Piñata",
+    "Let's Resin Translucent Dye"
+  ],
+  "resinSpecBadge": {
+    "mixRatio": "Tinte < 3–5% del peso total A+B",
+    "maxPourThickness": "Efecto Petri / Alcohol Ink < 2 cm",
+    "cureTime": "El cambio de color ocurre en 2–12 h",
+    "recommendedFor": "Posavasos Petri, arte fluido y colgantes",
+    "safetyAlert": "Usar nitrilo 6-8 mil y filtro A2/6055 o 6001"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tintas al alcohol moradas, violetas, rosas y rojas se vuelven marrones o grisáceas dentro de la resina epoxi porque muchos de sus colorantes orgánicos son sensibles al pH alcalino de los endurecedores de amina y al calor exotérmico del curado. Para evitarlo, sustituye las tintas al alcohol problemáticas por tintes translúcidos formulados específicamente para epoxi, usa pigmentos minerales de mica o trabaja esas tintas sobre resina UV.",
+  "comparisonTable": {
+    "caption": "Estabilidad química de distintos colorantes morados y rojos dentro de la resina epoxi",
+    "headers": [
+      "Tipo de colorante",
+      "Comportamiento en epoxi (A+B)",
+      "Estabilidad UV a largo plazo",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Tinta al alcohol estándar (morado/rojo)",
+        "Alto riesgo de viraje a marrón o teja",
+        "Baja (se decolora al sol en meses)",
+        "Solo papel Yupo, cerámica o resina UV"
+      ],
+      [
+        "Tinte líquido específico para epoxi",
+        "Estable (formulado resistente a aminas)",
+        "Media-alta",
+        "Efectos vidrio translúcido y geodas"
+      ],
+      [
+        "Tinta al alcohol blanca (Piñata Blanco Blanco)",
+        "Estable (lleva dióxido de titanio mineral)",
+        "Muy alta",
+        "Efecto Petri para arrastrar otros tintes"
+      ],
+      [
+        "Polvos de mica minerales",
+        "100% estable (no reacciona con aminas)",
+        "Excelente",
+        "Mesas río, posavasos opacos/nacarados"
+      ],
+      [
+        "Pasta pigmentada para epoxi",
+        "100% estable (dispersión en resina)",
+        "Excelente",
+        "Colores sólidos intensos y efecto olas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jacquard Piñata Alcohol Ink (Set + Blanco Blanco)",
+      "badge": "Referencia En Arte Fluido",
+      "bestFor": "Técnica Petri en posavasos y efectos de tinta al alcohol con pigmento blanco denso",
+      "mixRatio": "Goteo directo sin exceder 3–4% total",
+      "maxPour": "Ideal en moldes de 0,5 a 1,5 cm",
+      "cureTime": "Respeta el curado si no se abusa",
+      "priceRange": "24–36 € / $22–$34",
+      "keySpecs": [
+        "Alta saturación de color resistente al agua",
+        "Incluye el famoso Blanco Blanco (titanium white) para hundimiento Petri",
+        "Secado rápido del alcohol portador"
+      ],
+      "pros": [
+        "Los azules, verdes, turquesas, amarillos y el blanco son muy estables en epoxi",
+        "El Blanco Blanco tiene el peso exacto para crear tentáculos Petri definidos",
+        "Excelente compatibilidad si se dosifica con moderación"
+      ],
+      "cons": [
+        "Incluso en gamas buenas, los tonos violetas o magentas muy oscuros pueden oscurecerse en resinas de alta exotermia",
+        "No sustituye a los pigmentos resistentes a UV para piezas al sol directo"
+      ],
+      "analysis": "Jacquard Piñata es una de las marcas predilectas en arte con resina porque su fórmula a base de alcohol tiene gran concentración y su tinta blanca (Blanco Blanco) contiene dióxido de titanio de alta densidad, clave para lograr el efecto Petri. Aunque la mayoría de su paleta —especialmente azules, verdes, ámbar y negro— mantiene muy bien el tono tras el curado, conviene hacer siempre una prueba rápida con los tonos rojos y púrpuras en la resina concreta de tu taller, ya que algunas aminas rápidas alteran los tintes ácidos.",
+      "queryES": "jacquard pinata alcohol ink resina",
+      "queryUS": "jacquard pinata alcohol ink blanco blanco"
+    },
+    {
+      "name": "Let's Resin Translucent Liquid Epoxy Dye",
+      "badge": "Solución Cero Viraje",
+      "bestFor": "Conseguir morados, fucsias y rojos cristalinos que NO cambian de color",
+      "mixRatio": "1–3 gotas por cada 30 ml",
+      "maxPour": "Sin límite de espesor (compatible con colada profunda)",
+      "cureTime": "No altera el curado",
+      "priceRange": "13–19 € / $12–$18",
+      "keySpecs": [
+        "Colorantes líquidos formulados en base compatible con epoxi",
+        "Sin alcohol inflamable ni solventes volátiles",
+        "Estabilidad química frente a endurecedores de amina"
+      ],
+      "pros": [
+        "Los tonos violeta, magenta y rojo rubí mantienen su color vibrante tras curar",
+        "No ablandan la resina ni retrasan el endurecimiento como el exceso de alcohol",
+        "Perfectos para mezclarse con resina transparente en capas gruesas"
+      ],
+      "cons": [
+        "No generan el efecto de expansión y hundimiento rápido propio de las tintas al alcohol en gota",
+        "Si echas demasiadas gotas, el tono queda casi negro opaco"
+      ],
+      "analysis": "Cuando tu prioridad es obtener un bloque de resina translúcida de color amatista, burdeos o rojo rubí sin sustos al día siguiente, los tintes líquidos formulados específicamente para epoxi como los de Let's Resin son la solución definitiva. Al carecer de tintes textiles reactivos a las aminas y no llevar alcohol isopropílico en su base, no sufren el viraje químico a marrón ni generan zonas gomosas, incluso en coladas profundas que alcanzan temperaturas más altas.",
+      "queryES": "lets resin tintes liquidos resina epoxi",
+      "queryUS": "lets resin translucent epoxy resin dye"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-del-viraje-a-marron",
+      "heading": "La explicación química: aminas alcalinas, temperatura y tintes orgánicos",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas al alcohol tradicionales no fueron inventadas para la resina epoxi, sino para papel sintético, vidrio y cerámica. Muchas de ellas utilizan colorantes ácidos o tintes orgánicos derivados de anilinas para lograr los tonos violetas, magentas y rojos más brillantes. Estos colorantes funcionan como indicadores de pH: cambian de estructura molecular —y por tanto de color— cuando entran en un medio alcalino.",
+        "El endurecedor (Parte B) de la mayoría de resinas epoxi está compuesto por aminas fuertemente alcalinas. Al mezclarse con la tinta, el entorno básico ataca al colorante morado o rojo, rompiendo sus enlaces cromóforos y transformando un precioso tono lavanda o frambuesa en un color marrón café, teja apagado o gris sucio en cuestión de horas."
+      ],
+      "bullets": [
+        "El calor de la reacción exotérmica acelera el deterioro del tinte: cuanto más gruesa la colada, más rápido amarrona.",
+        "Los colores azules, verdes y amarillos suelen usar ftalocianinas y pigmentos mucho más resistentes al pH alcalino."
+      ]
+    },
+    {
+      "id": "por-que-afecta-mas-al-efecto-petri",
+      "heading": "Por qué ocurre con más frecuencia en la técnica Petri",
+      "level": 2,
+      "paragraphs": [
+        "En la técnica Petri, dejas caer gotas puras y concentradas de tinta al alcohol directamente sobre la superficie de la resina recién vertida y añades tinta blanca encima para que las arrastre hacia el fondo. Al estar la tinta concentrada en microgotas sin diluir, entra en contacto directo con las aminas activas justo cuando empieza la fase de calentamiento.",
+        "Además, muchas personas aplican soplete o pistola de calor justo después de echar las gotas al alcohol: el choque térmico sobre el colorante violeta o carmesí dispara la oxidación al instante, dejando un posavasos color lodo antes incluso de que gelifique."
+      ],
+      "bullets": [
+        "Evita pasar la llama del soplete directamente sobre gotas frescas de tinta morada o roja.",
+        "Usa capas finas (< 1 cm) para mantener la temperatura baja durante el curado."
+      ],
+      "callout": {
+        "label": "Prueba de 24 Horas",
+        "text": "Antes de arruinar una bandeja grande, mezcla 15 ml de tu resina habitual con 2 gotas de la tinta morada o roja sospechosa en un vasito de prueba y déjalo curar 24 horas. El color definitivo se ve al día siguiente."
+      }
+    },
+    {
+      "id": "alternativas-para-morados-y-rojos-estables",
+      "heading": "Cómo conseguir morados, violetas y rojos vibrantes que no cambien de color",
+      "level": 2,
+      "paragraphs": [
+        "No tienes que renunciar a los tonos morados o rojos en tus piezas de resina; simplemente cambia el vehículo del color. Si quieres transparencia tipo cristal de color (efecto gema o vitral), sustituye la tinta al alcohol por tintes líquidos específicos para resina epoxi, formulados con colorantes resistentes al ataque de las aminas.",
+        "Si buscas efectos nacarados, vetas metálicas o color sólido opaco, utiliza polvos de mica minerales o pastas pigmentadas de epoxi. Los pigmentos minerales (óxidos de hierro, micas recubiertas de dióxido de titanio) son químicamente inertes frente al catalizador y no viran jamás."
+      ],
+      "bullets": [
+        "Para transparencia pura: tintes líquidos específicos para epoxi (no tintas de papelería).",
+        "Para efecto Petri en morado: mezcla tinta azul estable con una pizca mínima de tinte rojo para epoxi antes de gotear el blanco.",
+        "Para brillos metálicos: polvos de mica mineral."
+      ]
+    },
+    {
+      "id": "truco-resina-uv-y-barniz-aislante",
+      "heading": "El truco de la resina UV para salvar tus tintas al alcohol favoritas",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una colección cara de tintas al alcohol moradas y rojas que viran en epoxi de dos componentes, puedes aprovecharlas en piezas pequeñas usando resina UV de un solo componente. La resina UV cura por fotoiniciadores mediante radicales libres al recibir luz ultravioleta y no contiene endurecedores de amina alcalina.",
+        "Al no existir esa reacción alcalina y curar en apenas 2 o 3 minutos, los tonos púrpura, fucsia y carmesí conservan su color original intacto dentro de colgantes, pendientes o capas superficiales finas."
+      ],
+      "bullets": [
+        "Recuerda dosificar máximo 1 gota muy pequeña en resina UV para que la luz pueda atravesar la pieza y curarla.",
+        "Aplica una capa final transparente protectora contra rayos UV si la pieza estará expuesta al sol."
+      ]
+    },
+    {
+      "id": "limite-seguro-porcentaje-tinta",
+      "heading": "Por qué pasarse del 5% de tinta al alcohol también ablanda la resina",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del cambio de color, el alcohol isopropílico o etanol que transporta estas tintas actúa como un disolvente plastificante dentro de la matriz epoxi. Si añades demasiadas gotas para intentar compensar un color apagado, el alcohol atrapado impide que las cadenas poliméricas se entrecrucen por completo.",
+        "El resultado es una pieza que, además de marrón, queda blanda, flexible como goma o pegajosa en la base semanas después. Respeta siempre un límite máximo del 3% al 5% en peso total de tinta líquida respecto al peso combinado de resina y endurecedor."
+      ],
+      "bullets": [
+        "Ejemplo: en 100 g de mezcla A+B, no superes nunca los 3–5 gramos (aprox. 40–60 gotas como tope absoluto) de tinta al alcohol.",
+        "En piezas delgadas de menos de 4 mm, reduce el máximo al 2%."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué algunas tintas moradas funcionan en una marca de resina y en otra se vuelven marrones?",
+      "answer": "Cada fabricante de resina epoxi utiliza una mezcla distinta de aminas en su Parte B y tiene una velocidad de reacción exotérmica diferente. Las resinas rápidas de 1:1 suelen generar picos de calor más altos y tienen aminas más reactivas que queman los tintes violetas con mayor facilidad que las resinas lentas de colada profunda."
+    },
+    {
+      "question": "¿Se puede arreglar una pieza de resina que ya curó marrón por la tinta?",
+      "answer": "No se puede revertir el cambio químico una vez curado el bloque. La única forma de aprovechar la pieza es lijar la superficie y cubrirla con una nueva capa opaca pigmentada con mica o pintura acrílica, o utilizarla como base interior oculta."
+    },
+    {
+      "question": "¿Las tintas al alcohol caducadas cambian más de color en resina?",
+      "answer": "No especialmente por caducidad, sino por la naturaleza química de su pigmento rojo o violeta. Sin embargo, si una tinta antigua ha perdido parte del alcohol por evaporación, estará más concentrada y saturará más rápido el límite seguro de dosificación."
+    }
+  ],
+  "relatedSlugs": [
+    "como-lograr-efecto-marmol-blanco-vetas-resina",
+    "flores-secas-pan-oro-cristal-geoda-resina",
+    "como-evitar-que-se-hunda-la-purpurina-y-mica-resina",
+    "como-hacer-efecto-humo-y-galaxia-en-resina-epoxi"
+  ]
+}
