@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelResinScrollFilm from "@/components/home/RavelResinScrollFilm";
 import RavelThreadShowcase from "@/components/home/RavelThreadShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import EpoxyResinCalculator from "@/components/EpoxyResinCalculator";
 
 export const revalidate = 86400;
@@ -97,6 +98,9 @@ export default function HomePage() {
       <RavelThreadShowcase>
         <EpoxyResinCalculator embedded />
       </RavelThreadShowcase>
+
+      {/* 2b. Live Amazon ES Showcase (Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 3. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

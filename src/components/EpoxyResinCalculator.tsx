@@ -1,9 +1,18 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
-import { RESIN_CATALOG } from "@/lib/amazon";
+import {
+  detectUserAmazonRegion,
+  RESIN_CATALOG,
+  type AmazonStoreRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 
 type ShapeType = "rectangular" | "cylindrical" | "spherical" | "surface" | "direct-ml";
 type RatioBasis = "weight" | "volume";
@@ -203,6 +212,14 @@ export default function EpoxyResinCalculator({
   const [hourlyRate, setHourlyRate] = useState(12);
   const [retailMultiplier, setRetailMultiplier] = useState(2.5);
 
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveRecItem, setLiveRecItem] = useState<AmazonLiveItem | null>(null);
+  const [liveScaleItem, setLiveScaleItem] = useState<AmazonLiveItem | null>(null);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+  }, []);
+
   const selectedPreset = useMemo(
     () => RESIN_PRESETS.find((p) => p.id === presetId) || RESIN_PRESETS[0],
     [presetId]
@@ -372,6 +389,40 @@ export default function EpoxyResinCalculator({
   const fmtMoney = (n: number) => `${sym}${n.toFixed(2)}`;
   const fmtNum = (n: number, dec = 1) =>
     n.toLocaleString("es-ES", { maximumFractionDigits: dec, minimumFractionDigits: dec });
+
+  useEffect(() => {
+    if (region !== "ES") {
+      setLiveRecItem(null);
+      setLiveScaleItem(null);
+      return;
+    }
+    let cancelled = false;
+    const recQ = results.recommendedProduct.queryES;
+    const scaleQ = RESIN_CATALOG.BONVOISIN_SCALE.queryES;
+    fetchAmazonBundle({ searchQueries: [recQ, scaleQ], country: "ES" })
+      .then((bundle) => {
+        if (cancelled) return;
+        const recHits = bundle.searches[recQ] || [];
+        const scaleHits = bundle.searches[scaleQ] || [];
+        setLiveRecItem(
+          recHits.find((h) => h.in_stock && !h.is_out_of_stock) || recHits[0] || null
+        );
+        setLiveScaleItem(
+          scaleHits.find((h) => h.in_stock && !h.is_out_of_stock) || scaleHits[0] || null
+        );
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [region, results.recommendedProduct.queryES]);
+
+  const showLiveRecPrice = Boolean(
+    region === "ES" && liveRecItem && !liveRecItem.is_out_of_stock && liveRecItem.price_display
+  );
+  const liveRecFetchedNote = showLiveRecPrice
+    ? formatAmazonFetchedAt(liveRecItem?.fetched_at)
+    : null;
 
   return (
     <div
@@ -836,22 +887,75 @@ export default function EpoxyResinCalculator({
               <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#0a2a9c]">
                 Envase óptimo: {results.recommendedKitFormat}
               </span>
+              {region === "ES" && liveRecItem?.in_stock && !liveRecItem.is_out_of_stock && (
+                <span className="font-mono text-[10px] font-bold text-emerald-800">
+                  ✓ En stock
+                </span>
+              )}
             </div>
-            <p className="text-sm font-black text-[#100d0c]">{results.recommendedProduct.name}</p>
-            <p className="text-xs leading-relaxed text-[#4f433c]">
-              {results.recommendedProduct.subtitle}
-            </p>
+            <div className="flex items-start gap-3">
+              {region === "ES" &&
+                (liveRecItem?.image_medium_url || liveRecItem?.image_large_url) && (
+                  <a
+                    href={liveRecItem.detail_page_url || "#"}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                    className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl border border-[#d6c5b8] bg-white p-1.5"
+                  >
+                    <img
+                      src={liveRecItem.image_medium_url || liveRecItem.image_large_url || ""}
+                      alt={liveRecItem.title || results.recommendedProduct.name}
+                      loading="lazy"
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  </a>
+                )}
+              <div className="min-w-0 flex-1 space-y-1">
+                <p className="text-sm font-black text-[#100d0c]">
+                  {results.recommendedProduct.name}
+                </p>
+                <p className="text-xs leading-relaxed text-[#4f433c]">
+                  {results.recommendedProduct.subtitle}
+                </p>
+                {showLiveRecPrice && (
+                  <div className="flex flex-wrap items-baseline gap-2 pt-0.5">
+                    <span className="text-base font-black text-[#100d0c]">
+                      {liveRecItem!.price_display}
+                    </span>
+                    {liveRecItem!.list_price_display &&
+                      liveRecItem!.list_price_display !== liveRecItem!.price_display && (
+                        <span className="text-[11px] text-[#6a5b52] line-through">
+                          {liveRecItem!.list_price_display}
+                        </span>
+                      )}
+                    {typeof liveRecItem!.savings_percentage === "number" &&
+                      liveRecItem!.savings_percentage > 0 && (
+                        <span className="rounded-full bg-emerald-700 px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+                          -{liveRecItem!.savings_percentage}%
+                        </span>
+                      )}
+                  </div>
+                )}
+              </div>
+            </div>
             <div className="flex flex-wrap items-center gap-2.5 pt-1">
               <AmazonButton
                 target={results.recommendedProduct}
-                label={results.recommendedProduct.ctaLabel}
+                liveUrl={region === "ES" ? liveRecItem?.detail_page_url : null}
+                regionOverride={region}
+                label={showLiveRecPrice ? "Ver oferta en Amazon" : results.recommendedProduct.ctaLabel}
               />
               <AmazonButton
                 target={RESIN_CATALOG.BONVOISIN_SCALE}
+                liveUrl={region === "ES" ? liveScaleItem?.detail_page_url : null}
+                regionOverride={region}
                 label="Báscula 0.01g"
                 className="inline-flex items-center gap-1.5 rounded-full border border-[#100d0c]/25 bg-white px-4 py-2.5 text-xs font-bold text-[#100d0c] hover:border-[#c8101a] hover:text-[#c8101a] transition-colors"
               />
             </div>
+            {liveRecFetchedNote && (
+              <p className="text-[10px] text-[#5d4f47]">{liveRecFetchedNote}</p>
+            )}
             {embedded && (
               <div className="pt-1">
                 <Link
