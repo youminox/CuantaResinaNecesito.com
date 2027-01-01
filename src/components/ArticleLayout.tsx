@@ -176,7 +176,7 @@ export default function ArticleLayout({
 
             {showImage ? (
               <div className="mt-6 grid items-center gap-8 lg:grid-cols-12">
-                <div className="lg:col-span-7 space-y-4">
+                <div className="min-w-0 lg:col-span-7 space-y-4">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-[#c8101a] px-3 py-1 font-mono text-[11px] font-bold uppercase text-white">
                       {article.transactionalSubtype
@@ -213,7 +213,7 @@ export default function ArticleLayout({
                     )}
                   </div>
                 </div>
-                <div className="lg:col-span-5">
+                <div className="min-w-0 lg:col-span-5">
                   <div className="overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-[#ece0d8] shadow-lg">
                     <img
                       src={article.image!}
@@ -298,7 +298,7 @@ export default function ArticleLayout({
         </header>
 
         <div className="wrap mt-8 grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-8 space-y-10">
+          <div className="min-w-0 lg:col-span-8 space-y-10">
             {/* Affiliate Disclosure */}
             <div className="rounded-2xl border border-[#d6c5b8] bg-[#f5ede7] px-4 py-3 text-xs text-[#4f433c]">
               <strong>Transparencia de afiliados:</strong> Como Afiliado de Amazon España y USA/Latinoamérica, podemos recibir una pequeña comisión si compras a través de nuestros enlaces, sin coste extra para ti.{" "}
@@ -553,7 +553,7 @@ export default function ArticleLayout({
           </div>
 
           {/* Sticky Sidebar (TOC + Calculator CTA + Related Published Articles) */}
-          <aside className="lg:col-span-4 space-y-6">
+          <aside className="min-w-0 lg:col-span-4 space-y-6">
             <div className="sticky top-24 space-y-6">
               {tocItems.length > 0 && (
                 <nav
